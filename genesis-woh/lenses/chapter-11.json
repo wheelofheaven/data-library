@@ -1,0 +1,1287 @@
+{
+  "schemaVersion": 2,
+  "bookSlug": "genesis-woh",
+  "chapter": 11,
+  "basedOn": {
+    "translationVersion": "1.1.0",
+    "layer2Digest": "sha256:32b942c9b12cad659cc65c0b35a57cec7154e59a809a2691ada1ce6badcffe09",
+    "canonMapVersion": "1.1.0"
+  },
+  "lens": {
+    "track": "lens",
+    "version": "1.0.0",
+    "status": "stable",
+    "modelDrafts": [
+      "claude-opus-5-5 (lens writer)",
+      "claude-opus-5-5 (lens editor)"
+    ],
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as lens reviewer",
+      "reviewedAt": "2026-11-29T19:49:14Z",
+      "reviewedVersion": "0.2.0",
+      "method": "Initial verdicts were formed before opening chapter-11-editor-report.md. Inputs: lenses/chapter-11.json; layer 1-2 genesis-woh/chapter-11.json and cross-referenced verses (5:32, 7:6, 10:5, 10:21, 10:25, 12:4, 14:13, 24:10, 25:7, 32:29); canon-map.json 1.1.0 (11:1-5, 11:6, 11:7-9, 11:10-18:19); the decoding glossary (migdal-babel, yhwh); chapters 3 (0076 at 3:22), 6, 8, 9 (stable) and 10 (editor-review) for consistency. Unit references are 1-based (M = Meaning card by verse; N pXsY = note paragraph X, segment Y within the passage). Every canon citation was re-derived from the-book-which-tells-the-truth/chapter-2.json in French and in the project English: 2:43, 2:49, 2:53, 2:56, 2:57, 2:66, 2:71-78. All cited paragraphs are speaker Yahweh, and every quotation matched verbatim. TBWTT and ETTMTTP were grepped (FR and EN) for Genesis 11 quotations and the names of 11:10-32: there is no dictated hit outside 2:71-76 (and 2:88-89, Gen 22), so the silence markers are confirmed. Fetched by the reviewer: ETCSL 1.8.2.3 lines 134-155; Sefaria v3 Megillah 14a and Sanhedrin 69b; Crossref for Kramer 1968 (DOI 10.2307/597903). From reviewer's knowledge (not fetched): KJV 11:6-8, Brenton LXX Kainan, SP totals and Terah 145, Woolley 1922-1934, the Nahor/Serug/Terah place names, Etemenanki, Enuma Elish VI, Herodotus 1.181. All lifespan and chronology figures were recomputed. Core records woh-claim-0017@0.1.0 and woh-claim-0076@0.1.2 were read from core-origin/model. Labels were checked against .claude/rules/content.md and the stable conventions. Validator: 0 errors (3 pin warnings belong to ch1, ch4, ch5); layer2Digest matches.",
+      "counts": {
+        "approve": 53,
+        "revise": 2,
+        "flag-for-human": 1
+      },
+      "verdicts": [
+        {
+          "unit": "gen-11-the-rocket",
+          "status": "approve",
+          "citations": [
+            "canon-map 11:1-5 comments (TBWTT-2:72)"
+          ],
+          "reasoning": "11:1-4 is the builders' plan; 'comments' matches the map. The map range ends at 11:5 while the passage ends at 11:4; the validator accepts it (passage 2 resolves to 'quotes'), and the map range can be tightened to 11:1-4 at the next map revision."
+        },
+        {
+          "unit": "gen-11-the-scattering",
+          "status": "approve",
+          "citations": [
+            "canon-map 11:6 quotes (2:73, 2:74); 11:7-9 quotes (2:75, 2:76)"
+          ],
+          "reasoning": "Descent, speech, confusion, scattering and name form one unit; 'quotes' is right (2:73 quotes 11:6, 2:75 quotes 11:7-8)."
+        },
+        {
+          "unit": "gen-11-shem-to-terah",
+          "status": "approve",
+          "citations": [
+            "canon-map 11:10-18:19 silent",
+            "grep of TBWTT and ETTMTTP (FR+EN) for Babel/Sem/Shem/Térah/Terah/Héber/Peleg/Arpaxad/Ur/Haran/longévité/Abraham: only 2:49, 2:53, 2:71-76 and 2:88-89 (Gen 22) hit"
+          ],
+          "reasoning": "Toledot of Shem (P) is the standard unit. No dictated paragraph names any man of 11:10-26 or post-Flood lifespans; 'silent' is true and the marker is the first note segment word for word."
+        },
+        {
+          "unit": "gen-11-terahs-household",
+          "status": "approve",
+          "citations": [
+            "canon-map 11:10-18:19 silent; same grep"
+          ],
+          "reasoning": "Toledot of Terah opens the Abraham cycle; silence confirmed; marker present word for word. TBWTT 2:89 is not used (held for Gen 22)."
+        },
+        {
+          "unit": "gen-11-the-rocket/M 11:1",
+          "status": "revise",
+          "citations": [
+            "chapter-10.json N (editor-review): 'The Messages' account of Babel does not assume one original language' (TBWTT-2:76 « dans des pays où aucun ne pouvait se faire comprendre car le langage y était différent »)",
+            "ch9 reviewer revise of M 9:18-19 (stable): attribution 'the verse says' where the Meaning would otherwise assert against the canon",
+            "woh-claim-0017 scope: 'one language' read as the project's unity"
+          ],
+          "reasoning": "Faithful to the Hebrew (safah achat, devarim achadim), but it asserts unattributed, as the project's account, that the whole land had one language, which the canon (2:76) and chapter 10's note deny. Proposed: \"Genesis tells that after the Flood the people of the whole land spoke one language and used one stock of words.\" Label stays direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/M 11:2",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:2 (biq'ah, 'valley'); Westermann, Genesis 1-11, on 11:2 (Shinar = Babylonia)"
+          ],
+          "reasoning": "Plain retelling; 'plain' for biq'ah is standard (KJV, NJPS) and 'southern Mesopotamia' is a factual gloss. Direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/M 11:3",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:3"
+          ],
+          "reasoning": "Plain retelling, accurate. Direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/M 11:4",
+          "status": "flag-for-human",
+          "citations": [
+            "TBWTT-2:72 EN and FR « Mais le peuple le plus intelligent, le peuple d’Israël … Ils construisirent donc une immense fusée : la Tour de Babel. » (verbatim, speaker Yahweh)",
+            "decoding glossary migdal-babel (11:4-5, framework, 0017)",
+            "TBWTT-2:43 « élu par le jury scientifique comme le type humanoïde terrestre le plus réussi sur le plan intelligence et génie » and woh-claim-0076@0.1.2 scope ('not as a ranking the corpus endorses')",
+            "chapter-3.json N at 3:22 (stable, 0076 quoted once with the caveat)"
+          ],
+          "reasoning": "Quotes and label are right: every quotation matches 2:72 verbatim, the rocket swap follows the signed-off glossary, framework + 0017 is honest. 'The people of Israel' is needed: it is who the canon says built the rocket. 'The most intelligent people' is not needed for the Babel account. It repeats the comparative ranking of 2:43, which the founder confined to 3:22 together with 0076's caveat, and here it stands with no caveat on a Meaning card. Founder choice between keeping the full phrase (editor) and quoting only 'the people of Israel' in the Meaning, with the full phrase once in the note and a pointer to 3:22 (reviewer recommends; text in founderItems)."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p1s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 11:1; Isaiah 19:18 sefat kena'an; Westermann, Genesis 1-11 (J attribution of 11:1-9); 10:5, 10:20, 10:31 'each by his tongue'"
+          ],
+          "reasoning": "Accurate; the 10/11 seam is stated with its standard source-critical explanation. Direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 2:8 and 11:2 miqqedem; BDB s.v. qedem"
+          ],
+          "reasoning": "Both senses are lexically sound; Shinar = Babylonia, 10:10. Direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 11:3 nilbenah levenim, nisrefah lisrefah"
+          ],
+          "reasoning": "Brick and bitumen building practice and the sound play are accurate. Direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p2s2",
+          "status": "approve",
+          "citations": [
+            "Herodotus, Histories 1.181",
+            "Enuma Elish VI (Esagila bricks for a year; head raised)",
+            "Deut 1:28 betsurot ba-shamayim"
+          ],
+          "reasoning": "Etemenanki 'house of the foundation of heaven and earth', the rebuilding under Nabopolassar and Nebuchadnezzar II, and the stock phrase are correct (reviewer's knowledge; the editor verified online). Direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p2s3",
+          "status": "approve",
+          "citations": [
+            "Hebrew 11:4, 11:8, 11:9 (p-w-ts)"
+          ],
+          "reasoning": "Accurate; the motive is the builders' own in Genesis. Direct."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p3s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:72 « une immense fusée »",
+            "ch6 N 'The Messages call the ark a rocket' (stable, framework)"
+          ],
+          "reasoning": "True: no dictated paragraph quotes 11:1-5. Framework + 0017 follows the stable ch6 convention for 'the Messages call X Y' segments."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p3s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:72 « intelligents et scientifiques mais reconnaissants et pacifiques »"
+          ],
+          "reasoning": "Accurate comparison of the two texts; quotation verbatim. Direct with a canon ref is right (description of what the texts say)."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p3s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:72 FR « Ces derniers voulaient que les hommes aillent … afin d’obtenir leur pardon en montrant que les hommes étaient … »",
+            "TBWTT-2:78 « Les créateurs exilés furent pardonnés »"
+          ],
+          "reasoning": "Re-parsed: 'leur' has three grammatical antecedents (the exiles, the creators of 'la planète des créateurs', and 'les hommes'). The third, forgiveness for the humans, is weak: the clause repeats the noun ('en montrant que les hommes'), which points to the exiles as the implied subject of 'obtenir'. The two readings given meet, and 2:78 supports them. Inferred is honest."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p3s4",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:72 « le peuple d’Israël », « la Tour de Babel »; TBWTT-2:76 « les Juifs »",
+            "layer 2 32:29 (Hebrew numbering)"
+          ],
+          "reasoning": "Neutral and factual. The names, the French and 32:29/32:28 are all verified. 'name no place' is loose, because 'Babel' is itself a place name. Proposed last sentence: \"The Messages give the rocket the name of the biblical tower, but they mention neither Shinar nor a city; Genesis sets the city in Shinar and calls it Babel.\" (True: 2:72-76 have no city, and the 2:75 quotation stops before 'and they left off to build the city'.)"
+        },
+        {
+          "unit": "gen-11-the-rocket/N p3s5",
+          "status": "approve",
+          "citations": [
+            "woh-claim-0017 scope.excludes (no identification with Etemenanki)"
+          ],
+          "reasoning": "Faithful self-description of the record's exclusion. Direct + 0017."
+        },
+        {
+          "unit": "gen-11-the-scattering/M 11:5",
+          "status": "approve",
+          "citations": [
+            "decoding glossary migdal-babel and yhwh ('the creators')",
+            "ch9 reviewer labelFlags (decoded-actor retelling = inferred; ch4-5 convention)"
+          ],
+          "reasoning": "Plain decoded retelling ('sons of the human' becomes 'the humans'). Inferred follows the house convention."
+        },
+        {
+          "unit": "gen-11-the-scattering/M 11:6",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:73 EN verbatim; TBWTT-2:74 EN and FR verbatim",
+            "layer 2 11:6"
+          ],
+          "reasoning": "Retelling accurate; both quotations verbatim; 'the end of the verse' is accurate for the English. Framework + 0017."
+        },
+        {
+          "unit": "gen-11-the-scattering/M 11:7",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:74 « Les gens de la planète eurent peur »; 2:76 « Ils vinrent »"
+          ],
+          "reasoning": "Re-parsed: the subject of « Ils vinrent » can only be 2:74's « les gens de la planète » (2:75's nearest subject, Iahvé, is singular). Correct attribution, consistent with ch10. Framework."
+        },
+        {
+          "unit": "gen-11-the-scattering/M 11:8",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:76 EN verbatim with '(…)' replacing 'in countries where none could make himself understood because the language was different,'"
+          ],
+          "reasoning": "Quotation exact, and the ellipsis hides nothing (that clause is quoted in M 11:9). 'The Jews' is the canon's word for those scattered. In context it is narrative, not a ranking, and dropping it would alter the quotation. Keep (see founderItems). Framework + 0017."
+        },
+        {
+          "unit": "gen-11-the-scattering/M 11:9",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:76 clause verbatim; canon-map 11:7-9"
+          ],
+          "reasoning": "Accurate; framework without 0017 is right (0017's 'transformed memory' mapping does not describe 2:76)."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p1s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 11:5, 11:7 (havah neredah ve-navlah); 1:26; 3:22",
+            "Cassuto / Fokkelman on the n-b-l / l-b-n reversal (standard observation)"
+          ],
+          "reasoning": "Three divine plurals in Genesis (1:26, 3:22, 11:7) is correct. The root reversal is stated correctly after the editor's fix. Direct."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p2s1",
+          "status": "approve",
+          "citations": [
+            "KJV Gen 11:6 'and this they begin to do: and now nothing will be restrained from them'",
+            "TBWTT-2:73 FR « S’ils commencent à faire cela, rien désormais … »; 2:74 FR"
+          ],
+          "reasoning": "Verified: the project English starts at 'And now'; the French keeps the clause; the French of 2:74 is verbatim. Direct."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p2s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:56 quotes Gen 6:5; TBWTT-2:57 EN and FR verbatim"
+          ],
+          "reasoning": "The pairing is the lens's own; inferred is honest. Counter-point: 2:66 (the creators accepted progress as 'normal') sits uneasily with the fear. P2s3 discloses that the Messages do not connect the two."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p2s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:66, 2:74",
+            "chapter-8.json N (stable) 'The Messages do not say which of the creators made the promise'"
+          ],
+          "reasoning": "True of the dictated canon. With LWTE 2:25-28 ruled author opinion (form 8), 'the Messages' is accurate and matches ch8 wording (ch9 scopes it to TBWTT; both are true). Direct."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p3s1",
+          "status": "approve",
+          "citations": [
+            "KJV Gen 11:7-8; TBWTT-2:75 EN and FR"
+          ],
+          "reasoning": "Verified: 'Go to' and 'and they left off to build the city' are omitted; 'Yahweh' replaces 'the LORD'. Direct."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p3s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:75 (quotes 'confound their language'), 2:76"
+          ],
+          "reasoning": "Correctly scoped to the comment, not the quotation. Direct."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p3s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58-62 (Flood: planet decides, creators save); 2:72, 2:74, 2:76"
+          ],
+          "reasoning": "Accurate two-party account in the canon's terms. Framework + 0017."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p4s1",
+          "status": "approve",
+          "citations": [
+            "Westermann, Genesis 1-11 on 11:9; CAD B s.v. bābu (Bāb-ili)"
+          ],
+          "reasoning": "Folk etymology and the standard aetiology reading are correct. Direct."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p4s2",
+          "status": "approve",
+          "citations": [
+            "ETCSL 1.8.2.3 lines 134-155 (fetched by the reviewer, every quoted phrase matches)",
+            "Kramer, JAOS 88 (1968) 108-111, DOI 10.2307/597903 (Crossref, reviewer)"
+          ],
+          "reasoning": "Verified independently: the quotations are exact and the dispute is fairly stated. Direct."
+        },
+        {
+          "unit": "gen-11-the-scattering/N p5s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:77 (heading), 2:78"
+          ],
+          "reasoning": "Accurate pointer; 2:77 is a narrator heading, so 2:78 is the next dictated paragraph. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/M 11:10-11",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:10-11"
+          ],
+          "reasoning": "Figures correct. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/M 11:12-15",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:12-15"
+          ],
+          "reasoning": "35/403, 30/403 correct. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/M 11:16-17",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:16-17"
+          ],
+          "reasoning": "34/430 correct. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/M 11:18-21",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:18-21; 11:16-17"
+          ],
+          "reasoning": "30/209, 32/207 correct; Peleg 239 against Eber 464 = 0.515, 'about half'. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/M 11:22-25",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:22-25"
+          ],
+          "reasoning": "30/200, 29/119 correct. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/M 11:26",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:26; 12:4"
+          ],
+          "reasoning": "Correct. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/N p1s1",
+          "status": "approve",
+          "citations": [
+            "canon-map 11:10-18:19 silent"
+          ],
+          "reasoning": "Silence marker, exact wording, first segment. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Hendel, The Text of Genesis 1-11 (1998), on the Gen 5/11 chronologies (reviewer's knowledge)",
+            "Wenham, Genesis 1-15 (WBC) on 11:10-26"
+          ],
+          "reasoning": "Formula parallel and ten names (Shem to Abram) correct. SP's added totals and 'and he died' are standard (reviewer's knowledge; not fetched, as for the editor). Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/N p1s3",
+          "status": "approve",
+          "citations": [
+            "layer 2 5:32, 7:6, 11:10, 10:21",
+            "chapter-10.json N on achi Yefet ha-gadol (Rashi)"
+          ],
+          "reasoning": "Arithmetic correct (502 at birth, so 102 two years after the Flood); consistent with ch10. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/N p2s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 10:25, 14:13"
+          ],
+          "reasoning": "Quotation of 10:25 matches layer 2; 'ha-ivri' 14:13 correct. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/N p2s2",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:10-32, 25:7"
+          ],
+          "reasoning": "Recomputed: 600, 438, 433, 464, 239, 239, 230, 148; Terah 205; Abraham 175. Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/N p2s3",
+          "status": "approve",
+          "citations": [
+            "Brenton LXX Gen 11:12-13 (Kainan); Luke 3:36",
+            "Hendel 1998"
+          ],
+          "reasoning": "Recomputed: MT Flood to Abram 292, AM 1948; Noah dies 350 after the Flood, when Abram is 58; Shem dies 502 after the Flood, Abraham 467. LXX/SP +100 and Kainan correct (LXX 1072, SP 942 years). Direct."
+        },
+        {
+          "unit": "gen-11-shem-to-terah/N p3s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:49 « les chefs de ces premiers hommes »; 2:53 EN and FR verbatim",
+            "ch9 N gen-9-death-of-noah p1s3 (stable, inferred)"
+          ],
+          "reasoning": "Quotations verbatim; 'name none of the men of this list' and 'nothing of lifespans after the Flood' confirmed by grep. Inferred, consistent with ch5/ch9."
+        },
+        {
+          "unit": "gen-11-terahs-household/M 11:27-28",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:27-28"
+          ],
+          "reasoning": "Accurate; 'while his father was still alive' renders al-penei correctly. Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/M 11:29-30",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:29-30"
+          ],
+          "reasoning": "Accurate. Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/M 11:31",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:31"
+          ],
+          "reasoning": "Accurate ('went out with them' smoothed to 'together', which is acceptable). Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/M 11:32",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:32"
+          ],
+          "reasoning": "Accurate. Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/N p1s1",
+          "status": "approve",
+          "citations": [
+            "canon-map silent"
+          ],
+          "reasoning": "Silence marker exact. Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 11:27, 11:28 al-penei; 25:11"
+          ],
+          "reasoning": "Toledot of Terah, 11:27-25:11, correct. Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Woolley, Ur Excavations (BM-Penn joint expedition, 12 seasons 1922-1934; reviewer's knowledge confirms the 1934 end)",
+            "Sarna, JPS Torah Commentary: Genesis (1989) on 11:28 (Kaldu; Urfa tradition)"
+          ],
+          "reasoning": "Accurate, including the unverified 1934 end (reviewer's knowledge: the twelfth season closed in 1934). Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/N p2s2",
+          "status": "approve",
+          "citations": [
+            "Sarna, JPS Genesis (1989) on 11:22-26 (Nahur in Mari texts; Sarugi; Til-Turahi on the Balikh); Wenham, WBC Genesis 1-15 on 11:10-26 (reviewer's knowledge, not fetched)",
+            "layer 2 24:10 'the city of Nachor'"
+          ],
+          "reasoning": "The editor's unverified item is confirmed from standard commentary. 'Have been compared' is the right hedge, and 24:10 matches layer 2. Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/N p3s1",
+          "status": "approve",
+          "citations": [
+            "Sefaria v3 Megillah 14a, Sanhedrin 69b (fetched by the reviewer: R. Yitzhak, 'Iscah is in fact Sarah')",
+            "Rashi on 11:29"
+          ],
+          "reasoning": "Verified. Direct."
+        },
+        {
+          "unit": "gen-11-terahs-household/N p3s2",
+          "status": "approve",
+          "citations": [
+            "layer 2 11:26, 11:32, 12:4; Acts 7:4; SP Gen 11:32 (145); Joshua 24:2"
+          ],
+          "reasoning": "205-145 = 60; SP 145 = 70+75, as Acts 7:4 implies; Joshua 24:2 correct. Direct."
+        }
+      ],
+      "canonFidelityFlags": [
+        {
+          "unit": "gen-11-the-rocket/M 11:1",
+          "severity": "medium",
+          "concern": "Unattributed 'the whole land spoke one language' stands as the project's account, while TBWTT 2:76 has the scattered scientists set among peoples whose language was already different (and ch10's note says so). Attribution to Genesis proposed, as at ch9 M 9:18-19."
+        },
+        {
+          "unit": "gen-11-the-rocket/M 11:4",
+          "severity": "medium",
+          "concern": "'The most intelligent people' (2:72) repeats the comparative ranking of 2:43, which the founder confined to 3:22 together with 0076's caveat ('not as a ranking the corpus endorses'). On this Meaning card it stands without the caveat. The quotation itself is verbatim. Founder item 1."
+        }
+      ],
+      "labelFlags": [
+        {
+          "unit": "gen-11-the-scattering/M 11:5",
+          "current": "inferred (synthesis, no refs)",
+          "proposed": "no change",
+          "reason": "Decoded-actor retelling with no canon content; the ch4-9 house convention."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p3s1",
+          "current": "framework (2:72, 0017)",
+          "proposed": "no change",
+          "reason": "A textual description, but it follows the stable ch6 convention ('The Messages call the ark a rocket' = framework). Changing it here alone would be inconsistent."
+        },
+        {
+          "unit": "gen-11-the-rocket/N p3s3; gen-11-the-scattering/N p2s2; gen-11-shem-to-terah/N p3s1",
+          "current": "inferred",
+          "proposed": "no change",
+          "reason": "Each pairs canon paragraphs the canon does not itself connect; each says so."
+        }
+      ],
+      "lensLeakageFlags": [],
+      "voiceAndCoverage": "Third person throughout. YHWH is rendered 'the creators' in the Meaning (11:5-9); no 'YHWH' or 'Elohim' in any Meaning card, and 'Sky People' does not occur because chapter 11 has no Elohim. The notes name the Hebrew forms, as allowed. Only the signed-off swaps (rocket at 11:4-5, the creators) are used; 'city' and 'Babel' stay literal. Layer 2 untouched (digest matches). Coverage: 4 passages and 19 Meaning units cover 11:1-32 exactly once; decoded [] (coordinator build). Plain retellings are direct and carry no decoded vocabulary.",
+      "consistency": [
+        "Scatterers: 'the people of the planet' (2:74 wording) in M 11:7 and 'the people of the distant planet' in N p3s3 match ch10's 'people of the distant planet scattered the builders'.",
+        "'The Messages do not say which of the creators made the promise' matches stable ch8 (ch9 scopes it to TBWTT); both are true now that LWTE 2:25-28 is ruled author opinion.",
+        "10:21: ch11 N p1s3 points to ch10, whose note gives both readings and Rashi's conclusion that Japheth was the elder; consistent.",
+        "Lifespans and the tree of life (2:49, 2:53): same inferred reading as stable ch5 and ch9 N p1s3.",
+        "ch10's note that the Messages' Babel does not assume one original language is the reason for the M 11:1 revise."
+      ],
+      "outsideScopeNotes": [
+        "Canon-map 11:1-5 'comments' could become 11:1-4 so that it matches the passage split (cosmetic; the validator accepts the current map).",
+        "Core woh-claim-0017@0.1.0: the reviewer endorses the editor's follow-ups a-f (no Council in 2:72-76; the motive is stated in the dictated text, not inferred; 2:76 concrete account vs 'transformed memory'; 'Eden-lineage survivors' vs 'the people of Israel' / 'the Jews'; locator 'Chapters 2-3' -> TBWTT 2:71-76 (+2:78); 2:74 missing)."
+      ],
+      "adjustmentsAfterEditorReport": [
+        "N p3s4 (passage 1): the editor deliberately replaced 'do not say where the rocket was built' with 'name no place', because 'Babel' is a name. The revise stands, but the proposed wording ('mention neither Shinar nor a city') keeps the editor's point and removes the self-contradiction.",
+        "Founder item 1: the editor recommends keeping the full 2:72 phrase in the Meaning. The reviewer recommends option B (below). Both are presented.",
+        "The editor's unverified items (Nahor/Serug/Terah place names; Woolley's 1934 end; SP totals) were confirmed from reviewer's knowledge; the verdicts did not change.",
+        "No other verdict changed."
+      ],
+      "founderItems": [
+        "1. Builders' name in M 11:4. (A, editor) Keep the full 2:72 phrase 'the most intelligent people, the people of Israel' in the Meaning. (B, reviewer recommends) Meaning: \"In the Messages the builders were “the people of Israel”, who “were making such progress that they soon undertook to launch into the conquest of space, helped by the exiled creators”.\" (rest unchanged). Then N p3s4 opens: \"The Messages call the builders “the most intelligent people, the people of Israel” (« le peuple le plus intelligent, le peuple d’Israël ») and, where they tell the scattering, “the Jews” (« les Juifs »); on the canon's ranking of this people, see the note at Genesis 3:22.\" B quotes the canon verbatim, keeps the ranking once in the note and points to the 3:22 caveat without re-quoting 2:43 or binding 0076 here.",
+        "2. 'The Jews' (2:76) in M 11:8: reviewer recommends keeping it verbatim (narrative identification, not a ranking). Confirm.",
+        "3. Revise M 11:1 (attribution to Genesis) and N p3s4 last sentence (wording in verdicts).",
+        "4. Confirm the 'their forgiveness' segment as inferred (reviewer approves), the 2:78 one-sentence pointer, and that no breakup/continent segment appears in ch11.",
+        "5. Core 0017 follow-ups a-f (editor report) for the core track; lens binding stays at 0.1.0."
+      ]
+    },
+    "signedOffBy": "zarazinsfuss",
+    "signedOffAt": "2026-11-29T21:00:00Z",
+    "coreClaims": {
+      "woh-claim-0017": "0.1.0"
+    },
+    "humanRuling": "2026-11-29: Genesis 11 signed off by the founder with both reviewer revisions. Ruling on the builders: Meaning 11:4 keeps the full TBWTT 2:72 phrase \"the most intelligent people, the people of Israel\" as the canon prints it; \"the Jews\" (2:76) at 11:8 stays verbatim."
+  },
+  "passages": [
+    {
+      "id": "gen-11-the-rocket",
+      "range": [
+        "11:1",
+        "11:4"
+      ],
+      "title": {
+        "en": "One Language and the Rocket"
+      },
+      "canonCoverage": "comments",
+      "decoded": [
+        {
+          "refs": [
+            "11:1"
+          ],
+          "text": {
+            "en": "The whole land was of one lip and one set of words."
+          }
+        },
+        {
+          "refs": [
+            "11:2"
+          ],
+          "text": {
+            "en": "As they journeyed from the east, they found a valley in the land of Shinar, and they settled there."
+          }
+        },
+        {
+          "refs": [
+            "11:3"
+          ],
+          "text": {
+            "en": "They said each to his neighbor, \"Come, let us make bricks, and burn them in fire.\" The brick was for them as stone, and the bitumen was for them as mortar."
+          }
+        },
+        {
+          "refs": [
+            "11:4"
+          ],
+          "text": {
+            "en": "They said, \"Come, let us build for ourselves a city, and a rocket with its top in the skies; and let us make for ourselves a name, lest we be scattered upon the face of the whole land.\""
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "11:1"
+          ],
+          "text": {
+            "en": "Genesis tells that after the Flood the people of the whole land spoke one language and used one stock of words."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:2"
+          ],
+          "text": {
+            "en": "Moving from the east, they found a plain in the land of Shinar, in southern Mesopotamia, and settled there."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:3"
+          ],
+          "text": {
+            "en": "They agreed to mould bricks and fire them hard. Brick served them for stone, and bitumen for mortar."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:4"
+          ],
+          "text": {
+            "en": "Then they resolved to build a city and a rocket with its top in the skies, to make a name for themselves and not be scattered over the whole land. In the Messages the builders were “the most intelligent people, the people of Israel”, who “undertook to launch into the conquest of space, helped by the exiled creators”. The exiles “wanted men to go to the creators’ planet in order to obtain their forgiveness by showing that men were intelligent and scientific but grateful and peaceful. So they built an immense rocket: the Tower of Babel.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:72"
+          ],
+          "coreClaim": "woh-claim-0017"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "Verse 1 states the unity twice: *safah achat*, “one lip”, and *devarim achadim*, “one set of words”. *Safah*, the lip, stands for a language, as in “the lip of Canaan” (Isaiah 19:18). The verse sits uneasily after chapter 10, which has already divided the peoples “each by his tongue” (10:5; compare 10:20 and 10:31). Most critical scholars take the two chapters as separate traditions set side by side, and assign the Babel story to the non-Priestly material of Genesis."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "*Miqqedem* (verse 2) can mean “from the east” or “eastward”, as at 2:8. Shinar is the Hebrew name for Babylonia, the alluvial plain of southern Mesopotamia; it is the land of Nimrod’s Babel in 10:10."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 3 describes Mesopotamian building practice. The plain has little stone, so walls were built of mud brick, and the most important buildings were faced with fired brick laid in bitumen. The narrator explains the technique for readers used to building in stone: brick “for stone”, bitumen “for mortar”. The Hebrew plays on sound: *nilbenah levenim*, “let us brick bricks”, and *nisrefah lisrefah*, “let us burn them to a burning”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The *migdal*, “tower”, of verse 4 is usually compared with the ziggurats, the stepped temple towers of Mesopotamian cities. The best known stood at Babylon: Etemenanki, “house of the foundation of heaven and earth”, the ziggurat beside Esagila, the temple of Marduk. Nabopolassar and Nebuchadnezzar II rebuilt it in the seventh and sixth centuries BCE, and Herodotus describes it (*Histories* 1.181). In the Babylonian creation epic *Enuma Elish* (tablet VI) the gods mould bricks for a year to build Esagila and raise its top high. “With its top in the skies” is also a stock phrase for great height: Deuteronomy 1:28 speaks of cities “fortified up to the skies”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The builders give two motives of their own: to “make a name” for themselves (*na’aseh lanu shem*) and to avoid being “scattered upon the face of the whole land” (*pen-nafuts*). The verb of scattering returns in verses 8 and 9, when what they feared happens."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages do not quote verses 1–5. They tell the episode in their own words (2:72, quoted in the Meaning of verse 4) and call the tower “an immense rocket”, in the French « une immense fusée »."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:72"
+              ],
+              "coreClaim": "woh-claim-0017"
+            },
+            {
+              "text": {
+                "en": "Genesis and the Messages give the building different purposes. In Genesis the builders want a name and fear being scattered. In the Messages the purpose belongs to the exiled creators, who wanted humans to reach the creators’ planet and show that they were “intelligent and scientific but grateful and peaceful”."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:72"
+              ]
+            },
+            {
+              "text": {
+                "en": "“Their forgiveness” (« leur pardon ») is grammatically open. It can mean forgiveness for the exiled creators, the subject of the sentence, or forgiveness granted by the creators of the planet the humans were to visit. The two readings meet if the planet was to forgive the exiles, and the outcome the Messages report next supports that: “The exiled creators were forgiven and were granted the right to return to their planet of origin” (2:78)."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:72",
+                "TBWTT-2:78"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Messages call the builders “the people of Israel” (« le peuple d’Israël ») and, where they tell the scattering, “the Jews” (« les Juifs »). Genesis names no people in this episode; it first gives the name Israel to Jacob, at 32:29 (32:28 in most English Bibles). The Messages give the rocket the name of the biblical tower, but they mention neither Shinar nor a city; Genesis sets the city in Shinar and calls it Babel."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:72",
+                "TBWTT-2:76"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Wheel of Heaven reading does not identify the rocket with Etemenanki or with any other excavated building."
+              },
+              "claim": "direct",
+              "coreClaim": "woh-claim-0017"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-11-the-scattering",
+      "range": [
+        "11:5",
+        "11:9"
+      ],
+      "title": {
+        "en": "The Descent and the Scattering"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "11:5"
+          ],
+          "text": {
+            "en": "The creators came down to see the city and the rocket which the sons of the human had built."
+          }
+        },
+        {
+          "refs": [
+            "11:6"
+          ],
+          "text": {
+            "en": "The creators said, \"Behold — one people and one tongue for all of them! And this is what they begin to do — and now, nothing will be withheld from them which they have schemed to do.\""
+          }
+        },
+        {
+          "refs": [
+            "11:7"
+          ],
+          "text": {
+            "en": "\"Come, let us go down and confuse their tongue there, so that they may not understand each other's tongue.\""
+          }
+        },
+        {
+          "refs": [
+            "11:8"
+          ],
+          "text": {
+            "en": "The creators scattered them from there upon the face of the whole land, and they ceased to build the city."
+          }
+        },
+        {
+          "refs": [
+            "11:9"
+          ],
+          "text": {
+            "en": "Therefore its name was called Babel, because there the creators confounded the tongue of the whole land; and from there the creators scattered them upon the face of the whole land."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "11:5"
+          ],
+          "text": {
+            "en": "The creators came down to see the city and the rocket that the humans had built."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "11:6"
+          ],
+          "text": {
+            "en": "The creators said: here is one people with one language, and this is only the beginning of what they will do; from now on nothing they set out to do will be beyond their reach. The Messages quote the end of the verse, “And now nothing will be restrained from them, which they have imagined to do”, and add: “The people of the planet were afraid when they learned of this. They were still observing the Earth and had noticed that life had not been destroyed.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:73",
+            "TBWTT-2:74"
+          ],
+          "coreClaim": "woh-claim-0017"
+        },
+        {
+          "refs": [
+            "11:7"
+          ],
+          "text": {
+            "en": "The creators resolved to go down and confuse their language there, so that they would no longer understand one another. In the Messages it was the people of the planet, afraid of what they had learned, who came."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:74",
+            "TBWTT-2:75",
+            "TBWTT-2:76"
+          ],
+          "coreClaim": "woh-claim-0017"
+        },
+        {
+          "refs": [
+            "11:8"
+          ],
+          "text": {
+            "en": "The creators scattered them from there over the face of the whole land, and they stopped building the city. The Messages tell how: “They came, took the Jews who had the most scientific knowledge, and scattered them over the whole continent, among primitive tribes, (…) and they destroyed the scientific equipment.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:75",
+            "TBWTT-2:76"
+          ],
+          "coreClaim": "woh-claim-0017"
+        },
+        {
+          "refs": [
+            "11:9"
+          ],
+          "text": {
+            "en": "That is why the city was called Babel: there the creators confused the language of the whole land, and from there they scattered its people. The Messages comment on verses 7 and 8 with the scattering itself: the scientists were set down “in countries where none could make himself understood because the language was different”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:75",
+            "TBWTT-2:76"
+          ]
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "*Vayyered YHWH*, “YHWH came down” (verse 5): the builders raise their tower toward the skies, and the deity has to come down to see it. The builders are *benei ha-adam*, “the sons of the human”. In verse 7 the descent is planned in the plural: *havah neredah ve-navlah*, “come, let us go down and confuse”. It is the third time Genesis gives the divine speaker a plural, after 1:26 and 3:22. The cohortative answers the builders’ own “come, let us” of verses 3 and 4, and the letters of *navlah*, “let us confuse” (n-b-l), reverse the root of *nilbenah*, “let us make bricks” (l-b-n)."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages quote the end of verse 6 and comment on it at once (both quoted in the Meaning). The project’s English text follows the King James Version from “And now” and leaves out the clause before it, “this they begin to do”. The French keeps it: « S’ils commencent à faire cela, rien désormais ne leur sera impossible de tout ce qu’ils décideront de faire ». The comment that follows (« Les gens de la planète eurent peur en apprenant la chose ») names the actors: the people of the planet."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:73",
+                "TBWTT-2:74"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Messages do not say what the people of the planet feared. Glossing Genesis 6:5, they had given that planet’s view of evil: “Evil was that he should want to make progress, risking one day being in a position to rejoin his creators” (« Le mal était qu’il veuille faire des progrès, risquant un jour d’être en mesure de rejoindre ses créateurs »). Read with that sentence, a rocket built to reach the creators’ planet was the risk it describes."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:57",
+                "TBWTT-2:72",
+                "TBWTT-2:74"
+              ]
+            },
+            {
+              "text": {
+                "en": "In 2:74 the people of the planet “were still observing the Earth and had noticed that life had not been destroyed”. The Messages do not connect this with the promise made after the Flood (2:66), and they do not say which of the creators had made that promise."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:66",
+                "TBWTT-2:74"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages quote verses 7 and 8 (2:75) in the King James wording, with “Yahweh” for “the LORD”. They leave out the opening “Go to” and the last clause of verse 8, “and they left off to build the city”. Their comment (2:76, quoted in the Meaning of verse 8) follows at once."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:75",
+                "TBWTT-2:76"
+              ]
+            },
+            {
+              "text": {
+                "en": "Genesis says the language itself was confused. The comment in the Messages tells of no change in anyone’s speech: the scientists were set down among peoples whose language was different. It also adds what Genesis does not have, the destruction of the scientific equipment."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:76"
+              ]
+            },
+            {
+              "text": {
+                "en": "As at the Flood, the Messages divide the episode between two parties. The exiled creators helped the humans build the rocket; the people of the distant planet, afraid, came and scattered the builders. Genesis gives the descent, the confusion and the scattering to YHWH alone."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:72",
+                "TBWTT-2:74",
+                "TBWTT-2:76"
+              ],
+              "coreClaim": "woh-claim-0017"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 9 explains the name Babel (*Bavel*) by *balal*, “mix, confuse”. The pun is a folk etymology: the name of the city comes from Akkadian *Bāb-ili*, usually translated “gate of the god” or “gate of the gods”. Mainstream scholarship reads 11:1–9 as an aetiology, a story explaining why humans speak many languages and live scattered, told with an edge against Babylon and its temple tower (Claus Westermann’s commentary on Genesis 1–11 is the standard treatment)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "A Sumerian epic, *Enmerkar and the Lord of Aratta*, contains an incantation of Nudimmud (Enki) about human speech. It opens “On that day when there is no snake, when there is no scorpion, when there is no hyena, when there is no lion”, speaks of the lands, “the many-tongued” among them, addressing the god Enlil “in a single language”, and has Enki “change the speech in their mouths”. Samuel Noah Kramer read it as a Sumerian story of the confusion of tongues (“The ‘Babel of Tongues’: A Sumerian Version”, 1968). The translation of the Electronic Text Corpus of Sumerian Literature (ETCSL 1.8.2.3, lines 134–155) reads it as a wish for a coming age, in which Enki changes speech “and so the speech of mankind is truly one”. Whether the passage tells of a confusion or hopes for a unity is still disputed."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages take up the sequel, the expedition prepared in Sodom and Gomorrah, in their next paragraph (2:78), which belongs with Genesis 18–19."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:78"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-11-shem-to-terah",
+      "range": [
+        "11:10",
+        "11:26"
+      ],
+      "title": {
+        "en": "From Shem to Terah"
+      },
+      "canonCoverage": "silent",
+      "decoded": [
+        {
+          "refs": [
+            "11:10-11"
+          ],
+          "text": {
+            "en": "These are the begettings of Shem. Shem was one hundred years old when he fathered Arpachshad, two years after the deluge. Shem lived after he fathered Arpachshad five hundred years, and fathered sons and daughters."
+          }
+        },
+        {
+          "refs": [
+            "11:12-15"
+          ],
+          "text": {
+            "en": "Arpachshad lived thirty-five years and fathered Shelach. Arpachshad lived after he fathered Shelach four hundred and three years, and fathered sons and daughters. Shelach lived thirty years and fathered Eber. Shelach lived after he fathered Eber four hundred and three years, and fathered sons and daughters."
+          }
+        },
+        {
+          "refs": [
+            "11:16-17"
+          ],
+          "text": {
+            "en": "Eber lived thirty-four years and fathered Peleg. Eber lived after he fathered Peleg four hundred and thirty years, and fathered sons and daughters."
+          }
+        },
+        {
+          "refs": [
+            "11:18-21"
+          ],
+          "text": {
+            "en": "Peleg lived thirty years and fathered Reu. Peleg lived after he fathered Reu two hundred and nine years, and fathered sons and daughters. Reu lived thirty-two years and fathered Serug. Reu lived after he fathered Serug two hundred and seven years, and fathered sons and daughters."
+          }
+        },
+        {
+          "refs": [
+            "11:22-25"
+          ],
+          "text": {
+            "en": "Serug lived thirty years and fathered Nachor. Serug lived after he fathered Nachor two hundred years, and fathered sons and daughters. Nachor lived twenty-nine years and fathered Terah. Nachor lived after he fathered Terah one hundred and nineteen years, and fathered sons and daughters."
+          }
+        },
+        {
+          "refs": [
+            "11:26"
+          ],
+          "text": {
+            "en": "Terah lived seventy years and fathered Abram, Nachor, and Haran."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "11:10-11"
+          ],
+          "text": {
+            "en": "These are the descendants of Shem. Two years after the Flood, at a hundred, Shem fathered Arpachshad. He lived five hundred years more and had other sons and daughters."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:12-15"
+          ],
+          "text": {
+            "en": "Arpachshad fathered Shelah at thirty-five and lived four hundred and three years more. Shelah fathered Eber at thirty and also lived four hundred and three years more. Each had other sons and daughters."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:16-17"
+          ],
+          "text": {
+            "en": "Eber fathered Peleg at thirty-four, lived four hundred and thirty years more and had other sons and daughters."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:18-21"
+          ],
+          "text": {
+            "en": "Peleg fathered Reu at thirty and lived two hundred and nine years more. Reu fathered Serug at thirty-two and lived two hundred and seven years more. Peleg lived about half as long as his father Eber."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:22-25"
+          ],
+          "text": {
+            "en": "Serug fathered Nahor at thirty and lived two hundred years more. Nahor fathered Terah at twenty-nine and lived a hundred and nineteen years more. Each had other sons and daughters."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:26"
+          ],
+          "text": {
+            "en": "When Terah was seventy he fathered Abram, Nahor and Haran. Abram, who is called away from Haran in the next chapter, is named here for the first time."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this passage; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The list uses the formula of chapter 5: X lived so many years and fathered Y; X lived so many years after fathering Y and had sons and daughters. Like chapter 5 it runs through ten names, here from Shem to Abram, and it closes with a father of three sons, Terah, as chapter 5 closes with Noah. In the Masoretic Text it leaves out the total of each life and the closing “and he died”; the Samaritan Pentateuch supplies them in the pattern of chapter 5."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "“Two years after the deluge” (verse 10) does not sit easily with the earlier figures: Noah was 500 when his sons were born (5:32) and 600 at the Flood (7:6), which would make Shem 102 at Arpachshad’s birth. Readers who take 10:21 as “the brother of Japheth the elder” make Japheth the firstborn and Shem younger, which removes the difficulty (see Genesis 10)."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Eber (verses 14–17) is commonly taken as the eponym of the Hebrews (see Genesis 10:21); Abram is called *ha-ivri*, “the Hebrew”, in 14:13. His son Peleg is named “for in his days the land was divided” (10:25)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The lifespans fall. In the Masoretic figures Shem lives 600 years, Arpachshad 438, Shelah 433 and Eber 464; then Peleg 239, Reu 239, Serug 230 and Nahor 148. Terah reaches 205 (verse 32), and Abraham will reach 175 (25:7). The sharpest drop comes at Peleg, whose life is about half of his father’s."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Added up, the Masoretic figures put Abram’s birth 292 years after the Flood, in the year 1948 after Adam. On that count Noah dies when Abram is 58, and Shem outlives Abraham. The Septuagint and the Samaritan Pentateuch raise most of the fathering ages by a hundred years, and the Septuagint adds a generation, Kainan, between Arpachshad and Shelah (as does Luke 3:36). Their interval from the Flood to Abram is far longer than the Masoretic one."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages explain the long lives of Genesis 5 by a grant of the “tree of life” to “the chiefs of these first men”, and add: “Longevity is not hereditary, and the children of men did not automatically benefit from the ‘tree of life’”. They name none of the men of this list and say nothing of lifespans after the Flood. Read with those paragraphs, the shorter lives after the Flood would be those of men who did not receive that grant."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:49",
+                "TBWTT-2:53"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-11-terahs-household",
+      "range": [
+        "11:27",
+        "11:32"
+      ],
+      "title": {
+        "en": "Terah’s Household"
+      },
+      "canonCoverage": "silent",
+      "decoded": [
+        {
+          "refs": [
+            "11:27-28"
+          ],
+          "text": {
+            "en": "These are the begettings of Terah. Terah fathered Abram, Nachor, and Haran; and Haran fathered Lot. Haran died in the presence of Terah his father, in the land of his birth, in Ur of the Kasdim."
+          }
+        },
+        {
+          "refs": [
+            "11:29-30"
+          ],
+          "text": {
+            "en": "Abram and Nachor took for themselves wives. The name of Abram's wife was Sarai, and the name of Nachor's wife was Milkah, daughter of Haran, the father of Milkah and the father of Yiskah. Sarai was barren — she had no child."
+          }
+        },
+        {
+          "refs": [
+            "11:31"
+          ],
+          "text": {
+            "en": "Terah took Abram his son, Lot the son of Haran his grandson, and Sarai his daughter-in-law, the wife of his son Abram; and they went out with them from Ur of the Kasdim to go to the land of Canaan, and they came to Haran and settled there."
+          }
+        },
+        {
+          "refs": [
+            "11:32"
+          ],
+          "text": {
+            "en": "The days of Terah were two hundred and five years, and Terah died in Haran."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "11:27-28"
+          ],
+          "text": {
+            "en": "These are the descendants of Terah. Terah fathered Abram, Nahor and Haran, and Haran fathered Lot. Haran died while his father was still alive, in the land of his birth, Ur of the Chaldeans."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:29-30"
+          ],
+          "text": {
+            "en": "Abram and Nahor married. Abram’s wife was Sarai; Nahor’s was Milcah, daughter of Haran, who was also the father of Iscah. Sarai was barren: she had no child."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:31"
+          ],
+          "text": {
+            "en": "Terah took his son Abram, his grandson Lot and his daughter-in-law Sarai, and they set out together from Ur of the Chaldeans for the land of Canaan. They came as far as Haran and settled there."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "11:32"
+          ],
+          "text": {
+            "en": "Terah lived two hundred and five years, and he died in Haran."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this passage; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The heading “These are the begettings of Terah” opens the story of Abraham, which runs to his death at 25:11. Haran dies “in the presence of” (*al-penei*) his father, that is, during his father’s lifetime."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "*Ur Kasdim*, “Ur of the Chaldeans”, is usually identified with Ur in southern Iraq (Tell el-Muqayyar), excavated by Leonard Woolley between 1922 and 1934. The Chaldeans (Akkadian *Kaldu*) are a people of the early first millennium BCE, named in Assyrian records from the ninth century, so most scholars take the qualifier as a later writer’s label. Some have looked instead for a northern Ur near Haran, and a local tradition places Abraham’s birth at Urfa (Şanlıurfa) in south-eastern Turkey."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Haran (Harran) lay on the Balikh river in upper Mesopotamia. Like Ur, it was a centre of the moon god, Sin (Sumerian Nanna). Several names in this family, Nahor, Serug and Terah, have been compared with place names attested around Harran in Assyrian and earlier texts; the city of Nahor (Nachor in this translation) appears in 24:10."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Iscah (verse 29) appears only here. The Talmud (Megillah 14a, Sanhedrin 69b, in the name of Rabbi Yitzhak), followed by Rashi, identifies her with Sarai. Sarai’s barrenness, stated twice in verse 30, sets the problem of the Abraham story: the promise of descendants that follows in chapter 12 is made to a couple without a child."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Terah was 70 at Abram’s birth (verse 26) and Abram leaves Haran at 75 (12:4), so on the Masoretic figures Terah lives sixty years more after Abram’s departure. Stephen’s speech in Acts 7:4 has Abram leave after his father’s death, and the Samaritan Pentateuch gives Terah 145 years, which agrees with it. Joshua 24:2 remembers Terah as one who “served other gods” beyond the River."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,1351 @@
+{
+  "schemaVersion": 2,
+  "bookSlug": "genesis-woh",
+  "chapter": 10,
+  "basedOn": {
+    "translationVersion": "1.1.0",
+    "layer2Digest": "sha256:b1e7dc024482ab60f4f398460a142bac17b3b4a205213b3c4f25998cf7933123",
+    "canonMapVersion": "1.1.0"
+  },
+  "lens": {
+    "track": "lens",
+    "version": "1.0.0",
+    "status": "stable",
+    "modelDrafts": [
+      "claude-opus-5-5 (lens writer)",
+      "claude-opus-5-5 (lens editor)"
+    ],
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as lens reviewer",
+      "reviewedAt": "2026-11-29T19:49:48Z",
+      "reviewedVersion": "0.2.0",
+      "method": "Initial verdicts were formed before opening chapter-10-editor-report.md. Inputs: lenses/chapter-10.json; layer 1-2 genesis-woh/chapter-10.json (Hebrew re-read for every verse; cross-references 2:4, 5:1, 6:4, 6:9, 9:25, 11:4, 11:8-9, 25:3); canon-map.json 1.1.0 (10:1-31, 10:32); decoding glossary (yhwh); README and schema. Unit references: M = Meaning card by verse; N pXsY = note paragraph X, segment Y (1-based). Every canon citation was re-derived from the-book-which-tells-the-truth/chapter-2.json in French and the project English: 2:62, 2:66, 2:67, 2:68, 2:69, 2:70, 2:72, 2:74, 2:75, 2:76; every quotation matched verbatim. TBWTT, ETTMTTP and LWTE chapter files (FR+EN) were grepped for Noah's sons, Nimrod, Peleg, Eber and any Genesis X citation: only 10:32 is quoted (2:69-70), so the silence markers and N 10:32 p1s4 are confirmed. Fetched and verified: Sefaria API v3 (Eruvin 53a William Davidson; Rashi on 10:9, 10:21, 10:25, 14:13 Rosenbaum-Silbermann; Seder Olam Rabbah 1); Bible Gateway (RSV, NRSVue, KJV Gen 10:10, 10:21, Deut 32:8); bible.oremus.org (NRSV Gen 10:8-12); Perseus (Josephus Ant. 1.113, Whiston); CCAT lxxmorph (Rahlfs LXX Gen 10: Elisa 10:2, Kainan 10:22 and 10:24, Ῥόδιοι 10:4); ebible.org Brenton (PD) EN and Greek. Checked from reviewer knowledge, not fetched: Gimirrai, Ishkuza, Tegarama/Til-garimmu, Alashiya, Kition, Tartessos, Tabal/Mushki, palgu (CAD P), Ninurta/Tukulti-Ninurta I proposals, P/non-P division, 4QDeut^j, KTU 1.4 vi 46. Core record woh-claim-0010@0.2.0 read from the origin/main export (statement, scope incl. TBWTT 2:66-68 re-implantation, exclusions); 0071 scope read for the Peleg segment. Labels checked against .claude/rules/content.md and stable chapters 6-9; consistency against chapter-9.json (stable) and chapter-11.json (editor-review). Validator run before and after writing.",
+      "counts": {
+        "approve": 50,
+        "revise": 7,
+        "flag-for-human": 0
+      },
+      "verdicts": [
+        {
+          "unit": "gen-10-japheth",
+          "status": "approve",
+          "citations": [
+            "canon-map 1.1.0 entry 10:1-31 alludes (TBWTT-2:68)",
+            "grep of TBWTT/ETTMTTP/LWTE FR+EN: no Japheth, Sem/Shem, Cham/Ham, Nemrod/Nimrod, Peleg, Eber"
+          ],
+          "reasoning": "10:1-5 is the standard unit (toledot heading plus the Japhethite branch, closed by the v5 formula). canonCoverage 'alludes' matches the map entry 10:1-31 (sole ref TBWTT-2:68, the race sentence excluded by ruling); the manual marker (N p1s1) is therefore the only silence signal and is true. See founder item on re-mapping."
+        },
+        {
+          "unit": "gen-10-ham",
+          "status": "approve",
+          "citations": [
+            "canon-map 10:1-31"
+          ],
+          "reasoning": "10:6-20 is the Hamite branch with the Nimrod digression (8-12), closed by the v20 formula. 'alludes' matches the map; manual marker true."
+        },
+        {
+          "unit": "gen-10-shem",
+          "status": "approve",
+          "citations": [
+            "canon-map 10:1-31"
+          ],
+          "reasoning": "10:21-31 is the Shemite branch closed by v31. 'alludes' matches the map; manual marker true; the Messages do not mention Peleg or Eber (grep)."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood",
+          "status": "approve",
+          "citations": [
+            "canon-map 10:32",
+            "TBWTT-2:69-70 « D’elles ont essaimé les nations sur la terre après le Déluge ». (Genèse, X-32)"
+          ],
+          "reasoning": "10:32 alone, mapped 'quotes' (TBWTT-2:69-70 quote; 2:68 comments). canonCoverage matches. Splitting the summary verse off is right: it is the only verse the Messages quote."
+        },
+        {
+          "unit": "gen-10-japheth/M 10:1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:1 ve-elleh toledot benei-Noach ... achar ha-mabbul"
+          ],
+          "reasoning": "Plain retelling of 10:1 (toledot, three sons, born after the Flood); direct."
+        },
+        {
+          "unit": "gen-10-japheth/M 10:2",
+          "status": "revise",
+          "citations": [
+            "Hebrew 10:2 Madai = Media (cf. 2 Kgs 17:6, Isa 13:17)",
+            "Westermann, Genesis 1-11 on 10:2-5; Wenham, WBC Genesis 1-15 on 10:2"
+          ],
+          "reasoning": "Retelling correct, but the gloss 'peoples to the north and west of Israel, among them the Medes' places Media (north-west Iran, i.e. north-east of Israel) in the north and west. Small geographic correction; label stays direct.",
+          "proposed": {
+            "text": "The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras. The names are those of peoples to the north of Israel, from the Aegean to Iran, among them the Medes (Madai) and the Greeks (Javan).",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-10-japheth/M 10:3-4",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:3-4",
+            "LXX (Rahlfs, CCAT) 10:4 Κίτιοι, Ῥόδιοι"
+          ],
+          "reasoning": "Retelling of 10:3-4; 'islands and coasts of the Mediterranean' is the standard sense of the Javanite names (Elishah/Alashiya, Kittim/Kition, Tarshish, Rodanim). Direct."
+        },
+        {
+          "unit": "gen-10-japheth/M 10:5",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:5"
+          ],
+          "reasoning": "Retelling of 10:5 (iyyei ha-goyim nifredu ... ish lilshono); 'spread out into their own lands' renders nifredu loosely but within the sense 'were separated into their lands'. Direct."
+        },
+        {
+          "unit": "gen-10-ham/M 10:6-7",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:6-7"
+          ],
+          "reasoning": "Retelling of 10:6-7; the closing gloss attaches to Cush's and Raamah's line (Africa and the Red Sea/Arabian coasts), not to Canaan. Direct."
+        },
+        {
+          "unit": "gen-10-ham/M 10:8",
+          "status": "revise",
+          "citations": [
+            "Hebrew 10:8 hu hechel lihyot gibbor ba-arets",
+            "layer 2 10:8 'the first to be a mighty one in the land'",
+            "NRSV 10:8 'the first on earth' (oremus, verified) shows both senses are defensible; consistency decides"
+          ],
+          "reasoning": "Content correct, but 'the first man on the earth' renders ba-arets as 'earth' while layer 2 has 'in the land' and the note in the same passage quotes 'the first to be a mighty one in the land'; M 10:25 and chapter 11 Meaning also use 'land'. Align for internal consistency; 'man' is also an addition. Label direct.",
+          "proposed": {
+            "text": "Cush fathered Nimrod, the first to become a mighty one in the land.",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-10-ham/M 10:9",
+          "status": "approve",
+          "citations": [
+            "decoding-glossary 1.0.0 yhwh",
+            "stable ch9 M 9:26-27 (inferred)"
+          ],
+          "reasoning": "Retelling of 10:9 with lifnei YHWH rendered 'before the creators' per the signed-off decoding glossary (YHWH = 'the creators'); inferred is the house label for actor-naming retellings (stable ch4, ch9 M 9:26-27). The proverb keeps its doubled form."
+        },
+        {
+          "unit": "gen-10-ham/M 10:10",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:10 be-erets Shinar"
+          ],
+          "reasoning": "Retelling of 10:10; 'the plain of southern Mesopotamia' is the standard identification of Shinar. Direct."
+        },
+        {
+          "unit": "gen-10-ham/M 10:11-12",
+          "status": "approve",
+          "citations": [
+            "layer 2 10:11-12"
+          ],
+          "reasoning": "Follows layer 2 ('Asshur went out'); the alternative reading is in the note, as it should be. Direct."
+        },
+        {
+          "unit": "gen-10-ham/M 10:13-14",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:13-14"
+          ],
+          "reasoning": "Retelling of 10:13-14 with the Philistine clause in its MT place; the displacement problem is in the note. Direct."
+        },
+        {
+          "unit": "gen-10-ham/M 10:15-18",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:15-18"
+          ],
+          "reasoning": "Retelling; eleven Canaanite names correct; 'spread out' for nafotsu is acceptable in a retelling (note gives 'were scattered'). Direct."
+        },
+        {
+          "unit": "gen-10-ham/M 10:19",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:19"
+          ],
+          "reasoning": "Retelling of the border description; Zeboiim spelling is standard English. Direct."
+        },
+        {
+          "unit": "gen-10-ham/M 10:20",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:20"
+          ],
+          "reasoning": "Retelling of the Hamite closing formula. Direct."
+        },
+        {
+          "unit": "gen-10-shem/M 10:21",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:21",
+            "KJV 'the brother of Japheth the elder' vs RSV/NRSVue 'the elder brother of Japheth' (Bible Gateway, verified)",
+            "Rashi on 10:21 (Sefaria, verified)"
+          ],
+          "reasoning": "Follows layer 2 ('the elder brother of Japheth'); the ambiguity (achi Yefet ha-gadol) is in the note, consistent with the chapter 11 note on 11:10. Direct."
+        },
+        {
+          "unit": "gen-10-shem/M 10:22-23",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:22-23"
+          ],
+          "reasoning": "Retelling of 10:22-23; the geographic gloss is general enough (Lud left unplaced). Direct."
+        },
+        {
+          "unit": "gen-10-shem/M 10:24",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:24"
+          ],
+          "reasoning": "MT retelling (no Kainan); the LXX extra generation is in the note. Direct."
+        },
+        {
+          "unit": "gen-10-shem/M 10:25",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:25"
+          ],
+          "reasoning": "Retelling; 'Division' gloss and 'the land was divided' follow layer 2 (niflegah ha-arets). Direct."
+        },
+        {
+          "unit": "gen-10-shem/M 10:26-29",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:26-29"
+          ],
+          "reasoning": "Thirteen names correct; 'many of them names of southern Arabia' is suitably hedged. Direct."
+        },
+        {
+          "unit": "gen-10-shem/M 10:30",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:30"
+          ],
+          "reasoning": "Retelling of 10:30 (mi-Mesha bo'akhah Sefarah har ha-qedem). Direct."
+        },
+        {
+          "unit": "gen-10-shem/M 10:31",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:31"
+          ],
+          "reasoning": "Retelling of the Shemite closing formula. Direct."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood/M 10:32",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:68 « Chaque race humaine fut replacée en son lieu de création »",
+            "TBWTT-2:62 « un couple de chaque race humaine de la Terre »",
+            "stable ch9 M 9:18-19 'From these three, the verse says, the whole earth was peopled.'",
+            "woh-claim-0010@0.2.0 scope includes TBWTT 2:66-68"
+          ],
+          "reasoning": "The quotations are verbatim (TBWTT-2:68 EN 'from the cell preserved in the ark'; 2:69-70 EN 'By these were the nations divided in the earth after the Flood.'), the binding to 0010 is in scope (re-implantation, 2:66-68), and framework is right. But in a framework unit the unattributed 'from them the nations separated and spread over the earth' reads as the project's account that all nations descend from Noah's sons, which TBWTT 2:62/2:68 contradicts (a couple of each human race; each race placed back in its place of creation). This is the exact issue resolved in stable chapter 9 by 'the verse says' (M 9:18-19). The writer's draft had that attribution and the editor dropped it while changing the verb. Restore it; no race wording is added.",
+          "proposed": {
+            "text": "These are the clans of Noah’s sons, by their descent, in their nations; from them, the verse says, the nations separated and spread over the earth after the Flood. The Messages quote the verse to close their account of the Flood, after the animals had been recreated “from the cell preserved in the ark”: “By these were the nations divided in the earth after the Flood.”",
+            "claim": "framework",
+            "canon": [
+              "TBWTT-2:68",
+              "TBWTT-2:69",
+              "TBWTT-2:70"
+            ],
+            "coreClaim": "woh-claim-0010"
+          }
+        },
+        {
+          "unit": "gen-10-japheth/N p1s1",
+          "status": "approve",
+          "citations": [
+            "grep of the-book-which-tells-the-truth, extraterrestrials-took-me-to-their-planet, lets-welcome-the-extraterrestrials chapter files"
+          ],
+          "reasoning": "Manual silence marker. True: no dictated or LWTE text names Japheth's line or comments on 10:1-5 (FR+EN grep). Direct. Founder item on map re-mapping decides whether it stays."
+        },
+        {
+          "unit": "gen-10-japheth/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 2:4, 5:1, 6:9, 10:1",
+            "Cassuto, From Noah to Abraham, on 10:1"
+          ],
+          "reasoning": "Toledot occurrences 2:4, 5:1, 6:9 correct; the reversed order (Japheth, Ham, Shem) and its function are standard. Direct."
+        },
+        {
+          "unit": "gen-10-japheth/N p1s3",
+          "status": "revise",
+          "citations": [
+            "Rahlfs LXX Gen 10:2 *ELISA, 10:22 *KAINAN, 10:24 *KAINAN (CCAT lxxmorph, fetched)",
+            "Brenton LXX Gen 10:22, 10:24 (ebible.org, PD, fetched)",
+            "Metzger, Textual Commentary on the Greek NT, on Luke 10:1 (70 MT / 72 LXX)"
+          ],
+          "reasoning": "MT count re-counted: Japheth 7+3+4 = 14, Ham 4+5+2+1+7+11 = 30 (Nimrod in, Philistines out), Shem 5+4+1+1+2+13 = 26; total 70: correct. LXX verified in Rahlfs (CCAT morph text) and Brenton/Sixtine (ebible): Elisa added at 10:2; Kainan appears twice, among Shem's sons (10:22) and between Arpachshad and Shelah (10:24). The segment mentions only the second; one clause makes it exact. Direct.",
+          "proposed": {
+            "text": "Counted in the Masoretic text, the chapter names seventy descendants: fourteen from Japheth, thirty from Ham (Nimrod included, the Philistines of verse 14 not) and twenty-six from Shem. Jewish tradition speaks from this count of the “seventy nations” of the world. The Septuagint has two more names, Elisa among Japheth’s sons and Kainan, who stands among Shem’s sons (verse 22) and between Arpachshad and Shelah (verse 24), and so counts seventy-two.",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-10-japheth/N p2s1",
+          "status": "revise",
+          "citations": [
+            "Ezek 27:13; Ezek 38:2",
+            "Westermann, Genesis 1-11 on 10:2",
+            "Wenham, WBC Genesis 1-15 on 10:2"
+          ],
+          "reasoning": "Identifications are standard and correctly hedged (Gimirrai, Tabal/Mushki, Ezek 27:13, Ezek 38-39; Magog and Tiras left open). Same geographic slip as M 10:2: Madai/Media is not on the 'western' horizon. Direct.",
+          "proposed": {
+            "text": "Most of Japheth’s line can be placed on the northern horizon of ancient Israel, from the Aegean to the Iranian plateau. Gomer is generally identified with the Cimmerians (Akkadian *Gimirrai*), Madai with the Medes and Javan with the Ionian Greeks. Tubal and Meshech correspond to Tabal and Mushki of the Assyrian sources, in Anatolia; Ezekiel 27:13 has them trade with Tyre. Magog is the land of Gog in Ezekiel 38–39; its location is unknown. Tiras is uncertain.",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-10-japheth/N p2s2",
+          "status": "revise",
+          "citations": [
+            "Jer 51:27",
+            "1 Chr 1:6 MT dfyt",
+            "Assyrian Til-garimmu (annals of Sargon II and Sennacherib) beside Hittite Tegarama: standard identification (e.g. Westermann, Genesis 1-11, on 10:3); reviewer knowledge, not fetched; cf. Ezek 27:14, 38:6 Beth-togarmah"
+          ],
+          "reasoning": "Ashkenaz/Ishkuza, Jer 51:27 (Ararat, Minni, Ashkenaz), medieval Ashkenaz = Germany, 1 Chr 1:6 Diphath: correct. 'The Tegarama of Hittite and Assyrian sources' is loose: Tegarama is the Hittite form; the Assyrian annals have Til-garimmu. Precision fix. Direct.",
+          "proposed": {
+            "text": "Among Gomer’s sons, Ashkenaz is usually linked with the Scythians (Akkadian *Ishkuza*), whom Jeremiah 51:27 calls up with Ararat and Minni; in medieval Hebrew the name came to mean Germany. Togarmah is generally placed in eastern Anatolia (Hittite Tegarama, Assyrian Til-garimmu). For Riphath, 1 Chronicles 1:6 reads Diphath.",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-10-japheth/N p2s3",
+          "status": "approve",
+          "citations": [
+            "LXX Gen 10:4 Ῥόδιοι (Rahlfs, CCAT)",
+            "1 Chr 1:7 MT ve-Rodanim"
+          ],
+          "reasoning": "Alashiya/Elishah, Kition/Kittim, Tartessos proposal, 1 Chr 1:7 Rodanim, LXX Ῥόδιοι and the dalet/resh confusion: all correct (LXX verified in Rahlfs and Brenton). Direct."
+        },
+        {
+          "unit": "gen-10-japheth/N p3s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:5, 10:20, 10:31, 10:32"
+          ],
+          "reasoning": "nifredu in 10:5 and 10:32 verified in the Hebrew; the four-term formula and its returns (20, 31) correct. Direct."
+        },
+        {
+          "unit": "gen-10-japheth/N p3s2",
+          "status": "approve",
+          "citations": [
+            "Westermann, Genesis 1-11, on 10:1-32",
+            "Speiser, Genesis (AB 1), on ch. 10"
+          ],
+          "reasoning": "Standard P/non-P division (P 1a, 2-7, 20, 22-23, 31-32; non-P 8-19, 21, 24-30), phrased 'usually'; Babel assigned to non-P, consistent with chapter 11. Direct."
+        },
+        {
+          "unit": "gen-10-japheth/N p3s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:74",
+            "TBWTT-2:76 (FR+EN, re-derived)",
+            "chapter-11 lens N (gen-11-the-scattering) on 2:76"
+          ],
+          "reasoning": "Quotations verbatim: EN 'among primitive tribes, in countries where none could make himself understood because the language was different'; FR « dans des pays où aucun ne pouvait se faire comprendre car le langage y était différent ». 'The people of the distant planet' = 'they came' after 2:74 'the people of the planet' (house wording, as in ch9 and ch11). 'The builders who had the most scientific knowledge' paraphrases 2:76 'the Jews who had the most scientific knowledge' without quotation marks; the naming is the shared ch11 founder item. The inference (other languages already existed) follows from 2:76 and is consistent with ch11 N 'tells of no change in anyone's speech'. Inferred is right."
+        },
+        {
+          "unit": "gen-10-ham/N p1s1",
+          "status": "approve",
+          "citations": [
+            "grep of canon chapter files (FR+EN)"
+          ],
+          "reasoning": "Manual marker; true (no Nimrod, Ham, Cush etc. in the Messages; TBWTT names Egypt and Philistines elsewhere but does not comment on this list). Direct."
+        },
+        {
+          "unit": "gen-10-ham/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:7, 10:28-29, 25:3"
+          ],
+          "reasoning": "Cush/Nubia, Mitsrayim, Put/Libya, doublets Sheba/Havilah (10:28-29) and Sheba/Dedan via Keturah (25:3): verified. Direct."
+        },
+        {
+          "unit": "gen-10-ham/N p1s3",
+          "status": "approve",
+          "citations": [
+            "Westermann, Genesis 1-11, on 10:1-32 (non-linguistic principle)"
+          ],
+          "reasoning": "Accurate history of 'Semitic' (Schlözer 1781) and 'Hamitic'; Canaanite under Ham, Elamite under Shem is the standard demonstration that the table is not linguistic. Direct; usefully defuses a racial reading without race wording."
+        },
+        {
+          "unit": "gen-10-ham/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 6:4, 10:8-9; 1 Chr 1:10; Mic 5:5",
+            "Speiser, 'In Search of Nimrod' (Eretz-Israel 5, 1958)"
+          ],
+          "reasoning": "gibbor in 6:4 and 10:8 verified; Nimrod only at 1 Chr 1:10 and Mic 5:5 (Eng 5:6): correct; Ninurta / Tukulti-Ninurta I proposals stated as proposals. Direct."
+        },
+        {
+          "unit": "gen-10-ham/N p2s2",
+          "status": "approve",
+          "citations": [
+            "Eruvin 53a (Sefaria API v3, fetched)",
+            "Rashi on Genesis 10:9 (Sefaria, fetched)",
+            "Josephus, Ant. 1.113 (Perseus, Whiston, fetched)"
+          ],
+          "reasoning": "Eruvin 53a verbatim (William Davidson: 'Because he caused the entire world to rebel [himrid] against God during his reign'; one of two opinions, as stated). Rashi on 10:9 verbatim (Rosenbaum-Silbermann). Josephus Ant. 1.113 verified (Whiston 1.4.2 on Perseus: 'Now it was Nimrod who excited them...'). Direct."
+        },
+        {
+          "unit": "gen-10-ham/N p2s3",
+          "status": "approve",
+          "citations": [
+            "RSV Gen 10:10 (Bible Gateway, fetched)",
+            "NRSV Gen 10:10 (bible.oremus.org, fetched)",
+            "NRSVue Gen 10:10 (Bible Gateway, fetched)"
+          ],
+          "reasoning": "Uruk, Akkade (site unfound), Calneh unidentified: standard. RSV and NRSV 'all of them in the land of Shinar' and NRSVue 'Calneh' verified. Direct."
+        },
+        {
+          "unit": "gen-10-ham/N p2s4",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:11-12; Mic 5:5; Jonah 1:2, 3:2",
+            "NRSV 10:11 'he went into Assyria' (oremus) illustrates the second reading"
+          ],
+          "reasoning": "Both readings of 10:11 fairly stated; layer 2 follows the first; Calah = Kalhu = Nimrud; Jonah 1:2, 3:2 ha-ir ha-gedolah. Direct."
+        },
+        {
+          "unit": "gen-10-ham/N p3s1",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:72 (FR+EN, re-derived)",
+            "stable ch9 gen-9-blessing-and-rules N (framework, TBWTT-2:64)",
+            "chapter-11 lens gen-11-the-rocket N (framework, TBWTT-2:72)",
+            ".claude/rules/content.md claim values"
+          ],
+          "reasoning": "Content and quotations verified (EN 'the people of Israel', 'undertook to launch into the conquest of space, helped by the exiled creators'; FR « aidé par les créateurs exilés »); 'The Messages do not name Nimrod' verified by grep. Label only: the segment carries canon content in the canon's words (conquest of space, exiled creators). House convention (stable ch9 N 'The Messages tell what happened after the landing...', ch11 N 'They tell the episode in their own words ... an immense rocket') labels such attributive canon content framework, keeping direct for pure naming/textual facts. Text unchanged.",
+          "proposed": {
+            "claim": "framework",
+            "canon": [
+              "TBWTT-2:72"
+            ],
+            "text": "(unchanged)"
+          }
+        },
+        {
+          "unit": "gen-10-ham/N p4s1",
+          "status": "approve",
+          "citations": [
+            "Amos 9:7; Jer 47:4",
+            "Westermann, Genesis 1-11, on 10:14"
+          ],
+          "reasoning": "Amos 9:7 and Jer 47:4 (Caphtor), the displacement hypothesis ('many scholars'), Sea Peoples 12th c.: correct. Direct."
+        },
+        {
+          "unit": "gen-10-ham/N p4s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:18, 11:4, 11:8-9"
+          ],
+          "reasoning": "Arka, Arvad, Sumur, Hamath; nafotsu (10:18) and the scattering root at 11:4, 11:8-9; Canaan cursed 9:25; Sodom ch. 19: verified. Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p1s1",
+          "status": "approve",
+          "citations": [
+            "grep of canon chapter files"
+          ],
+          "reasoning": "Manual marker; true (no Eber, Peleg, Joktan in the canon). Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Rashi on Genesis 10:21 and 14:13 (Sefaria, fetched)"
+          ],
+          "reasoning": "Eber/Ivrim hedged; Rashi's ever ha-nahar verified in Rashi on 10:21 itself ('the other side of the River (Euphrates)'), also Rashi 14:13. Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p1s3",
+          "status": "approve",
+          "citations": [
+            "Rashi on Genesis 10:21 (Sefaria, fetched)",
+            "KJV/RSV/NRSVue Gen 10:21 (Bible Gateway, fetched)"
+          ],
+          "reasoning": "Ambiguity fairly stated; Rashi's reasoning verified ('One cannot from here determine...'; 5:32, 7:11, 11:10). KJV vs RSV/NRSVue split verified. Consistent with ch11 N on 11:10. Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Job 1:1"
+          ],
+          "reasoning": "Elam/Susa, Elamite unrelated, Asshur, Aram, Uz (Job 1:1): correct. Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p2s2",
+          "status": "approve",
+          "citations": [
+            "1 Kgs 9:28"
+          ],
+          "reasoning": "Hazarmaveth/Hadramawt, Saba, Ophir (1 Kgs 9:28): correct; Mesha and Sephar left open. Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p3s1",
+          "status": "approve",
+          "citations": [
+            "Ps 1:3; Ps 55:10",
+            "BDB s.v. plg"
+          ],
+          "reasoning": "p-l-g usage verified: Ps 1:3 palgei mayim, Ps 55:10 (Eng 55:9) palleg leshonam; niflegah ha-arets. Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p3s2",
+          "status": "approve",
+          "citations": [
+            "Seder Olam Rabbah 1 (Sefaria, fetched)",
+            "Rashi on Genesis 10:25 (Sefaria, fetched)",
+            "CAD P s.v. palgu"
+          ],
+          "reasoning": "Seder Olam 1 verified (340 years Flood to division; R. Yosei: Eber named Peleg by the holy spirit); Rashi on 10:25 verified (dispersion in the year of Peleg's death); Akkadian palgu 'canal' standard. Direct."
+        },
+        {
+          "unit": "gen-10-shem/N p3s3",
+          "status": "approve",
+          "citations": [
+            "BDB s.v. plg",
+            "woh-claim-0071 scope (breakup at the Flood strike)",
+            "stable ch1 gen-1-day-3 N (speculative dating, 'whole continent' at Babel)"
+          ],
+          "reasoning": "Accurate on the continental reading and the Hebrew usage. It does not touch core 0071 (which dates the breakup at the Flood, not at Peleg); the editor's cut of the speculative Flood-dating segment is right (repeat of the Gen 1 day-3 note). Direct."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood/N p1s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 10:5, 10:32"
+          ],
+          "reasoning": "nifredu repeats 10:5; 'chapter 11 then tells the scattering' avoids a cause-effect claim. Direct."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:69-70 (FR+EN)",
+            "KJV Gen 10:32"
+          ],
+          "reasoning": "EN quotation verbatim (2:69-70); KJV 10:32 'by these were the nations divided in the earth after the flood' verified; FR « D’elles ont essaimé les nations sur la terre après le Déluge » verbatim across 2:69-70. Direct (textual fact)."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:67, 2:68 (FR+EN)",
+            "woh-claim-0010@0.2.0 scope includes"
+          ],
+          "reasoning": "'Man's goal is scientific progress' / « Le but de l’homme est le progrès scientifique » and 'each animal was recreated from the cell preserved in the ark' verbatim; 2:67 quotes Gen 8:21. The middle sentence of 2:68 (race) is omitted per ruling; 'the same paragraph tells that' is literally true. Framework with 0010 in scope (2:66-68 re-implantation). See founder item on the antecedent of « D’elles »."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood/N p1s4",
+          "status": "approve",
+          "citations": [
+            "grep of canon chapter files for 'Genèse, X' / names"
+          ],
+          "reasoning": "Verified by grep: the Messages quote Genesis 10 only at 10:32 and name neither Shem, Ham, Japheth nor Nimrod (Noah is named, 2:58-65). The editor's correction (TBWTT names Egypt and the Philistines elsewhere) is right. Direct."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood/N p2s1",
+          "status": "approve",
+          "citations": [
+            "RSV Deut 32:8 'sons of God' (Bible Gateway, fetched)",
+            "Tigay, JPS Torah Commentary: Deuteronomy, on 32:8 and excursus (reviewer knowledge, not fetched)",
+            "DJD XIV (4QDeut^j)",
+            "KTU 1.4 vi 46"
+          ],
+          "reasoning": "Deut 32:8 behafrido; 4QDeut^j bny 'lhym; LXX majority 'angels of God' (Rahlfs ἀγγέλων θεοῦ); KTU 1.4 vi 46 seventy sons of Athirat: correct and attributed to 'many scholars'. Ends with the Messages' silence. The speculative 3:251 bridge is cut. Direct."
+        }
+      ],
+      "canonFidelityFlags": [
+        {
+          "unit": "gen-10-nations-after-the-flood/M 10:32",
+          "severity": "medium",
+          "concern": "Unattributed 'from them the nations separated and spread over the earth' in a framework unit reads as the project's account that all nations descend from Noah's sons; TBWTT 2:62/2:68 say a couple of each human race was in the rocket and each race was placed back in its place of creation. Restore 'the verse says' (stable ch9 M 9:18-19 precedent). Adds no race wording."
+        },
+        {
+          "unit": "gen-10-nations-after-the-flood (whole passage)",
+          "severity": "note",
+          "concern": "In the Messages the quotation of 10:32 follows directly on 'Each human race was placed back in its place of creation, and each animal was recreated...', and the French « D’elles ont essaimé les nations » has a feminine plural antecedent that in context is most naturally « chaque race humaine ». The canon reads Gen 10:32 through the race sentence. The race ruling removes that sentence; the lens is honest as long as it does not assert the opposite (see the M 10:32 revise). Context for founder item 1, not a defect."
+        }
+      ],
+      "labelFlags": [
+        {
+          "unit": "gen-10-ham/N p3s1",
+          "current": "direct",
+          "proposed": "framework (canon TBWTT-2:72; text unchanged)",
+          "reason": "Attributive segment carrying canon content in the canon's words (conquest of space, helped by the exiled creators). Stable ch9 and the ch11 lens label such segments framework; direct is kept for pure naming facts (ch11 'The Messages call the builders ...'). Low severity: direct is defensible as a textual fact, but the house convention is framework."
+        },
+        {
+          "unit": "gen-10-ham/M 10:9",
+          "current": "inferred",
+          "proposed": "no change",
+          "reason": "Actor-naming retelling ('before the creators'), the stable ch4/ch9 convention."
+        },
+        {
+          "unit": "all units",
+          "current": "-",
+          "proposed": "-",
+          "reason": "No speculative segment remains (19 direct + 1 inferred + 1 framework Meaning units; 30 direct + 1 inferred + 1 framework note segments). Every framework item has a canon-standing ref; the 0010 binding is in scope."
+        }
+      ],
+      "lensLeakageFlags": [],
+      "voiceAndCoverage": "Third person throughout. No 'Elohim', 'YHWH' or 'Yahweh' in any Meaning unit (checked); YHWH at 10:9 rendered 'the creators' per the decoding glossary; notes name the Hebrew forms as allowed. Verbatim canon quotation keeps 'ark' as printed. The TBWTT 2:68 race sentence and 2:62 race couple are absent (grep 'race': none); claim 0076 / TBWTT 2:43 absent. Coverage: 4 passages, 21 Meaning units cover 10:1-32 once; decoded [] on every passage (coordinator build). Layer 2 untouched; no lens leakage into the literal layer.",
+      "consistency": [
+        "10:21 elder brother: M 10:21 follows layer 2 (Shem the elder); N p1s3 states the ambiguity and Rashi's conclusion that Japheth was the elder; the ch11 N on 11:10 cites the 'brother of Japheth the elder' reading as removing the 11:10 difficulty and points back to Genesis 10. Agreement.",
+        "Kainan: spelled 'Kainan' in both chapters. Ch11 says the LXX 'adds a generation, Kainan, between Arpachshad and Shelah (as does Luke 3:36)'; ch10 N p1s3 should also note 10:22 (revise). No contradiction.",
+        "Babel builders/scatterers: ch10 says 'the people of Israel' (verbatim 2:72) and paraphrases 2:76 as 'the builders who had the most scientific knowledge', scattered by 'the people of the distant planet'; ch11 uses the same agents and quotes 'the Jews' verbatim at M 11:8. Consistent; the naming question is the shared ch11 founder item.",
+        "'Whole continent': ch10 does not carry it (2:76 quoted from 'among primitive tribes'); ch11 quotes 'over the whole continent' at M 11:8; stable ch1 day-3 note points to it. The editor's cut of the Peleg breakup segment avoids a third treatment. Consistent.",
+        "Chapter 9 hand-off: ch9 M 9:18-19 attributes the peopling of the earth to 'the verse'; ch10 M 10:32 should do the same (revise).",
+        "Land/earth: M 10:25 and ch11 use 'land' for ha-arets; M 10:8 should follow (revise)."
+      ],
+      "outsideScopeNotes": [
+        "Layer-2 errata reported by the editor confirmed on reading: run-on punctuation at 10:13/14, 10:15/16, 10:26/27; single quotes for the 10:9 proverb. For the translation track.",
+        "canon-map 10:1-31 note 'Each race returned to its place of creation' is the only basis for 'alludes' (founder item 2).",
+        "baal-cycle-woh line numbering for the seventy sons of Athirat (editor erratum) not checked by the reviewer."
+      ],
+      "adjustmentsAfterEditorReport": [
+        "No verdict changed. The editor report shows the writer's M 10:32 had 'from them, the verse says, the nations spread out over the earth' and the editor removed 'the verse says' while changing the verb; my revise restores the attribution and keeps the editor's verb ('separated').",
+        "The editor lists LXX Kainan at 10:22 and 10:24 in the verification table but the segment names only the 10:24 position; my revise (N p1s3) stands. The editor marked the LXX items 'not re-fetched'; the reviewer fetched Rahlfs (CCAT) and Brenton and verified them.",
+        "Editor escalation 4 keeps the 2:72 segment direct; I keep the label revise to framework (low) for consistency with ch9 and ch11.",
+        "Editor escalation 2 (silence markers): I agree with option A (see founder items)."
+      ],
+      "founderItems": [
+        "Revise M 10:32: restore 'the verse says' (proposed text in verdict); confirms the race ruling without asserting its opposite.",
+        "Race-context segment at 10:32 (editor escalation 1, draft in the editor report, not inserted): reviewer recommends leaving it out, consistent with the form-8 ruling for 6-9, provided the M 10:32 attribution is restored. Note that in the Messages the quoted verse follows directly on the race sentence (« D’elles »), so this is where the exclusion is most visible.",
+        "Silence marker 10:1-31 (editor escalation 2): reviewer supports option A, re-map 10:1-31 to silent at the next map bump (with the ADR 0019 alignment), on its own merits: 2:68 is already attached to 10:32 as 'comments', and it does not comment on the list. Then drop the three manual markers. Option B (keep both) is also honest: the manual markers are true as written.",
+        "'The people of Israel' (2:72) in Ham N p3s1: same ruling as the chapter 11 item; and confirm the label (reviewer proposes framework).",
+        "Small revisions for approval: M 10:2 and N p2s1 (Japheth peoples 'north, from the Aegean to Iran', not 'north and west' with the Medes); M 10:8 'in the land'; N p1s3 LXX Kainan also at 10:22; N p2s2 'Hittite Tegarama, Assyrian Til-garimmu'.",
+        "Confirm the editor's four cuts (gibbor/exiles framework set-up and speculation, Deut 32:8/TBWTT 3:251, Peleg/breakup dating). Reviewer agrees with all four; none survives."
+      ]
+    },
+    "signedOffBy": "zarazinsfuss",
+    "signedOffAt": "2026-11-29T21:00:00Z",
+    "coreClaims": {
+      "woh-claim-0010": "0.2.0",
+      "woh-claim-0076": "0.1.2"
+    },
+    "humanRuling": "2026-11-29: Genesis 10 signed off by the founder with all seven reviewer revisions. Race-context ruling for this chapter: the TBWTT 2:62/2:68 race wording, kept out of Genesis 6–9, is quoted once at 10:32 with the context sentence approved at 1:27 (woh-claim-0076). The canon-map entry for 10:1–31 is to be marked silent at the next map revision; until then the manual silence notes stay."
+  },
+  "passages": [
+    {
+      "id": "gen-10-japheth",
+      "range": [
+        "10:1",
+        "10:5"
+      ],
+      "title": {
+        "en": "The Sons of Noah and the Line of Japheth"
+      },
+      "canonCoverage": "alludes",
+      "decoded": [
+        {
+          "refs": [
+            "10:1"
+          ],
+          "text": {
+            "en": "These are the begettings of the sons of Noah — Shem, Ham, and Yapheth; sons were born to them after the deluge."
+          }
+        },
+        {
+          "refs": [
+            "10:2"
+          ],
+          "text": {
+            "en": "The sons of Yapheth: Gomer, Magog, Madai, Yavan, Tuval, Meshech, and Tiras."
+          }
+        },
+        {
+          "refs": [
+            "10:3-4"
+          ],
+          "text": {
+            "en": "The sons of Gomer: Ashkenaz, Riphath, and Togarmah. The sons of Yavan: Elishah, Tarshish, Kittim, and Dodanim."
+          }
+        },
+        {
+          "refs": [
+            "10:5"
+          ],
+          "text": {
+            "en": "From these the coastlands of the nations were separated into their lands, each by his tongue, by their families, in their nations."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "10:1"
+          ],
+          "text": {
+            "en": "Here begins the record of the descendants of Noah’s sons, Shem, Ham and Japheth: the sons born to them after the Flood."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:2"
+          ],
+          "text": {
+            "en": "The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech and Tiras. The names are those of peoples to the north of Israel, from the Aegean to Iran, among them the Medes (Madai) and the Greeks (Javan)."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:3-4"
+          ],
+          "text": {
+            "en": "From Gomer came Ashkenaz, Riphath and Togarmah; from Javan came Elishah, Tarshish, the Kittim and the Dodanim, names of islands and coasts of the Mediterranean."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:5"
+          ],
+          "text": {
+            "en": "From these the peoples of the coasts and islands spread out into their own lands, each with its own language, by clans and by nations."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this list; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 1 opens a new section with the formula *eleh toledot*, “these are the begettings”, which has already opened the account of the skies and the land (2:4), of Adam (5:1) and of Noah (6:9). Here it introduces a catalogue of peoples. Shem, Ham and Japheth are named in that order, but the chapter lists their descendants the other way round, Japheth first and Shem last, which places Shem’s line next to the genealogy of chapter 11 that leads to Abraham (11:10–26)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Counted in the Masoretic text, the chapter names seventy descendants: fourteen from Japheth, thirty from Ham (Nimrod included, the Philistines of verse 14 not) and twenty-six from Shem. Jewish tradition speaks from this count of the “seventy nations” of the world. The Septuagint has two more names, Elisa among Japheth’s sons and Kainan, who stands among Shem’s sons (verse 22) and between Arpachshad and Shelah (verse 24), and so counts seventy-two."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Most of Japheth’s line can be placed on the northern horizon of ancient Israel, from the Aegean to the Iranian plateau. Gomer is generally identified with the Cimmerians (Akkadian *Gimirrai*), Madai with the Medes and Javan with the Ionian Greeks. Tubal and Meshech correspond to Tabal and Mushki of the Assyrian sources, in Anatolia; Ezekiel 27:13 has them trade with Tyre. Magog is the land of Gog in Ezekiel 38–39; its location is unknown. Tiras is uncertain."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Among Gomer’s sons, Ashkenaz is usually linked with the Scythians (Akkadian *Ishkuza*), whom Jeremiah 51:27 calls up with Ararat and Minni; in medieval Hebrew the name came to mean Germany. Togarmah is generally placed in eastern Anatolia (Hittite Tegarama, Assyrian Til-garimmu). For Riphath, 1 Chronicles 1:6 reads Diphath."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Javan’s sons are places of the eastern Mediterranean and beyond. Elishah is commonly identified with Alashiya, the Late Bronze Age name of Cyprus, and the Kittim take their name from Kition on Cyprus. Tarshish is the Hebrew Bible’s farthest western port; Tartessos in southern Spain is the usual proposal. For Dodanim, 1 Chronicles 1:7 reads Rodanim and the Septuagint has “Rhodians”: the Hebrew letters *dalet* and *resh* are easily confused."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 5 closes the branch with a formula that returns, with small changes, for Ham (verse 20) and Shem (verse 31): lands, tongues, families, nations. The “coastlands of the nations” (*iyyei ha-goyim*) are the islands and shores of the Mediterranean. The verb is *nifredu*, “were separated”, which comes back in the chapter’s last verse (verse 32)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The chapter already gives each people its own tongue (“each by his tongue”, verse 5), while chapter 11 tells how one language was confused at Babel. Critical scholarship explains the seam by two sources: a Priestly list (usually verses 1a, 2–7, 20, 22–23 and 31–32) and a non-Priestly strand (the Nimrod section, the Canaanite borders and the line of Eber, verses 8–19, 21 and 24–30), to which the Babel story is also assigned."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages’ account of Babel does not assume one original language. When the people of the distant planet scattered the builders who had the most scientific knowledge, they sent them “among primitive tribes, in countries where none could make himself understood because the language was different” (« dans des pays où aucun ne pouvait se faire comprendre car le langage y était différent »). In the Messages, then, different languages were already spoken when the builders were scattered, as chapter 10 assumes."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:76"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-10-ham",
+      "range": [
+        "10:6",
+        "10:20"
+      ],
+      "title": {
+        "en": "The Line of Ham and Nimrod the Mighty Hunter"
+      },
+      "canonCoverage": "alludes",
+      "decoded": [
+        {
+          "refs": [
+            "10:6-7"
+          ],
+          "text": {
+            "en": "The sons of Ham: Kush, Mitsrayim, Put, and Canaan. The sons of Kush: Seba, Havilah, Sabtah, Raamah, and Sabtecha; and the sons of Raamah: Sheba and Dedan."
+          }
+        },
+        {
+          "refs": [
+            "10:8"
+          ],
+          "text": {
+            "en": "And Kush fathered Nimrod — he was the first to be a mighty one in the land."
+          }
+        },
+        {
+          "refs": [
+            "10:9"
+          ],
+          "text": {
+            "en": "He was a mighty hunter before the creators; therefore it is said: 'Like Nimrod, a mighty hunter before the creators.'"
+          }
+        },
+        {
+          "refs": [
+            "10:10"
+          ],
+          "text": {
+            "en": "The beginning of his kingdom was Babel, and Erech, and Akkad, and Calneh, in the land of Shinar."
+          }
+        },
+        {
+          "refs": [
+            "10:11-12"
+          ],
+          "text": {
+            "en": "From that land Asshur went out, and built Nineveh, and Rehoboth-Ir, and Calah. And Resen, between Nineveh and Calah — that is the great city."
+          }
+        },
+        {
+          "refs": [
+            "10:13-14"
+          ],
+          "text": {
+            "en": "Mitsrayim fathered the Ludim, the Anamim, the Lehabim, and the Naphtuhim. and the Patrusim, and the Casluhim — from whom the Pelishtim went out — and the Caphtorim."
+          }
+        },
+        {
+          "refs": [
+            "10:15-18"
+          ],
+          "text": {
+            "en": "Canaan fathered Sidon his firstborn, and Heth. and the Jebusite, the Amorite, and the Girgashite, and the Hivite, the Arkite, and the Sinite, and the Arvadite, the Zemarite, and the Hamathite. Afterward the families of the Canaanite were scattered."
+          }
+        },
+        {
+          "refs": [
+            "10:19"
+          ],
+          "text": {
+            "en": "The territory of the Canaanite extended from Sidon, in the direction of Gerar, as far as Gaza, in the direction of Sodom, Gomorrah, Admah, and Zeboim, as far as Lasha."
+          }
+        },
+        {
+          "refs": [
+            "10:20"
+          ],
+          "text": {
+            "en": "These are the sons of Ham, by their families, by their tongues, in their lands, in their nations."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "10:6-7"
+          ],
+          "text": {
+            "en": "The sons of Ham were Cush, Egypt, Put and Canaan. From Cush came Seba, Havilah, Sabtah, Raamah and Sabteca, and from Raamah came Sheba and Dedan: peoples to the south, in Africa and along the Red Sea."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:8"
+          ],
+          "text": {
+            "en": "Cush fathered Nimrod, the first to become a mighty one in the land."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:9"
+          ],
+          "text": {
+            "en": "He was a mighty hunter before the creators, and a saying came from it: “Like Nimrod, a mighty hunter before the creators.”"
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "10:10"
+          ],
+          "text": {
+            "en": "His kingdom began with Babel, Erech, Accad and Calneh, in the land of Shinar, the plain of southern Mesopotamia."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:11-12"
+          ],
+          "text": {
+            "en": "From that land Asshur went out and built Nineveh, Rehoboth-Ir and Calah, and Resen between Nineveh and Calah: that is the great city."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:13-14"
+          ],
+          "text": {
+            "en": "Egypt fathered the Ludim, the Anamim, the Lehabim, the Naphtuhim, the Pathrusim, the Casluhim, from whom the Philistines came, and the Caphtorim."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:15-18"
+          ],
+          "text": {
+            "en": "Canaan fathered Sidon, his firstborn, and Heth, and the Jebusites, Amorites, Girgashites, Hivites, Arkites, Sinites, Arvadites, Zemarites and Hamathites. Afterwards the clans of the Canaanites spread out."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:19"
+          ],
+          "text": {
+            "en": "The Canaanites’ territory ran from Sidon towards Gerar as far as Gaza, and towards Sodom, Gomorrah, Admah and Zeboiim as far as Lasha."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:20"
+          ],
+          "text": {
+            "en": "These are the descendants of Ham, by their clans and their languages, in their lands and their nations."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this list or on Nimrod; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Cush is the Nile valley south of Egypt (Nubia), *Mitsrayim* is the Hebrew name of Egypt, and Put is usually taken as Libya. Canaan is the land Israel later occupies. Most of Cush’s sons are names of Arabia and the Red Sea coasts, and some recur elsewhere under other fathers: Sheba and Havilah are also sons of Joktan in Shem’s line (verses 28–29), and Sheba and Dedan descend from Abraham through Keturah (25:3)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The table sorts peoples by geography, trade and politics more than by language. Canaan, whose speech was close to Hebrew, stands under Ham; Elam, whose language is unrelated to Hebrew, stands under Shem (verse 22). The terms “Semitic” and “Hamitic” were taken from these names in the eighteenth and nineteenth centuries. “Semitic” is still the name of a language family; “Hamitic” has been dropped by linguists, who now speak of the Afroasiatic family."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verses 8–12 interrupt the list for one man. Nimrod is “the first to be a mighty one in the land”: *gibbor*, the word for the “mighty ones” born of the sons of the Elohim and the daughters of the human in 6:4. The Hebrew Bible mentions him again only in 1 Chronicles 1:10 and in Micah 5:5 (5:6 in English Bibles), where “the land of Nimrod” stands parallel to Assyria. Scholars have looked for him in the Mesopotamian god Ninurta, god of war and the hunt, and in kings such as Tukulti-Ninurta I of Assyria; no identification is agreed."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "“Before YHWH” (*lifnei YHWH*) can mean “in the sight of”, “with the favour of” or “in defiance of”. Jewish tradition took the hostile sense. In the Talmud (Eruvin 53a) one opinion derives his name from *himrid*, “because he caused the entire world to rebel against God during his reign”, and Rashi says he “ensnared the minds of people by his words, misleading them to rebel against the Omnipresent”. Josephus (*Jewish Antiquities* 1.113–114) makes him the instigator of the tower of Babel. Genesis itself makes no such link."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Babel is Babylon. Erech is Uruk, the great Sumerian city, and Accad is Akkade, the capital of Sargon’s empire, whose site has not been found. Calneh is unidentified. The RSV and the NRSV repoint the word as *kullanah*, “all of them”, and read “Babel, Erech, and Accad, all of them in the land of Shinar”; the NRSV Updated Edition returns to Calneh. Shinar is the plain of southern Mesopotamia, where chapter 11 sets the tower."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "In verse 11 the subject may be Asshur, the son of Shem named in verse 22, or Nimrod going out “to Asshur”, that is, to Assyria. The literal translation follows the first reading; Micah 5:5, which sets “the land of Nimrod” beside Assyria, is often cited for the second. Nineveh became the Assyrian capital. Calah is Kalhu, the site known today as Nimrud. Rehoboth-Ir and Resen are not identified, and “the great city” may be Resen, Calah or the whole group; Jonah uses the same words of Nineveh (Jonah 1:2, 3:2)."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages do not name Nimrod. In their account of the tower the builders are “the people of Israel”, who “undertook to launch into the conquest of space, helped by the exiled creators” (« aidé par les créateurs exilés »). The later tradition that made Nimrod the tower’s instigator has no counterpart there, and the Meaning gives Nimrod no decoding."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:72"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verses 13–14 list Egypt’s descendants. The clause “from whom the Philistines came” follows the Casluhim, but Amos 9:7 and Jeremiah 47:4 bring the Philistines from Caphtor, usually identified with Crete; many scholars think the clause has slipped from its place after the Caphtorim. The Philistines are generally counted among the “Sea Peoples” who settled the southern coast of Canaan in the twelfth century BCE."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Canaan’s line (verses 15–18) runs from Sidon, the Phoenician city, through Heth (the “sons of Heth” of Hebron in Genesis 23) and the peoples of the land (Jebusites, Amorites, Girgashites, Hivites) to cities of the Phoenician coast and Syria: Arka, Arvad, Sumur and Hamath on the Orontes. The verb “were scattered” (*nafotsu*, verse 18) is the verb of the scattering at Babel (11:4, 11:8–9). Canaan is the son Noah cursed in 9:25, and verse 19 draws the borders of the land later promised to Abraham, naming Sodom and Gomorrah before their destruction in chapter 19."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-10-shem",
+      "range": [
+        "10:21",
+        "10:31"
+      ],
+      "title": {
+        "en": "The Line of Shem: Eber, Peleg and Joktan"
+      },
+      "canonCoverage": "alludes",
+      "decoded": [
+        {
+          "refs": [
+            "10:21"
+          ],
+          "text": {
+            "en": "To Shem also there were born — he the father of all the sons of Eber, the elder brother of Yapheth."
+          }
+        },
+        {
+          "refs": [
+            "10:22-23"
+          ],
+          "text": {
+            "en": "The sons of Shem: Elam, Asshur, Arpachshad, Lud, and Aram. The sons of Aram: Uz, Hul, Gether, and Mash."
+          }
+        },
+        {
+          "refs": [
+            "10:24"
+          ],
+          "text": {
+            "en": "Arpachshad fathered Shelach, and Shelach fathered Eber."
+          }
+        },
+        {
+          "refs": [
+            "10:25"
+          ],
+          "text": {
+            "en": "To Eber were born two sons; the name of the one was Peleg, for in his days the land was divided; and his brother's name was Yoqtan."
+          }
+        },
+        {
+          "refs": [
+            "10:26-29"
+          ],
+          "text": {
+            "en": "Yoqtan fathered Almodad, Sheleph, Hazarmaveth, and Yerach. Hadoram, Uzal, and Diqlah, Obal, Abimael, and Sheba, Ophir, Havilah, and Yobab — all these were the sons of Yoqtan."
+          }
+        },
+        {
+          "refs": [
+            "10:30"
+          ],
+          "text": {
+            "en": "Their dwelling extended from Mesha in the direction of Sephar — the mountain of the east."
+          }
+        },
+        {
+          "refs": [
+            "10:31"
+          ],
+          "text": {
+            "en": "These are the sons of Shem, by their families, by their tongues, in their lands, by their nations."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "10:21"
+          ],
+          "text": {
+            "en": "Sons were born also to Shem, the ancestor of all the sons of Eber and the elder brother of Japheth."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:22-23"
+          ],
+          "text": {
+            "en": "The sons of Shem were Elam, Asshur, Arpachshad, Lud and Aram, and the sons of Aram were Uz, Hul, Gether and Mash: peoples to the east and north, from Elam and Assyria to the Arameans of Syria."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:24"
+          ],
+          "text": {
+            "en": "Arpachshad fathered Shelah, and Shelah fathered Eber."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:25"
+          ],
+          "text": {
+            "en": "Eber had two sons. One was named Peleg, “Division”, because in his days the land was divided; his brother was named Joktan."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:26-29"
+          ],
+          "text": {
+            "en": "Joktan fathered thirteen sons: Almodad, Sheleph, Hazarmaveth, Jerah, Hadoram, Uzal, Diklah, Obal, Abimael, Sheba, Ophir, Havilah and Jobab, many of them names of southern Arabia."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:30"
+          ],
+          "text": {
+            "en": "They lived from Mesha towards Sephar, the hill country of the east."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "10:31"
+          ],
+          "text": {
+            "en": "These are the descendants of Shem, by their clans and their languages, in their lands and their nations."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this list or on Peleg; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Shem’s line is introduced by a person who does not appear until verse 24: Shem is “the father of all the sons of Eber”. Eber (*Ever*) is usually taken as the eponym of the *Ivrim*, the “Hebrews”, though not all scholars accept the link; Rashi explains the name from *ever ha-nahar*, “the other side of the River”, the Euphrates. The sons of Eber are a wider group than Israel: they include Joktan’s Arabian peoples as well as Peleg’s line, which leads to Abraham (11:16–26)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "*Achi Yefet ha-gadol* can mean “the elder brother of Japheth” or “the brother of Japheth the elder”. Translations divide; the literal translation has “the elder brother of Yapheth”. Rashi notes that the verse alone cannot decide, and concludes from the ages in 5:32, 7:11 and 11:10 that Japheth was the elder."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Elam is south-western Iran, with its capital at Susa; its language, Elamite, is not related to Hebrew. Asshur is Assyria and Aram the Aramaeans of Syria and upper Mesopotamia. Arpachshad and Lud are uncertain. Uz is the homeland of Job (Job 1:1)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Several of Joktan’s sons are places of southern Arabia: Hazarmaveth is the Hadramawt in Yemen, and Sheba is the kingdom of Saba. Ophir is the land of gold reached by Solomon’s ships (1 Kings 9:28). Mesha and Sephar (verse 30) are not securely identified."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "*Peleg* comes from the root *p-l-g*, “divide”. As a noun *peleg* is a water channel (“streams of water”, *palgei mayim*, Psalm 1:3), and the verb is used of a divided speech in Psalm 55:10 (55:9 in English Bibles). The verse explains the name by an event: “for in his days the land was divided” (*niflegah ha-arets*). It does not say what division is meant."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The rabbinic reading is the dispersion of Babel. Seder Olam (chapter 1) puts 340 years between the Flood and the division of languages, and Rabbi Yosei says there that Eber named his son by prophecy; Rashi, following it, places the dispersion in the year of Peleg’s death. Other readings take the verse of the division of the land among the nations, which is the subject of this chapter, or of the canals of Mesopotamia (Akkadian *palgu*, “canal”)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Some modern readers, among them some young-earth creationists, take the verse as the splitting of the continents. The Hebrew usage gives no support for this: elsewhere *p-l-g* divides water into channels or divides speech. The Messages do not mention Peleg."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-10-nations-after-the-flood",
+      "range": [
+        "10:32",
+        "10:32"
+      ],
+      "title": {
+        "en": "The Nations After the Flood"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "10:32"
+          ],
+          "text": {
+            "en": "These are the families of the sons of Noah, by their begettings, in their nations; and from these the nations were separated on the land after the deluge."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "10:32"
+          ],
+          "text": {
+            "en": "These are the clans of Noah’s sons, by their descent, in their nations; from them, the verse says, the nations separated and spread over the earth after the Flood. The Messages quote the verse to close their account of the Flood, after the animals had been recreated “from the cell preserved in the ark”: “By these were the nations divided in the earth after the Flood.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:68",
+            "TBWTT-2:69",
+            "TBWTT-2:70"
+          ],
+          "coreClaim": "woh-claim-0010"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The closing verse gathers the chapter’s terms (clans, descent, nations) and repeats the verb of verse 5, *nifredu*, “were separated”. The world after the Flood is a world of separate peoples; chapter 11 then tells the scattering at Babel."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages quote this verse at the end of their account of the Flood: “By these were the nations divided in the earth after the Flood.” The project’s English text gives the King James wording; the French reads « D’elles ont essaimé les nations sur la terre après le Déluge », “from them the nations swarmed out”."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:69",
+                "TBWTT-2:70"
+              ]
+            },
+            {
+              "text": {
+                "en": "Just before the quotation the Messages comment on Genesis 8:21 (“the imagination of man’s heart is evil”): “Man’s goal is scientific progress” (« Le but de l’homme est le progrès scientifique »). The same paragraph tells that “each animal was recreated from the cell preserved in the ark”. The next paragraph turns to Babel."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:68"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Messages tell the repopulation in their own terms. Besides Noah, the rocket carried “a couple of each human race of the Earth” (« un couple de chaque race humaine de la Terre »), and after the landing “Each human race was placed back in its place of creation” (« Chaque race humaine fut replacée en son lieu de création »). Genesis 10 traces every nation to the three sons of Noah; the Messages quote only the chapter’s closing verse."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:62",
+                "TBWTT-2:68"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Messages give this as an account of origins, and “race” is their 1970s wording, not a Wheel of Heaven category. Wheel of Heaven draws no ranking of human races from it and makes no claim of biological superiority or of individual worth."
+              },
+              "claim": "direct",
+              "coreClaim": "woh-claim-0076"
+            },
+            {
+              "text": {
+                "en": "The Messages quote only this closing verse. They do not take up the genealogy, and they name neither Noah’s sons nor Nimrod."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:69",
+                "TBWTT-2:70"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Deuteronomy 32:8 uses the same verb for the same moment: “When the Most High gave the nations their inheritance, when he separated (*behafrido*) the sons of Adam, he set the bounds of the peoples according to the number of the sons of Israel.” A Hebrew manuscript from Qumran (4QDeutʲ) reads “the sons of God” (*benei elohim*) instead of “the sons of Israel”, and most Septuagint manuscripts have “angels of God”. Many scholars take this as the older reading. They compare the seventy nations of Genesis 10 with the seventy sons of Athirat, the consort of the god El, in the Ugaritic Baal Cycle (KTU 1.4 vi 46). The Messages do not comment on Deuteronomy 32:8."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}
