@@ -1,0 +1,669 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0",
+  "scope": "samguk-yusa-woh",
+  "description": "Per-translation glossary overlay for the Wheel of Heaven Translation of Iryeon's Samguk yusa 三國遺事 (c. 1281), chapter 1 = 紀異 preface and 古朝鮮 entry (SGYS-1:1–27), 1512 Jeongdeok woodblock, Kyujanggak copy. First text of the `korean` tradition. The central production glossary (v6.0.0; he, sux, akk, uga, arb, grc, ave, cop) has no Classical Chinese lemmata, so every lexical decision is logged here. Editor pass 2026-11-29 (v1.0.0): the 19 Translator entries are ratified (samwi-taebaek set to inferred; shen-god-divine corrected for 靈) and 13 entries added (7 inferred, 6 direct); 0 speculative. Six English lines changed, each backed by an entry: vv. 8, 14, 22, 23, 24, 25. All 28 Translator questions resolved. Lens-neutral: no Wheel of Heaven identification (e.g. of Hwanung's descent with 3,000 followers) is encoded here; such readings belong in commentary with an honest claim_type. v1.1.0 (2026-11-29): reviewer revisions and founder sign-off applied; v. 14 glyph encoded 桓囯 (U+56EF) as printed.",
+  "sourceLanguages": [
+    "lzh"
+  ],
+  "entries": [
+    {
+      "id": "romanization-convention-sgys-woh",
+      "source": "[proper names, places, book titles, cyclical years]",
+      "translit": "[Revised Romanization / Hanyu Pinyin / IAST]",
+      "strongs": null,
+      "lemma": "convention for names in the English line",
+      "partOfSpeech": "convention",
+      "literal": "—",
+      "standardEnglish": "older English uses McCune–Reischauer (Tan'gun, Hwanung, Chosŏn) or Wade–Giles for Chinese",
+      "wohChoice": "Korean persons, places and peoples: Revised Romanization (Dangun Wanggeom, Asadal, Joseon, Pyeongyang, Haeju). Chinese persons, states and books named in a Chinese frame: Hanyu Pinyin without tone marks (Xi, Nüdeng, Shaohao, Yao, Jizi, Pei Ju, Guzhu, Wei shu, Han shu, Tongdian). Buddhist deities: their standard Sanskrit name in IAST (帝釋 = Śakra). Hanja follow the name at its first use in the chapter (and in each heading). Mountains: 'Mount X' with the RR base (太伯山 = Mount Taebaek 太伯山); a mountain named inside an interlinear note follows the same rule. Sexagenary year names in RR, lowercase, hanja on each occurrence (庚寅 gyeongin, 戊辰 mujin, 丁巳 jeongsa, 己卯 gimyo). Han commanderies in Korea in RR (Hyeondo, Nangnang, Daebang, Jinbeon, Imdun), pinyin in commentary. Hanja follow the romanized form with no brackets. Exception for 箕子: 'Jizi 箕子 [Korean Gija]' at first use.",
+      "claim_type": "direct",
+      "rationale": "Matches the sibling Korean pilot (donggyeong-daejeon-woh) and the brief: RR with hanja on first use. Pinyin for Chinese figures follows the manichaean-hymnscroll-woh overlay (there with tone marks for transcriptions only). Hanja let a reader check every name against the woodblock. Editor ruling 2026-11-29: ratified with three additions. (1) Jizi 箕子 takes '[Korean Gija]' at its first occurrence (v. 25), because English writing on Korean history knows him as Gija (see jizi-gija). (2) The Han commanderies stay in Korean readings in the line, with pinyin in commentary (see han-commanderies). (3) Hanja follow the romanized name directly, with no brackets, because round brackets in this book are reserved for Iryeon's interlinear notes (see note-and-supplement-convention); the sibling donggyeong-daejeon-woh draft writes 'Cheonju (天主)', and the difference is reported for coordination. Chinese persons and books in a Chinese frame keep pinyin without tone marks, which keeps the Chinese precedents of the preface recognisable to readers of English sinology.",
+      "appliesTo": [
+        "SGYS-1:1",
+        "SGYS-1:2",
+        "SGYS-1:3",
+        "SGYS-1:4",
+        "SGYS-1:5",
+        "SGYS-1:6",
+        "SGYS-1:7",
+        "SGYS-1:8",
+        "SGYS-1:9",
+        "SGYS-1:10",
+        "SGYS-1:11",
+        "SGYS-1:12",
+        "SGYS-1:13",
+        "SGYS-1:14",
+        "SGYS-1:15",
+        "SGYS-1:16",
+        "SGYS-1:17",
+        "SGYS-1:18",
+        "SGYS-1:19",
+        "SGYS-1:20",
+        "SGYS-1:21",
+        "SGYS-1:22",
+        "SGYS-1:23",
+        "SGYS-1:24",
+        "SGYS-1:25",
+        "SGYS-1:26",
+        "SGYS-1:27"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Revised Romanization of Korean (Ministry of Culture and Tourism, 2000); Hanyu Pinyin; IAST for Sanskrit."
+    },
+    {
+      "id": "note-and-supplement-convention-sgys-woh",
+      "source": "（…） interlinear double-line notes 夾註",
+      "translit": "—",
+      "strongs": null,
+      "lemma": "convention for interlinear notes and translator supplements",
+      "partOfSpeech": "convention",
+      "literal": "—",
+      "standardEnglish": "—",
+      "wohChoice": "The print's small double-line notes, kept inline in the source as （…）, are translated in place inside round brackets ( … ). Words the translator supplies for English grammar or a minimal identification go in square brackets [ … ]. Round brackets are never used for translator material, so every ( … ) in the English is Iryeon's (or the print's) own note. Unexpressed subjects are supplied generically ('[A woman] was with child …', v. 8; '[with a woman]', v. 9). Hanja are added after a romanized name without brackets.",
+      "claim_type": "direct",
+      "rationale": "Keeps Iryeon's own glosses (including the 帝釋 gloss on the crux and his chronological objection in v.23) visibly distinct from anything added in translation. Editor ruling 2026-11-29: ratified. Unexpressed subjects are supplied generically in square brackets ('[a woman]' in vv. 8–9); the mothers' names from tradition go to commentary, because the text does not name them. The same rule explains why hanja follow names without brackets: any round bracket in the English must be Iryeon's.",
+      "appliesTo": [
+        "SGYS-1:4",
+        "SGYS-1:8",
+        "SGYS-1:9",
+        "SGYS-1:13",
+        "SGYS-1:14",
+        "SGYS-1:15",
+        "SGYS-1:16",
+        "SGYS-1:17",
+        "SGYS-1:20",
+        "SGYS-1:22",
+        "SGYS-1:23",
+        "SGYS-1:24",
+        "SGYS-1:25",
+        "SGYS-1:26",
+        "SGYS-1:27"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "goryeo-taboo-substitution-sgys-woh",
+      "source": "高 (for 堯); 虎 (for 武)",
+      "translit": "go / ho",
+      "strongs": null,
+      "lemma": "Goryeo name-taboo (避諱) substitutions: 堯 avoided for King Jeongjong 王堯, 武 for King Hyejong 王武",
+      "partOfSpeech": "convention",
+      "literal": "高 'high'; 虎 'tiger'",
+      "standardEnglish": "modern editions silently restore 堯 / 武, or translate 'Yao', 'King Wu'",
+      "wohChoice": "Translate the intended name and mark the substitution in square brackets in the line: 唐高 = 'Yao of Tang [printed 唐高]'; bare 高 = 'Yao [printed 高]'; 周虎王 = 'King Wu [printed 虎] of Zhou'. Where the print writes the name out (尭 in v.8 and in the v.23 note) no bracket is added.",
+      "claim_type": "direct",
+      "rationale": "The substitution is a recognised Goryeo taboo practice (the source's verse notes; the NLK reader's marginal note 麗人避諱 堯爲高). Rendering 'Gao' or 'Tiger King' would mistranslate; silent restoration would hide a feature of the print. Jeongjong 定宗 (r. 945–949) was named Wang Yo 王堯 and Hyejong 惠宗 (r. 943–945) Wang Mu 王武; the near-contemporary Jewang ungi (1287) makes the same substitutions (帝高, 殷虎丁), which confirms the practice. Editor ruling 2026-11-29: bracket format ratified — the restored name is followed by '[printed X]' giving the printed character(s) of that name. Where the print writes the name out (尭, vv. 8 and 23 note) nothing is added.",
+      "appliesTo": [
+        "SGYS-1:8",
+        "SGYS-1:13",
+        "SGYS-1:23",
+        "SGYS-1:25"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "giyi-records-of-marvels-sgys-woh",
+      "source": "紀異",
+      "translit": "giyi",
+      "strongs": null,
+      "lemma": "title of the section of the Samguk yusa that records the marvellous origins of rulers",
+      "partOfSpeech": "noun (section title)",
+      "literal": "recording the extraordinary",
+      "standardEnglish": "'Records of Marvels', 'Wonders', 'Strange Events', 'Mysteries'",
+      "wohChoice": "'Records of Marvels' (heading: 'Records of Marvels, Book One'); 神異 in v.11 = 'the divine and marvellous'.",
+      "claim_type": "direct",
+      "rationale": "異 'extraordinary, marvellous' is what the preface itself defends recording; 'Records of Marvels' keeps the verb-object sense (紀 'record') as a title. The preface (vv. 1–12) is a defence of recording such marvels against Analects 7.21, so the English title should name what the section records. 'Mysteries' and 'Wonders' lose the verb 紀; 'Strange Events' is flatter than 異 in the preface's argument. Editor ruling 2026-11-29: ratified.",
+      "appliesTo": [
+        "SGYS-1:1",
+        "SGYS-1:11",
+        "SGYS-1:12"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "hwanguk-realm-of-hwan-sgys-woh",
+      "source": "桓囯（謂帝釋也）",
+      "translit": "Hwanguk",
+      "strongs": null,
+      "lemma": "the print's 桓囯 (囯 U+56EF, 囗 + 王, a variant of 國 'state, realm'); most modern editions read 桓因 Hwanin",
+      "partOfSpeech": "proper noun",
+      "literal": "Hwan + realm",
+      "standardEnglish": "'Hwanin' (from the reading 桓因), glossed 'Lord of Heaven' or identified with Indra/Śakra",
+      "wohChoice": "'Hwanguk 桓囯 [the realm of Hwan]' as printed (founder ruling 2026-11-29). Never silently 'Hwanin'. The 桓因 reading, and the fit of Iryeon's gloss 謂帝釋也 with 因 (cf. 釋提桓因 Śakra devānām Indra), are raised as an editorial question for the Editor's note.",
+      "claim_type": "direct",
+      "rationale": "The Kyujanggak copy clearly prints 囗 enclosing 王 while printing 國 in full elsewhere on the page; the two other inspected witnesses are retouched or doubtful. Translating the print and flagging the crux keeps the text-critical question open where the reader can see it. Founder rulings 2026-11-29: keep the print, 'Hwanguk [the realm of Hwan]', and encode the glyph exactly as printed, 囯 (U+56EF; the enclosure holds a plain 王 with no dot), not the common short form 国 (U+56FD) used in the earlier file. The claim_type 'direct' covers only what the Kyujanggak impression prints. The judgement that 因 is the more probable original reading (Iryeon's gloss 帝釋, which fits the transcription 釋提桓因; the Jewang ungi's 上帝桓因 and 釋帝之孫; 國 written in full in vv. 13 and 24; the Sejong sillok jiriji's 上帝桓因 and 三聖祠 of 檀因, 檀雄, 檀君) is an inference and is stated as one in the v. 14 commentary, together with the retouched NLK impression, the 1921 Kyoto facsimile and the uninspected Pareun copy. The English never silently substitutes 'Hwanin', and it does not adopt the modern 'Hwanguk empire' reading of the Hwandan gogi.",
+      "appliesTo": [
+        "SGYS-1:14"
+      ],
+      "status": "ratified (Editor pass 2026-11-29); glyph encoding 国 → 囯 by founder ruling 2026-11-29",
+      "lexiconRef": "Source file collationWitnesses and variants (SGYS-1:14); Jewang ungi (zh.wikisource 帝王韻紀, 卷下, transcription only); DDB s.v. 釋提桓因."
+    },
+    {
+      "id": "jeseok-sakra-sgys-woh",
+      "source": "帝釋",
+      "translit": "Jeseok",
+      "strongs": null,
+      "lemma": "Śakra, lord of the devas (Indra in his Buddhist role), Chinese 帝釋天 / 釋提桓因",
+      "partOfSpeech": "proper noun",
+      "literal": "lord Śakra",
+      "standardEnglish": "'Indra', 'Śakra', 'Lord Sakra', 'Jeseok'",
+      "wohChoice": "'Śakra 帝釋'.",
+      "claim_type": "direct",
+      "rationale": "帝釋 is the standard Chinese Buddhist name of Śakra; the Sanskrit name is the usual English form in Buddhist translation. 'Indra' would shift the reference to the Vedic god. Editor ruling 2026-11-29: ratified. The gloss is the main internal evidence in the 桓囯/桓因 question, so the English must render it precisely as a name and not smooth it into the realm reading. Hulbert (1905) renders it 'Che-Sŏ', i.e. Jeseok.",
+      "appliesTo": [
+        "SGYS-1:14"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Digital Dictionary of Buddhism s.v. 帝釋"
+    },
+    {
+      "id": "hwanung-sgys-woh",
+      "source": "桓雄 / 雄 / 神雄 / 桓雄天王",
+      "translit": "Hwanung",
+      "strongs": null,
+      "lemma": "Hwanung, the son who descends",
+      "partOfSpeech": "proper noun",
+      "literal": "Hwan + 'male, hero'",
+      "standardEnglish": "'Hwanung', 'Hwan-ung'",
+      "wohChoice": "桓雄 = 'Hwanung 桓雄' (hanja at first use, v.14). The abbreviated 雄 (vv.16, 22) = 'Hwanung'. 神雄 (v.18) = 'the divine Hwanung'. 桓雄天王 = 'Hwanung the Heavenly King 天王'.",
+      "claim_type": "direct",
+      "rationale": "Classical Chinese routinely abbreviates a two-character name to its second syllable after first mention; an English 'Ung' would read as a different person. Editor ruling 2026-11-29: ratified. 天王 in 桓雄天王 is translated 'the Heavenly King' with hanja, and its Zhou and Buddhist associations are explained in commentary (v. 16). The Jewang ungi's 檀雄天王 variant is noted in the v. 16 commentary, not in the line.",
+      "appliesTo": [
+        "SGYS-1:14",
+        "SGYS-1:16",
+        "SGYS-1:18",
+        "SGYS-1:22"
+      ],
+      "status": "ratified (Editor pass 2026-11-29); rationale reference confirmed after review",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "dangun-wanggeom-sgys-woh",
+      "source": "壇君王儉 / 壇君",
+      "translit": "Dangun Wanggeom",
+      "strongs": null,
+      "lemma": "founder of Joseon; written here with 壇 'altar' (later sources write 檀 'birch/sandalwood')",
+      "partOfSpeech": "proper noun",
+      "literal": "altar-lord, king Geom",
+      "standardEnglish": "'Tan'gun Wanggŏm', 'Dangun Wanggeom'",
+      "wohChoice": "壇君王儉 = 'Dangun Wanggeom 壇君王儉'; 壇君 alone = 'Dangun'. 王儉朝鮮 in the heading = 'Wanggeom Joseon 王儉朝鮮'. The name is not translated in the line.",
+      "claim_type": "direct",
+      "rationale": "Name, kept in romanization; the 壇 'altar' spelling (which links the name to 神壇樹/壇樹) is a commentary matter. Editor ruling 2026-11-29: ratified. The RR form 'Dangun' follows modern usage although the print has 壇, not 檀; the hanja after the name show the printed character. Whether 王儉 is a second personal name or a title is left open in commentary.",
+      "appliesTo": [
+        "SGYS-1:13",
+        "SGYS-1:22",
+        "SGYS-1:25"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "joseon-sgys-woh",
+      "source": "朝鮮 / 古朝鮮",
+      "translit": "Joseon / Gojoseon",
+      "strongs": null,
+      "lemma": "the state founded by Dangun; 古朝鮮 'Old Joseon' is Iryeon's heading",
+      "partOfSpeech": "proper noun",
+      "literal": "morning freshness",
+      "standardEnglish": "'Chosŏn', 'Joseon', 'Old Chosŏn', 'Gojoseon'",
+      "wohChoice": "朝鮮 = 'Joseon'; 古朝鮮 = 'Old Joseon 古朝鮮'. No etymological rendering ('Land of Morning Calm') in the line.",
+      "claim_type": "direct",
+      "rationale": "Proper name; 古 is Iryeon's distinguishing label and is translated. Editor ruling 2026-11-29: ratified. The popular etymology 'Land of Morning Calm' is a modern gloss and has no place in the line. The proposal that 朝鮮 translates Asadal is mentioned in commentary (v. 13) as unproven.",
+      "appliesTo": [
+        "SGYS-1:13",
+        "SGYS-1:23",
+        "SGYS-1:25",
+        "SGYS-1:26"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "asadal-sgys-woh",
+      "source": "阿斯達",
+      "translit": "Asadal",
+      "strongs": null,
+      "lemma": "Dangun's capital",
+      "partOfSpeech": "proper noun (place)",
+      "literal": "phonetic writing of a Korean name",
+      "standardEnglish": "'Asadal'",
+      "wohChoice": "'Asadal 阿斯達'.",
+      "claim_type": "direct",
+      "rationale": "Phonetic writing of a Korean place name; no translation. The 'morning land' etymology (Korean asa + dal) is a common proposal and is noted in commentary as unproven. Editor ruling 2026-11-29: ratified. The alternative names of v. 24 (Gunghol, Geummidal) have their own treatment (see geummidal).",
+      "appliesTo": [
+        "SGYS-1:13",
+        "SGYS-1:24",
+        "SGYS-1:25"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "taebaeksan-sgys-woh",
+      "source": "太伯山 / 太伯",
+      "translit": "Taebaeksan / Taebaek",
+      "strongs": null,
+      "lemma": "the mountain of the descent; Iryeon's note identifies it with 妙香山",
+      "partOfSpeech": "proper noun (place)",
+      "literal": "great-elder mountain",
+      "standardEnglish": "'Mount T'aebaek', 'Taebaek Mountain'",
+      "wohChoice": "太伯山 = 'Mount Taebaek 太伯山'; 太伯 alone = 'Taebaek'. 妙香山 in the note = 'Mount Myohyang 妙香山'.",
+      "claim_type": "direct",
+      "rationale": "Place name in RR per convention; no etymological gloss in the line. Iryeon's note identifies the mountain with Myohyang; later writers point also to Baekdu, and both identifications are commentary matters. Editor ruling 2026-11-29: ratified. 太伯 is kept as printed; the Jewang ungi writes 太白.",
+      "appliesTo": [
+        "SGYS-1:15",
+        "SGYS-1:16"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "samwi-taebaek-sgys-woh",
+      "source": "三危太伯",
+      "translit": "Samwi Taebaek",
+      "strongs": null,
+      "lemma": "the place the father looks down on: 三危 (Ch. Sanwei, the western mountain of Shujing 'Shun dian') and 太伯",
+      "partOfSpeech": "proper noun (place) / phrase",
+      "literal": "three heights + Taebaek",
+      "standardEnglish": "'Samwi and T'aebaek', 'the three high mountains [and] T'aebaek', 'Samwi-T'aebaek'",
+      "wohChoice": "'Samwi 三危 and Taebaek 太伯' (two names). Alternatives raised as an editorial question.",
+      "claim_type": "inferred",
+      "rationale": "Default follows the reading that takes both as mountain names, 三危 being a known mountain name in the Classics; the alternatives are flagged, not decided. Editor ruling 2026-11-29: two names, claim_type set to inferred because the reading is one of several defended in Korean scholarship and is not a consensus. Support: 三危 is a mountain name in the Book of Documents (竄三苗于三危), and the Jewang ungi's note on Mount Guwol 九月山 says it is 'also called Gunghol, and also Samwi' (一名弓忽，又名三危), so 三危 could name a Korean mountain in Goryeo. The common-noun reading 'the three high peaks [of which] Taebaek' is recorded in commentary.",
+      "appliesTo": [
+        "SGYS-1:15"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Shangshu, Shun dian (竄三苗于三危); Jewang ungi 卷下 note (zh.wikisource transcription)."
+    },
+    {
+      "id": "hongik-ingan-sgys-woh",
+      "source": "弘益人間 / 人間 / 人世",
+      "translit": "hongik ingan / ingan / inse",
+      "strongs": null,
+      "lemma": "'broadly benefit the human world'; 人間 in Classical usage = the world of humans",
+      "partOfSpeech": "verb phrase / noun",
+      "literal": "widely + benefit + human world",
+      "standardEnglish": "'benefit all mankind', 'widely benefit humanity', 'bring great benefit to the human world'",
+      "wohChoice": "弘益人間 = 'broadly benefit the human world'; 人間 elsewhere = 'the human world' (v.17 人間三百六十餘事 = 'affairs of the human world'); 人世 (v.14) = 'the human world'.",
+      "claim_type": "direct",
+      "rationale": "In Classical Chinese 人間 denotes the human realm (as against heaven), not 'people'; keeping one English phrase lets the reader see that the motto and the 360 affairs concern the same realm. The modern ideal 'Hongik Ingan' (Korean education law) is reception, for commentary. Editor ruling 2026-11-29: ratified, claim_type direct, because 人間 'the human realm' is the ordinary Classical sense and 弘 'broadly, greatly' and 益 'benefit' are plain lexical values. The divergence from the popular 'benefit all mankind' comes from reading 人間 as a place, which the parallel in v. 17 confirms. The modern ideal (1949 Education Act; Framework Act on Education, 1997, art. 2) is described as reception in the v. 15 commentary.",
+      "appliesTo": [
+        "SGYS-1:14",
+        "SGYS-1:15",
+        "SGYS-1:17"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "cheonbuin-heavenly-seals-sgys-woh",
+      "source": "天符印 三箇",
+      "translit": "cheonbuin",
+      "strongs": null,
+      "lemma": "the three objects the father gives Hwanung",
+      "partOfSpeech": "noun",
+      "literal": "heaven + tally/token + seal",
+      "standardEnglish": "'three heavenly seals', 'three Heavenly Seals', 'three heavenly treasures/emblems', 'heavenly insignia'",
+      "wohChoice": "'three heavenly seals 天符印'. No identification of the objects (mirror, sword, bell, etc.) in the line.",
+      "claim_type": "direct",
+      "rationale": "符 'tally, token of authority' and 印 'seal' are both regalia of delegated authority; 'heavenly seals' is the common rendering and does not commit to an identification. The identification of the three objects is a commentary matter. Editor ruling 2026-11-29: ratified. 'Tallies and seals' would split one compound into two kinds of object and is not required by 三箇 'three pieces'. Proposed identifications (mirror, sword, bell or drum; comparison with Japan's regalia) are given in commentary as modern proposals.",
+      "appliesTo": [
+        "SGYS-1:15"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "sindansu-altar-tree-sgys-woh",
+      "source": "神壇樹 / 壇樹",
+      "translit": "sindansu / dansu",
+      "strongs": null,
+      "lemma": "the tree at the altar on the summit of Mount Taebaek",
+      "partOfSpeech": "noun",
+      "literal": "divine/sacred + altar + tree",
+      "standardEnglish": "'the Sacred Altar Tree', 'the tree by the holy altar', 'divine sandalwood tree' (from the 檀 reading)",
+      "wohChoice": "神壇樹 = 'the sacred altar tree 神壇樹'; 壇樹 (v.21) = 'the altar tree'. Not 'sandalwood' (the print has 壇).",
+      "claim_type": "direct",
+      "rationale": "壇 'altar' as printed; 神 here qualifies the altar-tree complex as sacred. Editor ruling 2026-11-29: ratified. The Jewang ungi writes 神檀樹 / 檀樹 'birch (sandalwood) tree', and the commentary records the variant; the line follows the print. Keeping 'altar' preserves the link between the tree and the name 壇君.",
+      "appliesTo": [
+        "SGYS-1:16",
+        "SGYS-1:21"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "sinsi-divine-city-sgys-woh",
+      "source": "神市",
+      "translit": "Sinsi",
+      "strongs": null,
+      "lemma": "the name of Hwanung's place of descent",
+      "partOfSpeech": "proper noun",
+      "literal": "divine + market/city",
+      "standardEnglish": "'Sinsi', 'the City of God', 'the Holy City', 'the Divine City'",
+      "wohChoice": "'Sinsi 神市 [the Divine City]' at first use.",
+      "claim_type": "direct",
+      "rationale": "Romanized name plus a minimal literal gloss in square brackets; 'City of God' carries theological weight the Chinese does not require. A variant reading 神巿 is flagged. Editor ruling 2026-11-29: ratified. 市 and 巿 differ only in whether the central stroke runs through, and woodblocks seldom keep that clear, so the alternative reading 神巿 (Sinbul) is recorded in commentary without emending. The gloss '[the Divine City]' gives 市 its ordinary sense 'market, town' and avoids the theological weight of 'City of God', which _meta.json's earlier description used and which the Editor removed.",
+      "appliesTo": [
+        "SGYS-1:16"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "wind-rain-cloud-masters-sgys-woh",
+      "source": "風伯 / 雨師 / 雲師",
+      "translit": "Pungbaek / Usa / Unsa",
+      "strongs": null,
+      "lemma": "the three weather officials Hwanung brings",
+      "partOfSpeech": "proper nouns (titles)",
+      "literal": "wind-earl / rain-master / cloud-master",
+      "standardEnglish": "'the Earl of Wind, the Master of Rain, and the Master of Clouds', 'the Wind Lord, Rain Master, Cloud Master'",
+      "wohChoice": "'Pungbaek 風伯 [the Earl of Wind], Usa 雨師 [the Master of Rain] and Unsa 雲師 [the Master of Clouds]'.",
+      "claim_type": "direct",
+      "rationale": "Romanized as the brief specifies, with literal glosses; 伯 is the Zhou noble rank 'earl'. The titles belong to Chinese state cult and antiquarian lore (Zhou li wind and rain masters; Zuo zhuan, Duke Zhao 17, 為雲師), which the commentary cites. Editor ruling 2026-11-29: ratified.",
+      "appliesTo": [
+        "SGYS-1:17"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Zhou li, Da zongbo; Zuo zhuan, Zhao 17."
+    },
+    {
+      "id": "bear-tiger-sgys-woh",
+      "source": "熊 / 虎 / 熊女",
+      "translit": "ung / ho / ungnyeo",
+      "strongs": null,
+      "lemma": "the bear and the tiger who ask to become human; 熊女 the bear who becomes a woman",
+      "partOfSpeech": "noun",
+      "literal": "bear / tiger / bear-woman",
+      "standardEnglish": "'a bear and a tiger', 'the bear-woman', 'Ungnyeo'",
+      "wohChoice": "熊 = 'bear'; 虎 = 'tiger'; 熊女 = 'the bear-woman' (not romanized as a name); 女身 = 'a woman's body'. No totem-clan reading in the line.",
+      "claim_type": "direct",
+      "rationale": "The text treats them as animals; readings as totemic clans or tribes are interpretation for commentary. Editor ruling 2026-11-29: ratified. 'Ungnyeo' as a romanized name is common in Korean writing and is mentioned in commentary, but the Chinese 熊女 is a description. The totem-clan reading is cited in commentary as a widely taught interpretation.",
+      "appliesTo": [
+        "SGYS-1:18",
+        "SGYS-1:20",
+        "SGYS-1:21"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "shen-god-divine-sgys-woh",
+      "source": "神 (in 神雄, 時神, 神異, 山神, 神童, 神母)",
+      "translit": "sin",
+      "strongs": null,
+      "lemma": "god, spirit, divine",
+      "partOfSpeech": "noun / adjective",
+      "literal": "spirit, god",
+      "standardEnglish": "'god', 'spirit', 'divine'",
+      "wohChoice": "As a noun for a being: 'the god' (v.19 時神 = 'the god', referring back to Hwanung); 山神 = 'a mountain god'. As a modifier: 'divine' (神雄, 神母, 神童, 神異). In 神壇樹 and 神市 see their entries. 靈 is not covered here (see lingai-mugwort-garlic-sgys-woh).",
+      "claim_type": "direct",
+      "rationale": "One English pair (god / divine) for one Chinese word across the chapter; 'spirit' is reserved for any later 靈 or 鬼 contexts. 靈艾 is rendered 'sacred mugwort' (see editorial question). Editor ruling 2026-11-29: ratified with a correction. The draft reserved 'spirit' for 靈 but rendered 靈艾 'sacred mugwort'; 靈 now has its own entry (lingai-mugwort-garlic), and 'spirit' is reserved for 鬼 (as in the Jewang ungi's 率鬼三千, cited in commentary only).",
+      "appliesTo": [
+        "SGYS-1:4",
+        "SGYS-1:5",
+        "SGYS-1:11",
+        "SGYS-1:18",
+        "SGYS-1:19",
+        "SGYS-1:25"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "cheonha-all-under-heaven-sgys-woh",
+      "source": "天下",
+      "translit": "cheonha",
+      "strongs": null,
+      "lemma": "'all under heaven', the inhabited world",
+      "partOfSpeech": "noun",
+      "literal": "under heaven",
+      "standardEnglish": "'the world', 'the world under heaven', 'all under heaven', 'the realm'",
+      "wohChoice": "'all under heaven'. Editor change: v. 14 'the world under heaven' → 'all under heaven'.",
+      "claim_type": "direct",
+      "rationale": "天下 is the standard Classical term for the whole inhabited world and is conventionally rendered 'all under heaven' in English sinology. The sibling Korean text donggyeong-daejeon-woh renders it 'all under heaven' (draft entry cheonha-all-under-heaven-dgdj-woh), and one rendering across both books lets a reader compare them. In v. 14 the phrase pairs with 人世 'the human world' as the object of Hwanung's longing, and 'all under heaven' keeps the two words distinct in English.",
+      "appliesTo": [
+        "SGYS-1:14"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "jian-head-of-sections-sgys-woh",
+      "source": "𠌲 (U+20332, 亻+斬) = 漸",
+      "translit": "jeom",
+      "strongs": null,
+      "lemma": "read as 漸; here 'to stand at the head of'",
+      "partOfSpeech": "verb",
+      "literal": "(漸) advance gradually; permeate; begin",
+      "standardEnglish": "'placed at the head of', 'precede', 'pervade'",
+      "wohChoice": "紀異之所以𠌲諸篇 = 'why the Records of Marvels are placed at the head of the other sections'.",
+      "claim_type": "inferred",
+      "rationale": "The print has a rare form, which the source file and zh.wikisource both take as a variant of 漸. The sense 'stand first, head' fits the structure of the work, where 紀異 is the first topical section, and it fits 諸篇 'the sections' as the object. The alternative sense 'permeate' would make the marvels run through all sections, which the work's arrangement does not show; the reading is the common one but rests on interpreting a variant graph, hence inferred.",
+      "appliesTo": [
+        "SGYS-1:12"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "seoja-secondary-son-sgys-woh",
+      "source": "庶子",
+      "translit": "seoja",
+      "strongs": null,
+      "lemma": "a son who is not the principal heir",
+      "partOfSpeech": "noun",
+      "literal": "the many / secondary son",
+      "standardEnglish": "'son by a concubine', 'younger son', 'one of his sons', 'secondary son'",
+      "wohChoice": "'a secondary son'.",
+      "claim_type": "inferred",
+      "rationale": "In Zhou ritual terminology 庶子 is any son other than the principal heir (嫡子), including sons of secondary wives. 'A son by a concubine' commits to one sense and adds a mother the text does not mention; 'one of his sons' loses the contrast with the heir. 'A secondary son' keeps the status distinction, and because the 桓囯 reading leaves the father unnamed, the English must not supply 'his'.",
+      "appliesTo": [
+        "SGYS-1:14"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "lingai-mugwort-garlic-sgys-woh",
+      "source": "靈艾一炷 / 蒜二十枚",
+      "translit": "yeongae ilju / san isip mae",
+      "strongs": null,
+      "lemma": "the ritual foods given to the bear and the tiger",
+      "partOfSpeech": "noun phrases",
+      "literal": "numinous mugwort, one stick; garlic, twenty pieces",
+      "standardEnglish": "'a bundle of sacred mugwort and twenty cloves of garlic', 'a stalk of mugwort and twenty bulbs of garlic'",
+      "wohChoice": "'one stalk of sacred mugwort and twenty cloves of garlic'. 靈 = 'sacred' here (efficacious, numinous); 蒜 = 'garlic'.",
+      "claim_type": "inferred",
+      "rationale": "靈 qualifies the mugwort as having spiritual efficacy; 'sacred' is the plain English nearest to that, and 'numinous' would be too technical for the line. 蒜 is 'garlic' in the dictionaries; the argument that the plant was a wild allium is botanical and historical, not lexical, and stays in commentary. 一炷 is a measure for a stick-like bundle (as of incense), so 'one stalk' is minimal and avoids specifying a moxa stick.",
+      "appliesTo": [
+        "SGYS-1:19"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "samchil-twenty-one-days-sgys-woh",
+      "source": "三七日 / 百日",
+      "translit": "samchil-il / baegil",
+      "strongs": null,
+      "lemma": "the period of abstinence: instructed 100 days, fulfilled after 21",
+      "partOfSpeech": "noun phrase",
+      "literal": "three-seven days / hundred days",
+      "standardEnglish": "'twenty-one days', 'thrice seven days', 'a hundred days'",
+      "wohChoice": "三七日 = 'three times seven days' (form of the Chinese kept); 百日 = 'a hundred days'. No harmonization.",
+      "claim_type": "direct",
+      "rationale": "The text gives two different numbers and the translation keeps both, because harmonizing would rewrite the source. 'Three times seven' keeps the formula visible, which matters because the twenty-one-day birth taboo of Korean custom (samchiril) is often connected to this passage. Hulbert (1905) has 'thrice seven days' in his paraphrase, so the formula is also the reception form in early English.",
+      "appliesTo": [
+        "SGYS-1:19",
+        "SGYS-1:20"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "juwon-incantation-prayer-sgys-woh",
+      "source": "呪願",
+      "translit": "juwon",
+      "strongs": null,
+      "lemma": "Buddhist: pronounce a blessing or vow aloud",
+      "partOfSpeech": "verb",
+      "literal": "incant + wish",
+      "standardEnglish": "'prayed', 'prayed with incantations', 'invoked'",
+      "wohChoice": "'prayed with incantations that she might conceive'.",
+      "claim_type": "inferred",
+      "rationale": "呪願 in Chinese Buddhist usage is the spoken dedication or blessing (DDB), and the print's 呪 (zh.wikisource 咒) marks the spoken, formulaic act. 'Prayed' alone drops that element, and 'invoked a vow' is stiff. The rendering of 呪 as 'incantation' matches the sibling Donghak text (draft entry jumun-incantation-dgdj-woh).",
+      "appliesTo": [
+        "SGYS-1:21"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Digital Dictionary of Buddhism s.v. 呪願 (named, not consulted in this pass)."
+    },
+    {
+      "id": "gahwa-temporary-transformation-sgys-woh",
+      "source": "假化",
+      "translit": "gahwa",
+      "strongs": null,
+      "lemma": "to transform oneself provisionally",
+      "partOfSpeech": "verb",
+      "literal": "borrow / provisional + transform",
+      "standardEnglish": "'transformed himself', 'temporarily took human form', 'changed his form'",
+      "wohChoice": "'temporarily transformed himself'. Editor change: v. 22 'took on a temporary transformation' → 'temporarily transformed himself'.",
+      "claim_type": "inferred",
+      "rationale": "假 is 'borrowed, provisional' and 化 'transform', so the compound describes a change of form that is not permanent. The Translator's 'took on a temporary transformation' nominalizes a verb and reads awkwardly; the new wording keeps the same two elements. The text does not say Hwanung became a man, so 'temporarily took human form' adds a detail, and the English leaves the form unstated.",
+      "appliesTo": [
+        "SGYS-1:22"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "yao-calendar-note-sgys-woh",
+      "source": "（唐尭卽位元年戊辰則五十年丁巳非庚寅也疑其未實）",
+      "translit": "—",
+      "strongs": null,
+      "lemma": "Iryeon's interlinear objection to the gyeongin date",
+      "partOfSpeech": "interlinear note (syntax)",
+      "literal": "Yao of Tang, accession first year mujin; then fiftieth year jeongsa, not gyeongin; [I] suspect it is not true",
+      "standardEnglish": "translations render the first clause either as a statement or as a condition",
+      "wohChoice": "Declarative: '(Yao of Tang 唐尭 came to the throne in a mujin 戊辰 year, so his fiftieth year is jeongsa 丁巳, not gyeongin; I suspect this is not accurate)'. Editor change from the draft's conditional 'if …, then …'.",
+      "claim_type": "direct",
+      "rationale": "The note has no conditional marker; 則 here draws the consequence ('so, then') from a stated fact. Iryeon's arithmetic is correct: mujin is no. 5 in the sixty-year cycle, so the fiftieth year is no. 54, jeongsa, while gyeongin (no. 27) would be the twenty-third year. Rendering the first clause as a statement shows that Iryeon is checking the Old Record against a chronology he accepts, which is the point of the note.",
+      "appliesTo": [
+        "SGYS-1:23"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Sexagenary cycle (standard tables)."
+    },
+    {
+      "id": "geummidal-sgys-woh",
+      "source": "又今旀達",
+      "translit": "Geummidal (今旀達; 旀 read as 彌)",
+      "strongs": null,
+      "lemma": "an alternative name of Asadal / Mount Baegak",
+      "partOfSpeech": "proper noun (place)",
+      "literal": "今 'now' / phonetic + 旀達 (Idu graph + 'reach')",
+      "standardEnglish": "'Geummidal', 'Kŭmmidal', or 'now Midal'",
+      "wohChoice": "'and also Geummidal 今旀達'. Editor change: v. 24 'and is now also [called] Midal 旀達' → 'and also Geummidal 今旀達'.",
+      "claim_type": "inferred",
+      "rationale": "The sentence lists names with a parallel 又 … 又 …, 'also named Mount Gunghol …, also Geummidal', and a temporal 今 'now' would normally take a verb such as 名 or 云. Korean scholarship commonly treats 今彌達 as one place name, often linked phonetically with Gunghol and Guwol. The temporal reading 'now Midal' remains possible and is recorded in commentary; 旀 is an Idu graph generally taken as a reduced form of 彌 and is romanized accordingly.",
+      "appliesTo": [
+        "SGYS-1:24"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    },
+    {
+      "id": "jizi-gija-sgys-woh",
+      "source": "箕子",
+      "translit": "Jizi / Gija",
+      "strongs": null,
+      "lemma": "the Shang prince said to have been enfeoffed in Joseon by King Wu of Zhou",
+      "partOfSpeech": "proper noun",
+      "literal": "Master of Ji",
+      "standardEnglish": "'Jizi' (Chinese history), 'Gija' / 'Kija' (Korean history)",
+      "wohChoice": "'Jizi 箕子 [Korean Gija]' at first use (v. 25); 'Jizi' thereafter (v. 26).",
+      "claim_type": "direct",
+      "rationale": "Jizi is a Chinese figure and the romanization convention gives Chinese persons pinyin. English writing on Korea, however, knows him and 'Gija Joseon' under the Korean reading, which Hulbert (1905) also uses ('Ki-ja'). A one-time bracket lets either kind of reader recognize him without breaking the convention.",
+      "appliesTo": [
+        "SGYS-1:25",
+        "SGYS-1:26"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Shiji ch. 38 (Song Weizi shijia); Shangshu dazhuan."
+    },
+    {
+      "id": "goryeo-goguryeo-sgys-woh",
+      "source": "高麗 (in 唐裴矩傳)",
+      "translit": "Goryeo",
+      "strongs": null,
+      "lemma": "the name used by Goguryeo and by Sui and Tang sources for it",
+      "partOfSpeech": "proper noun",
+      "literal": "—",
+      "standardEnglish": "'Koguryŏ', 'Goguryeo', 'Koryŏ'",
+      "wohChoice": "'Goryeo 高麗 [i.e. Goguryeo]'.",
+      "claim_type": "direct",
+      "rationale": "In the Sui shu and the Tang histories 高麗 denotes Goguryeo, which used that name officially from about the fifth century. Iryeon wrote under the later Goryeo dynasty, so an unbracketed 'Goryeo' would mislead an English reader. The line romanizes what is printed and identifies the state in brackets, so the reader sees both the print and the referent.",
+      "appliesTo": [
+        "SGYS-1:26"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Sui shu ch. 67 (Pei Ju biography)."
+    },
+    {
+      "id": "han-commanderies-sgys-woh",
+      "source": "玄菟 樂浪 帶方 / 眞 臨 樂 玄",
+      "translit": "Hyeondo, Nangnang, Daebang / Jin[beon], Im[dun], Nang[nang], Hyeon[do]",
+      "strongs": null,
+      "lemma": "the Chinese commanderies in the Korean peninsula and Manchuria",
+      "partOfSpeech": "proper nouns (places)",
+      "literal": "—",
+      "standardEnglish": "pinyin in sinology (Xuantu, Lelang, Daifang, Zhenfan, Lintun); Korean readings in Korean historiography",
+      "wohChoice": "Korean readings in RR in the line; v. 27's one-character abbreviations completed in square brackets; pinyin equivalents in commentary.",
+      "claim_type": "direct",
+      "rationale": "The passage concerns the history of Korea and is told by a Korean author, so the Korean readings serve the reader of a Korean text, in line with the romanization convention. English sinology uses pinyin for the same places, and the commentary gives those forms so that the names can be looked up. Completing the abbreviations in square brackets shows exactly which characters Iryeon wrote.",
+      "appliesTo": [
+        "SGYS-1:26",
+        "SGYS-1:27"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Han shu ch. 6 (Wudi ji, Yuanfeng 3: 以其地為樂浪、臨屯、玄菟、真番郡)."
+    },
+    {
+      "id": "parse-rulings-sgys-woh",
+      "source": "[minor parse decisions: 以至 / 注 (v. 4); 乃往, 經云 (v. 13); 數意 (v. 14); 主命, 在世理化 (v. 17); 隱 (v. 25); 唐裴矩傳 (v. 26)]",
+      "translit": "—",
+      "strongs": null,
+      "lemma": "Editor rulings on Translator questions where the draft was kept",
+      "partOfSpeech": "translation rulings",
+      "literal": "—",
+      "standardEnglish": "translations vary",
+      "wohChoice": "Draft wording kept in each case: 以至 'and so it came about that'; 注炎 'brought forth Yan'; 乃往二千載 'two thousand years ago'; 經云 'the scripture says' (referent unknown); 數意 'often set his mind on' (數 shuò); 主命 'presided over life'; 在世理化 'dwelling in the world, he governed and transformed it'; 隱 'withdrew into hiding'; 唐裴矩傳 'The Biography of Pei Ju [in the history of] Tang'.",
+      "claim_type": "inferred",
+      "rationale": "Each of these was raised as an editorial question, and in each case the draft gives a defensible reading that the alternatives do not improve. 經 is left unspecified because the text does not name the work, and naming the Shanhaijing or a sūtra would add a reference the source lacks. 主命 and 理化 are kept general because the narrower senses (lifespans, destinies; 'civilized') each choose one part of a broad word; the alternatives are given in commentary.",
+      "appliesTo": [
+        "SGYS-1:4",
+        "SGYS-1:13",
+        "SGYS-1:14",
+        "SGYS-1:17",
+        "SGYS-1:25",
+        "SGYS-1:26"
+      ],
+      "status": "added and ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Kangxi zidian; Morohashi, Dai Kan-Wa jiten; Hanyu da cidian — named as the place to verify, not consulted in this pass."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.1.0",
+      "date": "2026-11-29",
+      "by": "Coordinator (claude-opus-5-5), applying founder sign-off",
+      "note": "hwanguk-realm-of-hwan: glyph encoded 囯 (U+56EF) exactly as printed (founder ruling), evidence list extended (開國 v. 13; Sejong sillok jiriji); hwanung: 檀雄天王 now in the v. 16 commentary. Rendering 'Hwanguk [the realm of Hwan]' unchanged."
+    }
+  ]
+}

@@ -1,0 +1,702 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0",
+  "scope": "kojiki-woh",
+  "description": "Per-translation glossary overlay for the Wheel of Heaven Translation of the Kojiki (古事記, 712), Book 1, Chamberlain sections I–II (KOJ-1:1–8, KOJ-2:1–9). 34 entries (8 direct, 25 inferred, 1 speculative). Ratified by the Editor and reviewed independently; the one speculative apparatus-only entry (woh-reading-drifting-land-and-high-heaven-kojiki-woh) was signed off by the founder on 2026-11-29. The central production glossary (v6.0.0) has no Japanese lemmata, so all decisions are logged here; candidates for promotion to the central glossary are listed in chapter-1-editor-report.md. Conventions are aligned with oomoto-shinyu-woh (romanization; neutral 'kami') and with ofudesaki-woh (Izanagi / Izanami); Takamimusubi / Kamimusubi are a recorded exception to the romanization convention. Library headword for 國之常立神 / 国常立尊: Kuni-no-Tokotachi; oomoto-shinyu-woh keeps its own form Kunitokotachi-no-Mikoto (cross-reference in kuni-no-tokotachi-theonym-kojiki-woh). The translation renders the source literally; the only Wheel of Heaven reading is in the labelled commentary paragraph at KOJ-1:5.",
+  "sourceLanguages": [
+    "ojp",
+    "jpn"
+  ],
+  "entries": [
+    {
+      "id": "hepburn-romanization-convention-kojiki-woh",
+      "source": "[romanization convention]",
+      "translit": "[modified Hepburn]",
+      "strongs": null,
+      "lemma": "Romanization convention for the Kojiki translation, aligned with oomoto-shinyu-woh: modified Hepburn, macron long vowels (Ō), ん as n. Deity names romanize the traditional kun reading printed in the Kokushi taikei edition, which follows Motoori Norinaga's readings. One recorded exception (founder ruling 2026-11-29): Takamimusubi and Kamimusubi keep the voiced form familiar from Chamberlain and English reference works; the KT reading musuhi is recorded in their entries. Name components are joined into one word except that the genitive particle no is set off by hyphens with both neighbours capitalized (Ame-no-Minakanushi, Kuni-no-Tokotachi); the closing 神 (-no-Kami) is dropped from the name and rendered in the English as 'kami'. Medial h written with a man'yōgana hi/he sign is kept where it is the standard form of the name (Uhijini, Suhijini, Tsunuguhi, Ikuguhi); オホ is written Ō (Ōtonoji). Running-text transliteration (translit field) reads historical kana at modern phonemic value (tamahiki → tamaiki), as in oomoto-shinyu-woh.",
+      "partOfSpeech": "Japanese-source romanization convention",
+      "literal": "modified Hepburn",
+      "standardEnglish": "modified Hepburn; academic standard",
+      "wohChoice": "As described in the lemma. Cross-text forms: Izanagi / Izanami are shared with ofudesaki-woh (Ofudesaki いざなぎ / いざなみ). Kuni-no-Tokotachi is the Library headword for 國之常立神 / 国常立尊; oomoto-shinyu-woh keeps its own established form Kunitokotachi-no-Mikoto, with a cross-reference recorded on kuni-no-tokotachi-theonym-kojiki-woh.",
+      "claim_type": "direct",
+      "rationale": "The scheme is the one ratified for oomoto-shinyu-woh, so the Library's Japanese texts romanize alike and a reader can move between them without learning two systems. The hyphenated no-form (Ame-no-Minakanushi, Kuni-no-Tokotachi) is the usual scholarly citation form for Kojiki deity names, and it shows where the source itself writes the genitive 之; dropping the closing -no-Kami avoids 'the kami X-no-Kami' in English while the word kami is still translated. Readings follow the Kokushi taikei kana, which follow Motoori, because that edition is the edition of record and Motoori's readings are the ones under which the names are known; where modern philology reads differently (Toyokumono, Tsunoguhi) the alternative is recorded in the theonym entry. The one exception, the voiced musubi of Takamimusubi and Kamimusubi against the KT kana ムスヒ, is stated in the lemma and argued in takamimusubi-theonym-kojiki-woh. The decision is a convention with no interpretive content, hence direct. References: ALA-LC Japanese romanization table; 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097; Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-1:1",
+        "KOJ-1:2",
+        "KOJ-1:3",
+        "KOJ-1:5",
+        "KOJ-1:6",
+        "KOJ-2:1",
+        "KOJ-2:2",
+        "KOJ-2:4",
+        "KOJ-2:5",
+        "KOJ-2:6",
+        "KOJ-2:7",
+        "KOJ-2:8",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29; exception confirmed by founder ruling 2026-11-29"
+    },
+    {
+      "id": "warichu-author-notes-convention-kojiki-woh",
+      "source": "〔…〕 割注 (Ō no Yasumaro's double-line notes); 〔上〕〔去〕 tone marks",
+      "translit": "warichū",
+      "strongs": null,
+      "lemma": "The small double-line notes printed inside the text are part of the Kojiki as compiled by Ō no Yasumaro (712): reading instructions (訓A云B 'A is read B'), sound-writing notices (以音 'by sound'), counters, and tone marks 上 / 去 placed after a syllable.",
+      "partOfSpeech": "editorial apparatus internal to the source",
+      "literal": "notes",
+      "standardEnglish": "Chamberlain translates or discusses them in footnotes",
+      "wohChoice": "Translated in place, in square brackets beginning 'Note:'. Characters a note refers to are cited in the original script with the reading in italics. Tone marks: 上 'rising tone', 去 'departing tone', placed after the name that contains the marked syllable ('[Note on 雲 *kumo*: rising tone.]'). The small 。 marks the 1898 edition prints inside some notes are not reproduced in the transcription (source-file policy kept); the English punctuates the notes by sense.",
+      "claim_type": "inferred",
+      "rationale": "The double-line notes are Ō no Yasumaro's own apparatus and part of the text of 712, so dropping them or moving them to footnotes would misrepresent the source; bracketed in-line placement keeps their position and makes clear that the note belongs to the compiler, not to the translator. The small 。 marks inside the notes in the Kokushi taikei are the 1898 editors' punctuation, like the clause marks of the main text, so the source file's policy of omitting them inside notes loses nothing of the eighth-century text; the second reader's open query on this point is answered by keeping the policy. The tone names 'rising' and 'departing' translate the Chinese tone categories 上聲 and 去聲 that Yasumaro borrows; what pitch they stood for in Old Japanese is a scholarly question that the English does not try to answer. Marked inferred because placement and the tone-name rendering are presentation choices among several defensible ones (Chamberlain discusses the notes in footnotes). Reference: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD), introduction on the notes; 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097.",
+      "appliesTo": [
+        "KOJ-1:1",
+        "KOJ-1:5",
+        "KOJ-1:6",
+        "KOJ-2:1",
+        "KOJ-2:2",
+        "KOJ-2:4",
+        "KOJ-2:5",
+        "KOJ-2:6",
+        "KOJ-2:7",
+        "KOJ-2:8",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "kami-neutral-kojiki-woh",
+      "source": "神",
+      "translit": "kami",
+      "strongs": null,
+      "lemma": "神 kami, deity; in these sections it closes every deity name (…神) and appears as a common noun (三柱神, 獨神, 天神).",
+      "partOfSpeech": "Japanese noun (deity)",
+      "literal": "kami, deity",
+      "standardEnglish": "'Deity' (Chamberlain), 'god', 'kami'",
+      "wohChoice": "'kami' throughout, lower case, singular and plural alike; after a name in a 次 clause: 'the kami X'; in a 名 ('the name was') clause the name stands alone.",
+      "claim_type": "inferred",
+      "rationale": "This is the same neutral rendering ratified for oomoto-shinyu-woh: 神 is kept as 'kami', untranslated, in every occurrence. 'God' would impose a monotheist reading on a text that lists kami in sequence, and 'deity' (Chamberlain) is accurate but loses the Japanese category, which English-language scholarship now commonly leaves as kami. No Wheel of Heaven vocabulary (Elohim or the like) is introduced into any line; comparative readings live in the commentary only, under an explicit label. Marked inferred because leaving the word untranslated is a register decision, not a mechanical gloss. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Deity'); Kokugakuin University, Encyclopedia of Shinto, s.v. kami.",
+      "appliesTo": [
+        "KOJ-1:1",
+        "KOJ-1:2",
+        "KOJ-1:3",
+        "KOJ-1:4",
+        "KOJ-1:5",
+        "KOJ-1:6",
+        "KOJ-1:7",
+        "KOJ-1:8",
+        "KOJ-2:1",
+        "KOJ-2:2",
+        "KOJ-2:3",
+        "KOJ-2:4",
+        "KOJ-2:5",
+        "KOJ-2:6",
+        "KOJ-2:7",
+        "KOJ-2:8",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "hashira-counter-kojiki-woh",
+      "source": "柱",
+      "translit": "hashira",
+      "strongs": null,
+      "lemma": "柱 hashira 'pillar', the counter for kami (三柱神 'three kami', 二柱 'two kami').",
+      "partOfSpeech": "Japanese counter",
+      "literal": "pillar",
+      "standardEnglish": "'three Deities' (Chamberlain)",
+      "wohChoice": "Rendered by the numeral alone ('these three kami', 'the five kami above'). The stand-alone note 〔二柱〕 at KOJ-2:5 is translated '[Note: two kami.]' without a guess at its function, which is discussed in the commentary.",
+      "claim_type": "inferred",
+      "rationale": "柱 hashira 'pillar' is the ordinary counter for kami, like 'head' for cattle, and it carries no more meaning in counting phrases than any other counter; 'three pillar kami' would mislead an English reader. The note 〔二柱〕 at KOJ-2:5 stands where the neighbouring pairs have notes on sound-writing, which this semantically written pair does not need, and its purpose is uncertain; the English gives its words and the commentary states the uncertainty. Marked inferred because suppressing the counter's literal image is a translation decision, even if a routine one. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Nihon kokugo daijiten s.v. 柱 (はしら, counter for deities).",
+      "appliesTo": [
+        "KOJ-1:4",
+        "KOJ-1:7",
+        "KOJ-1:8",
+        "KOJ-2:3",
+        "KOJ-2:5",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "naru-came-into-being-kojiki-woh",
+      "source": "成 / 成坐",
+      "translit": "naru / narimasu",
+      "strongs": null,
+      "lemma": "成 'to become, come into being'; 成坐 with honorific 坐.",
+      "partOfSpeech": "verb",
+      "literal": "become, come into being",
+      "standardEnglish": "'were born' (Chamberlain)",
+      "wohChoice": "'came into being'",
+      "claim_type": "direct",
+      "rationale": "The verb is 成 naru 'become, come into being', with honorific 坐 in 成坐 narimasu; it is not 生 umu 'give birth'. The Kojiki keeps naru for all the kami of sections I–II and changes to umu only when Izanagi and Izanami begin to produce the islands and the many kami, so the choice of verb is a feature of the text that the English should show. Chamberlain's 'were born' blurs that contrast; 'came into being' is the lexical sense of naru and is what modern English translations generally use in place of 'born'. Marked direct because the rendering follows the lexical meaning of the verb the source writes. References: Nihon kokugo daijiten s.v. なる; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-1:1",
+        "KOJ-1:4",
+        "KOJ-1:5",
+        "KOJ-1:7",
+        "KOJ-2:1",
+        "KOJ-2:3",
+        "KOJ-2:4"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "ametsuchi-no-hajime-kojiki-woh",
+      "source": "天地初發之時",
+      "translit": "ametsuchi no hajime no toki (KT; alt. ametsuchi hajimete hirakuru toki)",
+      "strongs": null,
+      "lemma": "天地初發之時, the opening clause of the Kojiki narrative: 天地 ametsuchi 'heaven and earth', 初發 'first start / first open', 之時 'at the time when'.",
+      "partOfSpeech": "temporal clause",
+      "literal": "at the time when heaven and earth first started / first opened",
+      "standardEnglish": "'At the time of the beginning of heaven and earth' (Chamberlain: 'The names of the Deities that were born in the Plain of High Heaven when the Heaven and Earth began were …')",
+      "wohChoice": "'When heaven and earth first began'",
+      "claim_type": "inferred",
+      "rationale": "The Kokushi taikei kana read 初發 as hajime 'beginning', with hajimete hirakuru 'first opened' as an alternative reading; the English 'first began' follows the main reading and keeps the 初 'first' that 'At the beginning of heaven and earth' would lose. 'First opened' reflects a reading in which heaven and earth separate from an undivided state, as in the Nihon shoki's opening; it is recorded in the commentary but not adopted, because the Kojiki itself does not describe a separation. The clause says nothing about a creator or a cause, and the English adds none. Marked inferred because the choice between the two traditional readings of 初發 is an editorial judgement. References: 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097; Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-1:1"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "takama-no-hara-plain-of-high-heaven-kojiki-woh",
+      "source": "高天原",
+      "translit": "Takama-no-hara",
+      "strongs": null,
+      "lemma": "高天原, the heavenly realm where the first kami come into being. Yasumaro's note at KOJ-1:1 (訓高下天云阿麻) has 天 after 高 read ama; KT glosses タカマノハラ, as Motoori.",
+      "partOfSpeech": "cosmological toponym",
+      "literal": "high-heaven-plain",
+      "standardEnglish": "'the Plain of High Heaven' (Chamberlain); Takamagahara (later reading; oomoto-shinyu-woh overlay)",
+      "wohChoice": "First use: 'the Plain of High Heaven (Takama-no-hara)'; literal English first, romanization in parentheses. The later reading Takamagahara is recorded, not used.",
+      "claim_type": "direct",
+      "rationale": "The reading is fixed by the text itself: Yasumaro's note at KOJ-1:1 (訓高下天云阿麻) tells the reader to read the 天 after 高 as ama, giving takama 'high heaven', and the Kokushi taikei kana and Motoori read タカマノハラ Takama-no-hara. Takamagahara, the form used in the Library's Ōmoto Shin'yu translation and in much popular usage, is a later reading of the same three characters and is recorded as an alternative. Because the note groups 高天 as one word, 'Plain of High Heaven' (Chamberlain's wording) follows the Japanese more closely than 'High Plain of Heaven'. The English renders the place literally; no Wheel of Heaven reading enters the line, and any comparative reading of the place belongs to the labelled commentary. Marked direct because both the reading and the gloss are given by the source's own note and the characters. References: 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097; Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-1:1"
+      ],
+      "status": "ratified-by-editor 2026-11-29",
+      "notes": "Cross-reference: oomoto-shinyu-woh renders the same 高天原 (OSHIN-1:53, 1:71) as Takamagahara ('High Plain of Heaven'). Kept as a text-specific difference (the Kojiki's reading is fixed by its own note; Ōmoto's is the later reading). Recommended to the coordinator, optional: align the English gloss in oomoto-shinyu-woh to 'Plain of High Heaven'."
+    },
+    {
+      "id": "hitorigami-single-kami-kojiki-woh",
+      "source": "獨神",
+      "translit": "hitorigami",
+      "strongs": null,
+      "lemma": "獨神 hitorigami, a kami that comes into being alone, without a paired partner (contrast the paired 妹 kami of KOJ-2:4–8).",
+      "partOfSpeech": "noun",
+      "literal": "single / solitary kami",
+      "standardEnglish": "'Deities born alone' (Chamberlain)",
+      "wohChoice": "'single kami'",
+      "claim_type": "inferred",
+      "rationale": "獨神 hitorigami is a kami who comes into being alone, without a partner; the meaning is fixed by the contrast with the paired generations from KOJ-2:4 and by the compiler's note at KOJ-2:9, which counts the single kami one generation each. 'Single kami' is literal and short and keeps that contrast; Chamberlain's 'Deities born alone' adds a birth image that the verb naru does not carry. The alternative 'solitary kami' was considered and rejected because it suggests isolation rather than the absence of a partner. Marked inferred because the English noun phrase is one defensible choice among several. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-1:4",
+        "KOJ-1:7",
+        "KOJ-2:3",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "mi-wo-kakusu-hid-their-bodies-kojiki-woh",
+      "source": "隱身",
+      "translit": "mi o kakusu (KT gloss: mimi o kakushitamaiki; alt. kakurimi ni masu)",
+      "strongs": null,
+      "lemma": "隱身 'hide the body', said of the single kami.",
+      "partOfSpeech": "verb phrase",
+      "literal": "hid (their) bodies",
+      "standardEnglish": "'hid their persons' (Chamberlain); 'hid themselves', 'became invisible'",
+      "wohChoice": "'hid their bodies'",
+      "claim_type": "direct",
+      "rationale": "隱身 is 'hide' + 'body', and 'hid their bodies' renders both words; the Kokushi taikei kana read mimi o kakushitamaiki 'hid their august bodies', with the alternative kakurimi ni masu. Chamberlain's 'hid their persons' and the freer 'hid themselves' or 'became invisible' are interpretations; the literal rendering leaves open whether the phrase means that the kami had no visible form or withdrew from view. That question is discussed in the commentary at KOJ-1:4, which notes that Takamimusubi and Kamimusubi act again later in the Kojiki, so the phrase cannot mean that they leave the story. Marked direct because the English gives the two words of the source. References: 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-1:4",
+        "KOJ-1:7",
+        "KOJ-2:3"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "kotoamatsukami-separate-heavenly-kami-kojiki-woh",
+      "source": "別天神",
+      "translit": "kotoamatsukami",
+      "strongs": null,
+      "lemma": "別天神, the collective name for the first five kami (KOJ-1:1–6).",
+      "partOfSpeech": "noun (title of a group)",
+      "literal": "separate/distinct heavenly kami",
+      "standardEnglish": "'separate Heavenly Deities' (Chamberlain)",
+      "wohChoice": "'the Separate Heavenly Kami'",
+      "claim_type": "inferred",
+      "rationale": "別天神 kotoamatsukami names the five kami of KOJ-1:1–7 as a group: 別 koto 'separate, distinct, special' + 天神 amatsukami 'heavenly kami'. 'Separate Heavenly Kami' follows Chamberlain's 'separate Heavenly Deities' and keeps the force of 別, which sets these five apart from the heavenly kami active later in the narrative and from the Seven Generations that follow (KOJ-2:9). 'Distinct' and 'Special' were considered; 'Special' reads in an evaluation the word need not carry, and 'Distinct' is close to 'Separate' with no gain. Marked inferred because the choice of English adjective is a defensible choice among near-equivalents. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-1:8"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "kuni-land-kojiki-woh",
+      "source": "國",
+      "translit": "kuni",
+      "strongs": null,
+      "lemma": "國 kuni, here the land below heaven in its unformed state (國稚 'the land was young', KOJ-1:5) and the first element of Kuni-no-Tokotachi (KOJ-2:1).",
+      "partOfSpeech": "noun",
+      "literal": "land, country, region; the earthly realm (as against 天 heaven)",
+      "standardEnglish": "'the earth' (Chamberlain: 'when the earth, young and like floating oil, drifted about medusa-like')",
+      "wohChoice": "'the land' (KOJ-1:5) and '…of the Land' in the gloss of Kuni-no-Tokotachi",
+      "claim_type": "inferred",
+      "rationale": "國 kuni covers 'land', 'country' and the earthly realm as against 天 heaven; 'country' is too political for an unformed world, and both 'land' and Chamberlain's 'earth' are defensible. 'Land' is chosen because it renders the word the Kojiki uses throughout for what Izanagi and Izanami later make firm (是多陀用幣流之國 'this drifting land') and for the islands they produce, so one English word follows the Japanese one. 'Earth' is avoided also because in English it can suggest the planet as a whole, a sense kuni does not carry; the English should not open that door in the text itself. Marked inferred because the choice between 'land' and 'earth' is a defensible judgement between near-equivalents. References: Nihon kokugo daijiten s.v. くに; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-1:5",
+        "KOJ-2:1",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "ukiabura-floating-oil-variant-kojiki-woh",
+      "source": "浮脂 (var. 浮胎)",
+      "translit": "ukiabura",
+      "strongs": null,
+      "lemma": "浮脂 ukiabura 'floating oil, floating fat', the first simile for the young land at KOJ-1:5. The Kokushi taikei head-note reports the variant 浮胎 'floating embryo' in the Urabe and Kan'ei texts, which the edition judges probably wrong (恐非); the 元々集 supports 浮脂.",
+      "partOfSpeech": "noun phrase (simile)",
+      "literal": "floating fat / oil",
+      "standardEnglish": "'like floating oil' (Chamberlain)",
+      "wohChoice": "'like floating oil', following the edition of record; the variant 浮胎 is recorded in the commentary",
+      "claim_type": "direct",
+      "rationale": "The edition of record (Kokushi taikei 1898) prints 浮脂, and its head-note judges the variant 浮胎 of the Urabe and Kan'ei texts probably wrong (恐非), citing the support of the 元々集 for 浮脂; the translation follows the edition of record, as the project's policy requires. 脂 abura is 'fat, oil', and 'floating oil' (Chamberlain) renders the two characters directly. The variant 'floating embryo' would change the image from a substance to a germ of life, so it is recorded in the commentary at KOJ-1:5 for readers who meet it in other editions, without being adopted. Marked direct because the rendering is the literal sense of the printed text. References: 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097 (head-note to p. 9); B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-1:5"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "kurage-nasu-tadayou-drifting-like-jellyfish-kojiki-woh",
+      "source": "久羅下那洲多陀用幣琉",
+      "translit": "kurage nasu tadayoeru",
+      "strongs": null,
+      "lemma": "久羅下那洲多陀用幣琉, ten characters written by sound (note 琉字以上十字以音): kurage 'jellyfish' + nasu 'like' + tadayoeru 'drifting'. The verb tadayou returns at the start of the next section in 是多陀用幣流之國 'this drifting land'.",
+      "partOfSpeech": "phrase written in man'yōgana",
+      "literal": "drifting, jellyfish-like",
+      "standardEnglish": "'drifted about medusa-like' (Chamberlain)",
+      "wohChoice": "'drifting like a jellyfish'",
+      "claim_type": "direct",
+      "rationale": "The compiler's note says these ten characters are to be read for their sound, and the words they spell are not in doubt: kurage 'jellyfish', the comparative nasu 'like', and tadayou 'drift, float about'. 'Drifting like a jellyfish' renders them in order; Chamberlain's 'medusa-like' is accurate but uses a learned word for a common one. The variant spellings 琉/流 and 幣/弊 across manuscripts do not change the reading. Marked direct because the rendering is the uncontested sense of the words. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097.",
+      "appliesTo": [
+        "KOJ-1:5"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "ashikabi-reed-shoot-kojiki-woh",
+      "source": "葦牙 / 萌騰",
+      "translit": "ashikabi / moeagaru (alt. kizashi noboru)",
+      "strongs": null,
+      "lemma": "葦牙 ashikabi 'reed shoot' and 萌騰 moeagaru 'sprout up' at KOJ-1:5: the kami Umashi-Ashikabi-Hikoji comes into being 因 'from, by way of' something that sprouts up like a reed shoot.",
+      "partOfSpeech": "noun + verb (simile)",
+      "literal": "reed-tusk (= reed shoot); sprout and rise",
+      "standardEnglish": "'a thing that sprouted up like unto a reed-shoot' (Chamberlain)",
+      "wohChoice": "'from a thing that sprouted up like a reed shoot'",
+      "claim_type": "direct",
+      "rationale": "葦牙 is read ashikabi 'reed shoot' (牙, literally 'tusk', is the pointed new shoot), a reading fixed by the sound-written name of the kami in the same verse (阿斯訶備). 萌騰 is read moeagaru 'sprout up' in the Kokushi taikei kana, with kizashi noboru 'bud and rise' as an alternative of the same sense, and 因 is rendered 'from' as the source out of which the kami comes into being. The English follows the words without adding an interpretation of the image. Marked direct because these are the standard senses of the words and match Chamberlain. References: 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-1:5"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "imo-sister-kojiki-woh",
+      "source": "妹",
+      "translit": "imo",
+      "strongs": null,
+      "lemma": "妹 imo, the female member of each paired generation (KOJ-2:4–8), introduced by 次妹 'next, his imo'.",
+      "partOfSpeech": "noun (kinship)",
+      "literal": "graph 妹: younger sister (Chinese); word imo: a man's sister (older or younger), also his beloved or wife",
+      "standardEnglish": "'his younger sister' (Chamberlain)",
+      "wohChoice": "'his sister' (KOJ-2:4–8); the possessive 'his' is supplied by English. Changed from the draft's 'his younger sister'.",
+      "claim_type": "inferred",
+      "rationale": "The graph 妹 means 'younger sister' in Chinese, but the text is read in Japanese, and the word it writes, Old Japanese imo, means a man's sister without regard to age, and also his beloved or wife. 'His sister' renders the word the reader pronounces and does not add 'younger', which the reading word does not carry; Chamberlain's 'younger sister' follows the Chinese graph. 'Spouse' or 'female partner' would anticipate the marriage of Izanagi and Izanami narrated in the following sections and would lose the kinship term the text uses; the double sense of imo is explained in the commentary at KOJ-2:4 instead. Marked inferred because the choice between the graph's sense and the word's sense, and between 'sister' and 'spouse', is a defensible decision among several. References: Nihon kokugo daijiten s.v. いも; Jidaibetsu kokugo daijiten, jōdai-hen s.v. いも; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-2:4",
+        "KOJ-2:5",
+        "KOJ-2:6",
+        "KOJ-2:7",
+        "KOJ-2:8"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "kamiyo-nanayo-seven-generations-kojiki-woh",
+      "source": "神世七代",
+      "translit": "kamiyo nanayo",
+      "strongs": null,
+      "lemma": "神世七代, the collective name for Kuni-no-Tokotachi to Izanami (KOJ-2:1–8).",
+      "partOfSpeech": "noun (title)",
+      "literal": "seven generations of the kami-age",
+      "standardEnglish": "'the Seven Divine Generations' (Chamberlain)",
+      "wohChoice": "'the Seven Generations of the Age of the Kami'. The compiler's note at KOJ-2:9 (次雙十神各合二神云一代) is construed 'of the ten paired kami that follow, each two kami together are called one generation' (changed from the draft's 'are called one generation for each two kami joined together').",
+      "claim_type": "inferred",
+      "rationale": "神世七代 combines 神世 kamiyo 'the age of the kami' and 七代 nanayo 'seven generations', and the English keeps both parts; Chamberlain's 'the Seven Divine Generations' loses the 'age' of 神世, a term the later tradition uses for the whole mythic era. The note explains the arithmetic: the two single kami make a generation each and the ten paired kami a generation per pair, so 2 + 5 = 7; the revised construal follows the Chinese word order (各合二神云一代 'each joining of two kami is called one generation') more closely than the draft and reads more plainly. The Wikisource text repeats 十神 (雙十神，十神各合二神) with the same sense, and the head-note variants 以上 for 以前 (the Ise text, 伊本) and 並 for 幷 (the 延本, probably Watarai Nobuyoshi's edition, reported by Motoori, who rejects it) do not change it. Marked inferred because the English phrasing of the title and of the note are defensible choices among several. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097.",
+      "appliesTo": [
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29; siglum corrected after review"
+    },
+    {
+      "id": "ame-no-minakanushi-theonym-kojiki-woh",
+      "source": "天之御中主神",
+      "translit": "Ame-no-Minakanushi",
+      "strongs": null,
+      "lemma": "天之御中主神 — deity name. Reading: アメノミナカヌシ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: ame 'heaven' + no + mi (honorific) + naka 'center' + nushi 'master, lord'.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Lord of the August Center of Heaven",
+      "standardEnglish": "'Master-of-the-August-Centre-of-Heaven' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Ame-no-Minakanushi' with the English gloss \"Lord of the August Center of Heaven\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "direct",
+      "rationale": "The name is written semantically and its parts are transparent: 天 ame 'heaven', 之 no, 御 mi honorific, 中 naka 'center', 主 nushi 'master, lord'. 'August' is the conventional English for the honorific mi (Chamberlain uses it throughout), and dropping it, as in 'Lord of the Center of Heaven', would silently delete a written element. 'Lord' for nushi is preferred to Chamberlain's 'Master' only for idiom; both are accurate. Marked direct because the gloss reads off the characters without any disputed step. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Master-of-the-August-Centre-of-Heaven'); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-1:1"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "takamimusubi-theonym-kojiki-woh",
+      "source": "高御產巢日神",
+      "translit": "Takamimusubi",
+      "strongs": null,
+      "lemma": "高御產巢日神 — deity name. Reading adopted: タカミムスビ Takamimusubi, a recorded exception to hepburn-romanization-convention-kojiki-woh; the Kokushi taikei kana print タカミムスヒ musuhi (Kokushi taikei vol. 7 (1898) kana glosses, p. 9). Analysis: taka 'high' + mi (honorific) + musu 'grow, come into being' + hi 'spirit, wondrous power' (spelled with 日 'sun').",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "High August Generative Spirit",
+      "standardEnglish": "'High-August-Producing-Wondrous Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Takamimusubi' with the English gloss \"High August Generative Spirit\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The reading Takamimusubi (voiced) is the form used by Chamberlain and in most English-language reference works, and is kept as a recorded exception to hepburn-romanization-convention-kojiki-woh (founder ruling 2026-11-29). The Kokushi taikei kana, the edition of record in the Motoori tradition, print ムスヒ musuhi, and since this edition marks voicing elsewhere on the same page (ゴトク, クラゲ, ウヒヂニ, ツヌグヒ), the unvoiced reading is deliberate; much modern philology agrees, because the Kojiki writes the syllable with 日 hi. Takamimusuhi is therefore recorded as the edition's reading. An alternative version (一書) quoted in the Nihon shoki glosses 皇產靈 as 美武須毗, with 毗, usually a voiced sign, but the same text spells 于毗尼 for the name the Kojiki writes 宇比地邇 (KT ウヒヂニ), so the spelling does not decide the question. The gloss takes taka 'high' + mi honorific + musu 'grow, come into being' + hi 'spirit, wondrous power', the usual analysis, which is an interpretation of the name rather than a reading of its characters (產巢日 'birth-nest-sun'). Marked inferred because both the reading and the analysis are argued positions, supported by named scholarship but not uncontested. References: 國史大系 vol. 7 (1898) kana glosses, NDL pid 991097, p. 9; Nihon shoki, Jindai jō, fourth alternative version (皇產靈，此云美武須毗) and main text (埿土，此云于毗尼); B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('High-August-Producing-Wondrous Deity').",
+      "appliesTo": [
+        "KOJ-1:2"
+      ],
+      "status": "ratified-by-editor 2026-11-29; revised after review and founder ruling 2026-11-29",
+      "notes": "Reading decision applies to Kamimusubi as well (KOJ-1:3)."
+    },
+    {
+      "id": "kamimusubi-theonym-kojiki-woh",
+      "source": "神產巢日神",
+      "translit": "Kamimusubi",
+      "strongs": null,
+      "lemma": "神產巢日神 — deity name. Reading adopted: カミムスビ Kamimusubi, a recorded exception to hepburn-romanization-convention-kojiki-woh (as Takamimusubi); the Kokushi taikei kana print カミムスヒ musuhi (Kokushi taikei vol. 7 (1898) kana glosses, p. 9). Analysis: kami 'divine' + musu + hi (as Takamimusubi).",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Divine Generative Spirit",
+      "standardEnglish": "'Divine-Producing-Wondrous Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Kamimusubi' with the English gloss \"Divine Generative Spirit\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "Kamimusubi is the counterpart of Takamimusubi with 神 kami 'divine' in place of 高御 'high august', and the reading decision (voiced musubi kept as a recorded exception; the edition's musuhi recorded) is the one argued under takamimusubi-theonym-kojiki-woh. The gloss 'Divine Generative Spirit' uses the same analysis of musu + hi, so the two names read as a pair in English as they do in Japanese. Chamberlain's 'Divine-Producing-Wondrous Deity' rests on the same analysis. Marked inferred because the analysis of musubi is an argued position. References: 國史大系 vol. 7 (1898) kana glosses, NDL pid 991097, p. 9; B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD).",
+      "appliesTo": [
+        "KOJ-1:3"
+      ],
+      "status": "ratified-by-editor 2026-11-29; revised after review and founder ruling 2026-11-29"
+    },
+    {
+      "id": "umashi-ashikabi-hikoji-theonym-kojiki-woh",
+      "source": "宇麻志阿斯訶備比古遲神",
+      "translit": "Umashi-Ashikabi-Hikoji",
+      "strongs": null,
+      "lemma": "宇麻志阿斯訶備比古遲神 — deity name. Reading: ウマシアシカビヒコヂ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: umashi 'fine, pleasant' + ashikabi 'reed shoot' + hiko 'prince' + ji (male honorific / elder); written wholly by sound.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Fine Reed-Shoot Prince Elder",
+      "standardEnglish": "'Pleasant-Reed-Shoot-Prince-Elder Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Umashi-Ashikabi-Hikoji' with the English gloss \"Fine Reed-Shoot Prince Elder\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The name is written by sound (此神名以音), so its meaning is recovered from the words, not the characters: umashi 'fine, excellent, pleasant', ashikabi 'reed shoot' (the 葦牙 of the same verse), hiko 'prince, young man' and ji, a male honorific usually glossed 'elder'. The analysis is widely shared and is confirmed by the verse itself, which describes the kami coming into being from something like a reed shoot. 'Fine' is preferred to Chamberlain's 'Pleasant' as the plainer modern word for umashi; the honorific ji is glossed 'elder' here and in Ōtonoji (KOJ-2:6) for consistency. Marked inferred because the honorific ji and the shade of umashi are interpretive. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Pleasant-Reed-Shoot-Prince-Elder Deity'); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-1:5"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "ame-no-tokotachi-theonym-kojiki-woh",
+      "source": "天之常立神",
+      "translit": "Ame-no-Tokotachi",
+      "strongs": null,
+      "lemma": "天之常立神 — deity name. Reading: アメノトコタチ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: ame 'heaven' + no + toko 'eternal, enduring' (also 'floor, base') + tachi 'standing'.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Eternal Standing of Heaven",
+      "standardEnglish": "'Heavenly-Eternally-Standing Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Ame-no-Tokotachi' with the English gloss \"Eternal Standing of Heaven\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The compiler's note fixes the reading (常 toko, 立 tachi), and the character he chose, 常 'constant, lasting', supports the gloss 'Eternal Standing'. Some scholars instead relate toko to toko 'floor, base' and read 'standing on the ground'; that alternative is recorded but not adopted, because the compiler's semantic writing points to permanence. The name pairs with Kuni-no-Tokotachi (KOJ-2:1), heaven against land, and the two glosses are kept parallel. Marked inferred because the etymology of toko is argued. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Heavenly-Eternally-Standing Deity'); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-1:6"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "kuni-no-tokotachi-theonym-kojiki-woh",
+      "source": "國之常立神",
+      "translit": "Kuni-no-Tokotachi",
+      "strongs": null,
+      "lemma": "國之常立神 — deity name. Reading: クニノトコタチ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: kuni 'land, country' + no + toko + tachi; reading of 常立 given by the note at KOJ-1:6 and repeated at KOJ-2:1. The Ōmoto oracles identify this kami (as Kunitokotachi-no-Mikoto) with Ushitora no Konjin; that identification is NOT carried into this translation.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Eternal Standing of the Land",
+      "standardEnglish": "'Earthly-Eternally-Standing Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Kuni-no-Tokotachi' with the English gloss \"Eternal Standing of the Land\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The name is Ame-no-Tokotachi (KOJ-1:6) with 國 kuni 'land' in place of 天 ame 'heaven', and the compiler's note says 常立 is read as before; the gloss follows the same analysis and the 'land' rendering of kuni-land-kojiki-woh. The romanization keeps the genitive no because the Kojiki writes 之, and Kuni-no-Tokotachi is adopted as the Library headword for this kami (see notes). The Ōmoto identification of this kami with Ushitora no Konjin, and the later elevation of the kami in Ise and Yoshida Shintō, are recorded in the commentary at KOJ-2:1 as statements about those traditions, not as part of the gloss. Marked inferred because the analysis of toko is argued (see ame-no-tokotachi-theonym-kojiki-woh). References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Earthly-Eternally-Standing Deity'); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; Nihon shoki, Jindai, main text (國常立尊 as the first kami).",
+      "appliesTo": [
+        "KOJ-2:1",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29",
+      "notes": "Library headword (Editor proposal, confirmed by founder ruling 2026-11-29): Kuni-no-Tokotachi. Cross-reference: oomoto-shinyu-woh writes the same kami (国常立尊, OSHIN-1:52; also named in its 1:1 commentary and in ushitora-no-konjin-theonym-oomoto-shinyu-woh) as Kunitokotachi-no-Mikoto, Ōmoto's own established English form, and keeps it (founder ruling 2026-11-29); both forms name the kami of this entry. Reason for the headword here: the traditional reading of 國常立 / 国常立 includes the genitive no whether or not 之 is written (Nihon shoki 國常立尊 is read Kuni-no-tokotachi-no-mikoto), and the Kojiki writes 之. ofudesaki-woh Part 6 does not name this kami."
+    },
+    {
+      "id": "toyokumonu-theonym-kojiki-woh",
+      "source": "豐雲野神",
+      "translit": "Toyokumonu",
+      "strongs": null,
+      "lemma": "豐雲野神 — deity name. Reading: トヨクモヌ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: toyo 'abundant' + kumo 'cloud' + nu 'moor, field' (野 read nu); etymology disputed.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Abundant Cloud-Moor",
+      "standardEnglish": "'Luxuriant-Integrating-Master Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Toyokumonu' with the English gloss \"Abundant Cloud-Moor\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The reading Toyokumonu follows Motoori and the Kokushi taikei kana; Toyokumono is a common modern alternative and is recorded. The name is not marked 以音, so by the compiler's own system the characters are meant for their sense (豐 toyo 'abundant', 雲 kumo 'cloud', 野 nu 'moor, field'), and the tone mark on 雲 shows it is read as the word kumo; the gloss follows the characters. What the name meant is disputed, and Chamberlain took the characters as phonetic ('Luxuriant-Integrating-Master'); the gloss is therefore given as the reading the written form supports, not as a settled etymology. The Translator's draft marked this gloss speculative; the Editor reclassifies it as inferred, because in this program speculative denotes a synthesis beyond any source, whereas this gloss rests on the source's own writing and the uncertainty is stated here and in the commentary. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097.",
+      "appliesTo": [
+        "KOJ-2:2"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "uhijini-theonym-kojiki-woh",
+      "source": "宇比地邇神",
+      "translit": "Uhijini",
+      "strongs": null,
+      "lemma": "宇比地邇神 — deity name. Reading: ウヒヂニ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: u + hiji 'mud' + ni (earth? honorific?); the gloss leans on the Nihon shoki spelling 埿土煮; written by sound.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Mud-Earth",
+      "standardEnglish": "'Mud-Earth-Lord' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Uhijini' with the English gloss \"Mud-Earth\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The names Uhijini and Suhijini are written by sound (此二神名以音), so the Kojiki's characters give no meaning. The gloss 'Mud-Earth' comes from the Nihon shoki, which writes the name semantically as 埿土煮, with 'mud' and 'earth'; Chamberlain's 'Mud-Earth-Lord' rests on the same spelling, and the English omits 'Lord' because the name has no separate element for it. The derivation is the traditional one and is uncertain, which the commentary states. The Translator's draft marked this gloss speculative; the Editor reclassifies it as inferred, because the gloss is attested in a primary source (the Nihon shoki spelling) and in named scholarship. References: Nihon shoki, Jindai (埿土煮尊); B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-2:4"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "suhijini-theonym-kojiki-woh",
+      "source": "須比智邇神",
+      "translit": "Suhijini",
+      "strongs": null,
+      "lemma": "須比智邇神 — deity name. Reading: スヒヂニ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: su 'sand' + hiji + ni; gloss leans on the Nihon shoki spelling 沙土煮; written by sound.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Sand-Earth",
+      "standardEnglish": "'Mud-Earth-Lady' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Suhijini' with the English gloss \"Sand-Earth\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "Suhijini is written by sound in the Kojiki, and the gloss 'Sand-Earth' comes from the Nihon shoki's semantic spelling 沙土煮 ('sand', 'earth'). Chamberlain glosses both names 'Mud-Earth' ('Mud-Earth-Lady'), treating su- as a variant of u-; the English follows the Nihon shoki's distinction between the two names, which keeps the pair distinct. The derivation is traditional and uncertain, as the commentary at KOJ-2:4 states. The Translator's draft marked this gloss speculative; the Editor reclassifies it as inferred, for the same reason as uhijini-theonym-kojiki-woh. References: Nihon shoki, Jindai (沙土煮尊); B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-2:4"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "tsunuguhi-theonym-kojiki-woh",
+      "source": "角杙神",
+      "translit": "Tsunuguhi",
+      "strongs": null,
+      "lemma": "角杙神 — deity name. Reading: ツヌグヒ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: tsunu 'horn' (also 'sprout') + kuhi 'stake, post'; literal from the characters.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Horn-Post",
+      "standardEnglish": "'Germ-Integrating Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Tsunuguhi' with the English gloss \"Horn-Post\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The reading Tsunuguhi follows Motoori and the Kokushi taikei kana; Tsunoguhi is the common modern form and is recorded. The name is not marked 以音, so the characters are read for their sense: 角 tsunu 'horn' and 杙 kuhi 'stake, post'. Chamberlain read 杙 as phonetic ('Germ-Integrating'), and some scholars take tsunu as 'sprouting' rather than 'horn'; the gloss follows the characters and the uncertainty is stated in the commentary. The Translator's draft marked this gloss speculative; the Editor reclassifies it as inferred, because it rests on the source's own semantic writing. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; 國史大系 vol. 7 (1898) kana glosses and head-notes, NDL pid 991097.",
+      "appliesTo": [
+        "KOJ-2:5"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "ikuguhi-theonym-kojiki-woh",
+      "source": "活杙神",
+      "translit": "Ikuguhi",
+      "strongs": null,
+      "lemma": "活杙神 — deity name. Reading: イクグヒ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: iku 'living' + kuhi 'stake, post'.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Living-Post",
+      "standardEnglish": "'Life-Integrating Deity' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Ikuguhi' with the English gloss \"Living-Post\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "Ikuguhi is the partner name to Tsunuguhi and is also written semantically: 活 iku 'living' and 杙 kuhi 'stake, post'. The gloss follows the characters, as for Tsunuguhi, and Chamberlain's 'Life-Integrating' again takes 杙 as phonetic. The meaning of the post image is not explained by the text, and the commentary does not guess at it. The Translator's draft marked this gloss speculative; the Editor reclassifies it as inferred, for the same reason as tsunuguhi-theonym-kojiki-woh. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳.",
+      "appliesTo": [
+        "KOJ-2:5"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "otonoji-theonym-kojiki-woh",
+      "source": "意富斗能地神",
+      "translit": "Ōtonoji",
+      "strongs": null,
+      "lemma": "意富斗能地神 — deity name. Reading: オホトノヂ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: oho 'great' + to 'place' + no + ji (male); written by sound.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Great Elder of the Place",
+      "standardEnglish": "'Deity Elder-of-the-Great-Place' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Ōtonoji' with the English gloss \"Great Elder of the Place\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The name is written by sound, and the gloss analyses it as ō 'great' + to 'place' + no 'of' + ji, the male honorific glossed 'elder' in Umashi-Ashikabi-Hikoji (KOJ-1:5); the draft's 'Great Male of the Place' is changed so that ji is glossed the same way in both names. The Nihon shoki spells the name 大戸之道, which points to to 'door' rather than 'place', and both readings are argued; Chamberlain has 'Elder-of-the-Great-Place'. The gloss is therefore one argued reading, and the commentary at KOJ-2:6 records the alternative. The Translator's draft marked this gloss speculative; the Editor reclassifies it as inferred, because it follows named scholarship (Chamberlain, Motoori) rather than going beyond it. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; Nihon shoki, Jindai (大戸之道尊; Editor's citation, to be checked by the Reviewer).",
+      "appliesTo": [
+        "KOJ-2:6"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "otonobe-theonym-kojiki-woh",
+      "source": "大斗乃辨神",
+      "translit": "Ōtonobe",
+      "strongs": null,
+      "lemma": "大斗乃辨神 — deity name. Reading: オホトノベ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: oho 'great' + to 'place' + no + be (female).",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Great Lady of the Place",
+      "standardEnglish": "'Deity Elder-Lady-of-the-Great-Place' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Ōtonobe' with the English gloss \"Great Lady of the Place\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "Ōtonobe is the partner name to Ōtonoji, with the ending -be in place of -ji; -be is usually taken as a female ending, rendered 'Lady' as in Ayakashikone (KOJ-2:7). The draft's 'Great Female of the Place' is changed to keep the gloss parallel with 'Great Elder of the Place' and with Chamberlain's 'Elder-Lady-of-the-Great-Place'. The Nihon shoki spelling 大苫邊 again raises the 'door' alternative for to, and the gloss is uncertain. The Translator's draft marked this gloss speculative; the Editor reclassifies it as inferred, for the same reason as otonoji-theonym-kojiki-woh. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; Nihon shoki, Jindai (大苫邊尊; Editor's citation, to be checked by the Reviewer).",
+      "appliesTo": [
+        "KOJ-2:6"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "omodaru-theonym-kojiki-woh",
+      "source": "淤母陀琉神",
+      "translit": "Omodaru",
+      "strongs": null,
+      "lemma": "淤母陀琉神 — deity name. Reading: オモダル (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: omo 'face' + taru 'be complete'; written by sound.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Perfect Face",
+      "standardEnglish": "'Deity Perfect-Exterior' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Omodaru' with the English gloss \"Perfect Face\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The name is written by sound, and the usual analysis is omo 'face, surface' + daru (taru) 'be complete, perfect'. The Nihon shoki's semantic spelling 面足 'face-complete' supports that analysis. 'Perfect Face' is plainer than Chamberlain's 'Perfect-Exterior' and keeps the concrete word omo. Marked inferred because the analysis is the traditional one and not beyond dispute. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; Nihon shoki, Jindai (面足尊).",
+      "appliesTo": [
+        "KOJ-2:7"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "ayakashikone-theonym-kojiki-woh",
+      "source": "阿夜訶志古泥神",
+      "translit": "Ayakashikone",
+      "strongs": null,
+      "lemma": "阿夜訶志古泥神 — deity name. Reading: アヤカシコネ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: aya (interjection 'oh') + kashiko 'awesome, to be revered' + ne (honorific, often female); written by sound.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "Oh, Awe-Inspiring Lady",
+      "standardEnglish": "'Deity Oh-Awful-Lady' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Ayakashikone' with the English gloss \"Oh, Awe-Inspiring Lady\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The name is written by sound, and the usual analysis is aya, an exclamation 'oh', + kashiko 'awe-inspiring, to be revered' + ne, an honorific ending, here rendered 'Lady'. The Nihon shoki's semantic spelling 惶根 ('awe' + 'root') supports kashiko(-ne). 'Awe-Inspiring' is preferred to Chamberlain's 'Awful', whose modern sense has changed. Marked inferred because the analysis of aya and ne is interpretive. References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Oh-Awful-Lady'); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; Nihon shoki, Jindai (惶根尊).",
+      "appliesTo": [
+        "KOJ-2:7"
+      ],
+      "status": "ratified-by-editor 2026-11-29"
+    },
+    {
+      "id": "izanagi-theonym-kojiki-woh",
+      "source": "伊邪那岐神",
+      "translit": "Izanagi",
+      "strongs": null,
+      "lemma": "伊邪那岐神 — deity name. Reading: イザナギ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: izana(fu) 'invite, lead on' + ki/gi (male); written by sound. Form 'Izanagi' shared with ofudesaki-woh.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "He Who Invites",
+      "standardEnglish": "'the Male-Who-Invites' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Izanagi' with the English gloss \"He Who Invites\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "The name is written by sound, and the standard derivation is from izanau 'invite, lead on' with the male ending -gi (paired with -mi in Izanami). 'He Who Invites' follows the derivation that Chamberlain's 'the Male-Who-Invites' also gives, in plainer English. The derivation is the common one but not uncontested, so the gloss is inferred. The romanization Izanagi is shared with ofudesaki-woh, which writes the name in kana いざなぎ (OFUDE-6:31, 6:52). References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; Nihon shoki, Jindai (伊弉諾尊).",
+      "appliesTo": [
+        "KOJ-2:8"
+      ],
+      "status": "ratified-by-editor 2026-11-29",
+      "notes": "Cross-reference: ofudesaki-woh (Part 6, in translation in parallel) names Izanagi and Izanami in kana (OFUDE-6:31, 6:52). Same romanization; the coordinator should check that the ofudesaki overlay uses the same glosses ('He Who Invites' / 'She Who Invites') if it glosses the names."
+    },
+    {
+      "id": "izanami-theonym-kojiki-woh",
+      "source": "伊邪那美神",
+      "translit": "Izanami",
+      "strongs": null,
+      "lemma": "伊邪那美神 — deity name. Reading: イザナミ (Kokushi taikei vol. 7 (1898) kana glosses, p. 9–10; Motoori Norinaga, 訂正古訓古事記 (1803) / 古事記傳). Analysis: izana(fu) + mi (female); written by sound. Form 'Izanami' shared with ofudesaki-woh.",
+      "partOfSpeech": "Japanese theonym",
+      "literal": "She Who Invites",
+      "standardEnglish": "'the Female-Who-Invites' (Chamberlain 1882 (PD))",
+      "wohChoice": "'Izanami' with the English gloss \"She Who Invites\" in parentheses on first occurrence; romanized name alone thereafter",
+      "claim_type": "inferred",
+      "rationale": "Izanami is the female counterpart of Izanagi, with the ending -mi in place of -gi; the gloss uses the same derivation from izanau 'invite'. 'She Who Invites' parallels 'He Who Invites' and follows Chamberlain's 'the Female-Who-Invites' in plainer English. The derivation is the common one but not uncontested, so the gloss is inferred. The romanization Izanami is shared with ofudesaki-woh (いざなみ, OFUDE-6:31, 6:52). References: B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD); Motoori Norinaga, 訂正古訓古事記 (1803) and 古事記傳; Nihon shoki, Jindai (伊弉冉尊).",
+      "appliesTo": [
+        "KOJ-2:8",
+        "KOJ-2:9"
+      ],
+      "status": "ratified-by-editor 2026-11-29",
+      "notes": "See izanagi-theonym-kojiki-woh for the ofudesaki-woh cross-reference."
+    },
+    {
+      "id": "woh-reading-drifting-land-and-high-heaven-kojiki-woh",
+      "source": "KOJ-1:1 (於高天原成神) and KOJ-1:5 (國稚如浮脂而久羅下那洲多陀用幣琉之時)",
+      "translit": "(interpretive reading)",
+      "strongs": null,
+      "lemma": "(interpretive reading)",
+      "partOfSpeech": "interpretive reading recorded in the apparatus (no effect on the English)",
+      "literal": "kami come into being in the Plain of High Heaven; the land below is young, like floating oil, drifting like a jellyfish",
+      "standardEnglish": "Mainstream reading: a cosmogony in which the first kami and the land emerge from an unformed, watery state; the Plain of High Heaven is the mythic heavenly realm of the kami",
+      "wohChoice": "No effect on any English line. The entry records one interpretive resonance a Wheel of Heaven reader will notice: the Kojiki's opening has kami already present in the Plain of High Heaven while the land below is still unformed and drifting, and in the next section heavenly kami order Izanagi and Izanami to make that drifting land firm; this can be read alongside the canon's account of an Earth entirely covered with water on which the Elohim had matter removed from the sea floor and gathered in one place, forming a single continent (TBWTT 2:7, 2:12, 2:14). The pictures differ: in the Kojiki the young land itself floats and drifts, while in the canon land is built up from beneath a covering ocean, so the parallel lies in the order of events, not in the image. It appears once, in a commentary paragraph of KOJ-1:5 labelled 'Wheel of Heaven reading (interpretive; not part of the translation)', after the mainstream reading.",
+      "claim_type": "speculative",
+      "rationale": "The Kojiki does not say where the kami of the Plain of High Heaven came from or what they were, and the dictated Raëlian canon does not mention the Kojiki; reading the two accounts together is an interpretive synthesis that goes beyond what either source states, which is the definition of speculative. Only the canon's own statements (an Earth covered with water and mists, the Elohim working above and then on the waters, the raising of a single continent: TBWTT 2:7, 2:12, 2:14) would count as framework, and they are cited as such; the link to the Kojiki is not. The English lines keep 'the Plain of High Heaven', 'kami' and 'the land' as the source writes them, so the lens cannot be read off the translation, and the commentary states the mainstream reading first. The entry exists so that the single point at which the lens touches these two sections is listed in one auditable place and can be removed with one decision: if the reviewer declines it, delete the labelled last paragraph of the KOJ-1:5 commentary and drop this id from its glossaryRefs; nothing else depends on it. Status: signed off by the founder 2026-11-29 with the reviewer's four wording fixes ('kami' for 'beings'; matter 'removed from the sea floor and gathered in one place'; the sentence on how the pictures differ; TBWTT 2:7, 2:12, 2:14 cited in both places).",
+      "appliesTo": [
+        "KOJ-1:5"
+      ],
+      "status": "signed-off 2026-11-29 — speculative, apparatus only",
+      "signedOffBy": "zarazinsfuss",
+      "signedOffAt": "2026-11-29"
+    }
+  ],
+  "crossReferences": [
+    {
+      "book": "oomoto-shinyu-woh",
+      "item": "国常立尊 / 國之常立神",
+      "here": "Kuni-no-Tokotachi (KOJ-2:1, 2:9)",
+      "there": "Kunitokotachi-no-Mikoto (OSHIN-1:52)",
+      "decision": "Library headword Kuni-no-Tokotachi; oomoto-shinyu-woh keeps its own form Kunitokotachi-no-Mikoto (founder ruling 2026-11-29); cross-reference only, no change in that book."
+    },
+    {
+      "book": "oomoto-shinyu-woh",
+      "item": "高天原",
+      "here": "the Plain of High Heaven (Takama-no-hara)",
+      "there": "Takamagahara ('High Plain of Heaven')",
+      "decision": "kept as a text-specific reading difference; optional alignment of the English gloss recommended"
+    },
+    {
+      "book": "ofudesaki-woh",
+      "item": "いざなぎ / いざなみ",
+      "here": "Izanagi / Izanami",
+      "there": "Izanagi / Izanami (OFUDE-6:31, 6:52)",
+      "decision": "same romanization; glosses to be aligned if ofudesaki-woh glosses the names"
+    }
+  ],
+  "changelog": [
+    {
+      "version": "0.1.0",
+      "date": "2026-11-29",
+      "by": "Translator (claude-opus-5-5)",
+      "note": "Draft, 28 entries proposed."
+    },
+    {
+      "version": "1.0.0",
+      "date": "2026-11-29",
+      "by": "Editor (claude-opus-5-5)",
+      "note": "All 28 entries ratified, rationales expanded; imo-younger-sister renamed imo-sister ('his sister'); Ōtonoji/Ōtonobe glosses revised; 2:9 note construal revised; naru and mi-wo-kakusu direct; 7 name-gloss entries speculative → inferred; 6 entries added (5 ratified, 1 speculative awaiting human sign-off)."
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-11-29",
+      "by": "Coordinator (claude-opus-5-5), applying founder sign-off",
+      "note": "Reviewer revisions applied: hepburn-romanization-convention records Takamimusubi / Kamimusubi as an explicit exception (founder: keep Takamimusubi); takamimusubi / kamimusubi reading attribution corrected (KT prints ムスヒ deliberately; Nihon shoki 一書 毗 not decisive; Motoori attribution removed); kamiyo-nanayo siglum 'Enkei text' → 延本 (probably Watarai Nobuyoshi's edition, reported by Motoori); woh-reading-drifting-land-and-high-heaven wording fixes and founder sign-off stamped; ukiabura 恐非 = 'probably wrong'; kuni-no-tokotachi cross-reference: Ōmoto keeps Kunitokotachi-no-Mikoto. No English rendering changed."
+    }
+  ]
+}

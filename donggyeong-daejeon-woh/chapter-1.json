@@ -1,0 +1,954 @@
+{
+  "schemaVersion": 2,
+  "bookCode": "DGDJ-WOH",
+  "bookSlug": "donggyeong-daejeon-woh",
+  "n": 1,
+  "title": "Donggyeong Daejeon 1 — Podeok-mun: On Spreading Virtue",
+  "translation": {
+    "track": "translation",
+    "version": "1.0.0",
+    "sourceText": "東經大全 Donggyeong Daejeon, 癸未仲夏 (mid-summer 1883) Gyeongju edition published by Choe Si-hyeong (跋: 歲在癸未仲夏道主月城崔時亨謹誌) — 布德文 Podeok-mun, leaves 1a–2b (NAL copy, very probably a 20th-century photographic facsimile of the 1883 print)",
+    "sourceLicense": "Public Domain (Choe Je-u d. 1864; Choe Si-hyeong d. 1898; published 1883; faithful photographic reproduction adds no copyright). English translation original to the Wheel of Heaven Translation Program (CC0-1.0). No public-domain English translation is known. Modern translations (the Cheondogyo church's English scripture, Beirne 2009, Kallander 2013) are copyrighted; neither the Translator nor the Editor had access to them, so no reading was checked against them and no wording was taken from them.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%EB%8F%99%EA%B2%BD%EB%8C%80%EC%A0%84(%E6%9D%B1%E7%B6%93%E5%A4%A7%E5%85%A8)_-_1.pdf",
+    "sourceAccessedVia": "source-lzh-1.json (hand transcription from the Commons page images, second-read 2026-11-29; zh.wikisource 1888 text collation cross-check only). Editor pass: the 1888 Muja text of the rest of the Donggyeong Daejeon on zh.wikisource (Nonhak-mun, Sudeok-mun, Bulyeon giyeon, 呪文, 座箴; PD text) was read for Choe's own parallels and glosses, cited in commentary by short quotation; Kangxi Dictionary entries (PD, zh.wikisource transcription) checked for 忘, 妄, 唇, 脣, 仙, 僊.",
+    "verificationStatus": "second-read-2026-11-29; editor pass 2026-11-29. Text base: the NAL copy, very probably a 20th-century photographic facsimile of the 1883 Gyeongju print (source.edition); 敎/教 is a policy normalisation. v. 29 忘 read as printed (founder ruling 2026-11-29; source not emended).",
+    "glossaryVersion": "6.0.0",
+    "overlayGlossaryVersion": "1.1.0",
+    "glossaryNote": "Central production glossary v6.0.0 has no Classical Chinese or Korean lemmata; no central entry applied (proposed central entries are listed in chapter-1-editor-report.md, not applied). All lexical decisions come from the per-book overlay _translation-glossary.json v1.1.0 (25 entries; no speculative entry). Surface text kept neutral: the 1860 encounter (vv. 12–19) is rendered as the text words it ('the words of some immortal'; 'call me Sangje'). One comparative note (v. 15) is labelled inferred, structural only; the speculative identifications it declines are not committed.",
+    "modelDrafts": [
+      "claude-opus-5-5 (translator)"
+    ],
+    "reviewer": "zarazinsfuss",
+    "reviewedAt": "2026-11-29T18:00:00Z",
+    "status": "stable",
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+      "reviewedAt": "2026-11-29T08:21:20Z",
+      "version": "1.0.0-rc1",
+      "scope": "Independent review of all 30 verses, the heading, all 25 overlay entries and the two comparative notes (vv. 15, 19). Each verse re-read on the page images (PDF pp. 7–10) and against source-lzh-1.json. Every Classical Chinese quotation in commentary and overlay was searched in a fresh fetch of the zh.wikisource 1888 text; Kangxi entries 忘, 妄, 唇, 僊 fetched; Analects, Laozi 57, Zuozhuan Xi 5, Zhuangzi 駢拇, Shangshu 堯典 and Shiji 87 checked on zh.wikisource; TBWTT-1:40–47, 4:21, 4:70 checked in French and English with speaker tags; the 25 May 1860 conversion recomputed astronomically. Commentary location: the editor used paragraphs[].commentary (string), the same field as the Classical Chinese siblings manichaean-hymnscroll-woh and samguk-yusa-woh; notes.official (oomoto-shinyu-woh) was not used.",
+      "verdicts": [
+        {
+          "refId": "DGDJ-1:1",
+          "status": "approve",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.7 col.2–3",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 論學文 造化者無爲而化也"
+          ],
+          "reasoning": "Re-read: 蓋自上古以來…是亦天主造化之迹昭然于天下也; the English renders every clause, and 'creative transformation' for 造化 is supported by Choe's own gloss (verified in Nonhak-mun). Cheonju (天主) is the single rendering in vv. 1, 10, 21 (checked). No honorific blank on the page, as the second reader says."
+        },
+        {
+          "refId": "DGDJ-1:2",
+          "status": "approve",
+          "citations": [
+            "Laozi ch. 57 (Wang Bi text, zh.wikisource, verified): 我無為而民自化",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 造化者無爲而化也"
+          ],
+          "reasoning": "愚夫愚民未知雨露之澤知其無爲而化矣 is rendered literally with both readings left open; the Laozi 57 locus and the Nonhak-mun gloss are quoted accurately."
+        },
+        {
+          "refId": "DGDJ-1:3",
+          "status": "approve",
+          "citations": [
+            "Zhuangzi 駢拇 (zh.wikisource, verified): 天下有常然",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 1888 punctuation 天道之常。然一動一靜"
+          ],
+          "reasoning": "The cut at 常然 is defensible (Zhuangzi locus verified), the 1888 alternative cut is stated honestly in commentary, and the sense is unchanged either way. 聖人以生 'sages were born' is a fair rendering."
+        },
+        {
+          "refId": "DGDJ-1:4",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "一動一靜一盛一敗付之於天命: literal and accurate; 'decree of Heaven' per overlay."
+        },
+        {
+          "refId": "DGDJ-1:5",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "是敬天命而順天理者也: accurate."
+        },
+        {
+          "refId": "DGDJ-1:6",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "故人成君子學成道德: the literal 'learning became the Way and virtue' is stiff but keeps the parallel with 人成君子; the alternative is recorded in the overlay."
+        },
+        {
+          "refId": "DGDJ-1:7",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "道則天道德則天德: exact."
+        },
+        {
+          "refId": "DGDJ-1:8",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "明其道而修其德…豈不欽歎哉: accurate. 'cultivated its virtue' makes 其 refer to the Way; 'its' could equally be Heaven's (v. 7), but the English does not exclude that."
+        },
+        {
+          "refId": "DGDJ-1:9",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "又此挽近以來…莫知所向矣: accurate; 各自爲心 'each follow their own minds' is the standard sense."
+        },
+        {
+          "refId": "DGDJ-1:10",
+          "status": "approve",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.8 col.2, blank of about two cells before 天主 confirmed",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 論學文 道稱西道 學稱天主 敎則聖敎; 道雖天道 學則東學"
+          ],
+          "reasoning": "Parsed independently: 至於庚申 / 傳聞 / 西洋之人以爲天主之意 / 不取富貴 / 攻取天下 / 立其堂 / 行其道. The English takes 以爲天主之意 as the Westerners' claim governing what follows; this is the natural reading and the alternative is noted. Both Nonhak-mun quotations verified verbatim."
+        },
+        {
+          "refId": "DGDJ-1:11",
+          "status": "approve",
+          "citations": [
+            "Analects 憲問 (zh.wikisource, verified): 子曰：其然？豈其然乎？ — numbered 14.13 in Lau/Slingerland, 14.14 in Legge and on Wikisource",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 不然其然, note 1863年作"
+          ],
+          "reasoning": "Echo verified. Suggested (optional) precision: '*Analects* 14.13 (14.14 in Legge's numbering)'. Bulyeon giyeon's 1863 date is the Wikisource note; the gloss 'Not So and So' could read 'Not So, Yet So'."
+        },
+        {
+          "refId": "DGDJ-1:12",
+          "status": "revise",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.8 col.3–4, 有何仙語忽入耳中 confirmed",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 論學文 身多戰寒 外有接靈之氣 內有降話之敎 視之不見 聽之不聞; 吾心卽汝心也; 鬼神者吾也 (all verified)",
+            "Reviewer's astronomical check (Meeus new-moon algorithm, solar longitudes): 1860 has an intercalary third month (the lunation beginning 21 Apr has no principal term; 小滿 falls 21 May 05:36 local, after the new moon of 21 May 03:14), so 4th month day 5 = 25 May 1860"
+          ],
+          "reasoning": "The line is right: 'the words of some immortal suddenly entered my ears' is exactly 有何仙語忽入耳中, with no voice, sky or vision added. Two commentary fixes: (1) replace 'The text has no ‘voice from the sky’ and no vision.' with 'The text reports no vision and does not say where the words came from.' — the phrase answers an unnamed claim and should not appear in the apparatus at all; (2) the Cheonil date (25 May 1860) and the name 天師問答 are given without a source (the editor report shows the source was Korean Wikipedia, which is not citable here); add a named reference (e.g. the Encyclopedia of Korean Culture, s.v. 최제우 / 천일기념일, or Kallander 2013) once checked. The conversion itself is correct."
+        },
+        {
+          "refId": "DGDJ-1:13",
+          "status": "approve",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.8 col.5–6, one-cell blank before the first 上帝 confirmed"
+          ],
+          "reasoning": "驚起探問則曰勿懼勿恐世人謂我上帝汝不知上帝耶: accurate; 'call me Sangje' keeps the speaker's reported-name framing and 'it said' adds no person."
+        },
+        {
+          "refId": "DGDJ-1:14",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "問其所然 'I asked why this was so': exact; kept as its own speaker turn."
+        },
+        {
+          "refId": "DGDJ-1:15",
+          "status": "revise",
+          "citations": [
+            "TBWTT-1:40, 1:44, 1:45, 1:46–47 (data-library chapter-1.json, French and English checked verbatim; speaker tags: 1:40/44/46/47 Yahweh, 1:45 Raël)",
+            "N. Habel, 'The Form and Significance of the Call Narratives', ZAW 77 (1965) 297–323 (the call-narrative form)",
+            "Jeremiah 1:4–10"
+          ],
+          "reasoning": "Line approved: 余亦無功故生汝世間敎人此法 — 'I too have had no success … brought you forth into the world to teach people this method' is accurate and 'method' for 法 is defensible. The comparative note overstates: it says TBWTT-1:40–47 has 'the same moves in the same order', but TBWTT's visitor reports no name there, the charge (1:44) comes before Raël's 'Why did you choose me?' (1:45), and TBWTT says Raël was watched from birth, not brought into the world for the task. Proposed wording: 'TBWTT-1:40–47 has several of these moves, in a different order and without a name. The visitor says ‘I have chosen you for a difficult mission’ (1:40) and charges Raël: ‘You will write down everything I tell you and have the book containing these writings published’ (1:44). Only then does Raël ask ‘Why did you choose me?’ (1:45), and the answer ends ‘We have been watching you since your birth—and even before’ (1:47). Where the Podeok-mun speaker says it brought Choe into the world for the task, the visitor says only that Raël was watched from birth and chosen. Both accounts belong to a widespread form, the call narrative, best known from the Hebrew prophets (compare Jeremiah 1:4–10).' The quotations themselves are verbatim and the quoted words at 1:40/44/47 are the visitor's (dictated) speech; 1:45 is Raël's question and the note correctly does not call it canon."
+        },
+        {
+          "refId": "DGDJ-1:16",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "曰然則西道以敎人乎: 'Then am I to teach people by the Western Way?' is accurate; 'I said' resolves the bare 曰 correctly."
+        },
+        {
+          "refId": "DGDJ-1:17",
+          "status": "approve",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.8 col.8, 僊藥 (unambiguous 僊) confirmed",
+            "Kangxi Dictionary (PD, zh.wikisource transcription), fetched by reviewer: 人部十一畫 僊 《集韻》同仙",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 修德文 胸藏不死之藥 弓乙其形 (verified)"
+          ],
+          "reasoning": "吾有靈符其名僊藥其形太極又形弓弓: accurate; gunggung left romanized because contested; Sudeok-mun quotation verified; the 1888 reversal of 仙/僊 verified on Wikisource."
+        },
+        {
+          "refId": "DGDJ-1:18",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 初學呪文 爲天主顧我情; 論學文 至爲天主之字故; 本呪文 侍天主造化定 永世不忘萬事知; 侍者 內有神靈 外有氣化 (all verified)"
+          ],
+          "reasoning": "受我此符濟人疾病受我呪文敎人爲我則汝亦長生布德天下矣: 'teach people to serve me' is a defensible verbal reading of 爲, supported by Choe's own 爲天主 usage; 'for my sake' is the alternative and the entry is honestly inferred. The 21-character incantation count checks (8 + 13)."
+        },
+        {
+          "refId": "DGDJ-1:19",
+          "status": "approve",
+          "citations": [
+            "TBWTT-4:21 and 4:70 (French and English checked verbatim; speaker Yahweh, dictated)",
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.9 col.1 foot, 仙 accepted on the second reader's evidence"
+          ],
+          "reasoning": "吾亦感其言受其符書以呑服則潤身差病方乃知仙藥矣: accurate; 書 as verb is the better parse and the alternative is noted. The comparison note quotes the canon exactly, keeps to function, gives the text's own counter-explanation (vv. 20–22) and declines the identification; inferred is an honest label for a comparative reading. Whether to keep it is a founder item (see founderItems)."
+        },
+        {
+          "refId": "DGDJ-1:20",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "到此用病則或有差不差故莫知其端: accurate."
+        },
+        {
+          "refId": "DGDJ-1:21",
+          "status": "approve",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.9 col.3, two-cell blank before 天主 confirmed",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 論學文 呪文之意 何也 曰 至爲天主之字故"
+          ],
+          "reasoning": "察其所然則誠之又誠至爲天主者每每有中不順道德者一一無驗: accurate; 'served Cheonju to the utmost' matches v. 18 and Choe's Nonhak-mun phrase (verified)."
+        },
+        {
+          "refId": "DGDJ-1:22",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 座箴 誠敬信三字 (verified)"
+          ],
+          "reasoning": "此非受人之誠敬耶: 受人 as 'the one who receives it' follows from 受其符 (v. 19) and needs no supplied subject; the alternative is stated."
+        },
+        {
+          "refId": "DGDJ-1:23",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "是故我國惡疾滿世民無四時之安是亦傷害之數也: accurate; 數 'fate' is right."
+        },
+        {
+          "refId": "DGDJ-1:24",
+          "status": "approve",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.9 col.6, 唇 confirmed",
+            "Zuozhuan 僖公五年 (zh.wikisource, verified): 諺所謂輔車相依，脣亡齒寒者，其虞虢之謂也",
+            "Kangxi Dictionary (PD, zh.wikisource transcription), fetched by reviewer: 口部七畫 唇 …《集韻》船倫切，音脣。義同 …《字彙》俗作口脣字，非",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 論學文 中國燒滅 豈可無脣亡之患耶"
+          ],
+          "reasoning": "Accurate; the bracketed proverb half is properly marked. The conditional 'if' is defensible, but since the commentary ties 天下盡滅 to the burning of Beijing (a past event in 1861), a sentence noting the realis alternative ('and all under heaven has been wholly destroyed') would close the gap (optional)."
+        },
+        {
+          "refId": "DGDJ-1:25",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "輔國安民計將安出: accurate; 'support' for 輔 is correct."
+        },
+        {
+          "refId": "DGDJ-1:26",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "惜哉於今世人未知時運: accurate; no world-age reading imported into 'the turn of the times'."
+        },
+        {
+          "refId": "DGDJ-1:27",
+          "status": "approve",
+          "citations": [
+            "Shiji 87 (Li Si biography, zh.wikisource, verified): 聞令下，即各以其私學議之，入則心非，出則巷議"
+          ],
+          "reasoning": "Accurate. Optional enrichment: 入則心非出則巷議 is a quotation of Li Si's memorial in Shiji 87, where it describes scholars who privately condemn the state's teaching — a pointed echo worth a line of commentary."
+        },
+        {
+          "refId": "DGDJ-1:28",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "賢者聞之其或不然: the contrastive reading ('perhaps it will not be so with them') is defensible from the 而 that opens v. 29 and is recorded as an inferred parse."
+        },
+        {
+          "refId": "DGDJ-1:29",
+          "status": "revise",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction: p.9 last col., 忘 as printed confirmed",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 1888 punctuation 而吾將慨歎世則無奈忘！略記出，諭以示之",
+            "Kangxi Dictionary (PD, zh.wikisource transcription), fetched by reviewer: 心部三畫 忘 …《廣韻》巫放切 … 音妄; 女部三畫 妄 …《集韻》武方切，音亡"
+          ],
+          "reasoning": "The Kangxi evidence is accurately reported, but it shows homophony only, and the commentary's objection to the as-printed parse is not grammatical: 略記出 'I set it down in brief' is a complete predicate with the subject omitted, as usual. The as-printed reading 世則無奈忘 'as for the world, I cannot put it out of mind' (or 'there is no forgetting it') needs no substitution and should be presented as a full alternative. Proposed: either change the line to the as-printed reading — 'And I am about to lament over the world; I cannot put it out of mind, and so I set this down in brief, as an instruction to show them.' (reviewer's preference, no emendation) — or keep the 妄 line and rewrite the commentary's second paragraph so that it states the as-printed reading fairly and drops the claim that it leaves 略記出 without an introducing word. Founder chooses."
+        },
+        {
+          "refId": "DGDJ-1:30",
+          "status": "approve",
+          "citations": [
+            "Shangshu 堯典 (zh.wikisource, verified): 帝曰：往，欽哉！"
+          ],
+          "reasoning": "敬受此書欽哉訓辭: accurate; the Yao dian formula is verified."
+        }
+      ],
+      "glossaryReview": [
+        {
+          "glossary_id": "korean-romanization-convention-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "Revised Romanization of Korean (2000)",
+            "samguk-yusa-woh overlay (sibling convention)"
+          ],
+          "reasoning": "Correct choice for a Korean text; the round-bracket format difference from samguk-yusa-woh is explained and local."
+        },
+        {
+          "glossary_id": "cheonju-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "Matteo Ricci, Tianzhu shiyi 天主實義 (1603)",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 學稱天主"
+          ],
+          "reasoning": "One rendering in all three places (checked); keeping the name avoids importing 'God' or Hanullim. direct is right for a name choice."
+        },
+        {
+          "glossary_id": "sangje-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "Shijing / Shujing usage of 上帝"
+          ],
+          "reasoning": "Keeps the reported-name framing of 世人謂我上帝; the one-being question is correctly left to commentary."
+        },
+        {
+          "glossary_id": "cheonmyeong-decree-of-heaven-dgdj-woh",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Standard sense; the distinction from 天主之意 is sound."
+        },
+        {
+          "glossary_id": "cheondo-way-of-heaven-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 道雖天道 學則東學"
+          ],
+          "reasoning": "Standard; quotation verified."
+        },
+        {
+          "glossary_id": "heaven-principle-virtue-dgdj-woh",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Standard renderings, consistent series."
+        },
+        {
+          "glossary_id": "dodeok-way-and-virtue-dgdj-woh",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "v. 7 splits the compound, so 'morality' would hide the text's analysis; sound."
+        },
+        {
+          "glossary_id": "gunja-noble-person-dgdj-woh",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Current, accurate English for 君子."
+        },
+        {
+          "glossary_id": "seodo-western-way-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 道稱西道 學稱天主 敎則聖敎"
+          ],
+          "reasoning": "Literal in the line, identification in commentary; quotation verified."
+        },
+        {
+          "glossary_id": "yeongbu-spirit-talisman-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 胸藏不死之藥 弓乙其形"
+          ],
+          "reasoning": "'spirit talisman' is neutral; Sudeok-mun quotation verified."
+        },
+        {
+          "glossary_id": "jumun-incantation-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 三七其字; 呪文 section"
+          ],
+          "reasoning": "Neutral rendering; 21-character count checks."
+        },
+        {
+          "glossary_id": "gunggung-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 弓乙其形"
+          ],
+          "reasoning": "Romanizing a contested figure is the honest choice; Jeonggam-rok link correctly reported as unverified association."
+        },
+        {
+          "glossary_id": "seon-immortal-dgdj-woh",
+          "status": "revise",
+          "citations": [
+            "Kangxi Dictionary (PD, zh.wikisource transcription), fetched by reviewer: 人部十一畫 僊 《集韻》同仙"
+          ],
+          "reasoning": "The rendering is right and the Kangxi evidence checks. Remove the parenthesis '(the coordinator's earlier gloss ‘a voice from the sky’ is not in the text)': it is an internal pipeline note in a public overlay and puts the phrase into the apparatus. 'the text names no voice, no sky and no visible speaker' can stay or be shortened to 'the text names no visible speaker'."
+        },
+        {
+          "glossary_id": "podeok-spreading-virtue-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 正其法布德"
+          ],
+          "reasoning": "Literal; later church sense kept out of the line. Quotation verified."
+        },
+        {
+          "glossary_id": "boguk-anmin-dgdj-woh",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "輔 'support' is correct; the 1894 watchword stays in commentary."
+        },
+        {
+          "glossary_id": "siun-turn-of-the-times-dgdj-woh",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Neutral; explicitly keeps any world-age comparison out of the chapter."
+        },
+        {
+          "glossary_id": "cheonha-all-under-heaven-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 中國燒滅"
+          ],
+          "reasoning": "Consistent rendering; the China identification is in commentary with a verified source."
+        },
+        {
+          "glossary_id": "johwa-creative-transformation-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 造化者 無爲而化也"
+          ],
+          "reasoning": "Supported by Choe's own gloss (verified)."
+        },
+        {
+          "glossary_id": "taegeuk-great-ultimate-dgdj-woh",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Established English."
+        },
+        {
+          "glossary_id": "verse-division-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 1888 punctuation"
+          ],
+          "reasoning": "The 30 cuts are sound sense-units; reviewer agrees refIds can be frozen at sign-off."
+        },
+        {
+          "glossary_id": "presentation-conventions-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "Commons PDF (NAL copy) page images, PDF pp. 7–10, read by reviewer at 1400px from the 400-dpi extraction"
+          ],
+          "reasoning": "'it said' adds no person; blanks confirmed on the page at vv. 10, 13, 21 and absent at v. 1."
+        },
+        {
+          "glossary_id": "beop-method-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 一以作降靈之法; 正其法布德"
+          ],
+          "reasoning": "'method' is a standard sense of 法 and matches Choe's usage (verified)."
+        },
+        {
+          "glossary_id": "wi-serve-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 初學呪文 爲天主顧我情; 至爲天主之字故"
+          ],
+          "reasoning": "inferred is the honest label; the internal evidence is real and verified."
+        },
+        {
+          "glossary_id": "mang-presume-dgdj-woh",
+          "status": "revise",
+          "citations": [
+            "Kangxi Dictionary (PD, zh.wikisource transcription), fetched by reviewer: 忘 巫放切 音妄; 妄 武方切 音亡",
+            "zh.wikisource 東經大全 戊子版 (1888 Muja text, PD), fetched and searched by reviewer 2026-11-29: 世則無奈忘！略記出"
+          ],
+          "reasoning": "Label inferred is honest and the lexical evidence is accurate, but it shows homophony, not a recorded interchange in this text, and the rationale dismisses the as-printed parse on a non-grammatical ground. Revise the rationale to present 世則無奈忘 'I cannot put it out of mind' as a full alternative (or adopt it; see DGDJ-1:29)."
+        },
+        {
+          "glossary_id": "parse-rulings-dgdj-woh",
+          "status": "approve",
+          "citations": [
+            "Analects 憲問; Laozi 57; Zuozhuan 僖公五年; Zhuangzi 駢拇 (all verified on zh.wikisource)"
+          ],
+          "reasoning": "Each ruling re-checked; all defensible and the alternatives are stated. v. 24: optional note on the realis reading (see verdict)."
+        }
+      ],
+      "lens-leakage-flags": [],
+      "lensLeakage": "Every English line and the heading checked. No Raëlian or Wheel of Heaven vocabulary and no interpretive additions in any line: 仙語 is 'the words of some immortal' that 'entered my ears', 上帝 is a reported name, 靈符/僊藥 are 'spirit talisman'/'the medicine of the immortals', 時運 is 'the turn of the times'. Zero lens leakage in the text. Apparatus issues (not text): the phrase 'voice from the sky' appears, negated, in v. 12 commentary and in the seon overlay rationale and should be removed; the v. 15 comparison overstates the parallel.",
+      "pageReadings": {
+        "DGDJ-1:10": "p.8 col.2: 以爲 + blank of about two cells + 天主之意 — confirmed.",
+        "DGDJ-1:13": "p.8 col.5: 世人謂我 + one-cell blank + 上帝; second 上帝 at col.6 head after a full column — confirmed.",
+        "DGDJ-1:17": "p.8 col.8: 僊藥 — confirmed.",
+        "DGDJ-1:21": "p.9 col.3: 至爲 + two-cell blank + 天主 — confirmed.",
+        "DGDJ-1:24": "p.9 col.6: 唇亡之歎 — confirmed.",
+        "DGDJ-1:29": "p.9 last col.: …世則無奈忘略記出諭以示之 — 忘 confirmed.",
+        "DGDJ-1:30": "p.10 col.1: 敬受此書欽哉訓辭 — confirmed."
+      },
+      "postEscalationAdjustments": [
+        "Editor report read after all verdicts were formed. No verdict changed.",
+        "v. 12: the report says the dating is given 'with their sources', but lists Korean Wikipedia as the only source for it; that confirms the revise (a named, acceptable reference is needed).",
+        "v. 15: the report's own list of shared elements (chosen for a mission; 'Why did you choose me?'; watched since birth; charged to write) is accurate and narrower than the commentary's 'same moves in the same order'; the proposed wording brings the commentary in line with the report.",
+        "v. 29: the report already sketches option (c) as 'nothing to be done and no forgetting it'; the reviewer's proposal is the same reading, and the revise stands because the commentary's ground for rejecting it is not grammatical."
+      ],
+      "founderItems": [
+        "DGDJ-1:29: choose between the as-printed reading (reviewer's preference: 'I cannot put it out of mind, and so I set this down in brief') and the 妄 reading with fairer commentary. Either is defensible; a modern Korean annotated edition (cross-check only) would settle it.",
+        "DGDJ-1:15 comparative note: keep in the corrected form proposed (reviewer recommends keeping; with the call-narrative genre named it is honest and informative) or drop.",
+        "DGDJ-1:19 comparative note: honest and accurate but thin — it mainly records why the reading fails. Keep or drop; reviewer leans to dropping, or folding one sentence into the v. 15 note.",
+        "Text base: whether an original 1883 impression must be seen before stable (editor escalation; reviewer has nothing to add — the text would not change).",
+        "Inferred label for structural comparisons vs the Manichaean precedent (speculative): reviewer agrees inferred is right here because no identification is made; house policy is the founder's."
+      ],
+      "summary": "30 verses: 27 approve, 3 revise (v. 12 commentary: drop 'voice from the sky', source the 25 May 1860 date; v. 15 commentary: comparison overstated; v. 29 line/commentary: as-printed 忘 reading), 0 flag-for-human. Glossary (25): 23 approve, 2 revise (seon-immortal rationale; mang-presume rationale), 0 downgrade, 0 flag; no speculative entries. Lens leakage in text: none. Status → awaiting-human."
+    },
+    "editor": "claude-opus-5-5 (editor), 2026-11-29",
+    "humanRuling": "2026-11-29: founder (zarazinsfuss) signed off Podeok-mun 'all as recommended'. Rulings touching this book: every reviewer revise item applied (v. 12 commentary: the 'voice from the sky' sentence replaced and the 1860 date sourced to the Encyclopedia of Korean Culture, Cheonil attributed to Cheondogyo tradition; v. 15 comparison note replaced by the reviewer's corrected text, naming the call-narrative form (Habel 1965); seon-immortal and mang entries revised); v. 29 reads 忘 as printed ('I cannot put it out of mind, and so I set this down in brief'), no substitution, entry renamed mang-forget-dgdj-woh; the v. 19 Wheel of Heaven comparison note deleted; shared Korean conventions applied (romanization + hanja without brackets, lowercase RR + hanja for cyclical years, pinyin with a one-time Korean bracket for Chinese figures). Optional reviewer notes added: Shiji 87 at v. 27, Legge numbering at v. 11. Open check carried forward: the original 1883 impression (the scan is very probably a facsimile; the text would not change). No Wheel of Heaven vocabulary in any translated line."
+  },
+  "paragraphs": [
+    {
+      "n": 1,
+      "refId": "DGDJ-1:1",
+      "headingBefore": {
+        "text": "布德文",
+        "i18n": {
+          "en": "Podeok-mun 布德文: On Spreading Virtue"
+        },
+        "glossaryRefs": [
+          "korean-romanization-convention-dgdj-woh",
+          "podeok-spreading-virtue-dgdj-woh"
+        ],
+        "note": "Title as printed in the first column of PDF p.7 (leaf 1a). 'On Spreading Virtue' renders 布德 per the overlay; 文 'piece of writing' is left implicit in the English. Spelling Podeok-mun (hyphenated morpheme spelling, as in _meta.json) is ratified; the Revised Romanization by pronunciation would be Podeongmun."
+      },
+      "text": "蓋自上古以來春秋迭代四時盛衰不遷不易是亦天主造化之迹昭然于天下也",
+      "i18n": {
+        "en": "Now, since high antiquity, spring and autumn have followed one another in turn, and the four seasons have flourished and declined without shifting and without changing. This too is a trace of the creative transformation of Cheonju 天主, shining clearly throughout all under heaven."
+      },
+      "glossaryRefs": [
+        "korean-romanization-convention-dgdj-woh",
+        "cheonju-dgdj-woh",
+        "johwa-creative-transformation-dgdj-woh",
+        "cheonha-all-under-heaven-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**天主 Cheonju.** The word is the ordinary Chinese and Korean Catholic name for God, 'the Lord of Heaven' (the term of Matteo Ricci's *Tianzhu shiyi* 天主實義, Beijing 1603). Choe uses it for the power whose working shows in the seasons (here and v. 21) and also for the God whose will the Westerners claim (v. 10). The line keeps one romanized name in all three places so that the reader can see the text uses one word. The Cheondogyo church reads 天主 as *Hanullim* (한울님); that reading belongs to the later tradition and is not put into the line.\n\n**造化 johwa.** 'Creative transformation' keeps both characters (make + transform), where 'creation' would drop 化. Choe glosses the word himself in Nonhak-mun 論學文, the next piece of the same book: 造化者 無爲而化也, 'johwa is transforming without acting'. That gloss ties this verse to the 無爲而化 of v. 2, and the same word stands in the Donghak incantation (侍天主造化定; see v. 18).\n\nPrint: 天主 opens a column here only because the column before it is full. Unlike vv. 10, 13 and 21, no honorific blank precedes it (second-reader finding)."
+      }
+    },
+    {
+      "n": 2,
+      "refId": "DGDJ-1:2",
+      "text": "愚夫愚民未知雨露之澤知其無爲而化矣",
+      "i18n": {
+        "en": "Foolish men and foolish people have not known the bounty of the rain and the dew; they have known it as transformation that comes about without action."
+      },
+      "glossaryRefs": [
+        "parse-rulings-dgdj-woh"
+      ],
+      "notes": {
+        "official": "無爲而化 'transformation without action' is the classical formula for change that comes about without visible effort (*Laozi* 57: 我無爲而民自化, 'I do nothing, and the people transform of themselves'). The line keeps the literal wording because the clause admits two readings. Either the foolish credit the rain and dew to no one, as things that simply happen; or they perceive the effortless working without recognising whose bounty it is. Choe's own gloss of 造化 as 無爲而化 (Nonhak-mun; see v. 1) favours the second reading: what they 'know' is Cheonju's working, unrecognised as a gift. The English leaves both open (`parse-rulings-dgdj-woh`)."
+      }
+    },
+    {
+      "n": 3,
+      "refId": "DGDJ-1:3",
+      "text": "自五帝之後聖人以生日月星辰天地度數成出文卷而以定天道之常然",
+      "i18n": {
+        "en": "After the Five Emperors, sages were born, and the measures and numbers of the sun, the moon and the stars, of heaven and earth, were set down in written scrolls; by this the constant course of the Way of Heaven was fixed."
+      },
+      "glossaryRefs": [
+        "cheondo-way-of-heaven-dgdj-woh",
+        "parse-rulings-dgdj-woh",
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": "The print has no punctuation. This division ends v. 3 with 常然, read as a compound, 'constant course' (as in *Zhuangzi*, 'Webbed Toes' 駢拇: 天下有常然, 'the world has its constant ways'). The 1888 Muja text, as punctuated on Wikisource, reads 天道之常。然一動一靜…, taking 然 as the first word of the next sentence ('Yet every movement …'). The sense of vv. 3–4 is the same under either cut. The division and the line are kept, because the verse boundaries belong to the source file (`verse-division-dgdj-woh`)."
+      }
+    },
+    {
+      "n": 4,
+      "refId": "DGDJ-1:4",
+      "text": "一動一靜一盛一敗付之於天命",
+      "i18n": {
+        "en": "Every movement and every stillness, every rise and every fall, was entrusted to the decree of Heaven."
+      },
+      "glossaryRefs": [
+        "cheonmyeong-decree-of-heaven-dgdj-woh",
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 5,
+      "refId": "DGDJ-1:5",
+      "text": "是敬天命而順天理者也",
+      "i18n": {
+        "en": "This is to revere the decree of Heaven and to follow the principle of Heaven."
+      },
+      "glossaryRefs": [
+        "cheonmyeong-decree-of-heaven-dgdj-woh",
+        "heaven-principle-virtue-dgdj-woh",
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 6,
+      "refId": "DGDJ-1:6",
+      "text": "故人成君子學成道德",
+      "i18n": {
+        "en": "Therefore people became noble persons, and learning became the Way and virtue."
+      },
+      "glossaryRefs": [
+        "gunja-noble-person-dgdj-woh",
+        "dodeok-way-and-virtue-dgdj-woh",
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 7,
+      "refId": "DGDJ-1:7",
+      "text": "道則天道德則天德",
+      "i18n": {
+        "en": "The Way is the Way of Heaven; virtue is the virtue of Heaven."
+      },
+      "glossaryRefs": [
+        "cheondo-way-of-heaven-dgdj-woh",
+        "heaven-principle-virtue-dgdj-woh",
+        "dodeok-way-and-virtue-dgdj-woh",
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 8,
+      "refId": "DGDJ-1:8",
+      "text": "明其道而修其德故乃成君子至於至聖豈不欽歎哉",
+      "i18n": {
+        "en": "They made the Way clear and cultivated its virtue, and so they became noble persons and reached perfect sagehood. How could one not revere and admire it?"
+      },
+      "glossaryRefs": [
+        "gunja-noble-person-dgdj-woh",
+        "dodeok-way-and-virtue-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 9,
+      "refId": "DGDJ-1:9",
+      "text": "又此挽近以來一世之人各自爲心不順天理不顧天命心常悚然莫知所向矣",
+      "i18n": {
+        "en": "But in recent times the people of the whole age each follow their own minds. They do not follow the principle of Heaven and do not heed the decree of Heaven; their hearts are always in dread, and they do not know where to turn."
+      },
+      "glossaryRefs": [
+        "heaven-principle-virtue-dgdj-woh",
+        "cheonmyeong-decree-of-heaven-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 10,
+      "refId": "DGDJ-1:10",
+      "text": "至於庚申傳聞西洋之人以爲天主之意不取富貴攻取天下立其堂行其道",
+      "i18n": {
+        "en": "Then, in the gyeongsin 庚申 year, I heard it reported that the people of the West, holding it to be the will of Cheonju, do not take wealth and honour, yet attack and take all under heaven, setting up their halls and practising their Way."
+      },
+      "glossaryRefs": [
+        "korean-romanization-convention-dgdj-woh",
+        "cheonju-dgdj-woh",
+        "seodo-western-way-dgdj-woh",
+        "cheonha-all-under-heaven-dgdj-woh",
+        "parse-rulings-dgdj-woh",
+        "presentation-conventions-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**Western Learning.** 西洋之人 'the people of the West' are, in context, the Catholic missions and the Western powers behind them. Catholicism reached Korea in the 1780s through books and converts from Beijing, and it was proscribed and persecuted (notably in 1801 and 1839). In Nonhak-mun Choe names it directly, 道稱西道 學稱天主 'their Way is called the Western Way, their learning is called Cheonju', and then sets his own teaching against it: 道雖天道 學則東學, 'though the Way is the Way of Heaven, the learning is Eastern Learning'. That sentence is the origin of the name Donghak 東學. 堂 'halls' are their churches; the line keeps the general word.\n\n**Parse.** 以爲天主之意 'holding it to be the will of Cheonju' is read as governing the report: the Westerners say they do not take wealth and honour, yet they take all under heaven by force. The other parse (they hold that Cheonju's will forbids wealth and honour, and conquer nonetheless) gives the same contrast, so nothing turns on it (`parse-rulings-dgdj-woh`). 庚申 is the cyclical year 1860; the date stays out of the line.\n\nPrint: a blank of about two characters precedes 天主, even here in the Westerners' clause. The English does not mark honorific blanks (`presentation-conventions-dgdj-woh`)."
+      }
+    },
+    {
+      "n": 11,
+      "refId": "DGDJ-1:11",
+      "text": "故吾亦有其然豈其然之疑",
+      "i18n": {
+        "en": "So I too had the doubt: “It is so; but how can it be so?”"
+      },
+      "glossaryRefs": [
+        "parse-rulings-dgdj-woh"
+      ],
+      "notes": {
+        "official": "其然豈其然 echoes *Analects* 14.13 (憲問; 14.14 in Legge's numbering), where Confucius answers a report he finds hard to credit: 其然？豈其然乎？ 'Is it so? How can it be so?' The line keeps that two-step shape: the report is accepted as a fact, and its meaning is doubted. Choe later took the pair of words as the title of a short essay in the same book, Bulyeon giyeon 不然其然 ('Not So and So'), dated 1863."
+      }
+    },
+    {
+      "n": 12,
+      "refId": "DGDJ-1:12",
+      "text": "不意四月心寒身戰疾不得執症言不得難狀之際有何仙語忽入耳中",
+      "i18n": {
+        "en": "Unexpectedly, in the fourth month, my heart went cold and my body trembled. It was an illness whose symptoms I could not grasp, a state hard to put into words. At that moment the words of some immortal suddenly entered my ears."
+      },
+      "glossaryRefs": [
+        "seon-immortal-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**What the text says.** The account is short and auditory. In the fourth month, during an illness he could neither diagnose nor describe, 仙語 'the words of some immortal' entered his ears (有何仙語, 'there were some immortal's words'). The text reports no vision and does not say where the words came from. It names the speaker only by the class word 仙 'immortal' and, in v. 13, by the name the speaker reports. 語 is rendered 'words' rather than 'voice' to keep the noun the text uses (`seon-immortal-dgdj-woh`).\n\n**Choe's second account.** Nonhak-mun, in the same book, describes the same moment in other terms: 身多戰寒 外有接靈之氣 內有降話之敎 視之不見 聽之不聞, 'my body shook with cold; outside there was the energy of contact with a spirit, inside there was the teaching of words coming down; I looked and did not see it, I listened and did not hear it'. There the speaker answers his question with 吾心卽汝心也 'my mind is your mind' and 鬼神者吾也 'the spirits are I'.\n\n**Date and tradition.** The Encyclopedia of Korean Culture dates Choe's decisive religious experience to the fifth day of the fourth month of 1860 (*Hanguk minjok munhwa daebaekgwa sajeon*, encykorea.aks.ac.kr, s.v. 최제우 崔濟愚, by Jang Seok-man; also s.v. 동학 東學). The date is lunar; converted astronomically it falls on 25 May 1860, because 1860 had an intercalary third month. In Cheondogyo tradition the day is kept as Cheonil 天日, 'Day of Heaven', the founding day of the religion. The Podeok-mun itself gives only 'the fourth month' and does not use the name Cheonil."
+      }
+    },
+    {
+      "n": 13,
+      "refId": "DGDJ-1:13",
+      "text": "驚起探問則曰勿懼勿恐世人謂我上帝汝不知上帝耶",
+      "i18n": {
+        "en": "Startled, I rose and asked, and it said: “Do not fear, do not be afraid. The people of the world call me Sangje 上帝. Do you not know Sangje?”"
+      },
+      "glossaryRefs": [
+        "korean-romanization-convention-dgdj-woh",
+        "sangje-dgdj-woh",
+        "presentation-conventions-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**上帝 Sangje.** The speaker does not name itself outright; it reports a name: 世人謂我上帝, 'the people of the world call me Sangje'. 上帝 (Chinese *Shangdi*, 'the Lord on High') is the supreme deity of the Chinese classics (*Shijing*, *Shujing*), and it was also one of the words Protestant missions used for God. The line keeps the name and the speaker's own framing, 'call me'; the gloss stays here (`sangje-dgdj-woh`). The chapter does not say in so many words that Sangje and the Cheonju of vv. 1 and 21 are one being. The Donghak tradition takes them as one, under the name Hanullim.\n\nThe text writes bare 曰 'said' for both parties. 'It said' refers back to the 'words of some immortal' of v. 12 without making the speaker a person; 'I said' (v. 16) marks Choe's reply. Print: a blank of about one character precedes the first 上帝 (`presentation-conventions-dgdj-woh`)."
+      }
+    },
+    {
+      "n": 14,
+      "refId": "DGDJ-1:14",
+      "text": "問其所然",
+      "i18n": {
+        "en": "I asked why this was so."
+      },
+      "glossaryRefs": [
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 15,
+      "refId": "DGDJ-1:15",
+      "text": "曰余亦無功故生汝世間敎人此法勿疑勿疑",
+      "i18n": {
+        "en": "It said: “I too have had no success, and so I have brought you forth into the world to teach people this method. Do not doubt! Do not doubt!”"
+      },
+      "glossaryRefs": [
+        "presentation-conventions-dgdj-woh",
+        "beop-method-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**余亦無功.** 'I too have had no success': 無功 is 'without result, without achievement', as in the idiom 勞而無功 'to toil without result'. The text does not say what the 'too' (亦) compares with. 'No merit' would turn it into a moral statement that the context does not call for. 生汝世間 'I have brought you forth into the world' takes 生 in its causative sense, 'cause to be born', the usual reading. 法 is rendered 'method' (the draft had 'law'). In Nonhak-mun the practice Choe builds from this teaching is a 降靈之法 'method of bringing down the spirit', and 'law' would suggest a code of rules (`beop-method-dgdj-woh`).\n\n*Comparative note (inferred, structural only).* Verses 12–18 have the shape of a commissioning. A being takes the initiative, reports its name, answers the man's question 'why' (v. 14), says it caused him to be born for this, and charges him to teach. TBWTT-1:40–47 has several of these moves, in a different order and without a name. The visitor says ‘I have chosen you for a difficult mission’ (1:40) and charges Raël: ‘You will write down everything I tell you and have the book containing these writings published’ (1:44). Only then does Raël ask ‘Why did you choose me?’ (1:45), and the answer ends ‘We have been watching you since your birth—and even before’ (1:47). Where the Podeok-mun speaker says it brought Choe into the world for the task, the visitor says only that Raël was watched from birth and chosen. Both accounts belong to a widespread form, the call narrative, best known from the Hebrew prophets (compare Jeremiah 1:4–10; N. Habel, 'The Form and Significance of the Call Narratives', *Zeitschrift für die alttestamentliche Wissenschaft* 77 (1965) 297–323). The parallel is one of narrative form only. The differences are large: Choe sees nothing (Nonhak-mun: 'I looked and did not see it'); there is no craft and no visible speaker; the speaker uses the name of the supreme deity of the classics and, in Nonhak-mun, says 'my mind is your mind'; and the experience comes during an illness. Neither text knows the other, and the dictated canon says nothing about Donghak. Identifying the speaker with one of the Elohim would be a speculative step. It is not made here (editor report)."
+      }
+    },
+    {
+      "n": 16,
+      "refId": "DGDJ-1:16",
+      "text": "曰然則西道以敎人乎",
+      "i18n": {
+        "en": "I said: “Then am I to teach people by the Western Way?”"
+      },
+      "glossaryRefs": [
+        "seodo-western-way-dgdj-woh",
+        "presentation-conventions-dgdj-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 17,
+      "refId": "DGDJ-1:17",
+      "text": "曰不然吾有靈符其名僊藥其形太極又形弓弓",
+      "i18n": {
+        "en": "It said: “Not so. I have a spirit talisman. Its name is the medicine of the immortals; its shape is the Great Ultimate, and again its shape is gunggung 弓弓."
+      },
+      "glossaryRefs": [
+        "korean-romanization-convention-dgdj-woh",
+        "yeongbu-spirit-talisman-dgdj-woh",
+        "seon-immortal-dgdj-woh",
+        "taegeuk-great-ultimate-dgdj-woh",
+        "gunggung-dgdj-woh",
+        "presentation-conventions-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**The talisman.** 靈符 'spirit talisman' (靈 'spirit, numinous'; 符 'tally, talisman', a written figure). The speaker gives it a name, 僊藥 'the medicine of the immortals', and two shapes. 太極 is the Great Ultimate of Neo-Confucian cosmology, whose diagram is the circle of yin and yang. 弓弓 gunggung ('bow-bow') is romanized because its sense is disputed. The phrase is commonly linked with the prophetic Jeonggam-rok 鄭鑑錄 tradition of a place of refuge, and it is also read as the description of a drawn figure. In Sudeok-mun 修德文 Choe writes 胸藏不死之藥 弓乙其形, 'in my breast I hold the medicine of no-death; its shape is gungeul 弓乙'. In his own usage, then, the talisman and the 'medicine' are one thing (`yeongbu-spirit-talisman-dgdj-woh`, `gunggung-dgdj-woh`).\n\n**Print variants.** The 1883 print has 僊藥 here and 仙藥 in v. 19; the 1888 Muja text has the reverse. The Kangxi Dictionary gives 僊 as 同仙, the same word as 仙. Both are therefore rendered 'the medicine of the immortals', and the variation is left in the source text."
+      }
+    },
+    {
+      "n": 18,
+      "refId": "DGDJ-1:18",
+      "text": "受我此符濟人疾病受我呪文敎人爲我則汝亦長生布德天下矣",
+      "i18n": {
+        "en": "Receive this talisman of mine and save people from sickness; receive my incantation and teach people to serve me. Then you too will live long and spread virtue throughout all under heaven.”"
+      },
+      "glossaryRefs": [
+        "yeongbu-spirit-talisman-dgdj-woh",
+        "jumun-incantation-dgdj-woh",
+        "podeok-spreading-virtue-dgdj-woh",
+        "cheonha-all-under-heaven-dgdj-woh",
+        "wi-serve-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**爲我 'to serve me'.** 敎人爲我 is read 'teach people to serve me', with 爲 'act for, serve'. The reading 'for my sake' would make 爲我 qualify Choe's teaching rather than what the people are taught, and 'worship' is narrower than the verb. Choe's own vocabulary supports 'serve'. The beginner's incantation reads 爲天主顧我情, and in Nonhak-mun he explains the incantation as 至爲天主之字, 'the words of serving Cheonju to the utmost', the phrase of v. 21 (`wi-serve-dgdj-woh`).\n\n**The incantation.** 呪文 'incantation' is the recited formula (`jumun-incantation-dgdj-woh`). The book's 呪文 section gives it in twenty-one characters (Sudeok-mun calls it 三七其字, 'three sevens its characters'): 至氣今至願爲大降 侍天主造化定 永世不忘萬事知. Choe glosses it word by word in Nonhak-mun, and it will be translated with that chapter. One of those glosses grounds the central Donghak teaching: 侍者 內有神靈 外有氣化, '\"serving/bearing\" means there is a divine spirit within and transforming energy without'. From this comes the doctrine of 侍天主, bearing Cheonju within oneself, which Cheondogyo later formulated as 人乃天, 'the human being is Heaven'.\n\n長生 'live long' keeps the Daoist word for long life without choosing between longevity and immortality. 布德天下 'spread virtue throughout all under heaven' gives the piece its title."
+      }
+    },
+    {
+      "n": 19,
+      "refId": "DGDJ-1:19",
+      "text": "吾亦感其言受其符書以呑服則潤身差病方乃知仙藥矣",
+      "i18n": {
+        "en": "I in turn was moved by its words and received the talisman. I wrote it out and swallowed it, and my body was refreshed and the illness healed; only then did I know it was the medicine of the immortals."
+      },
+      "glossaryRefs": [
+        "yeongbu-spirit-talisman-dgdj-woh",
+        "seon-immortal-dgdj-woh",
+        "parse-rulings-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**Swallowing the talisman.** 受其符書以呑服 is read 'received the talisman, wrote it out and swallowed it', with 書 as a verb. 'Received the talisman-writing (符書) and swallowed it' is also possible (`parse-rulings-dgdj-woh`). Either way the talisman is a written figure taken into the body, as talismans were in Chinese and Korean religious practice. The text does not say how it was swallowed. Later Donghak practice is reported to have burned the paper and drunk the ash in water; that report was not checked in this pass. Only after it worked did Choe 'know' it as the medicine of the immortals named in v. 17. Verses 20–22 then qualify the result: used for others, it sometimes healed and sometimes did not, and Choe traced the difference to the person who received it."
+      }
+    },
+    {
+      "n": 20,
+      "refId": "DGDJ-1:20",
+      "text": "到此用病則或有差不差故莫知其端",
+      "i18n": {
+        "en": "When I came to use it for illness, there was sometimes a cure and sometimes none, so I could not know the cause."
+      },
+      "glossaryRefs": [],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 21,
+      "refId": "DGDJ-1:21",
+      "text": "察其所然則誠之又誠至爲天主者每每有中不順道德者一一無驗",
+      "i18n": {
+        "en": "When I looked into why this was so, with those who were sincere and sincere again and served Cheonju to the utmost it took effect every time, and with those who did not follow the Way and virtue it had no effect in a single case."
+      },
+      "glossaryRefs": [
+        "cheonju-dgdj-woh",
+        "dodeok-way-and-virtue-dgdj-woh",
+        "presentation-conventions-dgdj-woh",
+        "wi-serve-dgdj-woh"
+      ],
+      "notes": {
+        "official": "至爲天主者 is rendered 'those who served Cheonju to the utmost' (the draft had 'utterly devoted to Cheonju'), so that 爲 is translated the same way here and in v. 18. Choe uses the same phrase to explain the incantation in Nonhak-mun: 呪文之意 何也 曰 至爲天主之字故 (`wi-serve-dgdj-woh`). 每每有中 'it took effect every time' keeps 中 'hit the mark'. Print: a blank of about two characters precedes 天主."
+      }
+    },
+    {
+      "n": 22,
+      "refId": "DGDJ-1:22",
+      "text": "此非受人之誠敬耶",
+      "i18n": {
+        "en": "Is this not the sincerity and reverence of the one who receives it?"
+      },
+      "glossaryRefs": [
+        "parse-rulings-dgdj-woh"
+      ],
+      "notes": {
+        "official": "Read as the conclusion of vv. 20–21. 受人 is 'the person who receives [it]', echoing 受其符 'received the talisman' in v. 19, so the healing depends on the recipient's sincerity and reverence. The other parse takes 受 as the main verb, 'Is this not [Cheonju] accepting people's sincerity and reverence?', and has to supply a subject the text does not give (`parse-rulings-dgdj-woh`). 誠敬 'sincerity and reverence' recur in Choe's own summary of his Way, 誠敬信三字, 'the three words sincerity, reverence, faith' (座箴, 'Admonition for the Seat')."
+      }
+    },
+    {
+      "n": 23,
+      "refId": "DGDJ-1:23",
+      "text": "是故我國惡疾滿世民無四時之安是亦傷害之數也",
+      "i18n": {
+        "en": "For this reason, in our country evil diseases fill the world and the people have no peace in any of the four seasons. This too is a fate of injury and harm."
+      },
+      "glossaryRefs": [],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 24,
+      "refId": "DGDJ-1:24",
+      "text": "西洋戰勝攻取無事不成而天下盡滅亦不無唇亡之歎",
+      "i18n": {
+        "en": "The West wins its wars and takes what it attacks; there is nothing it does not accomplish. And if all under heaven is wholly destroyed, there will also be the lament: “When the lips are gone, [the teeth are cold].”"
+      },
+      "glossaryRefs": [
+        "seodo-western-way-dgdj-woh",
+        "cheonha-all-under-heaven-dgdj-woh",
+        "parse-rulings-dgdj-woh",
+        "presentation-conventions-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**The lips and the teeth.** 唇亡之歎 quotes the first half of the proverb 脣亡齒寒, 'when the lips are gone the teeth are cold' (*Zuozhuan*, Duke Xi 5), said of two states whose fates depend on each other. The print writes 唇, which the Kangxi Dictionary records as the popular writing for 脣 'lips'. The bracketed half in the line is supplied so that the English reader sees the proverb (`presentation-conventions-dgdj-woh`).\n\n**Whose fall?** 天下 is kept as 'all under heaven' (`cheonha-all-under-heaven-dgdj-woh`). The parallel passage in Nonhak-mun names the event: 中國燒滅 豈可無脣亡之患耶, 'China has been burnt and destroyed; how could there be no fear of the lips perishing?' This refers to the Anglo-French capture of Beijing and the burning of the Summer Palace in October 1860. The Podeok-mun is usually dated to 1861, after that news. On this reading China is the lips and Korea the teeth."
+      }
+    },
+    {
+      "n": 25,
+      "refId": "DGDJ-1:25",
+      "text": "輔國安民計將安出",
+      "i18n": {
+        "en": "To support the country and give peace to the people: where is a plan to come from?"
+      },
+      "glossaryRefs": [
+        "boguk-anmin-dgdj-woh"
+      ],
+      "notes": {
+        "official": "輔國安民 'to support the country and give peace to the people': 輔 is 'assist, prop up', not 'protect' (`boguk-anmin-dgdj-woh`). The phrase later became a watchword of the Donghak movement and of the peasant uprising of 1894 in which Donghak leaders took part. Here it is a question, with no plan attached. 計將安出 'where is a plan to come from?' keeps the rhetorical form."
+      }
+    },
+    {
+      "n": 26,
+      "refId": "DGDJ-1:26",
+      "text": "惜哉於今世人未知時運",
+      "i18n": {
+        "en": "What a pity that the people of the world today do not yet know the turn of the times."
+      },
+      "glossaryRefs": [
+        "siun-turn-of-the-times-dgdj-woh"
+      ],
+      "notes": {
+        "official": "時運 'the turn of the times': 運 is the revolving course of time as well as fortune (`siun-turn-of-the-times-dgdj-woh`). Choe's Hangul hymns (Yongdam yusa) speak of the coming age as an 'opening anew' of the world (다시 개벽 *dasi gaebyeok*). The Podeok-mun says only that people do not yet know the turn of the times."
+      }
+    },
+    {
+      "n": 27,
+      "refId": "DGDJ-1:27",
+      "text": "聞我斯言則入則心非出則巷議不順道德甚可畏也",
+      "i18n": {
+        "en": "When they hear these words of mine, at home they condemn them in their hearts, and out of doors they dispute them in the lanes. They do not follow the Way and virtue; this is greatly to be feared."
+      },
+      "glossaryRefs": [
+        "dodeok-way-and-virtue-dgdj-woh",
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": "入則心非出則巷議 'at home they condemn them in their hearts, and out of doors they dispute them in the lanes' quotes the memorial of Li Si 李斯 [Korean I Sa] in the *Shiji* (ch. 87), where the phrase describes scholars who privately condemn the state's teaching. Choe turns the Qin minister's complaint against those who reject his own words."
+      }
+    },
+    {
+      "n": 28,
+      "refId": "DGDJ-1:28",
+      "text": "賢者聞之其或不然",
+      "i18n": {
+        "en": "When the worthy hear it, perhaps it will not be so with them."
+      },
+      "glossaryRefs": [
+        "parse-rulings-dgdj-woh",
+        "verse-division-dgdj-woh"
+      ],
+      "notes": {
+        "official": "Read as a contrast with v. 27. Those who hear and slander do not follow the Way and virtue, but 'when the worthy hear it, perhaps it will not be so with them': 不然 'not so' refers back to the behaviour just described. The other parse, 'even the worthy, hearing it, may think it is not so', makes 不然 their verdict on the teaching; it fits less well with the 而 'and yet' that opens v. 29. The line is changed from the draft's literal 'perhaps it is not so' (`parse-rulings-dgdj-woh`)."
+      }
+    },
+    {
+      "n": 29,
+      "refId": "DGDJ-1:29",
+      "text": "而吾將慨歎世則無奈忘略記出諭以示之",
+      "i18n": {
+        "en": "And I am about to lament over the world; I cannot put it out of mind, and so I set this down in brief, as an instruction to show them."
+      },
+      "glossaryRefs": [
+        "mang-forget-dgdj-woh"
+      ],
+      "notes": {
+        "official": "**忘 as printed.** The 1883 print, like the 1888 text, has 忘 'forget', and the line reads it as printed. The punctuated 1888 text on Wikisource divides 世則無奈忘！略記出, and the line follows that division: 世則無奈忘, 'as for the world, there is no way to forget it', is rendered 'I cannot put it out of mind'. 略記出 'I set this down in brief' is a complete predicate with its subject omitted, as is usual in Classical Chinese; 'and so' is supplied in the English to join the two clauses.\n\n**Alternative.** 忘 and 妄 'rashly, presumptuously' are both *mang* 망 in Sino-Korean, and the Kangxi Dictionary records a reading of 忘 'pronounced like 妄' (音妄). Read as 妄, the character would be the self-deprecating word with which writers introduce their own compositions: 'there is nothing to be done; I have presumed to set this down in brief'. The Kangxi entry shows only that the two words sounded alike, and no interchange is recorded in this text, so the line makes no substitution and the source is not emended (`mang-forget-dgdj-woh`)."
+      }
+    },
+    {
+      "n": 30,
+      "refId": "DGDJ-1:30",
+      "text": "敬受此書欽哉訓辭",
+      "i18n": {
+        "en": "Receive this writing with reverence. Be reverent toward these words of instruction!"
+      },
+      "glossaryRefs": [],
+      "notes": {
+        "official": "欽哉 'Be reverent!' is the imperative of the *Shujing* ('Canon of Yao' 堯典: 帝曰 往 欽哉, 'The Emperor said: Go, and be reverent!'), the formula with which the sage-king charges an appointee. Choe closes with the same charge to his readers."
+      }
+    }
+  ],
+  "editorial_questions": []
+}

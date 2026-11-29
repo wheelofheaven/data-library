@@ -1,0 +1,453 @@
+{
+  "schemaVersion": 2,
+  "bookCode": "KOJ-WOH",
+  "bookSlug": "kojiki-woh",
+  "n": 1,
+  "title": "Kojiki 1 — The beginning of heaven and earth",
+  "translation": {
+    "track": "translation",
+    "version": "1.0.0",
+    "sourceText": "古事記 上卷, in 國史大系 第7巻 (経済雑誌社 編, 明治31 / 1898) — p. 9, columns 1–6; Sect. I — The Beginning of Heaven and Earth (Chamberlain 1882 division)",
+    "sourceLicense": "Public Domain. Text compiled 712 CE. Edition: 國史大系 vol. 7, 経済雑誌社 (series editor 田口卯吉, d. 1905), Tokyo 1898 — PD in Japan (editor d. 1905; corporate work published 1898) and in the US (published before 1931). The National Diet Library marks the digitisation PDM (Public Domain Mark), internet-public. English translation original to the Wheel of Heaven Translation Program (CC0-1.0).",
+    "sourceUrl": "https://dl.ndl.go.jp/pid/991097",
+    "sourceAccessedVia": "NDL IIIF images https://dl.ndl.go.jp/api/iiif/991097/R0000018 (left page = p. 9) and R0000019 (right page = p. 10), transcribed by hand from the scan 2026-11-29; cross-checked against https://zh.wikisource.org/wiki/古事記/上卷",
+    "glossaryVersion": "6.0.0",
+    "overlayGlossaryVersion": "1.1.0",
+    "glossaryNote": "Central production glossary v6.0.0 has no Japanese lemmata; all lexical decisions are in the per-book overlay _translation-glossary.json (v1.1.0; the one speculative apparatus-only entry, woh-reading-drifting-land-and-high-heaven-kojiki-woh, signed off by the founder 2026-11-29). The translit field gives the traditional kun reading per the Kokushi taikei kana glosses (Motoori tradition), romanized at modern phonemic value, except that Takamimusubi / Kamimusubi keep the voiced form (recorded exception; the edition prints musuhi); the compiler's notes are not transliterated.",
+    "referenceTranslation": "Chamberlain 1882 (PD) as default reference; Motoori Norinaga 訂正古訓古事記 / Kokushi taikei kana for deity-name readings; NDL page images pid 991097 (frames R0000018–19) consulted for kana and head-note variants. Philippi 1968 / Heldt 2014 not copied.",
+    "modelDrafts": [
+      "claude-opus-5-5 (translator)",
+      "claude-opus-5-5 (editor)"
+    ],
+    "reviewer": "zarazinsfuss",
+    "reviewedAt": "2026-11-29T18:00:00Z",
+    "status": "stable",
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+      "reviewedAt": "2026-11-29T12:00:00+00:00",
+      "verdicts": [
+        {
+          "refId": "KOJ-1:1",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: アメツチノハジメノトキ, alt. (ハジメテヒラクル(ト)); タカマノハラニナリマセルカミノミナハ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD), sect. I",
+            "Kokugakuin University, Encyclopedia of Shinto (online), s.v. the kami named (Ame-no-minakanushi; Hirata Atsutane)"
+          ],
+          "reasoning": "Re-read 天地初發之時。於高天原成神名。天之御中主神 with Yasumaro's note: the English renders every element, keeps 成 as 'came into being', and translates the note in place; the KT kana confirm the translit and the main and alternative readings of 初發 cited in the commentary. The Hirata Atsutane reception claim is the standard account. Optional: the commentary calls Ame-no-Minakanushi 'him', which the Kojiki does not specify."
+        },
+        {
+          "refId": "KOJ-1:2",
+          "status": "revise",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: 高御產巢日神 glossed タカミムスヒ, on a page where the edition marks voicing (ゴトク, クラゲ, タダヨヘル, ウヒヂニ, ツヌグヒ)",
+            "Nihon shoki, Jindai jō (卷第一), text checked on zh.wikisource 日本書紀/卷第一: 一書 (fourth alternative version) 皇產靈，此云美武須毗; main text 埿土，此云于毗尼",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Taka-mi-musu-bi')"
+          ],
+          "reasoning": "English line approved; the apparatus needs correcting. The commentary says the KT ムスヒ may be voicing left unmarked, but this edition marks voicing throughout the same page, so ムスヒ is a deliberate unvoiced reading in the tradition the overlay says it follows, and the claim that musubi follows Motoori is unverified and contradicted by that print. The Nihon shoki note 此云美武須毗 is real but sits in an alternative version (一書), not the main text, and the same text spells 于毗尼 for the name the Kojiki writes 宇比地邇 (KT ウヒヂニ), so 毗 does not settle voicing. Proposed commentary in place of the sentences from 'with Motoori and Chamberlain' to 'leave voicing unmarked': '…is read *musubi*, the form used by Chamberlain and in most English-language reference works. The Kokushi taikei kana, in the Motoori tradition, print ムスヒ *musuhi*, and since this edition marks voicing elsewhere on the same page, the unvoiced reading is deliberate; much modern philology agrees, because the Kojiki writes the syllable with 日 *hi*. An alternative version quoted in the Nihon shoki glosses 皇產靈 as 美武須毗, with 毗, usually a voiced sign, but the same text spells 于毗尼 for the name the Kojiki writes 宇比地邇, so the spelling does not decide the question.' Keeping 'Takamimusubi' then needs to be recorded as an explicit exception in hepburn-romanization-convention-kojiki-woh (or the founder may switch both names to Takamimusuhi / Kamimusuhi to follow the edition of record)."
+        },
+        {
+          "refId": "KOJ-1:3",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: カミムスヒ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "次神產巢日神 is rendered exactly; the gloss pairs with Takamimusubi. The reading question is the one raised at KOJ-1:2 and is settled there; nothing more is needed here."
+        },
+        {
+          "refId": "KOJ-1:4",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: ミナヒトリガミナリマシテ, ミミヲカクシタマヒキ, alt. カクリミニマス(歟)",
+            "Kojiki 上卷, zh.wikisource 古事記/上卷 (eclectic 真福寺本-based text), checked by the Reviewer: 是高木神者，高御産巢日神之別名 (Chamberlain sect. XXXI); 請神産巢日之命時，乃遣𧏛貝比賣與蛤貝比賣，令作活 (Chamberlain sect. XXII)",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('hid their persons')"
+          ],
+          "reasoning": "並 'all', 獨神 'single kami' and 隱身 'hid their bodies' render the source word for word, and the KT kana quoted in the commentary are accurate. The commentary's later-narrative claims (Takamimusubi = Takagi giving orders; Kamimusubi sending the two shell-women to revive Ōnamuji) were checked in the Kojiki text and are correct."
+        },
+        {
+          "refId": "KOJ-1:5",
+          "status": "revise",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution head-note: 浮脂、卜本寛本作浮胎、恐非、元々集作浮脂",
+            "Kojiki 上卷, zh.wikisource 古事記/上卷 (eclectic 真福寺本-based text), checked by the Reviewer: 修理固成是多陀用幣流之國 (opening of Chamberlain sect. III)",
+            "TBWTT 2:7, 2:12, 2:14 (data-library the-book-which-tells-the-truth, French and English, checked verbatim)",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('like floating oil, drifted about medusa-like')"
+          ],
+          "reasoning": "English line approved: 國稚如浮脂而 / 久羅下那洲多陀用幣琉之時 / 如葦牙因萌騰之物而成神 are rendered exactly, and 'land' for 國 keeps the planet sense out of the text. The speculative paragraph is honest, labelled, placed after the mainstream reading and confined to the apparatus, and its canon quotation 'entirely covered with water and thick mists' is verbatim TBWTT 2:7 (« entièrement recouverte d'eau et de brumes épaisses »), so it is worth keeping. Four small changes are proposed: (1) 'beings are already present' → 'kami are already present', so the paragraph uses the text's own word; (2) 'on which the Elohim raised matter from the sea floor to form a single continent' → 'on which the Elohim had matter removed from the sea floor and gathered in one place, forming a single continent', closer to TBWTT 2:14 (« de la matière soit enlevée du fond des mers et qu'elle s'amasse au même endroit »); (3) add after the TBWTT sentence: 'The pictures differ: in the Kojiki the young land itself floats and drifts, while in the canon land is built up from beneath a covering ocean, so the parallel lies in the order of events, not in the image.'; (4) cite TBWTT 2:7, 2:12, 2:14 here as the glossary entry does. In the Variant paragraph, 'The edition rejects that reading' slightly overstates 恐非; prefer 'judges that reading probably wrong (恐非)'."
+        },
+        {
+          "refId": "KOJ-1:6",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: アメノトコタチノカミ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('Heavenly-Eternally-Standing Deity')"
+          ],
+          "reasoning": "The name and the compiler's note 訓常云登許訓立云多知 are rendered exactly. The gloss 'Eternal Standing' follows the character the compiler chose, and the commentary records the 'floor' alternative."
+        },
+        {
+          "refId": "KOJ-1:7",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution head-note at 亦: … 眞本亦字下有並字 (the Shinpukuji text has 並 after 亦)",
+            "Kojiki 上卷, zh.wikisource 古事記/上卷 (eclectic 真福寺本-based text), checked by the Reviewer: 此二柱神亦並獨神成坐而隱身也"
+          ],
+          "reasoning": "The English repeats KOJ-1:4 without 'all', correctly reflecting the edition's text, which has no 並. The commentary's variant claim is confirmed by the head-note and by the Wikisource text."
+        },
+        {
+          "refId": "KOJ-1:8",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: カミノクダリイツハシラノカミハ コトアマツカミ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD) ('separate Heavenly Deities')"
+          ],
+          "reasoning": "上件五柱神者別天神 is rendered exactly, and the translit matches the KT kana. 'Separate' keeps the force of 別 with Chamberlain."
+        }
+      ],
+      "glossaryReview": [
+        {
+          "glossary_id": "hepburn-romanization-convention-kojiki-woh",
+          "status": "revise",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution",
+            "Library model: oomoto-shinyu-woh overlay"
+          ],
+          "reasoning": "The convention is sound and matches oomoto-shinyu-woh, but it says deity names romanize the KT kana, and Takamimusubi / Kamimusubi do not (KT ムスヒ). Add an explicit exception sentence ('Takamimusubi and Kamimusubi keep the voiced form familiar from Chamberlain and English reference works; the KT reading musuhi is recorded in their entries'), or switch the names (founder)."
+        },
+        {
+          "glossary_id": "warichu-author-notes-convention-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution",
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 10 (frame R0000019), collated by the Reviewer at full resolution",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "The notes are Yasumaro's apparatus and are translated in place. The Reviewer confirmed that the small 。 inside the 割注 are the 1898 editors' punctuation (as in the main text), so keeping the source-file policy loses nothing of the 712 text."
+        },
+        {
+          "glossary_id": "kami-neutral-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "Kokugakuin University, Encyclopedia of Shinto (online), s.v. the kami named (kami)",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "Neutral 'kami' throughout. No Elohim vocabulary appears in any English line of either chapter (checked line by line)."
+        },
+        {
+          "glossary_id": "hashira-counter-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "A routine counter rendered by the numeral; the bare note 〔二柱〕 is translated literally without a guess at its function."
+        },
+        {
+          "glossary_id": "naru-came-into-being-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "Kojiki 上卷, zh.wikisource 古事記/上卷 (eclectic 真福寺本-based text), checked by the Reviewer",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "成 is written in every generation clause of sections I–II, and 生 appears only from the birth of the islands, so 'came into being' renders the lexical sense; direct is correct."
+        },
+        {
+          "glossary_id": "ametsuchi-no-hajime-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: アメツチノハジメノトキ / (ハジメテヒラクル(ト))"
+          ],
+          "reasoning": "Both KT readings are confirmed on the page; the main reading is followed and the alternative recorded."
+        },
+        {
+          "glossary_id": "takama-no-hara-plain-of-high-heaven-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: タカマノハラ",
+            "Yasumaro's note 訓高下天云阿麻 (KOJ-1:1)",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "Reading fixed by the source's own note and printed so in KT; the literal gloss follows Chamberlain. Direct is justified."
+        },
+        {
+          "glossary_id": "hitorigami-single-kami-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: ヒトリガミ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "Literal and keeps the contrast with the paired generations that KOJ-2:9 relies on."
+        },
+        {
+          "glossary_id": "mi-wo-kakusu-hid-their-bodies-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: ミミヲカクシタマヒキ, alt. カクリミニマス",
+            "Kojiki 上卷, zh.wikisource 古事記/上卷 (eclectic 真福寺本-based text), checked by the Reviewer"
+          ],
+          "reasoning": "Two source words, two English words; the KT kana quoted are accurate, and the later-narrative claim (both musubi kami act again) is verified. Direct is acceptable for the literal rendering."
+        },
+        {
+          "glossary_id": "kotoamatsukami-separate-heavenly-kami-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: コトアマツカミ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "Follows Chamberlain; the reading matches the KT kana."
+        },
+        {
+          "glossary_id": "kuni-land-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "Kojiki 上卷, zh.wikisource 古事記/上卷 (eclectic 真福寺本-based text), checked by the Reviewer: 是多陀用幣流之國",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "'Land' tracks the same 國 through to the command in section III (verified), and it keeps the planet sense of 'earth' out of the text. This is a sound anti-leakage choice."
+        },
+        {
+          "glossary_id": "ukiabura-floating-oil-variant-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution head-note: 浮脂、卜本寛本作浮胎、恐非、元々集作浮脂"
+          ],
+          "reasoning": "The head-note is confirmed exactly as reported (Urabe and Kan'ei texts 浮胎; 元々集 浮脂). Minor: 恐非 is 'probably wrong'; 'rejects' slightly overstates it (see KOJ-1:5)."
+        },
+        {
+          "glossary_id": "kurage-nasu-tadayou-drifting-like-jellyfish-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: クラゲナスタダヨヘル(トキ); head-note 琉、眞本伊本元々集作流",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "The sense is uncontested and the KT kana are confirmed; the 琉/流 variant claim is confirmed by the head-note."
+        },
+        {
+          "glossary_id": "ashikabi-reed-shoot-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: アシカビノゴトク, モエアガル, alt. キザシノボル",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "The readings quoted are confirmed on the page."
+        },
+        {
+          "glossary_id": "ame-no-minakanushi-theonym-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: アメノミナカヌシ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "Transparent semantic writing; 'August' for 御 follows Chamberlain. Direct is acceptable."
+        },
+        {
+          "glossary_id": "takamimusubi-theonym-kojiki-woh",
+          "status": "revise",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: タカミムスヒ (voicing marked elsewhere on the page)",
+            "Nihon shoki, Jindai jō (卷第一), text checked on zh.wikisource 日本書紀/卷第一: 一書 皇產靈，此云美武須毗; 埿土，此云于毗尼",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "The Nihon shoki citation is real but comes from an alternative version (一書), not the main text, and its 毗 is not decisive given 于毗尼 = Kojiki 宇比. The 'follows Motoori' attribution and the 'voicing unmarked' explanation should be removed, since KT, which the entry says follows Motoori, prints ムスヒ deliberately. Inferred remains the right claim_type."
+        },
+        {
+          "glossary_id": "kamimusubi-theonym-kojiki-woh",
+          "status": "revise",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: カミムスヒ",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "Inherits the takamimusubi correction (reading attribution); the gloss is approved."
+        },
+        {
+          "glossary_id": "umashi-ashikabi-hikoji-theonym-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution: ウマシアシカビヒコヂ",
+            "Nihon shoki, Jindai jō (卷第一), text checked on zh.wikisource 日本書紀/卷第一: 可美葦牙彥舅尊（可美，此云于麻時；彥舅，此云比古尼）",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "The analysis is confirmed by the verse itself and by the Nihon shoki's semantic spelling 可美葦牙彥舅."
+        },
+        {
+          "glossary_id": "ame-no-tokotachi-theonym-kojiki-woh",
+          "status": "approve",
+          "citations": [
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution",
+            "B. H. Chamberlain, Ko-ji-ki or Records of Ancient Matters (Yokohama 1882, PD)"
+          ],
+          "reasoning": "The compiler's note fixes the reading; the 'eternal' gloss follows his choice of 常, and the 'floor' alternative is recorded."
+        },
+        {
+          "glossary_id": "woh-reading-drifting-land-and-high-heaven-kojiki-woh",
+          "status": "revise",
+          "citations": [
+            "TBWTT 2:7, 2:12, 2:14 (data-library the-book-which-tells-the-truth chapter-2, French and English, checked verbatim)",
+            "Kojiki 上卷, zh.wikisource 古事記/上卷 (eclectic 真福寺本-based text), checked by the Reviewer: 修理固成是多陀用幣流之國",
+            "國史大系 vol. 7 (1898), NDL pid 991097, p. 9 (frame R0000018), kana glosses, collated by the Reviewer at full resolution"
+          ],
+          "reasoning": "Speculative is the honest label and is retained (no downgrade): the lexical evidence (國稚, 浮脂, 多陀用幣琉, the section III command to make the drifting land firm) is real, and the canon statements are quoted accurately. Not vetoed. Apply the wording changes listed at KOJ-1:5 ('kami' for 'beings'; 'removed from the sea floor and gathered in one place'; one sentence on how the images differ) to both the commentary and this entry's wohChoice. Human sign-off is still required as a speculative apparatus entry."
+        }
+      ],
+      "lens-leakage-flags": [],
+      "postEscalationNote": "The verdicts above were formed from the source, the page images, the chapter files and the overlay before chapter-1-editor-report.md was opened. Reading the report changed no verdict: it confirms that the musubi attribution to Motoori, the 'Enkei text' siglum and the Nihon shoki and later-narrative citations were added from memory, and the Reviewer has checked each of them (results in the verdicts above). The report's counts are accurate (34 entries: 25 inferred, 8 direct, 1 speculative).",
+      "verificationScope": "Verified by the Reviewer: the base text and KT kana of every unit on NDL frames R0000018–19 at full resolution; the KT head-notes for 浮脂/浮胎, 琉/流, 淤/於, 亦(並) and 以前/以上 and 幷/並; the Nihon shoki Jindai spellings and reading notes (zh.wikisource); the Kojiki later-narrative passages (Takagi, Kamimusubi reviving Ōnamuji, 修理固成是多陀用幣流之國); TBWTT 2:7, 2:12, 2:14 in French and English; OSHIN-1:52 and OFUDE-6:31, 6:52 in data-library. Not verified against a primary text: Motoori's own reading of 產巢日 in 古事記傳 / 訂正古訓古事記 (only through the KT kana), the Hirata Atsutane and Watarai/Yoshida reception claims (standard in the secondary literature, cited here to the Kokugakuin Encyclopedia of Shinto), and the identification of the sigla 伊本 / 延本."
+    },
+    "humanRuling": "2026-11-29: founder (zarazinsfuss) signed off chapters 1–2 'all as recommended'. Rulings touching this book: every reviewer revise item applied (KOJ-1:2 musubi/musuhi commentary; KOJ-1:5 speculative paragraph with the four wording fixes and 恐非 = 'probably wrong'; KOJ-2:9 head-note siglum 延本; five glossary revisions); 'Takamimusubi' / 'Kamimusubi' kept as a recorded exception to the romanization convention (the edition prints musuhi); Kuni-no-Tokotachi is the Library headword, and oomoto-shinyu-woh keeps its own Kunitokotachi-no-Mikoto with a cross-reference recorded here only; the seven name glosses reclassified by the Editor stay inferred; the speculative Wheel of Heaven reading at KOJ-1:5 (woh-reading-drifting-land-and-high-heaven-kojiki-woh) is signed off as apparatus only. No Wheel of Heaven vocabulary in any translated line."
+  },
+  "paragraphs": [
+    {
+      "n": 1,
+      "refId": "KOJ-1:1",
+      "text": "天地初發之時。於高天原成神名。天之御中主神。〔訓高下天云阿麻下效此〕",
+      "translit": "Ametsuchi no hajime no toki, Takama-no-hara ni narimaseru kami no mina wa, Ame-no-Minakanushi no kami.",
+      "i18n": {
+        "en": "When heaven and earth first began, the name of the kami who came into being in the Plain of High Heaven (Takama-no-hara) was Ame-no-Minakanushi (\"Lord of the August Center of Heaven\"). [Note: the 天 that follows 高 is read *ama*; the same applies hereafter.]"
+      },
+      "glossaryRefs": [
+        "hepburn-romanization-convention-kojiki-woh",
+        "warichu-author-notes-convention-kojiki-woh",
+        "kami-neutral-kojiki-woh",
+        "naru-came-into-being-kojiki-woh",
+        "takama-no-hara-plain-of-high-heaven-kojiki-woh",
+        "ame-no-minakanushi-theonym-kojiki-woh",
+        "ametsuchi-no-hajime-kojiki-woh"
+      ],
+      "notes": {
+        "official": "**Takama-no-hara, read by the compiler's own note.** 高天原 is rendered literally, 'the Plain of High Heaven', with the romanized name in parentheses. The text fixes the reading itself: Ō no Yasumaro's note 訓高下天云阿麻 tells the reader to take the 天 after 高 as *ama*, giving *takama* 'high heaven', and the Kokushi taikei kana and Motoori Norinaga read *Takama-no-hara*. The familiar *Takamagahara*, used in the Library's Ōmoto Shin'yu translation, is a later reading of the same three characters. Because the note treats 高天 as one word, 'Plain of High Heaven' (Chamberlain's wording) follows the Japanese more closely than 'High Plain of Heaven'. See `takama-no-hara-plain-of-high-heaven-kojiki-woh`.\n\n**'Came into being', where Chamberlain has 'were born'.** The verb is 成 *naru* 'become, come into being'. The Kojiki keeps *naru* for all the kami of these two sections and changes to 生 *umu* 'give birth' only when Izanagi and Izanami begin to produce the islands and the many kami (Chamberlain sect. V onward), so the English keeps the two verbs apart. The text does not say from what, or by whose act, these kami came into being. See `naru-came-into-being-kojiki-woh`.\n\n**天地初發之時.** The Kokushi taikei kana read *ametsuchi no hajime no toki* 'at the beginning of heaven and earth', with *hajimete hirakuru toki* 'when heaven and earth first opened' as an alternative reading of 初發. The English follows the main reading (`ametsuchi-no-hajime-kojiki-woh`).\n\n**Ame-no-Minakanushi**, 'Lord of the August Center of Heaven' (天 *ame* 'heaven', 御 *mi* honorific, 中 *naka* 'center', 主 *nushi* 'lord'), is the first kami the Kojiki names, and it never names him again. Later theologians, above all Hirata Atsutane (1776–1843), made him the supreme creator; that role is not in the Kojiki."
+      }
+    },
+    {
+      "n": 2,
+      "refId": "KOJ-1:2",
+      "text": "次高御產巢日神。",
+      "translit": "Tsugi ni Takamimusubi no kami.",
+      "i18n": {
+        "en": "Next, the kami Takamimusubi (\"High August Generative Spirit\")."
+      },
+      "glossaryRefs": [
+        "hepburn-romanization-convention-kojiki-woh",
+        "kami-neutral-kojiki-woh",
+        "takamimusubi-theonym-kojiki-woh"
+      ],
+      "notes": {
+        "official": "**Musubi or musuhi.** 產巢日 is read *musubi*, the form used by Chamberlain and in most English-language reference works. The Kokushi taikei kana, in the Motoori tradition, print ムスヒ *musuhi*, and since this edition marks voicing elsewhere on the same page, the unvoiced reading is deliberate; much modern philology agrees, because the Kojiki writes the syllable with 日 *hi*. An alternative version quoted in the Nihon shoki glosses 皇產靈 as 美武須毗, with 毗, usually a voiced sign, but the same text spells 于毗尼 for the name the Kojiki writes 宇比地邇, so the spelling does not decide the question. *Takamimusubi* and *Kamimusubi* are therefore a recorded exception to the Library's rule of romanizing the edition's kana (`hepburn-romanization-convention-kojiki-woh`). The gloss 'Generative Spirit' follows the usual analysis, *musu* 'grow, come into being' + *hi* 'spirit, wondrous power'. It interprets the name; it is not a reading of the characters (產巢日, 'birth-nest-sun'). See `takamimusubi-theonym-kojiki-woh`."
+      }
+    },
+    {
+      "n": 3,
+      "refId": "KOJ-1:3",
+      "text": "次神產巢日神。",
+      "translit": "Tsugi ni Kamimusubi no kami.",
+      "i18n": {
+        "en": "Next, the kami Kamimusubi (\"Divine Generative Spirit\")."
+      },
+      "glossaryRefs": [
+        "hepburn-romanization-convention-kojiki-woh",
+        "kami-neutral-kojiki-woh",
+        "kamimusubi-theonym-kojiki-woh"
+      ],
+      "notes": {
+        "official": ""
+      }
+    },
+    {
+      "n": 4,
+      "refId": "KOJ-1:4",
+      "text": "此三柱神者。並獨神成坐而。隱身也。",
+      "translit": "Kono mihashira no kami wa, mina hitorigami narimashite, mimi o kakushitamaiki.",
+      "i18n": {
+        "en": "These three kami all came into being as single kami, and hid their bodies."
+      },
+      "glossaryRefs": [
+        "kami-neutral-kojiki-woh",
+        "hashira-counter-kojiki-woh",
+        "naru-came-into-being-kojiki-woh",
+        "hitorigami-single-kami-kojiki-woh",
+        "mi-wo-kakusu-hid-their-bodies-kojiki-woh"
+      ],
+      "notes": {
+        "official": "**Single kami who hid their bodies.** 獨神 *hitorigami* is a kami who comes into being alone, without a partner. The term takes its sense from what follows: from KOJ-2:4 the kami come in male–female pairs, and the compiler's note at KOJ-2:9 counts a single kami as one generation and a pair as one generation. 'Single kami' keeps that contrast. Chamberlain's 'Deities born alone' adds a birth image that the verb does not have.\n\n隱身 is rendered literally, 'hid their bodies' (Kokushi taikei kana *mimi o kakushitamaiki*, 'hid their august bodies'; an alternative kana reading has *kakurimi ni masu*). Chamberlain writes 'hid their persons'. Interpreters take the phrase to mean that these kami had no visible form, or that they withdrew from view, and the English leaves the question open. It cannot mean that they leave the story. Ame-no-Minakanushi is never named again, but Takamimusubi (also called Takagi) gives orders in the later councils of the heavenly kami, and Kamimusubi sends help to revive Ōnamuji. See `hitorigami-single-kami-kojiki-woh` and `mi-wo-kakusu-hid-their-bodies-kojiki-woh`.\n\nThe counter 柱 *hashira* 'pillar' is the ordinary counter for kami and is rendered by the numeral alone ('these three kami')."
+      }
+    },
+    {
+      "n": 5,
+      "refId": "KOJ-1:5",
+      "text": "次國稚如浮脂而。久羅下那洲多陀用幣琉之時。〔琉字以上十字以音〕如葦牙因萌騰之物而。成神名。宇麻志阿斯訶備比古遲神。〔此神名以音〕",
+      "translit": "Tsugi ni kuni wakaku, ukiabura no gotoku shite, kurage nasu tadayoeru toki ni, ashikabi no gotoku moeagaru mono ni yorite narimaseru kami no mina wa, Umashi-Ashikabi-Hikoji no kami.",
+      "i18n": {
+        "en": "Next, when the land was young, like floating oil, and drifting like a jellyfish [Note: the ten characters up to 琉 are to be read for their sound.], the name of the kami who came into being from a thing that sprouted up like a reed shoot was Umashi-Ashikabi-Hikoji (\"Fine Reed-Shoot Prince Elder\"). [Note: this kami's name is written by sound.]"
+      },
+      "glossaryRefs": [
+        "hepburn-romanization-convention-kojiki-woh",
+        "warichu-author-notes-convention-kojiki-woh",
+        "kami-neutral-kojiki-woh",
+        "naru-came-into-being-kojiki-woh",
+        "umashi-ashikabi-hikoji-theonym-kojiki-woh",
+        "kuni-land-kojiki-woh",
+        "ukiabura-floating-oil-variant-kojiki-woh",
+        "kurage-nasu-tadayou-drifting-like-jellyfish-kojiki-woh",
+        "ashikabi-reed-shoot-kojiki-woh",
+        "woh-reading-drifting-land-and-high-heaven-kojiki-woh"
+      ],
+      "notes": {
+        "official": "**The drifting land.** 國稚 'the land was young' introduces the first image of the world below heaven: a land not yet formed, 'like floating oil' (浮脂 *ukiabura*) and 'drifting like a jellyfish' (久羅下那洲多陀用幣琉 *kurage nasu tadayoeru*, ten characters that the compiler's note says are to be read for their sound). 國 *kuni* is rendered 'land' here and in the name Kuni-no-Tokotachi (KOJ-2:1). Chamberlain's 'earth' is also defensible, but 'land' is the word the English uses wherever *kuni* recurs, and it does not suggest a planet (`kuni-land-kojiki-woh`). In the next section the heavenly kami order Izanagi and Izanami to make firm 'this drifting land' (是多陀用幣流之國), with the same verb *tadayou*, so this image sets up their task.\n\n**Variant.** For 浮脂 'floating oil, floating fat' the Urabe and Kan'ei texts read 浮胎 'floating embryo', according to the Kokushi taikei head-note. The edition judges that reading probably wrong (恐非) and cites the 元々集 in support of 浮脂, and the English follows the edition of record (`ukiabura-floating-oil-variant-kojiki-woh`).\n\n**The reed shoot.** Umashi-Ashikabi-Hikoji comes into being 'from a thing that sprouted up like a reed shoot' (葦牙 *ashikabi*; 萌騰 *moeagaru*, with the alternative kana reading *kizashi noboru* 'budded and rose'). The name repeats the image: *umashi* 'fine', *ashikabi* 'reed shoot', *hiko* 'prince', and *ji*, a male honorific glossed 'elder' (`ashikabi-reed-shoot-kojiki-woh`, `umashi-ashikabi-hikoji-theonym-kojiki-woh`).\n\n**Wheel of Heaven reading (interpretive; not part of the translation).** In the mainstream reading the passage is a cosmogony in which the first kami and the land emerge from an unformed, watery state, an image shared by many origin traditions. A Wheel of Heaven reader may notice the order of the Kojiki's opening: kami are already present in the Plain of High Heaven (KOJ-1:1) while the land below is still unformed and drifting, and heavenly kami later have it made firm. This can be read alongside the canon's account of an Earth 'entirely covered with water and thick mists', on which the Elohim had matter removed from the sea floor and gathered in one place, forming a single continent (TBWTT 2:7, 2:12, 2:14). The pictures differ: in the Kojiki the young land itself floats and drifts, while in the canon land is built up from beneath a covering ocean, so the parallel lies in the order of events, not in the image. The canon does not mention the Kojiki, and the Kojiki says nothing about where the heavenly kami came from, so the comparison is an interpretive synthesis and is labelled speculative (`woh-reading-drifting-land-and-high-heaven-kojiki-woh`)."
+      }
+    },
+    {
+      "n": 6,
+      "refId": "KOJ-1:6",
+      "text": "次天之常立神。〔訓常云登許訓立云多知〕",
+      "translit": "Tsugi ni Ame-no-Tokotachi no kami.",
+      "i18n": {
+        "en": "Next, the kami Ame-no-Tokotachi (\"Eternal Standing of Heaven\"). [Note: 常 is read *toko*, and 立 is read *tachi*.]"
+      },
+      "glossaryRefs": [
+        "hepburn-romanization-convention-kojiki-woh",
+        "warichu-author-notes-convention-kojiki-woh",
+        "kami-neutral-kojiki-woh",
+        "ame-no-tokotachi-theonym-kojiki-woh"
+      ],
+      "notes": {
+        "official": "**Toko.** The compiler's note fixes the reading of 常 as *toko* and of 立 as *tachi*. The character he chose, 常 'constant, lasting', gives the gloss 'Eternal Standing'. Some scholars connect *toko* with *toko* 'floor, base' instead and read a kami 'standing on the ground'; the English follows the sense of the character. The same name returns with 國 'land' in place of 天 'heaven' in Kuni-no-Tokotachi (KOJ-2:1), and the two glosses are kept parallel. See `ame-no-tokotachi-theonym-kojiki-woh`."
+      }
+    },
+    {
+      "n": 7,
+      "refId": "KOJ-1:7",
+      "text": "此二柱神亦獨神成坐而。隱身也。",
+      "translit": "Kono futahashira no kami mo, hitorigami narimashite, mimi o kakushitamaiki.",
+      "i18n": {
+        "en": "These two kami also came into being as single kami, and hid their bodies."
+      },
+      "glossaryRefs": [
+        "kami-neutral-kojiki-woh",
+        "hashira-counter-kojiki-woh",
+        "naru-came-into-being-kojiki-woh",
+        "hitorigami-single-kami-kojiki-woh",
+        "mi-wo-kakusu-hid-their-bodies-kojiki-woh"
+      ],
+      "notes": {
+        "official": "The Shinpukuji manuscript (per the Kokushi taikei head-note) and the Wikisource text read 亦並獨神 'also both single kami'; the edition of record has no 並. The sense is the same."
+      }
+    },
+    {
+      "n": 8,
+      "refId": "KOJ-1:8",
+      "text": "上件五柱神者。別天神。",
+      "translit": "Kami no kudari no itsuhashira no kami wa, kotoamatsukami.",
+      "i18n": {
+        "en": "The five kami above are the Separate Heavenly Kami."
+      },
+      "glossaryRefs": [
+        "kami-neutral-kojiki-woh",
+        "hashira-counter-kojiki-woh",
+        "kotoamatsukami-separate-heavenly-kami-kojiki-woh"
+      ],
+      "notes": {
+        "official": "**Kotoamatsukami.** 別天神 names the five kami of KOJ-1:1–7 as a group. 'Separate Heavenly Kami' follows Chamberlain's 'separate Heavenly Deities'. The 別 sets these five apart from the heavenly kami who act later in the narrative and from the Seven Generations that follow (KOJ-2:9). See `kotoamatsukami-separate-heavenly-kami-kojiki-woh`."
+      }
+    }
+  ],
+  "editorial_questions": []
+}

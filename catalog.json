@@ -1,6 +1,6 @@
 {
   "version": "1.0",
-  "updated": "2026-11-02",
+  "updated": "2026-11-29",
   "traditions": [
     {
       "id": "raelian",
@@ -360,6 +360,78 @@
         "en": "Greek mythological, philosophical, and historiographical texts — Hesiod's succession myth and Ages of Man, Plato's demiurge and cyclical catastrophes, and the Hellenistic witnesses to Mesopotamian and Phoenician tradition.",
         "fr": "Textes mythologiques, philosophiques et historiographiques grecs — le mythe de succession et les Âges de l'homme d'Hésiode, le démiurge et les catastrophes cycliques de Platon, et les témoins hellénistiques des traditions mésopotamienne et phénicienne."
       }
+    },
+    {
+      "id": "manichaean",
+      "code": "MAN",
+      "name": {
+        "en": "Manichaean Texts"
+      },
+      "description": {
+        "en": "Texts of Manichaeism, the religion founded by Mani (216-276 CE): hymns and teachings of Light and Darkness, preserved in Coptic, Iranian and Chinese."
+      },
+      "order": 21,
+      "icon": "lamp"
+    },
+    {
+      "id": "tenrikyo",
+      "code": "TNR",
+      "name": {
+        "en": "Tenrikyō Scriptures"
+      },
+      "description": {
+        "en": "Scriptures of Tenrikyō, founded by Nakayama Miki (1798-1887) after her 1838 experience of 'God the Parent'."
+      },
+      "order": 22,
+      "icon": "moon-sun"
+    },
+    {
+      "id": "jain",
+      "code": "JAI",
+      "name": {
+        "en": "Jain Scriptures"
+      },
+      "description": {
+        "en": "Scriptures of Jainism: the lives of the twenty-four Tīrthaṅkaras and the cycles of the ages."
+      },
+      "order": 23,
+      "icon": "hand"
+    },
+    {
+      "id": "shinto",
+      "code": "SHN",
+      "name": {
+        "en": "Shintō Classics"
+      },
+      "description": {
+        "en": "The classical Japanese records of the kami, beginning with the Kojiki (712)."
+      },
+      "order": 24,
+      "icon": "mirror"
+    },
+    {
+      "id": "cheondogyo",
+      "code": "CHD",
+      "name": {
+        "en": "Cheondogyo Scriptures"
+      },
+      "description": {
+        "en": "Scriptures of Donghak / Cheondogyo, founded by Choe Je-u (1824-1864) after his 1860 experience of Sangje."
+      },
+      "order": 25,
+      "icon": "gungeul"
+    },
+    {
+      "id": "korean",
+      "code": "KOR",
+      "name": {
+        "en": "Korean Myth and Classics"
+      },
+      "description": {
+        "en": "Korean foundation myths and classical histories, beginning with the Dangun account of the Samguk yusa (c. 1281)."
+      },
+      "order": 26,
+      "icon": "mountain-tree"
     }
   ],
   "collections": [
@@ -413,7 +485,7 @@
     },
     {
       "id": "hebrew-bible",
-      "tradition": "biblical",
+      "tradition": "hebrew-bible",
       "code": "HB",
       "name": {
         "en": "Hebrew Bible (Tanakh)",
@@ -470,7 +542,7 @@
     },
     {
       "id": "new-testament",
-      "tradition": "biblical",
+      "tradition": "christian",
       "code": "NT",
       "name": {
         "en": "New Testament",
@@ -756,7 +828,13 @@
         "shatapatha-flood-woh",
         "bhagavad-gita-woh",
         "poimandres-woh",
-        "song-of-the-hoe-woh"
+        "song-of-the-hoe-woh",
+        "manichaean-hymnscroll-woh",
+        "ofudesaki-woh",
+        "kalpa-sutra-woh",
+        "kojiki-woh",
+        "donggyeong-daejeon-woh",
+        "samguk-yusa-woh"
       ]
     },
     {
@@ -841,11 +919,22 @@
         "es",
         "ru",
         "ja",
-        "zh"
+        "zh",
+        "zh-Hant",
+        "ko",
+        "he"
       ],
       "completeLangs": [
         "fr",
-        "en"
+        "en",
+        "de",
+        "es",
+        "ja",
+        "zh",
+        "zh-Hant",
+        "ko",
+        "ru",
+        "he"
       ],
       "chapters": 7,
       "paragraphs": 759,
@@ -890,11 +979,22 @@
         "es",
         "ru",
         "ja",
-        "zh"
+        "zh",
+        "zh-Hant",
+        "ko",
+        "he"
       ],
       "completeLangs": [
         "fr",
-        "en"
+        "en",
+        "de",
+        "es",
+        "ja",
+        "zh",
+        "zh-Hant",
+        "ko",
+        "ru",
+        "he"
       ],
       "chapters": 3,
       "paragraphs": 475,
@@ -931,9 +1031,12 @@
       "originalLang": "fr",
       "versionSource": "Raël, \"Accueillir les Extra-Terrestres\" (1979) — Raëlian Movement Foundation",
       "availableLangs": [
+        "fr",
+        "en"
+      ],
+      "completeLangs": [
         "fr"
       ],
-      "completeLangs": [],
       "chapters": 4,
       "paragraphs": 836,
       "tags": [
@@ -1213,7 +1316,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -1334,7 +1437,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -1454,7 +1557,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -1576,7 +1679,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -1698,7 +1801,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -1822,7 +1925,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -1945,7 +2048,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -1984,7 +2087,6 @@
         "en",
         "de",
         "es",
-        "fr",
         "ja",
         "ko",
         "ru",
@@ -2065,7 +2167,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -2104,7 +2206,6 @@
         "en",
         "de",
         "es",
-        "fr",
         "ja",
         "ko",
         "ru",
@@ -2184,7 +2285,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -2304,7 +2405,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -2423,7 +2524,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -2542,7 +2643,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -2661,7 +2762,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -2781,7 +2882,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -2901,7 +3002,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3021,7 +3122,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3060,7 +3161,6 @@
         "en",
         "de",
         "es",
-        "fr",
         "ja",
         "ko",
         "ru",
@@ -3139,7 +3239,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3258,7 +3358,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3376,7 +3476,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3496,7 +3596,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3618,7 +3718,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3736,7 +3836,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3858,7 +3958,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -3978,7 +4078,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4095,7 +4195,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4214,7 +4314,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4330,7 +4430,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4448,7 +4548,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4568,7 +4668,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4626,7 +4726,7 @@
         "zh-Hant"
       ],
       "chapters": 1,
-      "paragraphs": 1,
+      "paragraphs": 21,
       "tags": [
         "obadiah",
         "edom",
@@ -4668,7 +4768,7 @@
           "license": "Public Domain",
           "sourceUrl": "https://fr.wikisource.org/wiki/Bible_Crampon_1923/Abdias",
           "sourceAccessedOn": "2026-06-07",
-          "notes": "Crampon 1923 follows Vulgate (and partly LXX) versification; some verse numbers differ from MT/ASV. The merge step is responsible for remapping. Per-chapter verse-count mismatches vs ASV (chap: Crampon/ASV): 1: 21/1"
+          "notes": "Crampon 1923 follows Vulgate (and partly LXX) versification; some verse numbers differ from MT/ASV. The merge step is responsible for remapping."
         },
         "ja": {
           "name": "口語訳 (Kougo-yaku) 1955",
@@ -4683,13 +4783,13 @@
           "license": "Public Domain",
           "sourceUrl": "https://bolls.life/get-chapter/KRV/31/",
           "sourceAccessedOn": "2026-06-07",
-          "notes": "Korean Obadiah has the standard 21 verses (MT numbering). ASV chapter-1.json stores Obadiah as a single paragraph rather than per-verse, so the apparent mismatch (ko=21 vs asv=1) is a data-shape difference, not a content discrepancy."
+          "notes": "Korean Obadiah has the standard 21 verses (MT numbering)."
         },
         "ru": {
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4698,7 +4798,7 @@
           "license": "Public Domain",
           "sourceUrl": "https://zh.wikisource.org/zh-hans/%E8%81%96%E7%B6%93%20%28%E5%92%8C%E5%90%88%E6%9C%AC%29/%E4%BF%84%E5%B7%B4%E5%BA%95%E4%BA%9E%E6%9B%B8",
           "sourceAccessedOn": "2026-06-07",
-          "notes": "Chapter verse-count differences vs English ASV (MT-based): ch 1: ASV 1 vs CUV 21. These reflect CUV/MT versification differences (e.g., a verse moved across chapter boundary) rather than missing text. Note: the English ASV baseline in data-library/obadiah/ currently contains only 1 verse, so the apparent 1-vs-21 chapter-count mismatch is a baseline gap, not a CUV anomaly. CUV Obadiah has the standard 21 verses."
+          "notes": "CUV Obadiah has the standard 21 verses."
         },
         "zh-Hant": {
           "name": "和合本 (Chinese Union Version) 1919",
@@ -4706,7 +4806,7 @@
           "license": "Public Domain",
           "sourceUrl": "https://zh.wikisource.org/zh-hant/%E8%81%96%E7%B6%93%20%28%E5%92%8C%E5%90%88%E6%9C%AC%29/%E4%BF%84%E5%B7%B4%E5%BA%95%E4%BA%9E%E6%9B%B8",
           "sourceAccessedOn": "2026-06-07",
-          "notes": "Chapter verse-count differences vs English ASV (MT-based): ch 1: ASV 1 vs CUV 21. These reflect CUV/MT versification differences (e.g., a verse moved across chapter boundary) rather than missing text. Note: the English ASV baseline in data-library/obadiah/ currently contains only 1 verse, so the apparent 1-vs-21 chapter-count mismatch is a baseline gap, not a CUV anomaly. CUV Obadiah has the standard 21 verses."
+          "notes": "CUV Obadiah has the standard 21 verses."
         }
       },
       "lastUpdated": "2026-06-07"
@@ -4807,7 +4907,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -4924,7 +5024,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -5041,7 +5141,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -5161,7 +5261,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -5280,7 +5380,7 @@
           "name": "Synodal 1876",
           "year": 1876,
           "license": "Public Domain",
-          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/russynod.zefania.xml",
+          "sourceUrl": "https://github.com/seven1m/open-bibles/blob/master/rus-synodal.zefania.xml",
           "sourceAccessedOn": "2026-06-07"
         },
         "zh": {
@@ -5837,7 +5937,7 @@
         "en"
       ],
       "chapters": 1,
-      "paragraphs": 1,
+      "paragraphs": 25,
       "tags": [],
       "topics": [],
       "status": "complete",
@@ -6005,7 +6105,7 @@
         "en"
       ],
       "chapters": 1,
-      "paragraphs": 1,
+      "paragraphs": 13,
       "tags": [],
       "topics": [],
       "status": "complete",
@@ -6033,7 +6133,7 @@
         "en"
       ],
       "chapters": 1,
-      "paragraphs": 1,
+      "paragraphs": 14,
       "tags": [],
       "topics": [],
       "status": "complete",
@@ -6061,7 +6161,7 @@
         "en"
       ],
       "chapters": 1,
-      "paragraphs": 1,
+      "paragraphs": 25,
       "tags": [],
       "topics": [],
       "status": "complete",
@@ -6204,7 +6304,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6240,7 +6340,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6276,7 +6376,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6312,7 +6412,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6348,7 +6448,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6384,7 +6484,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6420,7 +6520,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6456,7 +6556,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6492,7 +6592,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6528,7 +6628,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6564,7 +6664,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6600,7 +6700,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6636,7 +6736,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6672,7 +6772,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6708,7 +6808,7 @@
         "promised-land",
         "covenant"
       ],
-      "status": "partial",
+      "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
       "source_id": "book-of-mormon"
@@ -6844,7 +6944,9 @@
       "availableLangs": [
         "en"
       ],
-      "completeLangs": [],
+      "completeLangs": [
+        "en"
+      ],
       "chapters": 8,
       "paragraphs": 221,
       "tags": [
@@ -6880,7 +6982,9 @@
       "availableLangs": [
         "en"
       ],
-      "completeLangs": [],
+      "completeLangs": [
+        "en"
+      ],
       "chapters": 7,
       "paragraphs": 257,
       "tags": [
@@ -6989,15 +7093,13 @@
       "author": "R. Campbell Thompson (translator)",
       "publicationYear": 1928,
       "originalTitle": "Epic of Gilgamesh",
-      "translationNote": "R. Campbell Thompson, *The Epic of Gilgamish: A New Translation* (Luzac & Co., London, 1928), public domain. OCR from Archive.org (item: thompson-1928-gilgamesh). Quality partial; Thompson's hexameter line-wraps, footnote markers, and bracketed restorations are preserved as-is and will benefit from later cleanup.",
+      "translationNote": "R. Campbell Thompson, *The Epic of Gilgamish: A New Translation* (Luzac & Co., London, 1928), public domain. Planned: no text has been ingested yet. The Wheel of Heaven translation of Tablet XI is gilgamesh-woh.",
       "originalLang": "akk",
       "primaryLang": "en",
-      "availableLangs": [
-        "en"
-      ],
+      "availableLangs": [],
       "completeLangs": [],
-      "chapters": 12,
-      "paragraphs": 1099,
+      "chapters": 0,
+      "paragraphs": 0,
       "tags": [
         "flood",
         "gilgamesh",
@@ -7014,7 +7116,7 @@
         "underworld",
         "divine-council"
       ],
-      "status": "partial",
+      "status": "planned",
       "hasAudio": false,
       "hasVideo": false,
       "versionTitle": "Thompson Translation (1928)",
@@ -7036,9 +7138,19 @@
       "originalLang": "he",
       "primaryLang": "he",
       "availableLangs": [
+        "en",
+        "fr",
+        "de",
+        "es",
+        "ja",
+        "zh",
+        "zh-Hant",
+        "ko",
+        "ru"
+      ],
+      "completeLangs": [
         "en"
       ],
-      "completeLangs": [],
       "chapters": 50,
       "paragraphs": 1533,
       "tags": [
@@ -7071,7 +7183,7 @@
       "slug": "daniel-woh",
       "code": "DAN-WOH",
       "tradition": "hebrew-bible",
-      "collection": "ketuvim",
+      "collection": "woh-translations",
       "originalTitle": "ספר דניאל (Sefer Daniel)",
       "originalLang": "he",
       "primaryLang": "he",
@@ -7293,8 +7405,8 @@
       "completeLangs": [
         "en"
       ],
-      "chapters": 19,
-      "paragraphs": 402,
+      "chapters": 49,
+      "paragraphs": 1008,
       "status": "partial",
       "hasAudio": false,
       "hasVideo": false,
@@ -7306,7 +7418,7 @@
       "originalTitle": "יְשַׁעְיָהוּ (Yeshayahu)",
       "originalLang": "he",
       "primaryLang": "he",
-      "translationNote": "Chapters 6, 13, 14, 15, 24, 25, 26, 27, 29, 32, 40, 42, 43, 44, 45, 48, 53, 54 and 65 translated (402 verses): every chapter of the book cited in the Raëlian canon. The rest of the book is not translated. Reviewed and signed off.",
+      "translationNote": "Chapters 1–45, 48, 53, 54 and 65 translated (1,008 verses): every chapter of the book cited in the Raëlian canon, and chapters 1–45 in full. Chapters 46–47, 49–52, 55–64 and 66 are not translated. Reviewed and signed off.",
       "tags": [
         "isaiah",
         "prophets",
@@ -7718,7 +7830,9 @@
       "availableLangs": [
         "en"
       ],
-      "completeLangs": [],
+      "completeLangs": [
+        "en"
+      ],
       "chapters": 47,
       "paragraphs": 403,
       "status": "partial",
@@ -7763,7 +7877,9 @@
       "availableLangs": [
         "en"
       ],
-      "completeLangs": [],
+      "completeLangs": [
+        "en"
+      ],
       "chapters": 12,
       "paragraphs": 373,
       "status": "partial",
@@ -7771,7 +7887,7 @@
       "publicationYear": 2026,
       "versionLicense": "CC0-1.0",
       "lastUpdated": "2026-06-06",
-      "translationNote": "Chapters 1–12 translated (373 verses). Chapters 13–50 are not translated. Reviewed and signed off. Checking against the critical editions and the manuscripts is still pending.",
+      "translationNote": "Chapters 1–12 translated (373 verses). Chapters 13–50 are not translated. Provisional: the Ge'ez does not reproduce VanderKam's edition; chapters 1–12 will be re-translated from VanderKam.",
       "hasAudio": false,
       "hasVideo": false,
       "wohCurated": true,
@@ -8041,7 +8157,7 @@
       "author": "Wheel of Heaven Translation Program",
       "publicationYear": 2026,
       "originalTitle": "𐎁𐎓𐎍 (Baʿlu) — KTU 1.1–1.6",
-      "translationNote": "Wheel of Heaven Translation of the Ugaritic Baal Cycle from Ras Shamra (ancient Ugarit, modern Latakia, Syria) — THE PROJECT'S FIRST UGARITIC-SOURCE TEXT and FIRST LEVANTINE-TRADITION TEXT. The Baal Cycle (KTU 1.1–1.6) is a six-tablet Late Bronze Age (14th–13th c. BCE) Northwest-Semitic mythological composition discovered at Ras Shamra in 1929–1931. It is the single most important comparative-mythology text for understanding Hebrew Bible motifs: Baʿlu vs Yammu (the storm-god's victory over Sea) maps onto Yahweh-vs-Yam at Psalm 74:13–14 / Psalm 89:9–10 / Isaiah 27:1 (Leviathan = Ugaritic Lôtanu); El as head-of-pantheon prefigures Hebrew El/Elohim; bn ilm = Hebrew bnei elohim (Gen 6:2, Job 1:6, Deut 32:8 LXX); Athirat = Hebrew Asherah; Mot = Hebrew mavet (death personified). Chapter 1 covers KTU 1.1 + 1.2 (Baal vs Yamm — the sea-conflict episode). Source: best-effort reconstruction from KTU³ (Dietrich-Loretz-Sanmartín 2013) + Smith 1994 Vol 1 + Smith & Pitard 2009 Vol 2 + Pardee 2003 (CoS 1.86) + older PD editions; verification pending against KTU³.",
+      "translationNote": "Tablets KTU 1.1–1.4 translated (860 lines in two chapters). KTU 1.5–1.6, Baal's conflict with Death, is not yet translated. Reviewed and signed off. Checking against KTU³ is still pending.",
       "originalLang": "uga",
       "primaryLang": "uga",
       "availableLangs": [
@@ -8099,7 +8215,7 @@
         "en"
       ],
       "chapters": 3,
-      "paragraphs": 296,
+      "paragraphs": 292,
       "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
@@ -8117,7 +8233,7 @@
       "originalLang": "akk",
       "primaryLang": "akk",
       "versionSource": "Old Babylonian recension; eBL L.1.1 (ebl.lmu.de/corpus/L/1/1) and SEAL as working base (CC BY-NC — collation aid only), Lambert–Millard line numbering",
-      "translationNote": "Planned Wheel of Heaven Translation from the Old Babylonian Akkadian. No usable public-domain English translation exists (text assembled 1965+) — moat text. Initial scope: Tablet I (creation of humanity as workforce). Picked in translation-targets-2026-06.",
+      "translationNote": "292 selected lines across Tablets I–III translated. This is not a complete edition. Provisional: a review in October 2026 reopened all three tablets; the Akkadian readings and line references are being checked against the published editions.",
       "tags": [
         "atrahasis",
         "flood",
@@ -8176,10 +8292,14 @@
       "collection": "woh-translations",
       "author": "Wheel of Heaven Translation Program",
       "publicationYear": 2026,
-      "availableLangs": [],
-      "completeLangs": [],
-      "chapters": 0,
-      "paragraphs": 0,
+      "availableLangs": [
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 435,
       "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
@@ -8909,10 +9029,14 @@
       "collection": "woh-translations",
       "author": "Wheel of Heaven Translation Program",
       "publicationYear": 2026,
-      "availableLangs": [],
-      "completeLangs": [],
-      "chapters": 0,
-      "paragraphs": 0,
+      "availableLangs": [
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 41,
       "status": "partial",
       "hasAudio": false,
       "hasVideo": false,
@@ -9139,10 +9263,14 @@
       "collection": "woh-translations",
       "author": "Wheel of Heaven Translation Program",
       "publicationYear": 2026,
-      "availableLangs": [],
-      "completeLangs": [],
-      "chapters": 0,
-      "paragraphs": 0,
+      "availableLangs": [
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 1042,
       "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
@@ -9908,10 +10036,14 @@
       "collection": "woh-translations",
       "author": "Wheel of Heaven Translation Program",
       "publicationYear": 2026,
-      "availableLangs": [],
-      "completeLangs": [],
-      "chapters": 0,
-      "paragraphs": 0,
+      "availableLangs": [
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 115,
       "status": "complete",
       "hasAudio": false,
       "hasVideo": false,
@@ -10180,11 +10312,16 @@
       "collection": "woh-translations",
       "author": "Wheel of Heaven Translation Program",
       "publicationYear": 2026,
-      "availableLangs": [],
-      "completeLangs": [],
-      "chapters": 0,
-      "paragraphs": 0,
-      "status": "planned",
+      "availableLangs": [
+        "ar",
+        "en"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 49,
+      "status": "partial",
       "hasAudio": false,
       "hasVideo": false,
       "versionTitle": "Wheel of Heaven Translation",
@@ -10201,7 +10338,7 @@
       "originalLang": "ar",
       "primaryLang": "ar",
       "versionSource": "Makátíb-i 'Abdu'l-Bahá vol. 1 (Cairo 1910, PD); original at bahai-library.com; H-Bahai scans",
-      "translationNote": "Planned Wheel of Heaven Translation from the Arabic. 'Abdu'l-Bahá on infinite inhabited worlds — the most directly lens-resonant Bahá'í text; short.",
+      "translationNote": "The cosmology section of the Lawḥ-i-Aflákiyyih (Tablet of the Universe), an Arabic tablet by 'Abdu'l-Bahá written between 1876 and 1883: on the limitless worlds of God, every star a sun with planets of its own, the seven heavens read as planetary orbits, and heavens filled with a fluid medium instead of solid spheres. Translated directly from the Arabic of the Cairo 1910 printing (Makátíb-i 'Abdu'l-Bahá, vol. 1, pp. 23–31, 49 verses), collated with the Tehran 1908 lithograph, independent of any authorised Bahá'í translation. The rest of the tablet is not translated.",
       "tags": [
         "tablet-of-the-universe",
         "bahai",
@@ -10433,8 +10570,8 @@
       "originalTitle": "Thánh Ngôn Hiệp Tuyển (Quyển Nhứt)",
       "originalLang": "vi",
       "primaryLang": "vi",
-      "versionSource": "daotam.info Vietnamese corpus (1928 first volume; PD in Vietnam; courtesy contact pending)",
-      "translationNote": "Ten dated messages translated, from Christmas 1925 to 24 April 1926 (111 verses). The rest of Volume One is not translated. Reviewed. Sign-off follows collation against a printed Tòa Thánh Tây Ninh edition.",
+      "versionSource": "Thánh-Ngôn Hiệp-Tuyển, Bổn thứ nhứt (Tòa-Thánh Tây-Ninh; Imprimerie Tam-Thanh, Saigon, 1928), BnF 8-INDOCH-808, Gallica ark:/12148/bpt6k4229235h (public domain) as copy text; daotam.info e-text as a secondary witness",
+      "translationNote": "Ten dated séance messages of Thánh Ngôn Hiệp Tuyển, Quyển Nhứt, from Christmas 1925 to 24 April 1926, translated from the Vietnamese of the 1928 Tây Ninh print (Imprimerie Tam-Thanh, Saigon; BnF 8-INDOCH-808): dated, numbered messages from a self-identifying higher intelligence announcing the Third Universal Amnesty. Reviewed and signed off (version 1.1.0). The rest of Volume One is not translated.",
       "tags": [
         "thanh-ngon-hiep-tuyen",
         "caodai",
@@ -10472,8 +10609,8 @@
       "originalTitle": "Pháp Chánh Truyền",
       "originalLang": "vi",
       "primaryLang": "vi",
-      "versionSource": "daotam.info Vietnamese corpus (1926–27; PD in Vietnam)",
-      "translationNote": "Planned Wheel of Heaven Translation from the Vietnamese. The Religious Constitution, dictated through the medium apparatus — organisational revelation.",
+      "versionSource": "Pháp chánh truyền chú giải, 2nd ed. (Imprimerie Đức-Lưu-Phương, Saigon, 1932), BnF 8INDOCH-1772, Gallica ark:/12148/bpt6k42326832; first printing of the dictated text 1928 (Thánh-ngôn hiệp-tuyển, Bổn thứ nhứt) as collation witness",
+      "translationNote": "Wheel of Heaven Translation of the Cửu-Trùng-Đài sections I–VIII (47 dictated lemmata) from the 1932 printing: translated, reviewed and signed off 2026-11-29; held until 1 January 2028 for its US copyright status.",
       "tags": [
         "phap-chanh-truyen",
         "caodai",
@@ -10484,7 +10621,8 @@
       "topics": [
         "dictated-constitution",
         "hierarchy"
-      ]
+      ],
+      "publishNotBefore": "2028-01-01"
     },
     {
       "collection": "woh-translations",
@@ -11950,6 +12088,276 @@
       ],
       "versionSource": "https://docs.wheelofheaven.world/contributing/content/source-text-translation/roadmap/",
       "translationProgram": true
+    },
+    {
+      "collection": "woh-translations",
+      "author": "Wheel of Heaven Translation Program",
+      "publicationYear": 2026,
+      "availableLangs": [
+        "en",
+        "lzh"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 70,
+      "status": "partial",
+      "hasAudio": false,
+      "hasVideo": false,
+      "versionTitle": "Wheel of Heaven Translation",
+      "shortVersionTitle": "WoH, 2026",
+      "versionLicense": "CC0-1.0",
+      "wohCurated": true,
+      "translationProgram": true,
+      "slug": "manichaean-hymnscroll-woh",
+      "code": "MHYM-WOH",
+      "tradition": "manichaean",
+      "order": 1,
+      "priority": 5,
+      "originalTitle": "摩尼教下部讚 (Chinese Manichaean Hymnscroll, Dunhuang S.2659)",
+      "originalLang": "lzh",
+      "primaryLang": "lzh",
+      "versionSource": "Taishō shinshū daizōkyō vol. 54, no. 2140 (Tokyo 1928; PD in Japan and the US), transcribed from the archive.org page images; CBETA T54n2140 (non-commercial) used only as a collation cross-check",
+      "translationNote": "Wheel of Heaven Translation of a hymn of the Chinese Manichaean Hymnscroll (摩尼教下部讚, British Library S.2659, Dunhuang, Tang dynasty), translated from the Classical Chinese of the Taishō edition (vol. 54, no. 2140, Tokyo 1928; public domain): the three-part 'Hymn in Praise of the Light Envoys Who Protect the Law' (歎諸護法明使文, 70 couplets), on the envoys sent at the Compassionate Father's command to guard the community, among them the Living Spirit (淨風). Transcribed Iranian words are kept in pinyin. The rest of the Hymnscroll is not translated. English translation and notes CC0.",
+      "tags": [
+        "manichaeism",
+        "mani",
+        "hymnscroll",
+        "dunhuang",
+        "classical-chinese",
+        "wheel-of-heaven-translation"
+      ],
+      "topics": [
+        "light-envoys",
+        "living-spirit",
+        "realm-of-light"
+      ]
+    },
+    {
+      "collection": "woh-translations",
+      "author": "Wheel of Heaven Translation Program",
+      "publicationYear": 2026,
+      "availableLangs": [
+        "en",
+        "ja"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 134,
+      "status": "partial",
+      "hasAudio": false,
+      "hasVideo": false,
+      "versionTitle": "Wheel of Heaven Translation",
+      "shortVersionTitle": "WoH, 2026",
+      "versionLicense": "CC0-1.0",
+      "wohCurated": true,
+      "translationProgram": true,
+      "slug": "ofudesaki-woh",
+      "code": "OFUDE-WOH",
+      "tradition": "tenrikyo",
+      "order": 1,
+      "priority": 6,
+      "originalTitle": "おふでさき (Ofudesaki, selections)",
+      "originalLang": "ja",
+      "primaryLang": "ja",
+      "versionSource": "おふでさき, 天理教教義及史料集成部 編, 1929 typeset edition — NDL Digital Collections pid 1030406 (PDM; Nakayama Miki d. 1887; US PD since 2025); ja.wikisource e-text as typing base, collated against the scan",
+      "translationNote": "Part 6 of the Ofudesaki (おふでさき), the waka scripture Nakayama Miki wrote between 1869 and 1882 as the words of Tsukihi, translated from the Japanese of the 1929 typeset edition (public domain, National Diet Library): 134 verses dated the twelfth month of Meiji 7 (lunar; January 1875, usually cited as December 1874). The part holds the scripture's first account of human origins: the muddy ocean, the fish and the serpent drawn out as the first couple, the instruments put into them, the number of the first children, and Tsukihi's descent to make it known. Notes report Tenrikyō's traditional reading from the compilers' prewar commentary. The other sixteen parts are not translated.",
+      "tags": [
+        "ofudesaki",
+        "tenrikyo",
+        "nakayama-miki",
+        "japanese",
+        "wheel-of-heaven-translation"
+      ],
+      "topics": [
+        "human-origins",
+        "world-renewal",
+        "divine-contact"
+      ]
+    },
+    {
+      "collection": "woh-translations",
+      "author": "Wheel of Heaven Translation Program",
+      "publicationYear": 2026,
+      "availableLangs": [
+        "en",
+        "pka"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 31,
+      "status": "partial",
+      "hasAudio": false,
+      "hasVideo": false,
+      "versionTitle": "Wheel of Heaven Translation",
+      "shortVersionTitle": "WoH, 2026",
+      "versionLicense": "CC0-1.0",
+      "wohCurated": true,
+      "translationProgram": true,
+      "slug": "kalpa-sutra-woh",
+      "code": "KALPA-WOH",
+      "tradition": "jain",
+      "order": 1,
+      "priority": 6,
+      "originalTitle": "Kappasutta / Kalpasūtra of Bhadrabāhu (Jinacaritra, selections)",
+      "originalLang": "pka",
+      "primaryLang": "pka",
+      "versionSource": "Hermann Jacobi (ed.), The Kalpasûtra of Bhadrabâhu, Leipzig 1879 (Abh. f. d. Kunde des Morgenlandes VII.1; Jacobi d. 1937, PD in DE and US) — archive.org kalpasutraofbhadrabahuhermannjacobi1879_202003_687_P (CC0 scan), hand-transcribed pp. 33-41; Jacobi's SBE 22 (1884, PD) as reference translation",
+      "translationNote": "Wheel of Heaven Translation from the Ardhamāgadhī Prakrit of the Śvetāmbara Kalpa Sūtra attributed to Bhadrabāhu. This pilot covers only the opening of the Jinacaritra: the fivefold homage and sūtras 1–30 in Hermann Jacobi's numbering (31 units). Mahāvīra descends from the great vimāna Puṣpottara into the womb of the brahmin woman Devānandā, Śakra sees the embryo from his heaven, praises the Jinas and rules that a Tīrthaṅkara cannot be born in a brahmin family, and the deva Hariṇaigameṣin carries the embryo to the womb of the kṣatriya woman Triśalā. The rest of the Kalpa Sūtra (Triśalā's dreams from sūtra 31, the later life of Mahāvīra, the other Jinas, the Sthavirāvalī and the Sāmācārī) is not translated. Prakrit text: Jacobi's 1879 Leipzig edition (Public Domain). English translation and notes CC0; reviewed and signed off 2026-11-29.",
+      "tags": [
+        "kalpa-sutra",
+        "jainism",
+        "mahavira",
+        "harinaigamesin",
+        "prakrit",
+        "ardhamagadhi",
+        "wheel-of-heaven-translation"
+      ],
+      "topics": [
+        "descent-from-heaven",
+        "embryo-transfer",
+        "divine-contact",
+        "world-ages"
+      ]
+    },
+    {
+      "collection": "woh-translations",
+      "author": "Wheel of Heaven Translation Program",
+      "publicationYear": 2026,
+      "availableLangs": [
+        "en",
+        "ja"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 2,
+      "paragraphs": 17,
+      "status": "partial",
+      "hasAudio": false,
+      "hasVideo": false,
+      "versionTitle": "Wheel of Heaven Translation",
+      "shortVersionTitle": "WoH, 2026",
+      "versionLicense": "CC0-1.0",
+      "wohCurated": true,
+      "translationProgram": true,
+      "slug": "kojiki-woh",
+      "code": "KOJ-WOH",
+      "tradition": "shinto",
+      "order": 1,
+      "priority": 6,
+      "originalTitle": "古事記 上卷 (Kojiki, Book I, sections 1–6)",
+      "originalLang": "ja",
+      "primaryLang": "ja",
+      "versionSource": "國史大系 第7巻 (経済雑誌社, 1898) — NDL Digital Collections pid 991097 (PDM); zh.wikisource 古事記/上卷 as cross-check; Chamberlain 1882 (PD) as reference translation",
+      "translationNote": "Wheel of Heaven Translation of the opening of the Kojiki (712), Chamberlain's sections I–II, from the original hybrid kanbun of the Kokushi Taikei edition (1898, public domain, National Diet Library): the kami who came into being in the Plain of High Heaven, the young land drifting like a jellyfish, and the seven generations of the age of the kami from Kuni-no-Tokotachi to Izanagi and Izanami. 17 clauses, with Ō no Yasumaro's own notes translated in place and notes on readings and variants. Sections III–VI (Onogoro, the union, the birth of the islands and of the many kami) are planned; the rest of the Kojiki is not translated.",
+      "tags": [
+        "kojiki",
+        "shinto",
+        "japanese",
+        "kanbun",
+        "wheel-of-heaven-translation"
+      ],
+      "topics": [
+        "creation",
+        "primordial-kami",
+        "divine-generations"
+      ]
+    },
+    {
+      "collection": "woh-translations",
+      "author": "Wheel of Heaven Translation Program",
+      "publicationYear": 2026,
+      "availableLangs": [
+        "en",
+        "lzh"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 30,
+      "status": "partial",
+      "hasAudio": false,
+      "hasVideo": false,
+      "versionTitle": "Wheel of Heaven Translation",
+      "shortVersionTitle": "WoH, 2026",
+      "versionLicense": "CC0-1.0",
+      "wohCurated": true,
+      "translationProgram": true,
+      "slug": "donggyeong-daejeon-woh",
+      "code": "DGDJ-WOH",
+      "tradition": "cheondogyo",
+      "order": 1,
+      "priority": 6,
+      "originalTitle": "東經大全 (Donggyeong Daejeon, 동경대전)",
+      "originalLang": "lzh",
+      "primaryLang": "lzh",
+      "versionSource": "東經大全, 1883 癸未仲夏 Gyeongju edition (Choe Si-hyeong) — Wikimedia Commons File:동경대전(東經大全) - 1.pdf (National Assembly Library copy; PD-South Korea; Choe Je-u d. 1864, Choe Si-hyeong d. 1898; US PD, pre-1930), hand-transcribed from the page images; zh.wikisource 東經大全 (1888 戊子版 text) as collation cross-check only",
+      "translationNote": "Podeok-mun (布德文, 'On Spreading Virtue'), the first piece of the Donggyeong Daejeon (東經大全), translated from the Classical Chinese. Choe Je-u (1824–1864), founder of Donghak (Eastern Learning, later Cheondogyo), tells how in the fourth month of 1860, during an illness, 'the words of some immortal' entered his ears; the speaker said the people of the world call it Sangje (上帝), gave him a spirit talisman named the medicine of the immortals and an incantation, and charged him to teach people and spread virtue. The text also weighs the Western Learning (Catholicism) and the fall of Beijing. Base text: the 1883 Gyeongju woodblock edition (public domain), read from a photographic facsimile in the National Assembly Library. The rest of the Donggyeong Daejeon is not translated.",
+      "tags": [
+        "donghak",
+        "cheondogyo",
+        "choe-je-u",
+        "korean",
+        "classical-chinese",
+        "wheel-of-heaven-translation"
+      ],
+      "topics": [
+        "divine-contact",
+        "revelation",
+        "world-renewal"
+      ]
+    },
+    {
+      "collection": "woh-translations",
+      "author": "Wheel of Heaven Translation Program",
+      "publicationYear": 2026,
+      "availableLangs": [
+        "en",
+        "lzh"
+      ],
+      "completeLangs": [
+        "en"
+      ],
+      "chapters": 1,
+      "paragraphs": 27,
+      "status": "partial",
+      "hasAudio": false,
+      "hasVideo": false,
+      "versionTitle": "Wheel of Heaven Translation",
+      "shortVersionTitle": "WoH, 2026",
+      "versionLicense": "CC0-1.0",
+      "wohCurated": true,
+      "translationProgram": true,
+      "slug": "samguk-yusa-woh",
+      "code": "SGYS-WOH",
+      "tradition": "korean",
+      "order": 1,
+      "priority": 6,
+      "originalTitle": "三國遺事 (Samguk yusa, 삼국유사), 卷一 紀異: 古朝鮮",
+      "originalLang": "lzh",
+      "primaryLang": "lzh",
+      "versionSource": "三國遺事 卷第一, 1512 正德 Gyeongju woodblock, Kyujanggak copy (National Treasure 306-2) — Wikimedia Commons File:三國遺事 卷第一 1512年 奎章閣本.pdf (PD; scan from the National Institute of Korean History), hand-transcribed from the page images; zh.wikisource Page: transcriptions as collation cross-check only",
+      "translationNote": "Wheel of Heaven Translation of the opening of the Records of Marvels (紀異) in the Samguk yusa (三國遺事, c. 1281) of the monk Iryeon (一然), translated from the Classical Chinese of the 1512 Gyeongju woodblock, Kyujanggak copy (public domain): Iryeon's preface defending the record of marvellous births, and the Old Joseon (古朝鮮) entry. Hwanung, secondary son of Hwanguk 桓囯 (as the print reads; most editions read Hwanin 桓因), descends to Mount Taebaek with three thousand followers and the masters of wind, rain and cloud, and founds Sinsi (神市); the bear who becomes a woman bears Dangun Wanggeom, founder of Joseon, who later becomes a mountain god. 27 verses with notes on the text, the 桓囯/桓因 crux and the reception of the story. The rest of the Samguk yusa is not translated. English translation and notes CC0.",
+      "tags": [
+        "samguk-yusa",
+        "iryeon",
+        "dangun",
+        "korean",
+        "classical-chinese",
+        "wheel-of-heaven-translation"
+      ],
+      "topics": [
+        "descent-from-heaven",
+        "founding-myth",
+        "divine-generations"
+      ]
     }
   ],
   "referenceFormats": {
@@ -11986,7 +12394,9 @@
     "egy": "Egyptian",
     "sa": "संस्कृतम् (Sanskrit)",
     "la": "Latina",
-    "syc": "ܣܘܪܝܝܐ (Syriac)"
+    "syc": "ܣܘܪܝܝܐ (Syriac)",
+    "lzh": "文言 (Classical Chinese)",
+    "pka": "Ardhamāgadhī Prakrit"
   },
   "statusCodes": {
     "complete": "Fully digitized and translated",

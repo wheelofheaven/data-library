@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "version": "1.1.0",
+  "scope": "donggyeong-daejeon-woh",
+  "description": "Per-translation glossary overlay for the Wheel of Heaven Translation of the Donggyeong Daejeon (東經大全) of Choe Je-u, 1883 Gyeongju edition (read from a photographic facsimile; see source-lzh-1.json source.edition). Chapter 1 = 布德文 Podeok-mun, DGDJ-1:1–30. The central production glossary (v6.0.0) has no Classical Chinese or Korean lemmata, so every lexical decision is logged here. Editor pass 2026-11-29 (v1.0.0): the 19 Translator entries are ratified, every rationale extended to the three-sentence minimum, and 6 entries added (verse division, presentation conventions, 法 'method', 爲 'serve', the v. 29 忘 reading, and a set of parse rulings). v1.1.0 (2026-11-29): reviewer revisions and founder rulings applied; v. 29 reads 忘 as printed (entry renamed mang-forget-dgdj-woh). Four English lines changed (vv. 15, 21, 28, 29), each backed by an entry here. Korean terms kept as names use Revised Romanization followed by the hanja with no brackets at first use (Cheonju 天主), the shared Korean convention. No Wheel of Heaven identification is made here: the 1860 speaker, the talisman and the medicine are rendered as the text names them. One structural comparison (the commissioning narrative, read as a call narrative) lives in commentary at DGDJ-1:15, labelled inferred; the v. 19 comparison was dropped by founder ruling. The speculative identifications declined are not entered here.",
+  "sourceLanguages": [
+    "lzh"
+  ],
+  "entries": [
+    {
+      "id": "korean-romanization-convention-dgdj-woh",
+      "source": "[Korean names and untranslated terms written in hanja: 天主, 上帝, 弓弓, 庚申, 布德文 …]",
+      "translit": "[Revised Romanization of Korean]",
+      "strongs": null,
+      "lemma": "convention for Sino-Korean terms kept untranslated in the English line",
+      "partOfSpeech": "transcription convention",
+      "literal": "the Korean (Sino-Korean) reading of the hanja",
+      "standardEnglish": "English studies of Donghak use McCune-Reischauer (Ch'ŏnju, Sangje, Tonghak) or Revised Romanization (Cheonju, Sangje, Donghak)",
+      "wohChoice": "Where a term is kept as a name, give its Korean reading in Revised Romanization, followed on its first occurrence in the chapter by the hanja with no brackets: Cheonju 天主, Sangje 上帝, gunggung 弓弓. Later occurrences give the romanization alone. Sexagenary (cyclical) years: lowercase RR followed by the hanja (the gyeongsin 庚申 year). Do not use Mandarin pinyin for Korean terms. Chinese persons and books named in a Chinese frame take Hanyu Pinyin without tone marks, with the Korean reading in square brackets at first use where English readers may know the figure by it (Li Si 李斯 [Korean I Sa]). Terms that have a plain English rendering (天命, 天道, 靈符, 呪文 …) are translated, not romanized; their Korean readings are recorded in this overlay only. Title spelling Podeok-mun follows _meta.json (hyphen keeps the morphemes; RR by pronunciation would give Podeongmun).",
+      "claim_type": "direct",
+      "rationale": "Choe Je-u was Korean and his terms are read in Korean by the tradition that uses the text; Revised Romanization is the official South Korean system and is already used in _meta.json (Donggyeong Daejeon, Podeok-mun, Sangje). Hanja on first use lets a reader check the line against the source. McCune-Reischauer is not used because the project's other Korean text (samguk-yusa-woh) and _meta.json use Revised Romanization, and pinyin would give the Korean scripture a Mandarin sound it never had. Format: shared Korean convention ratified by the founder on 2026-11-29 for this book and samguk-yusa-woh: hanja follow the romanized name with no brackets (Cheonju 天主; Hwanung 桓雄 in the sibling), replacing this book's earlier round-bracket form 'Cheonju (天主)'. Translated technical terms (the Great Ultimate, spirit talisman) take no hanja in the line; their hanja are in commentary and in this overlay.",
+      "appliesTo": [
+        "DGDJ-1:1#heading",
+        "DGDJ-1:1",
+        "DGDJ-1:10",
+        "DGDJ-1:13",
+        "DGDJ-1:17",
+        "DGDJ-1:27"
+      ],
+      "status": "ratified (Editor pass 2026-11-29); revised to the shared Korean convention by founder ruling 2026-11-29",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "cheonju-dgdj-woh",
+      "source": "天主",
+      "translit": "Cheonju (천주); Cheondogyo reads it Hanullim (한울님)",
+      "strongs": null,
+      "lemma": "the 'Lord of Heaven': Choe's name for the supreme being; also the Chinese/Korean Catholic name for God, which the Westerners invoke in v. 10",
+      "partOfSpeech": "noun (divine name)",
+      "literal": "heaven + lord, master",
+      "standardEnglish": "'the Lord of Heaven', 'God', 'Hanullim' (church reading)",
+      "wohChoice": "'Cheonju' in every occurrence, with the hanja at first occurrence (v. 1). The same rendering for Choe's own usage (vv. 1, 21) and the Westerners' (v. 10), because the text uses one word.",
+      "claim_type": "direct",
+      "rationale": "Keeping the name avoids importing either the Catholic 'God' or the later church reading 'Hanullim' into a text that writes 天主 for both its own and the Westerners' deity. Draft choice, flagged as an editorial question (options: Cheonju / the Lord of Heaven / Hanullim / God). Editor ruling 2026-11-29: ratified. 'The Lord of Heaven' is the standard English for 天主 and appears in commentary as the gloss; in the line it would read as a title rather than the name Choe shares with the Catholics, and 'God' would import the Western referent into vv. 1 and 21. Hanullim is the church's later reading and is reported in commentary only. Honorific blanks precede 天主 in the print at vv. 10 and 21 (not v. 1); they are not marked in the English (presentation-conventions-dgdj-woh).",
+      "appliesTo": [
+        "DGDJ-1:1",
+        "DGDJ-1:10",
+        "DGDJ-1:21"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "sangje-dgdj-woh",
+      "source": "上帝",
+      "translit": "Sangje (상제)",
+      "strongs": null,
+      "lemma": "the 'Lord on High': the name by which the speaker of 1860 says the people of the world call it",
+      "partOfSpeech": "noun (divine name, self-designation)",
+      "literal": "above, high + emperor, lord",
+      "standardEnglish": "'the Lord on High', 'Sangje', 'Shangdi', 'God'",
+      "wohChoice": "'Sangje' with the hanja at first occurrence (v. 13: 'The people of the world call me Sangje 上帝. Do you not know Sangje?'). No English gloss in the line; 'the Lord on High' is the gloss for commentary and apparatus.",
+      "claim_type": "direct",
+      "rationale": "The speaker gives this as the name people use for it, so it is kept as a name. Glossing it in the line ('Sangje, the Lord on High') would add words the text does not have. Flagged (options: Sangje / the Lord on High / Sangje with gloss). Editor ruling 2026-11-29: ratified. The speaker reports what 'the people of the world call me', so the line must keep a name to be accurate to that framing; 'the Lord on High' (Chinese Shangdi, the high god of the Shijing and Shujing) is the gloss in commentary. Whether Sangje and the Cheonju of vv. 1 and 21 are one being is a matter of interpretation; the text implies it and the tradition asserts it, and the line does not decide it.",
+      "appliesTo": [
+        "DGDJ-1:13"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "cheonmyeong-decree-of-heaven-dgdj-woh",
+      "source": "天命",
+      "translit": "cheonmyeong (천명)",
+      "strongs": null,
+      "lemma": "what Heaven ordains for the course of things and for human life",
+      "partOfSpeech": "noun phrase",
+      "literal": "Heaven's command / allotment",
+      "standardEnglish": "'the Mandate of Heaven' (political sense), 'Heaven's decree', 'the will of Heaven'",
+      "wohChoice": "'the decree of Heaven' in every occurrence.",
+      "claim_type": "direct",
+      "rationale": "Here 天命 governs seasons, rise and fall, and the conduct of the age, not a dynasty's right to rule, so 'Mandate of Heaven' would narrow it to the political sense. Flagged (options: decree of Heaven / Mandate of Heaven / command of Heaven / will of Heaven). Editor ruling 2026-11-29: ratified. 'Will of Heaven' would blur 天命 with 天主之意 'the will of Cheonju' (v. 10), which the text keeps distinct, and 'command' is narrower than the allotment sense. One rendering in all three verses.",
+      "appliesTo": [
+        "DGDJ-1:4",
+        "DGDJ-1:5",
+        "DGDJ-1:9"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "cheondo-way-of-heaven-dgdj-woh",
+      "source": "天道",
+      "translit": "cheondo (천도)",
+      "strongs": null,
+      "lemma": "the Way of Heaven: the regular course Heaven follows, which the sages set down and which people are to follow",
+      "partOfSpeech": "noun phrase",
+      "literal": "Heaven + way",
+      "standardEnglish": "'the Way of Heaven', 'the Heavenly Way'",
+      "wohChoice": "'the Way of Heaven' (capital W). Bare 道 in vv. 6–8 = 'the Way'. 道 of the Westerners (v. 10 行其道) = 'their Way'. Not romanized: the later church name Cheondogyo (天道敎, 1905) is not projected back into the line.",
+      "claim_type": "direct",
+      "rationale": "Standard rendering; capital W because v. 7 identifies 道 with 天道. Editor ruling 2026-11-29: ratified. Choe's own Nonhak-mun says 道雖天道 學則東學 'though the Way is the Way of Heaven, the learning is Eastern Learning', so 天道 is his name for the Way he teaches as well as the classical term; keeping it translated, not romanized, avoids reading the 1905 church name back into 1861.",
+      "appliesTo": [
+        "DGDJ-1:3",
+        "DGDJ-1:7"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "heaven-principle-virtue-dgdj-woh",
+      "source": "天理 / 天德",
+      "translit": "cheolli (천리) / cheondeok (천덕)",
+      "strongs": null,
+      "lemma": "the principle (pattern) of Heaven; the virtue of Heaven",
+      "partOfSpeech": "noun phrases",
+      "literal": "Heaven + principle; Heaven + virtue",
+      "standardEnglish": "'the principle of Heaven', 'heavenly principle'; 'the virtue of Heaven'",
+      "wohChoice": "天理 = 'the principle of Heaven'; 天德 = 'the virtue of Heaven'.",
+      "claim_type": "direct",
+      "rationale": "Literal and consistent with 天道/天命. Editor ruling 2026-11-29: ratified. 天理 is the Neo-Confucian 'principle' (li) and 'principle of Heaven' is its standard English; 'heavenly principle' was rejected only for consistency with 'the decree of Heaven' and 'the Way of Heaven'. 天德 'the virtue of Heaven' follows v. 7, which pairs it with 天道.",
+      "appliesTo": [
+        "DGDJ-1:5",
+        "DGDJ-1:7",
+        "DGDJ-1:9"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "dodeok-way-and-virtue-dgdj-woh",
+      "source": "道德",
+      "translit": "dodeok (도덕)",
+      "strongs": null,
+      "lemma": "the Way and its virtue, which v. 7 splits into 天道 and 天德",
+      "partOfSpeech": "noun (paired)",
+      "literal": "way + virtue",
+      "standardEnglish": "'morality', 'the Way and virtue', 'the Way and its Power'",
+      "wohChoice": "'the Way and virtue' in every occurrence (vv. 6, 21, 27); v. 7 'The Way is the Way of Heaven; virtue is the virtue of Heaven'.",
+      "claim_type": "direct",
+      "rationale": "v. 7 takes the compound apart, so the modern sense 'morality' would hide the text's own analysis. Flagged. Editor ruling 2026-11-29: ratified, including the draft's literal 'learning became the Way and virtue' in v. 6, which keeps the parallel with 人成君子 'people became noble persons'. The alternative 'learning was perfected in the Way and virtue' is equally possible and is noted here only; the Laozi title sense 'the Way and its Power' is not used because the text is Confucian in register.",
+      "appliesTo": [
+        "DGDJ-1:6",
+        "DGDJ-1:7",
+        "DGDJ-1:8",
+        "DGDJ-1:21",
+        "DGDJ-1:27"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "gunja-noble-person-dgdj-woh",
+      "source": "君子",
+      "translit": "gunja (군자)",
+      "strongs": null,
+      "lemma": "the Confucian ideal person of moral cultivation",
+      "partOfSpeech": "noun",
+      "literal": "son of a lord",
+      "standardEnglish": "'superior man', 'gentleman', 'noble person', 'exemplary person'",
+      "wohChoice": "'noble person(s)'.",
+      "claim_type": "direct",
+      "rationale": "Gender-neutral and current English for the Confucian ideal; 'superior man' is dated. Flagged. Editor ruling 2026-11-29: ratified. 'Gentleman' now suggests class and manners rather than moral cultivation, and 'superior man' (Legge's term) is both dated and gendered. 'Noble person' gives the moral, not the social, sense in plain current English.",
+      "appliesTo": [
+        "DGDJ-1:6",
+        "DGDJ-1:8"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "seodo-western-way-dgdj-woh",
+      "source": "西道 / 西學 / 西洋",
+      "translit": "seodo (서도) / seohak (서학) / seoyang (서양)",
+      "strongs": null,
+      "lemma": "the Western Way / Western Learning, i.e. Catholicism as known in Korea; 西洋 the West (lit. 'Western Ocean')",
+      "partOfSpeech": "noun",
+      "literal": "west + way; west + learning; west + ocean",
+      "standardEnglish": "'Western Learning', 'Catholicism', 'the Western Way'; 西洋 'the West', 'the Western Ocean'",
+      "wohChoice": "西道 = 'the Western Way'; 西學 (not in ch. 1; Nonhak-mun) = 'Western Learning'; 西洋 = 'the West' (西洋之人 'the people of the West'). The identification with Catholicism belongs in commentary, not in the line.",
+      "claim_type": "direct",
+      "rationale": "Literal renderings; the referent (Catholic Christianity) is a historical identification for commentary. Editor ruling 2026-11-29: ratified. 'The Western Ocean' is the etymology of 西洋, not its 19th-century sense, which is 'the West'. Choe's Nonhak-mun (道稱西道 學稱天主 敎則聖敎) confirms that 西道 is his name for Catholicism; that identification is stated in commentary at v. 10, not in the line. 堂 in v. 10 stays 'halls' (churches in commentary).",
+      "appliesTo": [
+        "DGDJ-1:10",
+        "DGDJ-1:16",
+        "DGDJ-1:24"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "yeongbu-spirit-talisman-dgdj-woh",
+      "source": "靈符 / 符",
+      "translit": "yeongbu (영부) / bu (부)",
+      "strongs": null,
+      "lemma": "the talisman given in 1860, a written figure that is drawn and swallowed",
+      "partOfSpeech": "noun",
+      "literal": "spirit, numinous + tally, talisman",
+      "standardEnglish": "'spiritual talisman', 'sacred talisman', 'talisman'",
+      "wohChoice": "靈符 = 'spirit talisman'; bare 符 referring back to it = 'talisman'.",
+      "claim_type": "direct",
+      "rationale": "靈 'spirit, numinous' is kept as 'spirit' rather than the evaluative 'sacred'. Flagged. Editor ruling 2026-11-29: ratified. 'Sacred' is an evaluation and 'spiritual' suggests an inner state; 'spirit talisman' keeps 靈 as the word for the numinous that it is in 降靈 'bringing down the spirit' (Nonhak-mun). Choe's Sudeok-mun calls the same object 不死之藥 'the medicine of no-death', so the talisman and the 'medicine of the immortals' (v. 17) are one thing in his usage; commentary says so.",
+      "appliesTo": [
+        "DGDJ-1:17",
+        "DGDJ-1:18",
+        "DGDJ-1:19"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "jumun-incantation-dgdj-woh",
+      "source": "呪文",
+      "translit": "jumun (주문)",
+      "strongs": null,
+      "lemma": "the incantation (a recited formula) given with the talisman",
+      "partOfSpeech": "noun",
+      "literal": "spell + text",
+      "standardEnglish": "'incantation', 'sacred formula', 'mantra', 'spell'",
+      "wohChoice": "'incantation'.",
+      "claim_type": "direct",
+      "rationale": "Standard rendering; neutral between 'prayer' and 'spell'. Editor ruling 2026-11-29: ratified. The formula itself is twenty-one characters (三七其字, Sudeok-mun), given in the book's 呪文 section and glossed word by word in Nonhak-mun; it will be translated with that chapter. 'Mantra' would import a Buddhist term and 'spell' a pejorative one.",
+      "appliesTo": [
+        "DGDJ-1:18"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "gunggung-dgdj-woh",
+      "source": "弓弓 / 弓乙",
+      "translit": "gunggung (궁궁) / gungeul (궁을)",
+      "strongs": null,
+      "lemma": "the second shape of the talisman (v. 17); 弓乙 is the related figure in other Donghak texts",
+      "partOfSpeech": "noun (figure name)",
+      "literal": "bow-bow; bow + the cyclical sign eul",
+      "standardEnglish": "usually left untranslated ('kunggung', 'gunggung'); sometimes 'two bows', 'bow-bow'",
+      "wohChoice": "Romanize: 'gunggung 弓弓' at first occurrence; 弓乙 'gungeul 弓乙' when it occurs in later chapters. Never translate in the line.",
+      "claim_type": "direct",
+      "rationale": "The figure's meaning (prophetic Jeonggam-rok usage, the shape of the character 心, etc.) is contested and belongs in commentary. Editor ruling 2026-11-29: ratified. Choe's Sudeok-mun gives the related figure 弓乙 as the shape of 'the medicine of no-death', which confirms that 弓弓/弓乙 name a drawn figure in his own usage; the Jeonggam-rok association is reported in commentary as commonly made, not verified here. 'Two bows' or 'bow-bow' would assert a pictorial reading the text does not explain.",
+      "appliesTo": [
+        "DGDJ-1:17"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "seon-immortal-dgdj-woh",
+      "source": "仙 / 僊 (仙語, 仙藥, 僊藥)",
+      "translit": "seon (선); seoneo (선어); seonyak (선약)",
+      "strongs": null,
+      "lemma": "immortal, transcendent being; 仙語 an immortal's words; 仙藥/僊藥 the medicine of the immortals",
+      "partOfSpeech": "noun / attributive",
+      "literal": "immortal",
+      "standardEnglish": "'immortal', 'transcendent', 'divine'; 仙藥 'elixir', 'elixir of immortality', 'medicine of the immortals'",
+      "wohChoice": "仙/僊 = 'immortal'; 仙語 = 'the words of some immortal' (v. 12 有何仙語); 仙藥 and 僊藥 = 'the medicine of the immortals'. The two printed glyphs are rendered identically (they are variant forms of one word).",
+      "claim_type": "direct",
+      "rationale": "'Elixir of immortality' adds the idea of conferring immortality, which the compound does not state. Flagged. Editor ruling 2026-11-29: ratified. 'The words of some immortal' (v. 12) stays exactly to 有何仙語: the text names no visible speaker, and the line must not supply one. 'Elixir' is avoided because it is a later chemical-alchemical word. Kangxi Dictionary s.v. 僊: 《集韻》同仙, so the two printed glyphs are one word and get one rendering.",
+      "appliesTo": [
+        "DGDJ-1:12",
+        "DGDJ-1:17",
+        "DGDJ-1:19"
+      ],
+      "status": "ratified (Editor pass 2026-11-29); rationale revised after review",
+      "lexiconRef": "Kangxi Dictionary (PD; zh.wikisource transcription), s.v. 仙 (人部三畫: 《釋名》老而不死曰仙 … 亦作僲) and s.v. 僊 (人部十一畫: 《集韻》同仙), checked 2026-11-29. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "podeok-spreading-virtue-dgdj-woh",
+      "source": "布德",
+      "translit": "podeok (포덕)",
+      "strongs": null,
+      "lemma": "to spread virtue: the commission named in v. 18 and the title of the piece",
+      "partOfSpeech": "verb-object compound",
+      "literal": "spread + virtue",
+      "standardEnglish": "'spreading virtue', 'propagating virtue', 'spreading the faith'",
+      "wohChoice": "'spread virtue'; title 布德文 = 'Podeok-mun 布德文: On Spreading Virtue'.",
+      "claim_type": "direct",
+      "rationale": "Literal; the church sense 'propagation of the faith' is later. Editor ruling 2026-11-29: ratified. In v. 18 布德天下 is the speaker's charge, and Nonhak-mun repeats it (正其法布德), so the title names the commission the text records. The later church sense 'propagating the faith' (and the Cheondogyo calendar era 布德, which counts 1860 as year 1; cf. the 布德四十八年 = 1907 imprint noted in the source file) is recorded here only and not used in the line.",
+      "appliesTo": [
+        "DGDJ-1:1#heading",
+        "DGDJ-1:18"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "boguk-anmin-dgdj-woh",
+      "source": "輔國安民",
+      "translit": "boguk anmin (보국안민)",
+      "strongs": null,
+      "lemma": "to support the state and give peace to the people (later a Donghak slogan)",
+      "partOfSpeech": "four-character phrase",
+      "literal": "assist + state; pacify + people",
+      "standardEnglish": "'support the nation and secure the people', 'protect the nation and give peace to the people'",
+      "wohChoice": "'to support the country and give peace to the people'.",
+      "claim_type": "direct",
+      "rationale": "Literal; 輔 'support, assist' rather than 'protect' (保國 is a different phrase). Editor ruling 2026-11-29: ratified. The later use of the phrase as a Donghak and 1894 watchword is stated in commentary; in the line it is a rhetorical question with no programme attached, and the English keeps it that way.",
+      "appliesTo": [
+        "DGDJ-1:25"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "siun-turn-of-the-times-dgdj-woh",
+      "source": "時運",
+      "translit": "siun (시운)",
+      "strongs": null,
+      "lemma": "the movement or fortune of the times",
+      "partOfSpeech": "noun",
+      "literal": "time + revolving, fortune",
+      "standardEnglish": "'the fortune of the times', 'the destiny of the age', 'the turning of the times'",
+      "wohChoice": "'the turn of the times'.",
+      "claim_type": "direct",
+      "rationale": "運 is movement/revolution as well as fortune; 'turn' keeps both without supplying a cosmology. Any cyclical (Wheel of Heaven) reading belongs in commentary. Flagged. Editor ruling 2026-11-29: ratified. 'Destiny of the age' would add fatalism the word need not carry. Any comparison with cyclical world-age schemes, including the Wheel of Heaven's, is a matter for commentary and is not made in this chapter.",
+      "appliesTo": [
+        "DGDJ-1:26"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "cheonha-all-under-heaven-dgdj-woh",
+      "source": "天下",
+      "translit": "cheonha (천하)",
+      "strongs": null,
+      "lemma": "the world, the realm under heaven",
+      "partOfSpeech": "noun",
+      "literal": "under heaven",
+      "standardEnglish": "'the world', 'the empire', 'all under heaven'",
+      "wohChoice": "'all under heaven' in every occurrence.",
+      "claim_type": "direct",
+      "rationale": "Keeps the v. 24 ambiguity open (the whole world, or China after the 1860 fall of Beijing). Flagged. Editor ruling 2026-11-29: ratified. In v. 24 the referent is very probably China after the fall of Beijing in October 1860, because Nonhak-mun's parallel passage says 中國燒滅 'China has been burnt and destroyed'; the line still says 'all under heaven', because that is what Podeok-mun writes, and commentary gives the identification.",
+      "appliesTo": [
+        "DGDJ-1:1",
+        "DGDJ-1:10",
+        "DGDJ-1:18",
+        "DGDJ-1:24"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "johwa-creative-transformation-dgdj-woh",
+      "source": "造化",
+      "translit": "johwa (조화)",
+      "strongs": null,
+      "lemma": "the making and transforming of things; creation",
+      "partOfSpeech": "noun",
+      "literal": "make + transform",
+      "standardEnglish": "'creation', 'creative power', 'creation and transformation'",
+      "wohChoice": "'creative transformation'.",
+      "claim_type": "direct",
+      "rationale": "Keeps both characters; 'creation' alone drops 化. Flagged. Editor ruling 2026-11-29: ratified. Choe's own gloss in Nonhak-mun, 造化者 無爲而化也 'johwa is transforming without acting', shows that 化 carries weight in his usage, which 'creation' alone would lose. 'Creative power' would turn a process into an attribute.",
+      "appliesTo": [
+        "DGDJ-1:1"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "taegeuk-great-ultimate-dgdj-woh",
+      "source": "太極",
+      "translit": "taegeuk (태극)",
+      "strongs": null,
+      "lemma": "the Great Ultimate of Neo-Confucian cosmology, and its diagram",
+      "partOfSpeech": "noun",
+      "literal": "great + ultimate, ridge-pole",
+      "standardEnglish": "'the Great Ultimate', 'taiji', 'taegeuk'",
+      "wohChoice": "'the Great Ultimate'.",
+      "claim_type": "direct",
+      "rationale": "Standard English; the hanja is not added because it is a translated term. Flagged together with the romanization convention. Editor ruling 2026-11-29: ratified. 'The Great Ultimate' is the established English for 太極 in studies of Neo-Confucianism (Zhou Dunyi's Taiji tu), and the romanization taegeuk would make the line depend on the modern Korean flag for recognition. The diagram sense is explained in commentary.",
+      "appliesTo": [
+        "DGDJ-1:17"
+      ],
+      "status": "ratified (Editor pass 2026-11-29)",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "verse-division-dgdj-woh",
+      "source": "[布德文, unpunctuated print, PDF pp. 7–10]",
+      "translit": "[sense-cut verse division, DGDJ-1:1–30]",
+      "strongs": null,
+      "lemma": "the verse division of chapter 1",
+      "partOfSpeech": "structural convention",
+      "literal": "the print has no numbering or punctuation; 30 sense-units cut by the acquisition agent",
+      "standardEnglish": "modern editions punctuate or number the text (the Cheondogyo church's numbered division, 1961 and later, is copyrighted and was not consulted)",
+      "wohChoice": "Keep the 30 sense-cuts of source-lzh-1.json unchanged; no merge, no split. refIds DGDJ-1:1–30 are proposed as final at sign-off.",
+      "claim_type": "direct",
+      "rationale": "The Translator raised merging short units (v. 14 問其所然 into v. 13 or 15; v. 5 into v. 4; v. 7 into v. 6; v. 28 into v. 27). None is merged. Short dialogue turns (vv. 14, 16) are kept as their own verses because each is a change of speaker, and a speaker change is the clearest unit a reader can check against the source; the argument pairs (vv. 4–5, 6–7) are separate sentences in the Chinese, each ending in its own particle or closure. Verses 27 and 28 are separate claims (the slanderers; the worthy) and the contrast is clearer as two verses. One boundary is debatable: 1888 punctuation reads 天道之常。然一動一靜 (然 opening v. 4), where this file ends v. 3 with the compound 常然 'constant course' (attested in Zhuangzi 駢拇: 天下有常然); the sense is unchanged and the verse strings belong to the source file, which the Editor does not edit, so the cut stays and the alternative is in commentary at v. 3. An independent re-cut against a scholarly division can be done later without changing the English, but refIds should then be frozen at sign-off.",
+      "appliesTo": [
+        "DGDJ-1:3",
+        "DGDJ-1:4",
+        "DGDJ-1:5",
+        "DGDJ-1:6",
+        "DGDJ-1:7",
+        "DGDJ-1:14",
+        "DGDJ-1:27",
+        "DGDJ-1:28"
+      ],
+      "status": "added (Editor pass 2026-11-29)",
+      "lexiconRef": "Collation of cut points against the punctuated 1888 Muja text on zh.wikisource (PD text), 2026-11-29; Zhuangzi 駢拇 for 常然."
+    },
+    {
+      "id": "presentation-conventions-dgdj-woh",
+      "source": "[曰 without subject; honorific blanks (擡頭 spacing) before 天主 / 上帝; supplied words]",
+      "translit": "[presentation conventions]",
+      "strongs": null,
+      "lemma": "speaker attribution, honorific spacing and square brackets in the English line",
+      "partOfSpeech": "presentation convention",
+      "literal": "曰 'said' with no expressed subject (vv. 13, 15, 16, 17); blank cells before 天主 (vv. 10, 21) and before the first 上帝 (v. 13)",
+      "standardEnglish": "translations supply 'he said' / 'the voice said', and do not mark honorific spacing",
+      "wohChoice": "(1) Supply 'it said' for the speaker (vv. 13, 15, 17) and 'I said' for Choe (v. 16). (2) Do not mark honorific blanks in the English; record them in verse notes and commentary (vv. 1, 10, 13, 21). (3) Square brackets mark words supplied by the translator and nothing else (v. 24 '[the teeth are cold]'). (4) 僊藥 / 仙藥 are rendered identically; the variants stay in the source text and commentary.",
+      "claim_type": "direct",
+      "rationale": "'It said' refers back to the 'words of some immortal' of v. 12 without giving the speaker a gender or a body the text does not give; 'he said' would personalise it and 'the voice said' would add a noun the text does not use. A bare 'said:' would leave the English ungrammatical at v. 13 and ambiguous at v. 16, where the speaker changes. Honorific blanks are a scribal courtesy of the print, not words; marking them typographically in the line would look like a lacuna, so they belong to the apparatus. Square brackets are kept for supplied words only, so a reader can always tell translation from supplement; the v. 24 completion of the proverb is the only bracket in the chapter after the v. 29 ruling.",
+      "appliesTo": [
+        "DGDJ-1:10",
+        "DGDJ-1:13",
+        "DGDJ-1:15",
+        "DGDJ-1:16",
+        "DGDJ-1:17",
+        "DGDJ-1:21",
+        "DGDJ-1:24"
+      ],
+      "status": "added (Editor pass 2026-11-29)",
+      "lexiconRef": "Print spacing as recorded in source-lzh-1.json verse notes (second-reader proofread, 400-dpi page images)."
+    },
+    {
+      "id": "beop-method-dgdj-woh",
+      "source": "法",
+      "translit": "beop (법)",
+      "strongs": null,
+      "lemma": "the teaching-and-practice the speaker charges Choe to teach (v. 15 敎人此法)",
+      "partOfSpeech": "noun",
+      "literal": "pattern, rule, method; (Buddhist) dharma",
+      "standardEnglish": "'law', 'method', 'teaching', 'dharma'",
+      "wohChoice": "'method' (v. 15 'to teach people this method'). Changed from the draft's 'law'.",
+      "claim_type": "direct",
+      "rationale": "法 covers 'rule, law' and 'method, technique'; which sense applies depends on what the word refers to. In Choe's own usage it refers to practice: Nonhak-mun speaks of 降靈之法 'the method of bringing down the spirit' and 正其法布德 'set right the method and spread virtue', and the Translator's 'law' would suggest a code of rules, which the text never gives. 'Teaching' would double 敎 'teach' in the same clause ('teach people this teaching'), and 'dharma' imports a Buddhist frame. 'Method' is a standard dictionary sense of 法 and keeps the practical meaning.",
+      "appliesTo": [
+        "DGDJ-1:15"
+      ],
+      "status": "added (Editor pass 2026-11-29); English changed at DGDJ-1:15",
+      "lexiconRef": "Editor check 2026-11-29: standard sense, checked against Choe's own usage in the 1888 Muja text of the Donggyeong Daejeon (zh.wikisource, PD text). No dictionary entry was consulted for this lemma; Morohashi (copyrighted) and Giles 1912 / Couvreur (PD) were not accessed in this pass. Romanization: Revised Romanization of Korean (2000)."
+    },
+    {
+      "id": "wi-serve-dgdj-woh",
+      "source": "爲 (敎人爲我; 至爲天主)",
+      "translit": "wi (위)",
+      "strongs": null,
+      "lemma": "爲 as a verb 'act for, serve' with a divine object",
+      "partOfSpeech": "verb",
+      "literal": "do, act; act for, on behalf of",
+      "standardEnglish": "'for (the sake of)', 'serve', 'worship', 'be devoted to'",
+      "wohChoice": "'serve': v. 18 敎人爲我 'teach people to serve me'; v. 21 至爲天主者 'those who served Cheonju to the utmost' (changed from the draft's 'utterly devoted to Cheonju').",
+      "claim_type": "inferred",
+      "rationale": "爲 with a personal object can mean 'for the sake of' (preposition) or 'act for, serve' (verb); in 敎人爲我 the verbal reading makes 爲我 what the people are taught, which suits the parallel with 濟人疾病 'save people from sickness', and in 至爲天主 'to the utmost' needs a verb to qualify. Choe's own usage settles the sense: the beginner's incantation is 爲天主顧我情, and Nonhak-mun explains the incantation as 至爲天主之字 'the words of serving Cheonju to the utmost', the same phrase as v. 21. One English verb is therefore used in both verses, so that the reader can see the commission (v. 18) and its fulfilment (v. 21) in the same word. 'Worship' is rejected as narrower than 爲 and as importing a cultic sense the text does not specify; the reading is labelled inferred because 'for my sake' remains grammatically possible in v. 18.",
+      "appliesTo": [
+        "DGDJ-1:18",
+        "DGDJ-1:21"
+      ],
+      "status": "added (Editor pass 2026-11-29); English changed at DGDJ-1:21",
+      "lexiconRef": "Internal evidence: 初學呪文 爲天主顧我情 and Nonhak-mun 至爲天主之字 (1888 Muja text, zh.wikisource, PD text), checked 2026-11-29."
+    },
+    {
+      "id": "mang-forget-dgdj-woh",
+      "source": "忘 (as printed), v. 29 世則無奈忘 略記出",
+      "translit": "mang (망)",
+      "strongs": null,
+      "lemma": "忘 'forget', read as printed: 世則無奈忘 'as for the world, there is no way to forget it'",
+      "partOfSpeech": "verb",
+      "literal": "忘 'forget'",
+      "standardEnglish": "no PD English translation; the draft had 'Forgetting [myself], I have briefly written this out'; the Editor's interim line read 妄 'I have presumed to set this down in brief'",
+      "wohChoice": "'I cannot put it out of mind, and so I set this down in brief' (v. 29), following the 1888 Wikisource division 世則無奈忘！略記出. No substitution; the source text is not emended. The homophone reading 妄 'presumptuously' is recorded in commentary as the alternative.",
+      "claim_type": "inferred",
+      "rationale": "The 1883 print and the 1888 text both have 忘 'forget'. Read as printed, 世則無奈忘 'as for the world, there is no way to forget it' closes the lament, and 略記出 'I set this down in brief' is a complete predicate with the subject omitted, as usual; the clause therefore needs no emendation, and the reviewer's objection to the Editor's earlier claim (that the as-printed parse leaves 略記出 without an introducing word) is upheld: that claim was not grammatical. 忘 and 妄 are homophones in Sino-Korean (both mang 망), and the Kangxi Dictionary records a reading of 忘 'pronounced like 妄' (巫放切 … 音妄) and of 妄 'pronounced like 亡' (武方切 … 音亡); this shows homophony only, not a recorded interchange in this text, so the 妄 reading ('I have presumed to set this down') is kept as the alternative in commentary. Founder ruling 2026-11-29: read 忘 as printed. Labelled inferred because the division of the unpunctuated clause and the English phrasing of 無奈忘 are editorial choices.",
+      "appliesTo": [
+        "DGDJ-1:29"
+      ],
+      "status": "revised 2026-11-29 after review (renamed from mang-presume-dgdj-woh); founder ruling 2026-11-29: 忘 read as printed; English changed at DGDJ-1:29",
+      "lexiconRef": "Kangxi Dictionary (PD; zh.wikisource transcription) s.v. 忘 (心部三畫) and s.v. 妄 (女部三畫), checked 2026-11-29; 1888 Muja text punctuation (zh.wikisource). Modern Korean annotated editions were not consulted."
+    },
+    {
+      "id": "parse-rulings-dgdj-woh",
+      "source": "[clause-level parses: vv. 2, 3, 10, 11, 19, 22, 24, 28]",
+      "translit": "[parse rulings]",
+      "strongs": null,
+      "lemma": "Editor rulings on ambiguous clause structure in chapter 1",
+      "partOfSpeech": "syntactic rulings",
+      "literal": "see wohChoice, verse by verse",
+      "standardEnglish": "no PD English translation exists to compare",
+      "wohChoice": "v. 2 無爲而化: literal 'transformation that comes about without action', both readings left open (draft kept). v. 3: 常然 'constant course' as a compound (draft kept; 1888 alternative 常。然 in commentary). v. 10: 以爲天主之意 governs the report, 'holding it to be the will of Cheonju, do not take wealth and honour, yet attack and take all under heaven' (draft kept). v. 11: 'It is so; but how can it be so?' (draft kept; Analects 14.13 (Legge 14.14) echo in commentary). v. 19: 書 as verb, 'wrote it out and swallowed it' (draft kept; 符書 'talisman-writing' in commentary). v. 22: 受人 'the one who receives it' (draft kept; 'Cheonju accepting' in commentary). v. 24: 'all under heaven', bracketed proverb completion, conditional 'if' (draft kept; China identification in commentary). v. 28: 不然 refers back to the slanderers' behaviour, 'perhaps it will not be so with them' (changed from the draft's literal 'perhaps it is not so').",
+      "claim_type": "inferred",
+      "rationale": "The print is unpunctuated, so every clause boundary and every attachment in these verses is an editorial decision; the rulings are recorded together so the Reviewer can audit them in one place. Seven of the eight confirm the Translator's draft, because in each case the draft either keeps both readings open (vv. 2, 24) or takes the reading the surrounding sentences require (vv. 10, 11, 19, 22), and the alternative is given in commentary. The one change is v. 28: the draft's 'perhaps it is not so' left 不然 without a subject, while the contrast with v. 27 (people who hear and slander, 不順道德) and the 而 'and yet' that opens v. 29 show that 不然 describes how the worthy will behave, not their verdict on the teaching. The rulings are labelled inferred because each rests on context, not on an explicit grammatical marker.",
+      "appliesTo": [
+        "DGDJ-1:2",
+        "DGDJ-1:3",
+        "DGDJ-1:10",
+        "DGDJ-1:11",
+        "DGDJ-1:19",
+        "DGDJ-1:22",
+        "DGDJ-1:24",
+        "DGDJ-1:28"
+      ],
+      "status": "added (Editor pass 2026-11-29); English changed at DGDJ-1:28",
+      "lexiconRef": "Collation against the punctuated 1888 Muja text (zh.wikisource, PD text); Analects 14.13; Laozi 57; Zuozhuan Duke Xi 5; Zhuangzi 駢拇. Checked 2026-11-29."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.1.0",
+      "date": "2026-11-29",
+      "by": "Coordinator (claude-opus-5-5), applying founder sign-off",
+      "note": "mang-presume-dgdj-woh renamed mang-forget-dgdj-woh and rewritten (founder: read 忘 as printed); seon-immortal internal parenthesis removed; korean-romanization-convention moved to the shared Korean convention (hanja without brackets; lowercase RR + hanja for cyclical years; pinyin with a one-time Korean bracket for Chinese figures); parse-rulings Analects numbering note."
+    }
+  ]
+}
