@@ -1,0 +1,1329 @@
+{
+  "schemaVersion": 2,
+  "bookSlug": "genesis-woh",
+  "chapter": 9,
+  "basedOn": {
+    "translationVersion": "1.1.0",
+    "layer2Digest": "sha256:b416786d4742ba57dfa0b034fe24bf3a9bab05f5ada703c4007436855d033acd",
+    "canonMapVersion": "1.1.0"
+  },
+  "lens": {
+    "track": "lens",
+    "version": "1.0.0",
+    "status": "stable",
+    "modelDrafts": [
+      "claude-opus-5-5 (lens writer)",
+      "claude-opus-5-5 (lens editor)",
+      "claude-opus-5-5 (decoded reading writer)"
+    ],
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as lens reviewer",
+      "reviewedAt": "2026-11-28T17:26:14Z",
+      "reviewedVersion": "0.2.0",
+      "method": "Initial verdicts were formed before opening chapter-9-editor-report.md. Inputs: lenses/chapter-9.json; layer 1-2 genesis-woh/chapter-9.json and the cross-referenced verses (1:20, 1:28, 1:30, 4:2, 5:1, 5:29, 5:32, 6:10, 6:18, 7:6, 8:17, 10:6, 10:19, 11:11, 11:13, 17:11, 24:27, 25:7, 27:3, 48:22); canon-map.json (9:1-29 entries); the decoding glossary (elohim, yhwh incl. the 9:26 variant, tevah) and decoded/decoded-verses-6-9.txt. Unit references are 1-based (M = Meaning card by verse; N pXsY = note paragraph X, segment Y within the passage). Every canon citation was re-derived from the-book-which-tells-the-truth/chapter-2.json in French and in the project English: 2:25, 2:27, 2:49, 2:53, 2:55, 2:57, 2:58, 2:62, 2:64, 2:65, 2:66, 2:68. Every quotation matched verbatim. LWTE-1:69 (EN, FR) and LWTE-2:23-29 were read. TBWTT and ETTMTTP were grepped for any Genesis 9 quotation, rainbow, Ham, Canaan, Shem and Japheth: there is no hit in dictated text, so the silence markers are confirmed. Sources verified on Sefaria (API v3): Genesis Rabbah 36:3, 36:7, 36:8; Sanhedrin 56a, 56b, 57a, 57b, 59a, 70a; Ramban on 9:12 (Chavel); Onkelos 9:27; Rashi 9:24. Verified bibliographically on Crossref: Goldenberg (DOI 10.1515/9781400828548) and Haynes (DOI 10.1093/0195142799.001.0001). Lev 17:11-14, 18:6-19, Deut 12:23, Exod 31:13 and Acts 15:20, 29 were checked from reviewer knowledge (the editor verified them on Sefaria and in acts/chapter-15.json). Core records were read from the origin/main export: 0001@0.2.2, 0009@0.1.1, 0010@0.2.0 (statement, scope, exclusions incl. the not-an-oath exclusion). Also read: ADR 0018 and ADR 0019 (core origin/main decisions/). Labels were checked against .claude/rules/content.md and the stable chapters 4-5 (labels and reviewer reports). Consistency was checked against chapter-6.json and chapter-8.json (2:57, 2:58, 2:64, 2:66 wording).",
+      "counts": {
+        "approve": 54,
+        "revise": 3,
+        "flag-for-human": 1
+      },
+      "verdicts": [
+        {
+          "unit": "gen-9-blessing-and-rules",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:1 and 9:7 comments (TBWTT-2:64); 9:2-3, 9:6 silent; 9:4-5 opinion (LWTE-1:69)"
+          ],
+          "reasoning": "9:1-7 is the standard unit, bracketed by the fruitful-and-multiply charge. canonCoverage 'comments' is right: the map lists TBWTT-2:64 as a comment on 9:1 and 9:7. The silent stretch 9:2-6 has its own marker (N p2s1)."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:8-11 comments (TBWTT-2:66); 9:12-17 silent ('Rainbow sign: canon silent')",
+            "grep of TBWTT and ETTMTTP for Genèse IX / arc-en-ciel / rainbow: no hit"
+          ],
+          "reasoning": "The divine speech 9:8-17 is one unit. 'comments' matches the map, and the bow has its own silence marker (N p3s1). No dictated text quotes Genesis 9 or mentions the rainbow, so the marker is true."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:18-29 silent",
+            "grep of TBWTT and ETTMTTP for Cham/Canaan/Japhet/Sem: no hit"
+          ],
+          "reasoning": "'silent' is right; the marker is the first note segment, word for word as the brief requires. The title names Canaan as the one cursed, which is accurate and heads off the 'curse of Ham' misreading."
+        },
+        {
+          "unit": "gen-9-death-of-noah",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:18-29 silent"
+          ],
+          "reasoning": "The silence marker is present. The canon is cited only in a segment labelled inferred (N p1s3)."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/M 9:1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64 (EN and FR verified)",
+            "Hebrew 9:1 vaybarekh elohim ... peru u-revu u-mil'u et-ha-arets"
+          ],
+          "reasoning": "First mention in the chapter uses 'those who came from the sky'. The 2:64 quotation is verbatim. 'the creators' is the Messages' own word, used inside reported canon content. Framework with basis canon is consistent with ch8 M 8:15-16, where 2:64 tells the same moment. The editor was right to drop 0010: the request to work and multiply is not the 0010 proposition. Strongest refutation: 2:64 does not quote 9:1 and adds work and gratitude. N p1s3-p1s4 disclose both points, and the 'In the Messages' account' framing keeps the verse and the paragraph apart."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/M 9:2-3",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:2 mora'akhem ve-chittekhem; 9:3 ke-yereq esev",
+            "1:29-30"
+          ],
+          "reasoning": "A plain retelling. 'Widened to meat' is accurate (the plants are not withdrawn). Direct, like the plain units of ch4 (4:2, 4:8, 4:18)."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/M 9:4",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:4 akh basar be-nafsho damo lo tokhelu"
+          ],
+          "reasoning": "Plain retelling; direct."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/M 9:5",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:5 edrosh / edreshennu / edrosh; mi-yad ish achiv",
+            "ch4 M 4:6-7, 4:9-16; ch5 M 5:2, 5:21-24 (stable, inferred)"
+          ],
+          "reasoning": "Inferred only because the speaker is decoded as 'the Sky People'. Chapters 4-5 label such units inferred (stable precedent; 4:25 is the one exception, see outsideScopeNotes). The retelling is faithful."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/M 9:6",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:25 « créer un homme comme nous artificiellement »",
+            "TBWTT-2:27",
+            "woh-claim-0001@0.2.2",
+            "ch5 M 5:1 (stable, framework; reviewer and founder 2026-11-28)",
+            "Clines, 'The Image of God in Man', TynBul 19 (1968)"
+          ],
+          "reasoning": "'As people like themselves' asserts the canon premise of 2:25, so the label is framework whatever verse the sentence is attached to. This is the ch5 5:1 ruling. Basis synthesis is honest, since the canon comments on 1:26-27, not 9:6. Strongest refutation: mainstream reads tselem as a representative or functional likeness (Clines; Westermann on 1:26), and 9:6 uses it to ground a law, not to describe a body. The framework label declares the premise, which answers this."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/M 9:7",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:7 peru u-revu shirtsu va-arets u-revu vah",
+            "TBWTT-2:64"
+          ],
+          "reasoning": "The editor's fix is confirmed: verse 7 has no 'fill'. 'Likewise' signals a parallel, not an identity, and N p1s4 labels the pairing inferred. Framework on 2:64 for the reported request."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/M 9:8-10",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:8-10 meqim et-beriti ... mi-kol yots'ei ha-tevah",
+            "decoding glossary tevah -> rocket",
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Inferred for the decoded speakers. 'Rocket' is the signed-off glossary swap. The canon refs are context, not a claim of comment."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/M 9:11",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:66 (EN and FR verified)",
+            "woh-claim-0010@0.2.0 scope.includes 'post-event reversal (TBWTT 2:66-68)'"
+          ],
+          "reasoning": "Verbatim quote; framework with basis canon, matching the map's 9:8-11 'comments'. Identical wording to ch8 M 8:21 and ch6 N. The Meaning does not call the promise an oath, which respects 0010's exclusion. Strongest refutation: Genesis grounds the promise in a covenant initiated by the deity, not in a change of judgement about human progress. The framework label declares the canon's reading."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/M 9:12-13",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:13 et-qashti natatti be-anan",
+            "woh-claim-0009@0.1.1"
+          ],
+          "reasoning": "Inferred for the decoded actors. 'Their bow' follows the plural Elohim of layer 2. The bow is not decoded, which is right because the canon is silent."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/M 9:14-15",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:14-15 be-anani anan ... ve-zakharti et-beriti"
+          ],
+          "reasoning": "Faithful; inferred for the decoded actors."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/M 9:16-17",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:16 u-re'itiha lizkor berit olam"
+          ],
+          "reasoning": "Faithful; inferred for the decoded actors."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/M 9:18-19",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:62 « un couple de chaque race humaine de la Terre »",
+            "TBWTT-2:68 « Chaque race humaine fut replacée en son lieu de création »",
+            "Hebrew 9:19 u-me-elleh naftsah khol-ha-arets",
+            "coordinator ruling (wave C): 2:62/2:68 race couples out of 6-9"
+          ],
+          "reasoning": "The retelling is accurate to the verse. But in the Meaning lens, a reader takes the unqualified 'From these three the whole earth was peopled' as the project's account, and the canon contradicts it: TBWTT 2:62 puts a couple of each human race in the rocket, and 2:68 says each race was placed back in its place of creation. The ruling keeps the race wording out; it does not require the Meaning to assert the opposite. A three-word attribution keeps both the ruling and canon fidelity. This is an alternative to the editor's escalation 1, options A and B, and adds no race wording. Label stays direct.",
+          "proposed": {
+            "text": "The sons of Noah who came out of the rocket were Shem, Ham and Japheth; Ham was the father of Canaan. From these three, the verse says, the whole earth was peopled.",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/M 9:20-21",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:20-21 vayyachel ... vayyitgal be-tokh oholoh"
+          ],
+          "reasoning": "Plain retelling; direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/M 9:22-23",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:22-23"
+          ],
+          "reasoning": "Plain retelling. It adds nothing to 'saw', which is the right restraint; direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/M 9:24-25",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:24-25 beno ha-qatan; arur kena'an eved avadim"
+          ],
+          "reasoning": "Accurate: Noah speaks the curse and it names Canaan. 'The Sky People do not speak in this scene' is true: there is no elohim or YHWH in 9:20-25. This is a negative statement about the text, so direct is right even though it uses the decoded name."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/M 9:26-27",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:26 barukh YHWH elohei Shem; 9:27 yaft elohim le-Yefet",
+            "decoding glossary yhwh variant '9:26' (Q10 A, signed off); decoded-verses-6-9.txt 9:26"
+          ],
+          "reasoning": "Naming as the brief rules ('the creators, the Sky People of Shem'), identical to the decoded 9:26 output. 'He' in 'may he dwell' is left ambiguous, and N p5s2 gives the alternatives. Inferred for the decoded actors."
+        },
+        {
+          "unit": "gen-9-death-of-noah/M 9:28-29",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:28-29 (350; 950)"
+          ],
+          "reasoning": "Plain retelling; direct. The tree-of-life reading is kept out of the Meaning and placed in an inferred note segment."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p1s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 1:28 and 9:1, 9:7; 1:20 yishr'tsu; 8:17 ve-shartsu"
+          ],
+          "reasoning": "Verified: 9:1 repeats 1:28's four words, and kivshuha and redu are absent. 9:7 lacks 'fill' and adds shirtsu, with the shrts parallels at 1:20 and 8:17. Direct."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64",
+            "woh-claim-0010@0.2.0 (2:64 in source locator)"
+          ],
+          "reasoning": "Three sentences of 2:64, verbatim. Identical to ch8 N 8:1 and N 8:15-19. Framework. Binding 0010 is defensible as re-implantation aftermath, though 2:64 sits at the edge of the record's includes."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64 FR « travailler », « en montrant leur reconnaissance à leurs bienfaiteurs »"
+          ],
+          "reasoning": "True (no Gen 9 quote in TBWTT; grep confirmed); French fragments verbatim. Direct as a statement about the texts."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p1s4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64",
+            "ch8 N 8:6-7 (pairing labelled inferred)"
+          ],
+          "reasoning": "An honest pairing disclosure; inferred, consistent with ch8."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p2s1",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:2-3, 9:6 silent; 9:4-5 opinion"
+          ],
+          "reasoning": "Correct silence marker for 9:2-6. LWTE opinion does not count as comment."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p2s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:2-3",
+            "1:29-30"
+          ],
+          "reasoning": "Accurate: fear vocabulary against 1:28's rule; 'widens' is correct. Direct."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p2s3",
+          "status": "approve",
+          "citations": [
+            "Lev 17:11-14",
+            "Deut 12:23 ki ha-dam hu ha-nefesh",
+            "Acts 15:20, 15:29 (KJV 'from blood')"
+          ],
+          "reasoning": "Verified (Lev and Deut from the Hebrew; Acts from reviewer knowledge, and the editor checked acts/chapter-15.json). Direct."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p2s4",
+          "status": "approve",
+          "citations": [
+            "Sanhedrin 56a (baraita of seven; Sefaria, William Davidson, verified)",
+            "Sanhedrin 56b (school of Menashe list, verified)",
+            "Sanhedrin 57a (9:6 bloodshed, 9:4 limb from the living, verified)",
+            "Sanhedrin 59a (baraita: 9:4 = limb from the living; verified, consistent)"
+          ],
+          "reasoning": "Every attribution exact. Direct."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p2s5",
+          "status": "approve",
+          "citations": [
+            "LWTE-1:69 EN and FR (verified; speaker Narrator)",
+            "ADR 0018",
+            "ADR 0019 (applies to LWTE ch. 2 only)"
+          ],
+          "reasoning": "The quote is verbatim in both languages. This is Raël's narration in LWTE chapter 1, so ADR 0019 does not lift it to canon. It carries standing author-opinion, the segment is direct (a report of what the book says), and nothing framework rests on it. Keep (editor escalation 4 A)."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p3s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:5; 4:9-11"
+          ],
+          "reasoning": "Three uses of darash verified. The Cain echo is a standard observation (Wenham, Genesis 1-15, on 9:5). Direct."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p3s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:6; 1:26-27; 5:1 bi-dmut elohim asah oto",
+            "layer 2 9:6 'they made'",
+            "woh-claim-0009@0.1.1 scope (philological layer, direct)"
+          ],
+          "reasoning": "Chiasm, 'third passage' and 'only one that draws a law' are all accurate, and the plural rendering of layer 2 is described truthfully. Optional precision: 'as is usual when elohim names the God of Israel' matches 0009's wording better than 'when elohim is the subject' (Gen 20:13 and 35:7 have plural verbs). Not required."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p3s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:25",
+            "TBWTT-2:27",
+            "woh-claim-0001@0.2.2"
+          ],
+          "reasoning": "Quotes verbatim in English and French. 'The most skilled among the creators' renders « les plus habiles d'entre nous » correctly. The race sentence of 2:25 is absent, as ruled. Framework."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/N p3s4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:27"
+          ],
+          "reasoning": "States the basis gap openly; inferred is honest. Strongest refutation: 9:6 grounds a penalty in a status shared by all humans, not in resemblance to makers. The segment says only 'read with that comment'."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p1s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 6:18 va-haqimoti; 9:9 meqim; 9:11 va-haqimoti; 9:17 haqimoti; 9:13 u-vein ha-arets",
+            "8:21 vayyomer YHWH el-libbo"
+          ],
+          "reasoning": "All verified. Direct."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:65",
+            "TBWTT-2:66 EN and FR"
+          ],
+          "reasoning": "Sequence (2:65 quotes 8:20, then 2:66) and quotes verified. Framework with 0010."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:66"
+          ],
+          "reasoning": "True; direct."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p1s4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:57 EN and FR",
+            "TBWTT-2:55 ('dangerous in the eyes of the distant planet')",
+            "TBWTT-2:66"
+          ],
+          "reasoning": "Quotes verbatim. 'For them' in 2:57 refers back to the distant planet of 2:55, so 'the authorities of the distant planet' is a fair gloss and agrees in substance with ch6 N 6:5-8 ('the creators who decided the destruction'). Framework."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p2s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Verbatim; identical to ch6 and ch7 wording. Framework with 0010."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p2s2",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:66 « Les créateurs ... promirent »",
+            "LWTE-2:28 « Ils décident alors que plus jamais ils n'essaieront de détruire l'humanité ... au sein du conseil des Eternels »",
+            "woh-claim-0010@0.2.0 statement ('After the event the Council resolved never again ...'; scope 'LWTE 2:28')",
+            "ADR 0019 §4"
+          ],
+          "reasoning": "The second sentence makes a claim about 'the Messages' as a whole. TBWTT does not name who promised. But LWTE 2:28 says the Elohim, the majority behind Yahweh in the Council of the Eternals, decided never again to destroy humanity, and core 0010@0.2.0 cites it as a canon account. Under ADR 0019, LWTE ch. 2 is canon where the Elohim speak. Whether 2:25-28 is reported Elohim speech is unresolved (the ch6 reviewer raised the same question). Scoped to TBWTT, the sentence is true whichever way the founder rules. The oath clause stays: it is 0010's own exclusion.",
+          "proposed": {
+            "text": "Genesis gives the destruction, the rescue and the covenant to one and the same deity. *The Book Which Tells the Truth* does not say which of the creators made the promise, and it does not present it as an oath that bound the earlier decision to destroy.",
+            "claim": "direct",
+            "canon": [
+              "TBWTT-2:66"
+            ]
+          }
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p3s1",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:12-17 silent"
+          ],
+          "reasoning": "Correct marker."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p3s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:12 ot; 17:11 le-ot berit; Exod 31:13 ki ot hi; 27:3 ve-qashtekha; 48:22 u-ve-qashti; 9:16 u-re'itiha lizkor"
+          ],
+          "reasoning": "All verified. Direct."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p3s3",
+          "status": "revise",
+          "citations": [
+            "Ramban on Genesis 9:12 (Sefaria, Chavel translation, verified)"
+          ],
+          "reasoning": "The report of the inverted-bow view and Ramban's naturalism are both accurate. But the segment implies Ramban set the inverted-bow view aside, and he does not: he closes 'when the above-mentioned rainbow is seen in its inverted form ... it is a reminder of peace, as we have written', whether or not the bow existed before. One clause restores this.",
+          "proposed": {
+            "text": "Medieval commentators read the weapon in the word. Ramban (Nachmanides, the thirteenth-century Catalan commentator) reports a view of other commentators that the bow is set with its ends turned downward, to show that no arrows are being shot at the earth, since it is “the way of warriors to invert the instruments of war” when they call for peace. Ramban himself held that the rainbow arises naturally from sunlight in moist air, and that verse 13 makes a bow that already existed into a sign; seen with its ends turned downward, he adds, it is a reminder of peace.",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p3s4",
+          "status": "approve",
+          "citations": [
+            "decoding glossary (no entry for qeshet)"
+          ],
+          "reasoning": "True; it is the right disclosure. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p1s1",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:18-29 silent"
+          ],
+          "reasoning": "Marker verbatim."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:18, 9:22 avi kena'an; 10:6; 10:15-19 (10:19 mi-Tsidon ... ad-Azzah)"
+          ],
+          "reasoning": "Verified. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Genesis Rabbah 36:3 (Sefaria: 'he became profaned and unholy [ḥulin]'; also pairs Cain and Noah as men of the soil)",
+            "Sanhedrin 70a (Sefaria: R. Ḥisda/R. Ukva/R. Zakkai; vine view of R. Meir)",
+            "Hebrew 4:2 oved adamah; 5:29"
+          ],
+          "reasoning": "Every attribution verified. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p2s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:21 vayyitgal (hitpael of g-l-h)"
+          ],
+          "reasoning": "Accurate; direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p3s1",
+          "status": "approve",
+          "citations": [
+            "Sanhedrin 70a (Rav and Shmuel: castrated / sodomized; verified)",
+            "Lev 18:6-19"
+          ],
+          "reasoning": "Accurate and restrained. 'The verse itself names no such act' is the correct textual point. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p3s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:24 beno ha-qatan; 5:32, 6:10, 9:18",
+            "Genesis Rabbah 36:7 ('his disqualified son'; verified)",
+            "Rashi on 9:24 ('unworthy and despicable', from GR 36:7; verified)"
+          ],
+          "reasoning": "Verified. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p4s1",
+          "status": "approve",
+          "citations": [
+            "Genesis Rabbah 36:7 (Sefaria 2022: R. Yehuda 'a curse cannot be in a place where there is blessing'; R. Neḥemya 'Canaan saw and told Ḥam'; verified)",
+            "GKC §133i (superlative genitive)"
+          ],
+          "reasoning": "Accurate. Noah speaks the curse and it names Canaan; the quotation is verbatim from the Sefaria translation. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p4s2",
+          "status": "flag-for-human",
+          "citations": [
+            "Goldenberg, The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam (Princeton UP, 2003; DOI 10.1515/9781400828548; Crossref verified, e-book deposit dated 2009)",
+            "Haynes, Noah's Curse: The Biblical Justification of American Slavery (Oxford UP, 2002; DOI 10.1093/0195142799.001.0001; Crossref verified)",
+            "Genesis Rabbah 36:7 (R. Ḥiyya bar Abba: 'Ḥam emerged darkened'; R. Huna for R. Yosef: Canaan 'ugly and darkened'; verified)"
+          ],
+          "reasoning": "Both bibliographic lines are correct. The tone matches the stable ch4 mark-of-Cain note: historical, specific, one textual rebuttal, no sermon. Approvable as written. The founder should still decide one honesty point, which the editor also raised (escalation 5). The previous segment cites Genesis Rabbah 36:7 for R. Yehuda's answer, and the same section holds the darkening sayings, including one that makes darkness part of Canaan's curse. A specialist who opens 36:7 will see the selection, and 'Later readers ... tied it to dark skin' is then slightly inexact. Proposed optional wording adds one descriptive sentence and no argument summary. Either text is acceptable.",
+          "proposed": {
+            "text": "The same section of Genesis Rabbah (36:7) also records sayings that Ham came out of the ark “darkened” and that Canaan would be “ugly and darkened”. Later readers moved the curse from Canaan to Ham, joined it to dark skin and used it to justify the enslavement of Africans. The history of that reading is studied by David M. Goldenberg (*The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam*, Princeton University Press, 2003) and, for the United States, by Stephen R. Haynes (*Noah’s Curse: The Biblical Justification of American Slavery*, Oxford University Press, 2002). Genesis 9 says nothing of skin or colour, and the one it curses is Canaan, whose descendants in chapter 10 are peoples of the Levant. The racial reading is a later misuse of the text.",
+            "claim": "direct",
+            "status": "optional"
+          }
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p4s3",
+          "status": "approve",
+          "citations": [
+            "grep of TBWTT/ETTMTTP: no reference to the curse"
+          ],
+          "reasoning": "True, and it declines a lens reading. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p5s1",
+          "status": "approve",
+          "citations": [
+            "Hebrew 9:26 YHWH elohei Shem; 24:27 barukh YHWH elohei adoni Avraham",
+            "decoded-verses-6-9.txt 9:26"
+          ],
+          "reasoning": "Verified, including the 'first verse' claim (editor's script; no earlier construct elohei + person). The description of the Reading matches the built decoded text. Direct."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/N p5s2",
+          "status": "approve",
+          "citations": [
+            "Onkelos Genesis 9:27 (Sefaria; Shekhinah in the tents of Shem; verified)",
+            "Genesis Rabbah 36:8 (Reish Lakish: Japheth's descendants in the tents of Shem; Bar Kappara: Torah in Greek; verified)"
+          ],
+          "reasoning": "Verified. Direct."
+        },
+        {
+          "unit": "gen-9-death-of-noah/N p1s1",
+          "status": "approve",
+          "citations": [
+            "canon-map 9:18-29 silent"
+          ],
+          "reasoning": "Marker verbatim."
+        },
+        {
+          "unit": "gen-9-death-of-noah/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Hebrew 5:32; 7:6; 9:28-29; 11:10-13; 25:7"
+          ],
+          "reasoning": "Figures recomputed: 600+350=950; Shem 100+500=600; Arpachshad 35+403=438; Abraham 175. Direct."
+        },
+        {
+          "unit": "gen-9-death-of-noah/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:49 « les chefs de ces premiers hommes »",
+            "TBWTT-2:53 « La longévité n'est pas héréditaire ... Ainsi le secret fut perdu »",
+            "ch5 N 5:25-32 p1s2 (stable, inferred)"
+          ],
+          "reasoning": "Quotes verbatim; inferred is honest and matches ch5. Strongest refutation: 2:53 goes on 'Thus the secret was lost', which can be read as ending the grant before Noah, and 2:49 names only Adam, Seth and Enosh. The conditional 'extended to him' keeps the segment within the inferred label."
+        }
+      ],
+      "canonFidelityFlags": [
+        {
+          "unit": "gen-9-vineyard-and-curse/M 9:18-19",
+          "severity": "medium",
+          "concern": "The Meaning asserts, unattributed, that the whole earth was peopled from Noah's three sons. TBWTT 2:62 and 2:68 say a couple of each human race was in the rocket and each race was placed back in its place of creation. The coordinator ruling keeps the race wording out, but the Meaning should not assert the contrary as the project's account. Attribution proposed ('the verse says')."
+        },
+        {
+          "unit": "gen-9-covenant-and-bow/N p2s2",
+          "severity": "medium",
+          "concern": "'The Messages do not say which of the creators made the promise' is true of TBWTT. It is false if LWTE 2:28 (the Elohim, the majority behind Yahweh in the Council of the Eternals, decide never again to destroy humanity) counts as canon under ADR 0019, and core 0010@0.2.0 treats it as a canon account. Scope to TBWTT proposed; LWTE 2:25-28 standing is a founder item shared with chapter 6."
+        }
+      ],
+      "labelFlags": [
+        {
+          "unit": "M 9:5, 9:8-10, 9:12-13, 9:14-15, 9:16-17, 9:26-27",
+          "current": "inferred",
+          "proposed": "no change",
+          "reason": "Each is a faithful retelling, inferred only because it names the actors with the canon's decoding. That is the stable ch4 convention (M 4:6-7, 4:9-10, 4:11-12, 4:13-14, 4:15, 4:16) and ch5 (M 5:2, 5:21-23, 5:24). The six are consistent with it, and the plain retellings are direct, as in ch4."
+        },
+        {
+          "unit": "gen-9-blessing-and-rules/M 9:6",
+          "current": "framework (synthesis; TBWTT-2:25, 2:27; woh-claim-0001)",
+          "proposed": "no change",
+          "reason": "Asserts the canon premise ('as people like themselves'), as ch5 M 5:1 does (ruled framework). The alternative is to drop the clause and keep inferred, which would lose the canon content. Framework is the honest label for the sentence as written."
+        },
+        {
+          "unit": "gen-9-vineyard-and-curse/M 9:24-25",
+          "current": "direct (uses 'the Sky People')",
+          "proposed": "no change",
+          "reason": "The decoded name appears only in a negative statement about the text (no divine speech in 9:20-25), which is true under any reading."
+        }
+      ],
+      "lensLeakageFlags": [],
+      "voiceAndCoverage": "Third person throughout. Naming: 'those who came from the sky' at first mention (M 9:1), then 'the Sky People'. YHWH is rendered 'the creators' (M 9:26). No 'Elohim' or 'YHWH' in the Meaning (checked by script); notes name the Hebrew forms, as allowed. Only signed-off glossary swaps are used (rocket, the creators, the Sky People), and the bow is explicitly not decoded. The TBWTT 2:25 race sentence is absent. Coverage: 17 Meaning units and 4 passages cover 9:1-29 once; decoded [] (coordinator build).",
+      "consistency": [
+        "TBWTT-2:64 quotation (N p1s2) is identical to ch8 N 8:1 and N 8:15-19. TBWTT-2:66 (M 9:11, N p1s2) is identical to ch8 M 8:21, ch8 N 8:20-22 and ch6 N 6:13-22. TBWTT-2:58 (N p2s1) is identical to ch6 and ch7.",
+        "Pairing of 2:64 with 9:1/9:7: ch8 N 8:15-19 says 'Genesis gives the charge to be fruitful and multiply to Noah and his sons at 9:1 and 9:7' (framework segment). Chapter 9 labels the same pairing inferred (N p1s4). There is no contradiction, since ch8 states a fact about Genesis, but the founder may want the pairing disclosed once.",
+        "2:57 attribution: ch9 'the authorities of the distant planet' versus ch6 'the creators who decided the destruction'. Same referent; no change needed.",
+        "2:66 is attached as framework both at 8:21 (ch8 M) and at 9:11 (ch9 M). Genesis states the promise twice, and ch9 N p1s1 says so, so the double attachment is coherent."
+      ],
+      "outsideScopeNotes": [
+        "Stable ch4 M 4:25 uses 'those who came from the sky' yet is labelled direct, unlike every other actor-naming unit in ch4-9 (inferred). Consider at the next ch4 revision.",
+        "Layer-2 errata from the editor report confirmed by the reviewer: #4 (950-930 = 20, not 19); #5 (Sanhedrin 70a ends with 'all agree that Ham castrated Noah', so castration is not a 'minority reading'); #6 (9:19 names no one; 9:23 names only Shem and Yapheth). For the translation track."
+      ],
+      "adjustmentsAfterEditorReport": [
+        "No verdict changed. The editor's escalation 5 independently raised the Genesis Rabbah 36:7 darkening point. I keep it as a flag-for-human with the optional wording already drafted, and recommend adding it, against the editor's 'leave as is'.",
+        "Editor escalation 1 (2:62/2:68 cut, option A): my revise of M 9:18-19 is a third option compatible with A. It adds no race wording and only attributes the claim to the verse.",
+        "The editor report does not mention LWTE 2:28 for N p2s2. The revise stands."
+      ],
+      "founderItems": [
+        "Revise M 9:18-19: 'From these three, the verse says, the whole earth was peopled' (proposed text in verdict). Confirm the coordinator ruling keeping TBWTT 2:62/2:68 out of chapter 9.",
+        "Revise covenant N p2s2: scope 'do not say which of the creators made the promise' to *The Book Which Tells the Truth* (proposed text in verdict).",
+        "Rule on LWTE chapter 2 narration (2:25-28), same item as chapter 6: is 2:28 (the Council's decision never again to destroy) reported Elohim speech, hence canon under ADR 0019? Core 0010@0.2.0 already treats it as a canon account.",
+        "Revise covenant N p3s3 (Ramban): add that Ramban keeps the inverted bow as a reminder of peace (proposed text in verdict).",
+        "Curse-of-Ham reception paragraph (N p4s2): approve as written, or add the one descriptive sentence on Genesis Rabbah 36:7's darkening sayings (optional text in verdict; reviewer recommends adding).",
+        "Confirm: ETTMTTP 2:23 cut from chapter 9; M 9:6 framework bound to 0001 (as at 5:1); LWTE-1:69 kept as labelled author opinion."
+      ]
+    },
+    "signedOffBy": "zarazinsfuss",
+    "signedOffAt": "2026-11-28T21:00:00Z",
+    "coreClaims": {
+      "woh-claim-0001": "0.2.2",
+      "woh-claim-0009": "0.1.1",
+      "woh-claim-0010": "0.2.0"
+    }
+  },
+  "passages": [
+    {
+      "id": "gen-9-blessing-and-rules",
+      "range": [
+        "9:1",
+        "9:7"
+      ],
+      "title": {
+        "en": "The Blessing and the New Rules"
+      },
+      "canonCoverage": "comments",
+      "decoded": [
+        {
+          "refs": [
+            "9:1"
+          ],
+          "text": {
+            "en": "The Sky People blessed Noah and his sons, and said to them: be fruitful and multiply and fill the land."
+          }
+        },
+        {
+          "refs": [
+            "9:2-3"
+          ],
+          "text": {
+            "en": "The dread of you and the terror of you shall be upon every living thing of the land, and upon every bird of the skies — upon everything that the soil teems with, and upon all the fish of the sea: into your hand they are given. Every moving thing that lives shall be yours for food; as the green plants, I have given you everything."
+          }
+        },
+        {
+          "refs": [
+            "9:4"
+          ],
+          "text": {
+            "en": "Only — flesh with its life, its blood, you shall not eat."
+          }
+        },
+        {
+          "refs": [
+            "9:5"
+          ],
+          "text": {
+            "en": "And further — your own blood, for your lives, I will demand; from the hand of every living thing I will demand it, and from the hand of the human, from the hand of each man's brother, I will demand the life of the human."
+          }
+        },
+        {
+          "refs": [
+            "9:6"
+          ],
+          "text": {
+            "en": "One who sheds the blood of the human — by the human his blood shall be shed; for in the image of the Sky People, they made the human."
+          }
+        },
+        {
+          "refs": [
+            "9:7"
+          ],
+          "text": {
+            "en": "As for you — be fruitful and multiply, teem upon the land, and multiply in it."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "9:1"
+          ],
+          "text": {
+            "en": "Those who came from the sky blessed Noah and his sons and told them to be fruitful, to multiply and to fill the earth. In the Messages’ account the creators asked the survivors “to work and to multiply, showing their gratitude to their benefactors, who had created them and saved them from destruction”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:64"
+          ]
+        },
+        {
+          "refs": [
+            "9:2-3"
+          ],
+          "text": {
+            "en": "From now on every animal of the land, every bird of the sky, every creature that moves on the ground and every fish of the sea would fear humans and dread them; all were given into their hands. Every living creature that moves could now be their food, as the green plants had been. The plant diet given to the first humans was widened to meat."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "9:4"
+          ],
+          "text": {
+            "en": "One limit came with the grant: flesh with its life still in it, that is, with its blood, must not be eaten."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "9:5"
+          ],
+          "text": {
+            "en": "For human life the Sky People would demand a reckoning: from any animal that killed a human, and from any human who killed another, his own brother."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "9:6"
+          ],
+          "text": {
+            "en": "Whoever sheds a human being’s blood, by a human being his blood shall be shed, because the Sky People made humans in their own image, as people like themselves."
+          },
+          "basis": "synthesis",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:25",
+            "TBWTT-2:27"
+          ],
+          "coreClaim": "woh-claim-0001"
+        },
+        {
+          "refs": [
+            "9:7"
+          ],
+          "text": {
+            "en": "The charge is given again, with a new word: be fruitful and multiply, teem on the earth and multiply in it. In the Messages the creators’ charge to the survivors is likewise “to work and to multiply”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:64"
+          ]
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "Verse 1 repeats the first part of the blessing given to the first humans in 1:28, word for word: *peru u-revu u-mil’u et-ha-arets*, “be fruitful and multiply and fill the land”. The two commands that followed there, “subdue it” (*kivshuha*) and “rule” (*redu*), are not repeated. Verse 7 gives the charge again without “fill”, and adds *shirtsu*, “teem”: the verb of the waters swarming with living beings in 1:20, and of the animals leaving the ark in 8:17."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages tell what happened after the landing: “After monitoring the radioactivity and making it disappear scientifically, the creators asked Noah to let some animals out to see whether they would tolerate the atmosphere, which was a success. They could then go out into the open air. The creators asked them to work and to multiply, showing their gratitude to their benefactors, who had created them and saved them from destruction.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:64"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Messages do not quote verse 1 or verse 7, and their request holds two things the verses do not have: work (« travailler ») and gratitude to the benefactors (« en montrant leur reconnaissance à leurs bienfaiteurs »)."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:64"
+              ]
+            },
+            {
+              "text": {
+                "en": "Reading the blessing of verses 1 and 7 as this request is the project’s pairing of verse and paragraph."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:64"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on verses 2–6; what follows on them is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 2 describes the new relation between humans and animals with two words of fear, *mora’akhem ve-chittekhem*, “the dread of you and the terror of you”, where 1:28 had spoken of ruling. Verse 3 widens the food grant of 1:29–30, which gave plants alone: every moving thing that lives may now be eaten, “as the green plants”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 4 sets the one limit. Flesh “with its life, its blood” (*be-nafsho damo*) may not be eaten: the blood is identified with the life (*nefesh*), as Leviticus 17:11–14 and Deuteronomy 12:23 later state outright. The council of Jerusalem in Acts 15:20 and 15:29 still asks gentile believers to abstain “from blood”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Rabbinic law counts these verses among the commandments binding on all humanity, the “descendants of Noah”. A baraita in the Babylonian Talmud (Sanhedrin 56a) lists seven: to establish courts of justice, and not to curse God, worship idols, commit forbidden sexual relations, shed blood, rob, or eat a limb torn from a living animal. In the count of the school of Menashe (Sanhedrin 56b–57a), verse 4 is the source for the limb from a living animal and verse 6 for the ban on bloodshed."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Raël’s own commentary in *Let’s Welcome the Extraterrestrials*, which is not part of the dictated Messages, quotes verses 4–5 as evidence that every living being has a “soul”, and reads that soul as the genetic code: “there is no ethereal soul flying gracefully from the body after death, but there is the genetic code, which is the personality of each individual” (« il n'y a pas d'âme éthérée s'envolant gentiment du corps après la mort, mais il y a le code génétique qui est la personnalité de chacun »). It is cited here as the author’s opinion."
+              },
+              "claim": "direct",
+              "canon": [
+                {
+                  "ref": "LWTE-1:69",
+                  "standing": "author-opinion"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "In verse 5 the verb *darash*, “demand, require”, comes three times. The reckoning reaches animals that kill a human as well as humans who kill, and the phrase “from the hand of each man’s brother” recalls Cain and Abel (4:9–11)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 6 is built as a mirror: *shofekh dam ha-adam / ba-adam damo yishshafekh*, “one who sheds the blood of the human, by the human his blood shall be shed”. It is the third passage of Genesis to say that humans were made in the image or likeness of the Elohim (1:26–27, 5:1, 9:6), and the only one that draws a law from it. The verb *asah*, “made”, is singular in form, as is usual when *elohim* is the subject; the Wheel of Heaven translation renders it in the plural, in keeping with its plural Elohim."
+              },
+              "claim": "direct",
+              "coreClaim": "woh-claim-0009"
+            },
+            {
+              "text": {
+                "en": "The Messages read the image of Genesis 1 literally. The most skilled among the creators “wanted to create a man like ourselves, artificially” (« créer un homme comme nous artificiellement »), and of “in our image” the Messages say: “You can see that the resemblance is striking.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:25",
+                "TBWTT-2:27"
+              ],
+              "coreClaim": "woh-claim-0001"
+            },
+            {
+              "text": {
+                "en": "The Messages comment on 1:26–27, not on this verse. Read with that comment, the protection verse 6 gives to human life rests on a bodily likeness between humans and their makers."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:27"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-9-covenant-and-bow",
+      "range": [
+        "9:8",
+        "9:17"
+      ],
+      "title": {
+        "en": "The Covenant and the Bow"
+      },
+      "canonCoverage": "comments",
+      "decoded": [
+        {
+          "refs": [
+            "9:8-10"
+          ],
+          "text": {
+            "en": "The Sky People said to Noah and to his sons with him, saying: As for me — here I am, establishing my covenant with you, and with your offspring after you, and with every living being that is with you — among the birds, among the cattle, and among every wild creature of the land that is with you; all of them that came out of the rocket, every living thing of the land."
+          }
+        },
+        {
+          "refs": [
+            "9:11"
+          ],
+          "text": {
+            "en": "I will establish my covenant with you: never again shall all flesh be cut off by the waters of a flood; never again shall there be a flood to ruin the land."
+          }
+        },
+        {
+          "refs": [
+            "9:12-13"
+          ],
+          "text": {
+            "en": "The Sky People said: this is the sign of the covenant that I am giving between me and you, and between every living being that is with you, for the generations of forever: My bow I have placed in the cloud, and it shall be a sign of covenant between me and the land."
+          }
+        },
+        {
+          "refs": [
+            "9:14-15"
+          ],
+          "text": {
+            "en": "Whenever I bring a cloud over the land, the bow shall be seen in the cloud. And I will remember my covenant which is between me and you and every living being among all flesh; the waters shall never again become a flood to ruin all flesh."
+          }
+        },
+        {
+          "refs": [
+            "9:16-17"
+          ],
+          "text": {
+            "en": "The bow shall be in the cloud, and I will see it — to remember the everlasting covenant between the Sky People and every living being among all flesh that is upon the land. The Sky People said to Noah: this is the sign of the covenant which I have established between me and all flesh that is upon the land."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "9:8-10"
+          ],
+          "text": {
+            "en": "The Sky People spoke to Noah and his sons. They were setting up their covenant with them, with their descendants after them and with every living creature that had come out of the rocket with them: the birds, the cattle and the wild animals."
+          },
+          "basis": "synthesis",
+          "claim": "inferred",
+          "canon": [
+            "TBWTT-2:58",
+            "TBWTT-2:66"
+          ]
+        },
+        {
+          "refs": [
+            "9:11"
+          ],
+          "text": {
+            "en": "The covenant’s term was that never again would all living beings be cut off by the waters of a flood, and never again would a flood ruin the earth. In the Messages the creators, happy to see that the humans wished them well, “promised never to try to destroy them in the future, for they had understood that it was normal for them to want to make progress”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:66"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "9:12-13"
+          ],
+          "text": {
+            "en": "The Sky People gave a sign of this covenant for all generations to come: their bow, set in the cloud as a sign between them and the earth."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "9:14-15"
+          ],
+          "text": {
+            "en": "Whenever they brought clouds over the earth and the bow appeared in them, they would remember their covenant with humans and with every living creature, and the waters would never again become a flood to destroy all life."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "9:16-17"
+          ],
+          "text": {
+            "en": "Seeing the bow in the cloud, the Sky People would remember the everlasting covenant with every living being on the earth. They told Noah once more that this was its sign."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "*Brit*, “covenant”, was announced to Noah before the Flood with the verb *heqim*, “establish, raise up” (6:18), and is set up here with the same verb (verses 9, 11 and 17). Its parties are unusually wide: Noah, his descendants, every living creature that came out of the ark (verse 10) and, in verse 13, the earth itself. Genesis states the promise twice: first as an inner resolve after Noah’s offering (8:21–22), then here as a covenant spoken aloud."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages quote Noah’s offering (8:20) and then give the promise: “The creators were happy to see that the men wished them well, and promised never to try to destroy them in the future, for they had understood that it was normal for them to want to make progress.” In the French the creators « promirent de ne jamais essayer de les détruire à l’avenir »."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:65",
+                "TBWTT-2:66"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Messages do not quote verses 8–17. Their word for the undertaking is a promise; they do not speak of a covenant, and they mention no sign."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:66"
+              ]
+            },
+            {
+              "text": {
+                "en": "They also give a reason that Genesis 9 does not: the creators “had understood that it was normal” for humans to want to make progress. Before the Flood the same wish was what the authorities of the distant planet called evil: “Evil was that he should want to make progress, risking one day being in a position to rejoin his creators” (« Le mal était qu’il veuille faire des progrès, risquant un jour d’être en mesure de rejoindre ses créateurs »)."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:57",
+                "TBWTT-2:66"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "In the Messages the destruction and the rescue came from different hands. The authorities “decided, from their distant planet, to destroy all life on Earth by sending nuclear missiles”, while “the exiles, forewarned of the matter, had asked Noah to build a rocket that was to orbit the Earth during the cataclysm”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Genesis gives the destruction, the rescue and the covenant to one and the same deity. *The Book Which Tells the Truth* does not say which of the creators made the promise, and it does not present it as an oath that bound the earlier decision to destroy."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:66"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on the sign of the bow (verses 12–17); what follows on it is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The sign is an *ot*, the word later used for circumcision (17:11) and the Sabbath (Exodus 31:13). The bow, *qeshet*, is the ordinary Hebrew word for the weapon (27:3, 48:22), and verse 13 calls it “my bow”. The sign serves the memory of the one who set it: “I will see it — to remember” (verse 16)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Medieval commentators read the weapon in the word. Ramban (Nachmanides, the thirteenth-century Catalan commentator) reports a view of other commentators that the bow is set with its ends turned downward, to show that no arrows are being shot at the earth, since it is “the way of warriors to invert the instruments of war” when they call for peace. Ramban himself held that the rainbow arises naturally from sunlight in moist air, and that verse 13 makes a bow that already existed into a sign; seen with its ends turned downward, he adds, it is a reminder of peace."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Meaning gives no decoding of the bow."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-9-vineyard-and-curse",
+      "range": [
+        "9:18",
+        "9:27"
+      ],
+      "title": {
+        "en": "Noah’s Sons, the Vineyard and the Curse of Canaan"
+      },
+      "canonCoverage": "silent",
+      "decoded": [
+        {
+          "refs": [
+            "9:18-19"
+          ],
+          "text": {
+            "en": "The sons of Noah who came out of the rocket were Shem and Ham and Yapheth; and Ham — he is the father of Canaan. These three were the sons of Noah, and from these the whole land was scattered."
+          }
+        },
+        {
+          "refs": [
+            "9:20-21"
+          ],
+          "text": {
+            "en": "Noah, a man of the soil, began — he planted a vineyard. He drank of the wine and became drunk, and uncovered himself within his tent."
+          }
+        },
+        {
+          "refs": [
+            "9:22-23"
+          ],
+          "text": {
+            "en": "Ham, the father of Canaan, saw the nakedness of his father, and told his two brothers outside. Shem and Yapheth took the garment and laid it on the shoulders of the two of them, and walked backward, and covered the nakedness of their father; their faces were backward, and the nakedness of their father they did not see."
+          }
+        },
+        {
+          "refs": [
+            "9:24-25"
+          ],
+          "text": {
+            "en": "Noah awoke from his wine, and knew what his youngest son had done to him. He said: cursed be Canaan; a slave of slaves shall he be to his brothers."
+          }
+        },
+        {
+          "refs": [
+            "9:26-27"
+          ],
+          "text": {
+            "en": "He said: blessed be the creators, the Sky People of Shem; and let Canaan be a slave to him. May the Sky People enlarge Yapheth; and may he dwell in the tents of Shem; and let Canaan be a slave to him."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "9:18-19"
+          ],
+          "text": {
+            "en": "The sons of Noah who came out of the rocket were Shem, Ham and Japheth; Ham was the father of Canaan. From these three, the verse says, the whole earth was peopled."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "9:20-21"
+          ],
+          "text": {
+            "en": "Noah, a man of the soil, began by planting a vineyard. He drank of the wine, became drunk and lay uncovered inside his tent."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "9:22-23"
+          ],
+          "text": {
+            "en": "Ham, the father of Canaan, saw his father’s nakedness and told his two brothers outside. Shem and Japheth took a garment, laid it across their shoulders, walked in backwards and covered their father, with their faces turned away, so that they did not see him."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "9:24-25"
+          ],
+          "text": {
+            "en": "When Noah woke from his wine and learned what his youngest son had done to him, he cursed Canaan, Ham’s son: Canaan would be the lowest of slaves to his brothers. The curse is Noah’s own word; the Sky People do not speak in this scene."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "9:26-27"
+          ],
+          "text": {
+            "en": "Noah blessed the creators, the Sky People of Shem, and asked that Canaan be Shem’s slave. He asked that the Sky People enlarge Japheth, that he dwell in the tents of Shem, and that Canaan be his slave as well."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this passage; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 18 names Ham as “the father of Canaan” before anything has happened, and verse 22 repeats it: the story is told with Canaan in view. Verse 19 leads into the list of nations in chapter 10, where Canaan is Ham’s fourth son (10:6) and the ancestor of the peoples of the land later called Canaan, from Sidon to Gaza (10:15–19)."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Noah is “a man of the soil” (*ish ha-adamah*), like Cain, the worker of the ground (4:2); Lamech had named him in the hope of relief from the cursed ground (5:29). Genesis Rabbah (36:3) hears *vayyachel*, “he began”, as “he became profane”. In the Talmud (Sanhedrin 70a) Noah is asked why he did not learn from Adam, whose banishment from the garden was caused by wine; the passage follows the view that the tree Adam ate from was a vine."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The narrative passes no verdict on the wine or the drunkenness. *Vayyitgal*, “he uncovered himself”, is reflexive: Noah’s exposure is his own doing."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 22 says only that Ham saw and told. Verse 23 sets his brothers’ care against it: they walk backwards, cover their father and do not see. Some readers have found more in the verse. In the Talmud (Sanhedrin 70a) Rav and Shmuel disagree whether Ham castrated his father or abused him sexually, and Leviticus uses “uncover the nakedness” of forbidden sexual relations (Leviticus 18:6–19). The verse itself names no such act."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 24 calls the culprit Noah’s “youngest son” (*beno ha-qatan*), although the lists put Ham second (5:32, 6:10, 9:18). Genesis Rabbah (36:7) reads *qatan* here as “disqualified”."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The curse is Noah’s own word. It names Canaan; Ham, who saw, is not cursed. The rabbis already asked why. In Genesis Rabbah (36:7) Rabbi Yehuda answers that the Elohim had blessed Noah and his sons (9:1), and “a curse cannot be in a place where there is blessing”; Rabbi Nehemiah answers that Canaan saw it and told Ham. *Eved avadim*, “a slave of slaves”, is a superlative, like “holy of holies”: the lowest servitude."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Later readers moved the curse from Canaan to Ham, tied it to dark skin and used it to justify the enslavement of Africans. The history of that reading is studied by David M. Goldenberg (*The Curse of Ham: Race and Slavery in Early Judaism, Christianity, and Islam*, Princeton University Press, 2003) and, for the United States, by Stephen R. Haynes (*Noah’s Curse: The Biblical Justification of American Slavery*, Oxford University Press, 2002). Genesis 9 says nothing of skin or colour, and the one it curses is Canaan, whose descendants in chapter 10 are peoples of the Levant. The racial reading is a later misuse of the text."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages do not comment on the curse, and the Meaning gives it no wider meaning."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 26 blesses “YHWH, Elohim of Shem” (*YHWH elohei Shem*). It is the first verse of Genesis to name the deity as the Elohim of a particular person; the same blessing returns in 24:27, “Blessed be YHWH, the Elohim of my master Avraham”. The Reading renders it “the creators, the Sky People of Shem”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 27 plays on Japheth’s name: *yaft elohim le-Yefet*, “May the Elohim enlarge Yapheth”. Who dwells in the tents of Shem is left open. The Aramaic Targum Onkelos makes it the deity’s presence (“and make his Shekhinah dwell in the dwelling of Shem”). In Genesis Rabbah (36:8) Reish Lakish refers it to descendants of Japheth, and Bar Kappara to the words of the Torah spoken in Greek in the tents of Shem."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-9-death-of-noah",
+      "range": [
+        "9:28",
+        "9:29"
+      ],
+      "title": {
+        "en": "The Death of Noah"
+      },
+      "canonCoverage": "silent",
+      "decoded": [
+        {
+          "refs": [
+            "9:28-29"
+          ],
+          "text": {
+            "en": "Noah lived after the Flood three hundred years and fifty years. All the days of Noah were nine hundred years and fifty years, and he died."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "9:28-29"
+          ],
+          "text": {
+            "en": "Noah lived three hundred and fifty years after the Flood. He reached nine hundred and fifty years, and then he died."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this passage; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 29 closes Noah’s entry with the formula of chapter 5 (“all the days of … were … years, and he died”), held back at 5:32 until after the Flood. He was 600 years old when the Flood came (7:6) and lived 350 years after it. After him the spans fall: Shem lives 600 years (11:10–11), Arpachshad 438 (11:12–13) and Abraham 175 (25:7)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages explain the long lives of Genesis 5 by a grant of the “tree of life” to “the chiefs of these first men”, and add that longevity “is not hereditary”. They do not name Noah; extended to him, the same explanation would cover his 950 years."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:49",
+                "TBWTT-2:53"
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

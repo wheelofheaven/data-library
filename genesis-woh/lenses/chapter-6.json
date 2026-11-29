@@ -1,0 +1,1631 @@
+{
+  "schemaVersion": 2,
+  "bookSlug": "genesis-woh",
+  "chapter": 6,
+  "basedOn": {
+    "translationVersion": "1.1.0",
+    "layer2Digest": "sha256:01356bd0cd45c4a08eed0546698b2fdc8ebfb647273b9a071f3f9fe59db947b1",
+    "canonMapVersion": "1.1.0"
+  },
+  "lens": {
+    "track": "lens",
+    "version": "1.0.0",
+    "status": "stable",
+    "modelDrafts": [
+      "claude-opus-5-5 (lens writer)",
+      "claude-opus-5-5 (lens editor)",
+      "claude-opus-5-5 (decoded reading writer)"
+    ],
+    "signedOffBy": "zarazinsfuss",
+    "signedOffAt": "2026-11-28T21:00:00Z",
+    "coreClaims": {
+      "woh-claim-0008": "0.1.0",
+      "woh-claim-0009": "0.1.1",
+      "woh-claim-0010": "0.2.0",
+      "woh-claim-0012": "0.1.0",
+      "woh-claim-0019": "0.1.0"
+    },
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as lens reviewer",
+      "reviewedAt": "2026-11-28T17:24:54Z",
+      "reviewedVersion": "0.2.0",
+      "method": "Initial verdicts formed on lenses/chapter-6.json, layer 1-2 genesis-woh/chapter-6.json, canon-map.json (6:1-22 entries), the decoding glossary (benei-ha-elohim, yhwh, elohim, tevah, shenayim-mi-kol, ra-evil, rejected and open questions) and the canon before opening chapter-6-editor-report.md. Unit references are 1-based (M = Meaning card by verse; N pXsY = note paragraph X, segment Y). Every canon citation re-derived from the-book-which-tells-the-truth chapter-2.json and chapter-3.json in the French text and the project English: 2:39, 2:49-2:58, 2:62, 2:66-2:68, 3:250-251; every quotation matched verbatim. Author-opinion quotations checked in lets-welcome-the-extraterrestrials chapter-2.json (2:23-2:28, speaker fields: all Narrator) and extraterrestrials-took-me-to-their-planet chapter-3.json (3:218-220, 3:233-234). Verified online on Sefaria v3: Onkelos Gen 6:2, Genesis Rabbah 26:5 (EN 2022 + Hebrew), Rashi on Gen 6:3, 6:9, 6:16, Job 38:7, Num 13:33, Ps 29:10, Exod 2:3, 2:5, Gen 6:16 and 11:10-11 (MT + JPS). From reviewer's knowledge, not fetched: LXX 6:4 gigantes, Augustine City of God 15.23, 1 Enoch 6-7 (Charles), mabbul distribution (BDB), yadon hapax (BDB/HALOT), cubit c. 45 cm, J/P split, Deut 34:7, Lev 1:3, the Bereshit parashah boundary; the editor reports local checks of LXX (Rahlfs), Augustine (New Advent) and Charles. Core records read from the origin/main export: 0008@0.1.0, 0009@0.1.1, 0010@0.2.0 (statement, scope, alternatives), 0012@0.1.0 (scope), 0019@0.1.0; pins match. Labels checked against .claude/rules/content.md, ADR 0018 standing rules, founder rulings 2026-11-27/28, coordinator rulings for wave C, and the stable chapter 4-5 lens files. Consistency read against chapter-5.json (Noah's naming, 5:28-32, Enoch 5:21-24) and chapter-7.json M 7:1-7:24 (editing). Validator run before and after writing: 0 errors.",
+      "counts": {
+        "approve": 65,
+        "revise": 3
+      },
+      "verdicts": [
+        {
+          "unit": "gen-6-sons-of-the-elohim",
+          "status": "approve",
+          "citations": [
+            "canon-map 6:1-2, 6:3, 6:4 quotes"
+          ],
+          "reasoning": "Boundary 6:1-4 is the standard pericope (closed by the setumah before 6:5); canonCoverage 'quotes' matches the map. Title names the Hebrew actors, not the canon's decoding: neutral."
+        },
+        {
+          "unit": "gen-6-the-decision",
+          "status": "approve",
+          "citations": [
+            "canon-map 6:5 quotes; 6:6-8 comments"
+          ],
+          "reasoning": "6:5-8 is the Yahwist unit closing parashat Bereshit; 'quotes' is the strongest relation (6:5 quoted at TBWTT-2:56). Title 'The Decision to Destroy' is true to both Genesis and TBWTT-2:58."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land",
+          "status": "approve",
+          "citations": [
+            "canon-map 6:9-12 opinion (LWTE-2:25 only) -> silent"
+          ],
+          "reasoning": "Map relation 'opinion' counts as silent; the silence marker is the first note segment, word for word as the brief requires. Boundary at the toledot heading 6:9 is standard."
+        },
+        {
+          "unit": "gen-6-the-instructions",
+          "status": "approve",
+          "citations": [
+            "canon-map 6:13-22 quotes (TBWTT-2:58 comments, 2:62 quotes 6:16)"
+          ],
+          "reasoning": "One divine speech 6:13-21 plus the obedience formula 6:22; 'quotes' correct (2:62 quotes 6:16). Title keeps 'Ark' in the literal register, which is right for a title over a passage where the note discusses the decoding."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/M 6:1-2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:50",
+            "TBWTT-2:51",
+            "woh-claim-0012@0.1.0",
+            "decoding-glossary benei-ha-elohim"
+          ],
+          "reasoning": "Hebrew re-read: vayyir'u venei ha-elohim et-benot ha-adam ki tovot henna. 'The creators in exile' follows the signed-off glossary entry and is TBWTT-2:51's own phrase; the quotation matches EN and FR (« Les créateurs en exil prirent aux hommes leurs filles les plus belles et en firent leurs femmes »). Framework/canon correct. Strongest refutation: benei ha-elohim in Job 1:6, 2:1, 38:7 names the heavenly court, and the Messages' own gloss at TBWTT-3:251 is 'the creators who watch over men', not exiles; the note (N p2s2) prints that tension openly."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/M 6:3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:49",
+            "TBWTT-2:52",
+            "TBWTT-2:53",
+            "woh-claim-0019@0.1.0",
+            "Rashi on Gen 6:3 (Sefaria, Rosenbaum-Silbermann)"
+          ],
+          "reasoning": "Hebrew: lo-yadon ruchi va-adam le-olam be-shaggam hu basar. 'Would not remain' follows the canon's French (« ne restera pas ») and is within the range of the hapax yadon (BDB/HALOT: uncertain; 'abide/remain' attested in versions). 2:53 quoted verbatim; 'read the verse with' (not 'explain the limit') is exact: 2:53 does not gloss 120. Strongest refutation: the delay reading (Rashi: 120 years of forbearance before the Flood) and the post-Flood lifespans above 120 (Shem 600, 11:10-11) tell against a lifespan cap; the note carries both."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/M 6:4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:54",
+            "TBWTT-2:55",
+            "woh-claim-0012@0.1.0"
+          ],
+          "reasoning": "Keeps the verse's own point and leaves the Nephilim undecoded, which matches the canon's omission (FR « (...) quand les fils d'Elohim »). 2:55 quoted verbatim. Framework correct: the 'proof' sentence is canon-explicit."
+        },
+        {
+          "unit": "gen-6-the-decision/M 6:5",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:56",
+            "TBWTT-2:57",
+            "decoding-glossary ra-evil"
+          ],
+          "reasoning": "Hebrew: ra'at ha-adam ... raq ra' kol-ha-yom. 2:57 quoted verbatim; the 'for them' perspective (« pour eux ») is preserved in the paraphrase. Strongest refutation: ra' in 6:5 is moral evil, paired with chamas (6:11, 13) and repeated at 8:21; mainstream reads no positive valuation of 'progress' here (Westermann, Wenham on 6:5). The framework label declares the canon's re-reading; no coreClaim needed (no record on the ra' decoding)."
+        },
+        {
+          "unit": "gen-6-the-decision/M 6:6",
+          "status": "approve",
+          "citations": [
+            "layer-2 6:6",
+            "lenses/chapter-5.json M 5:28-29 (stable; 'the creators', inferred)"
+          ],
+          "reasoning": "Near-literal retelling with 'the creators' for YHWH (founder ruling 2026-11-28). Inferred/synthesis matches the stable chapter 5 convention for such units; the canon does not speak of regret (said in N p3s2)."
+        },
+        {
+          "unit": "gen-6-the-decision/M 6:7",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:55",
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "2:58 quoted verbatim ('from their distant planet' / « de leur lointaine planète »); 2:55 paraphrase exact. Consistent with 0010's scope (decision of the home world, motive = danger of progress)."
+        },
+        {
+          "unit": "gen-6-the-decision/M 6:8",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "Quotation verbatim. 'Who learned of the decision and acted against it' = « prévenus de la chose » plus 0010's 'acted against that decision'. Strongest refutation: in Genesis the favour and the destruction come from the same YHWH; N p4s2 states this."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/M 6:9",
+          "status": "approve",
+          "citations": [
+            "woh-claim-0009@0.1.1",
+            "lenses/chapter-5.json M 5:21-23, 5:24 (stable, inferred)",
+            "Rashi on Gen 6:9 (Sefaria)"
+          ],
+          "reasoning": "Hebrew: et-ha-elohim hithallech-Noach. First Elohim mention of the chapter outside benei ha-elohim gets 'those who came from the sky' as ruled; parallel to the stable Enoch units (inferred). coreClaim 0009 on an inferred unit is precedented (chapter 5 note, inferred + 0009). Strongest refutation: hithallech et-ha-elohim is standardly read as piety, 'walked with God' (Rashi: Noah needed God's support)."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/M 6:10",
+          "status": "approve",
+          "citations": [
+            "layer-2 6:10"
+          ],
+          "reasoning": "Pure restatement; direct correct. 'Japheth' (layer 2 'Yafet') matches chapter 5's Meaning spelling."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/M 6:11-12",
+          "status": "approve",
+          "citations": [
+            "layer-2 6:11-12",
+            "decoding-glossary ra-evil exceptions (6:11-13 literal)"
+          ],
+          "reasoning": "Literal retelling; 'corrupted' and 'violence' kept, as the glossary rules for the silent verses. 'The Sky People' at second mention, as ruled. Inferred acceptable for the naming."
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:13",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:58",
+            "lenses/chapter-7.json M 7:1 (editing)"
+          ],
+          "reasoning": "Hebrew: ketz kol-basar ba lefanai ... hineni mashchitam et-ha-aretz. The verse is retold faithfully, but 'the warning came from the exiles, \"forewarned of the matter\"' attaches the canon's description of the exiles (they were the ones warned, « prévenus de la chose ») to the warning given to Noah, which 2:58 does not state (it says they 'had asked Noah to build a rocket'). Chapter 7 M 7:1 has the exact construction; align to it.",
+          "proposed": {
+            "text": "The Sky People told Noah that the end of all flesh had come before them: the land was filled with violence because of humankind, and they were about to destroy them with the land. In the Messages the destruction was decided on the distant planet, and it was the exiles, “forewarned of the matter”, who turned to Noah.",
+            "claim": "framework",
+            "basis": "canon",
+            "canon": [
+              "TBWTT-2:58"
+            ],
+            "coreClaim": "woh-claim-0010"
+          }
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:14-15",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "decoding-glossary tevah (Q6 A)",
+            "Exod 2:3, 2:5 (Sefaria)"
+          ],
+          "reasoning": "Retells the whole instruction including the boat-only details, then states the canon's 'rocket' and its silence on wood, compartments and pitch, as glossary ruling Q6 A requires. 'Vessel' before 'rocket' is a fair way to retell a verse whose materials clash with the decoding. Strongest refutation: tevah is a box/basket (Exod 2:3, 5, tevat gome caulked with pitch), and the pitch-coated vessel parallels Gilgamesh XI; the card concedes the clash rather than smoothing it."
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:16",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:62",
+            "Gen 6:16 MT (Sefaria)"
+          ],
+          "reasoning": "Hebrew re-read: tsohar ta'aseh la-tevah ... tachtiyyim sheniyyim u-shelishim ta'aseha. 2:62 quoted verbatim, only its first sentence (coordinator ruling: 'couple of each human race' out). Framework/canon correct."
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:17",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0",
+            "woh-claim-0071 (excluded from 0010; not used)"
+          ],
+          "reasoning": "Hebrew: va-ani hineni mevi et-ha-mabbul mayim. 2:58's last two sentences quoted verbatim; 'the waters followed the explosion' is the order of 2:58 and adds no mechanism (0010 excludes mechanism beyond canon; no 0071 geology introduced)."
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:18",
+          "status": "approve",
+          "citations": [
+            "layer-2 6:18",
+            "TBWTT-2:66"
+          ],
+          "reasoning": "Near-literal; 'their covenant' is the third-person voice. Inferred acceptable. 'Rocket' per glossary tevah."
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:19-20",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "decoding-glossary shenayim-mi-kol"
+          ],
+          "reasoning": "2:58 quoted verbatim; 'The Messages call the pairs an image' is exact (« Ceci est une image » follows « un couple de chaque espèce »). Strongest refutation: 7:2 (seven pairs), 8:17-19 (animals go out by families) and 6:21 (food 'for them') all imply physical animals; the label declares the canon's re-reading."
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:21",
+          "status": "approve",
+          "citations": [
+            "layer-2 6:21"
+          ],
+          "reasoning": "Plain restatement, no naming; direct correct."
+        },
+        {
+          "unit": "gen-6-the-instructions/M 6:22",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "Quotation verbatim (« Ce fut un travail colossal mais qui fut achevé à temps »). Framework correct."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p1s1",
+          "status": "approve",
+          "citations": [
+            "Job 1:6, 2:1, 38:7 (Sefaria MT: kol benei elohim, no article, 38:7)"
+          ],
+          "reasoning": "Verified: article in Job 1:6/2:1, none in 38:7. Direct correct."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Onkelos Gen 6:2 (Sefaria: benei ravrevaya)",
+            "Genesis Rabbah 26:5 (Sefaria Midrash Rabbah 2022 EN + Hebrew)",
+            "1 Enoch 6:2, 7:2 (Charles)",
+            "Augustine, City of God 15.23",
+            "Westermann, Genesis 1-11 on 6:1-4"
+          ],
+          "reasoning": "Onkelos and GR 26:5 verified on Sefaria word for word, including the attribution of the long-lives answer to R. Chanina and Resh Lakish. 1 Enoch (Charles: 'the angels, the children of the heaven'; 'great giants') and Augustine 15.23 (Sethite reading) from reviewer's knowledge, both also checked by the editor against local Charles and New Advent. 'Most modern commentators ... divine beings' is a fair summary (Westermann, Wenham, Hamilton). Dense but proportionate for the most-debated verses."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p2s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:50",
+            "TBWTT-2:51",
+            "TBWTT-2:39",
+            "woh-claim-0008@0.1.0"
+          ],
+          "reasoning": "Both quotations verbatim EN and FR; 2:39 phrase exact. Framework correct. Coordinator ruling respected: no ETTMTTP 2:104/2:123, no LWTE-1:18."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p2s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-3:250",
+            "TBWTT-3:251"
+          ],
+          "reasoning": "Quotation verbatim (« Les fils d'Elohim, donc les créateurs qui surveillent les hommes »). Placing the Job gloss beside the exile identification shows the canon's two uses honestly; 'general sense' is a fair editorial characterisation."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p2s3",
+          "status": "approve",
+          "citations": [
+            "decoding-glossary benei-ha-elohim (scope 6:2, 6:4; exception 'daughters')"
+          ],
+          "reasoning": "Statement of method matches the signed-off glossary exactly. Direct correct."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p3s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:52 EN/FR",
+            "layer-2 6:3",
+            "BDB/HALOT s.v. dyn / dwn (yadon, uncertain)"
+          ],
+          "reasoning": "Verified: EN is KJV 'strive', FR « ne restera pas », layer 2 'abide'. yadon hapax and its sense range correct; be-shaggam 'since ... also' correct (Rashi reads it as be-she-gam). Dense; acceptable."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p3s2",
+          "status": "revise",
+          "citations": [
+            "Gen 11:10-11 MT (Sefaria)",
+            "Rashi on Gen 6:3 (Sefaria)",
+            "Deut 34:7"
+          ],
+          "reasoning": "Rashi quotation verified verbatim. But 'Shem lives another five hundred years after the Flood (11:10-11)' is inexact: 11:10-11 counts the 500 years from Arpachshad's birth, 'two years after the Flood' (shenatayim achar ha-mabbul), i.e. 502 years after the Flood. 'Scholarship is exact or cut'.",
+          "proposed": {
+            "text": "The hundred and twenty years have been read in two ways: as a limit on the length of a human life, or as a delay before the Flood. Rashi takes the second: “For 120 years I will be long-suffering with them, and if they repent not I shall bring a flood upon them.” Moses dies at 120 (Deuteronomy 34:7), but the lives recorded after the Flood still run longer: Shem lives five hundred years after fathering Arpachshad, two years after the Flood (11:10–11).",
+            "claim": "direct"
+          }
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p3s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:49",
+            "TBWTT-2:52",
+            "TBWTT-2:53",
+            "woh-claim-0019@0.1.0"
+          ],
+          "reasoning": "2:53 verbatim; 'chiefs of the first men' = 2:49 « les chefs de ces premiers hommes ». Framework correct."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p3s4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:53"
+          ],
+          "reasoning": "Inferred is the honest label: the link breath = granted longevity is the lens's, and the segment says the Messages gloss neither ruach nor 120."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p4s1",
+          "status": "approve",
+          "citations": [
+            "Num 13:33 (Sefaria MT)",
+            "LXX Gen 6:4 hoi de gigantes",
+            "HALOT s.v. nefilim"
+          ],
+          "reasoning": "Num 13:33 verified (benei anaq min-ha-nefilim); LXX gigantes standard (editor checked Rahlfs); n-p-l derivation stated as uncertain; syntactic ambiguity of ve-gam acharei-chen fairly put. Direct correct."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p4s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:54 EN/FR"
+          ],
+          "reasoning": "Verified: FR opens « (...) quand les fils d'Elohim », EN has no ellipsis. True statement; the errata goes to the TBWTT track."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p4s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:54",
+            "TBWTT-2:55",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "Both 2:55 sentences verbatim EN; « des enfants exceptionnels » exact. Framework correct."
+        },
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p4s4",
+          "status": "approve",
+          "citations": [
+            "woh-claim-0012@0.1.0 scope",
+            "TBWTT-2:51",
+            "TBWTT-2:55",
+            "1 Enoch 6-7"
+          ],
+          "reasoning": "Strongest refutation: the canon names neither Watchers nor Nephilim, and 1 Enoch is outside the canon; the segment says exactly this. Inferred rather than the record's framework public_label is defensible because the segment's added content is 0012's comparative/textual layer (labelled inferred in 0012's own scope), not canon; see labelFlags."
+        },
+        {
+          "unit": "gen-6-the-decision/N p1s1",
+          "status": "approve",
+          "citations": [
+            "Westermann, Genesis 1-11 (J/P analysis of 6:5-8, 6:9-22)",
+            "layer-2 6:5-22"
+          ],
+          "reasoning": "Divine-name distribution checked in layer 2 (YHWH 6:3, 5-8; Elohim 6:9-22). Source-critical split is the standard attribution, presented as 'source critics assign'. Direct correct."
+        },
+        {
+          "unit": "gen-6-the-decision/N p1s2",
+          "status": "approve",
+          "citations": [
+            "layer-2 Hebrew 6:5, 8:21"
+          ],
+          "reasoning": "ra'at / raq ra' / yetser verified in the pointed text; 8:21 yetser lev ha-adam ra' mi-ne'urav exact. Direct correct."
+        },
+        {
+          "unit": "gen-6-the-decision/N p2s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:57"
+          ],
+          "reasoning": "Verbatim EN (all three sentences). Framework correct."
+        },
+        {
+          "unit": "gen-6-the-decision/N p2s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:57 FR « pour eux »",
+            "decoding-glossary ra-evil (Q8 A)"
+          ],
+          "reasoning": "Accurate description of the canon's perspective and of the signed-off Reading choice."
+        },
+        {
+          "unit": "gen-6-the-decision/N p2s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:67",
+            "TBWTT-2:68"
+          ],
+          "reasoning": "Both verbatim. The editor's refocus (dropping 2:66 and 0010) is correct."
+        },
+        {
+          "unit": "gen-6-the-decision/N p3s1",
+          "status": "approve",
+          "citations": [
+            "layer-2 Hebrew 3:17, 5:29, 6:6"
+          ],
+          "reasoning": "Roots n-ch-m and '-ts-b verified; 'hardship' matches layer 2."
+        },
+        {
+          "unit": "gen-6-the-decision/N p3s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "True: no regret or grief in TBWTT 2:55-58. Quote verbatim."
+        },
+        {
+          "unit": "gen-6-the-decision/N p3s3",
+          "status": "approve",
+          "citations": [
+            "ETTMTTP-3:219 (author-opinion, founder ruling 2026-11-27)"
+          ],
+          "reasoning": "Quote verbatim EN (FR « ils croyaient ne faire qu'une expérience scientifique sans grand intérêt »). Standing written out and stated in the prose; inferred, never sole basis of framework."
+        },
+        {
+          "unit": "gen-6-the-decision/N p4s1",
+          "status": "approve",
+          "citations": [
+            "layer-2 Hebrew 6:8",
+            "parashah division"
+          ],
+          "reasoning": "Bereshit ends at 6:8; נח/חן reversal verified. Direct correct."
+        },
+        {
+          "unit": "gen-6-the-decision/N p4s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Verbatim. The single-speaker vs two-agent contrast is put plainly."
+        },
+        {
+          "unit": "gen-6-the-decision/N p4s3",
+          "status": "approve",
+          "citations": [
+            "LWTE-2:27 (Narrator; author-opinion)"
+          ],
+          "reasoning": "Quote verbatim to the project English. LWTE-2:27 is narrator-tagged, so author-opinion stands even under ADR 0019. See canonFidelityFlags: the project English adds 'protect him' where the French protects 'quelques hommes et certaines espèces animales'."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p1s1",
+          "status": "approve",
+          "citations": [
+            "brief: silence marker wording"
+          ],
+          "reasoning": "Marker present, exact wording, first segment."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Rashi on Gen 6:9 (Sefaria; cf. Sanhedrin 108a)",
+            "Lev 1:3"
+          ],
+          "reasoning": "Rashi quotation verified verbatim; tsaddiq first at 6:9 and tamim of sacrificial animals correct."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p1s3",
+          "status": "approve",
+          "citations": [
+            "layer-2 Hebrew 5:22, 5:24, 6:9"
+          ],
+          "reasoning": "Verified. Direct correct."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p1s4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:39",
+            "TBWTT-2:58",
+            "woh-claim-0009@0.1.1"
+          ],
+          "reasoning": "Inferred is honest and the disclaimer ('The Messages do not say this') is present. Strongest refutation: TBWTT-3:251 has 'creators who watch over men' reporting to the home planet, so the exiles were not necessarily the only creators in contact with Earth; 'only creators then living on Earth' rests on 2:39 ('the other creators had to ... leave the Earth') and is a fair reading of it."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p2s1",
+          "status": "approve",
+          "citations": [
+            "layer-2 Hebrew 6:11-13, 6:17"
+          ],
+          "reasoning": "shachat forms and chamas verified. Direct correct."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p2s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:55",
+            "TBWTT-2:57",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "Phrases quoted exactly; 'the creators' children by human women and the scientific progress' renders 'All this ... Scientific progress' fairly."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p2s3",
+          "status": "approve",
+          "citations": [
+            "LWTE-2:25 (Narrator; author-opinion)",
+            "woh-claim-0010@0.2.0 scope includes[0]"
+          ],
+          "reasoning": "Quote verbatim EN. 'Core claim 0010 records both motives side by side and does not merge them' verified against the 0.2.0 scope. The record calls LWTE a canon account; the lens follows ADR 0018 standing rules. Founder item."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p1s1",
+          "status": "approve",
+          "citations": [
+            "woh-claim-0010@0.2.0 statement"
+          ],
+          "reasoning": "'Genesis 6-9 and the Book of the Watchers put destruction and rescue under one authority' verified verbatim in the record. Direct correct (report of a record + of the text)."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Verbatim. Framework correct."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "Gen 6:17 MT va-ani hineni"
+          ],
+          "reasoning": "Inferred and self-limiting. Strongest refutation, for the record: 6:17's emphatic va-ani hineni ('As for me, behold I') and 6:18's 'my covenant' bind the instructing speaker to the destroyer, which makes any division of the speech harder; the segment does not divide it and says so."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Exod 2:3, 2:5 (Sefaria MT)",
+            "layer-2 Hebrew 6:14"
+          ],
+          "reasoning": "tevah only in Gen 6-9 and Exod 2:3, 5 verified; gopher hapax; kofer/kafarta correct; 45 cm cubit arithmetic correct (135 x 22.5 x 13.5 m)."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p2s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "TBWTT-2:62"
+          ],
+          "reasoning": "Both quotations verbatim EN/FR."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p2s3",
+          "status": "approve",
+          "citations": [
+            "Gen 6:16 MT (Sefaria)",
+            "TBWTT-2:62 FR"
+          ],
+          "reasoning": "Three plural adjectives verified; 'decks' supplied (JPS also supplies 'decks'); French quotation exact; étage sense correct."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p2s4",
+          "status": "approve",
+          "citations": [
+            "Rashi on Gen 6:16 (Sefaria)",
+            "decoding-glossary tevah exceptions"
+          ],
+          "reasoning": "Rashi verbatim; tsohar as a noun only here (tsohorayim 'noon' is a different formation). 'In the description of the vessel the Reading swaps only' is now accurate."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p3s1",
+          "status": "approve",
+          "citations": [
+            "Ps 29:10 MT (Sefaria: la-mabbul)",
+            "BDB s.v. mabbul"
+          ],
+          "reasoning": "mabbul distribution verified (Gen 6:17-11:10; Ps 29:10); first berit at 6:18 correct."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p3s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "decoding-glossary rejected: mabbul"
+          ],
+          "reasoning": "Quote verbatim; Reading statement matches the glossary's rejected entry."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p3s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:66"
+          ],
+          "reasoning": "Phrase verbatim (« promirent de ne jamais essayer de les détruire à l'avenir »). Consistent with 0010's exclusion of reading the promise as binding the decision."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p4s1",
+          "status": "approve",
+          "citations": [
+            "layer-2 6:19-20, 7:2, 1:11-25"
+          ],
+          "reasoning": "Correct; 'seven pairs' agrees with chapter 7 M 7:2-3."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p4s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "TBWTT-2:68"
+          ],
+          "reasoning": "Both phrases verbatim. Framework correct. The Reading swap of 'two of each' is not disclosed here; see the next verdict."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p4s3",
+          "status": "revise",
+          "citations": [
+            "Gen 6:21 MT ve-hayah lekha ve-lahem le-okhlah",
+            "TBWTT-2:58"
+          ],
+          "reasoning": "The inference silently overrides the verse: 6:21 gives the food 'for you and for them' (lahem, the animals). An inferred segment must show what it goes against. Also, every other Reading swap in this chapter is disclosed in a note (6:2/6:4, 6:5, ark/decks, deluge) except 'two of each' -> 'a living cell of each' (glossary shenayim-mi-kol, 6:19-20); add one direct sentence.",
+          "proposed": {
+            "text": "The Messages do not mention the food of verse 21, which the verse gives “for you and for them”. If the animals travelled as cells, as the Messages say, the stores could only have served those who travelled in person; the verse itself does not draw that line.",
+            "claim": "inferred",
+            "canon": [
+              "TBWTT-2:58"
+            ],
+            "insertBefore": {
+              "text": "The Reading therefore renders “two of each” in the instruction of verses 19–20 as “a living cell of each”.",
+              "claim": "direct"
+            }
+          }
+        },
+        {
+          "unit": "gen-6-the-instructions/N p5s1",
+          "status": "approve",
+          "citations": [
+            "layer-2 6:22, 7:5"
+          ],
+          "reasoning": "Formula verified; 7:5 uses YHWH. Direct correct."
+        },
+        {
+          "unit": "gen-6-the-instructions/N p5s2",
+          "status": "approve",
+          "citations": [
+            "ETTMTTP-3:234 (author-opinion, founder ruling 2026-11-27)"
+          ],
+          "reasoning": "Quote verbatim EN (FR « Autrefois Noé ne fut pas cru »). Standing stated in prose; 'Genesis says nothing of this' true."
+        }
+      ],
+      "canonFidelityFlags": [
+        {
+          "unit": "gen-6-the-instructions/M 6:13",
+          "severity": "low",
+          "concern": "'the warning came from the exiles, \"forewarned of the matter\"' applies the canon's description of the exiles to a warning to Noah that TBWTT-2:58 does not state; see verdict (align with chapter 7 M 7:1)."
+        },
+        {
+          "unit": "gen-6-the-decision/N p4s3",
+          "severity": "low",
+          "concern": "LWTE-2:27 project English ('a space craft which would protect him from destruction') diverges from the French (« un vaisseau spatial qui va protéger de la destruction ... quelques hommes et certaines espèces animales dont l'on conserve le code génétique »; no equivalent of 'They still feel very strongly'). The lens quotes the English verbatim, as it must; the fix belongs to the LWTE translation track."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/N p2s3 and core woh-claim-0010@0.2.0",
+          "severity": "medium",
+          "concern": "0010 scope calls TBWTT 2:55-57 and LWTE 2:25-26 'the two canon accounts'; the lens (ADR 0018, canon-map standingRules) cites LWTE-2:25 as author opinion, and LWTE 2:25-28 are narrator-tagged, so ADR 0019 (Elohim-spoken words in LWTE ch. 2 are canon) does not reach them. The lens wording ('records both motives side by side') avoids the conflict; the record's wording and the canon-map standingRules need one ruling."
+        },
+        {
+          "unit": "TBWTT-2:54 (outside lens)",
+          "severity": "low",
+          "concern": "Project English omits the « (...) » the French prints at the start of the 6:4 quotation, hiding the canon's cut of the Nephilim clause; N p4s2 states the discrepancy correctly. Errata for the TBWTT translation track (concur with editor)."
+        }
+      ],
+      "labelFlags": [
+        {
+          "unit": "gen-6-sons-of-the-elohim/N p4s4",
+          "current": "inferred (coreClaim woh-claim-0012, public_label framework)",
+          "proposed": "no change",
+          "reason": "The segment's added content (Watchers = fathers, Nephilim = children, one episode) is 0012's textual/comparative layer, which 0012's own scope labels inferred; the canon-explicit part (the exiles' unions) is carried by framework segments N p2s1 and N p4s3. Noted because content.md makes a record's public_label the authority when an id is attached."
+        },
+        {
+          "unit": "gen-6-noah-and-the-corrupted-land/M 6:9 and N p1s4",
+          "current": "inferred + woh-claim-0009",
+          "proposed": "no change",
+          "reason": "Precedent: stable chapter 5 has an inferred note segment bound to 0009; the Enoch Meaning units 5:21-24 are inferred without a coreClaim. Consistent enough; the coordinator may drop the coreClaim from M 6:9 for strict parity with chapter 5."
+        },
+        {
+          "unit": "Meaning totals",
+          "current": "12 framework, 4 inferred, 2 direct",
+          "proposed": "no change",
+          "reason": "Every framework unit has a canon-standing ref the map attaches to its verses (rule 7) or a coreClaim; no framework rests on author opinion; no speculative segment remains after the editor's LWTE-1:47 cut."
+        }
+      ],
+      "lensLeakageFlags": [],
+      "voiceAndCoverage": "All 18 Meaning units are third person; first person appears only inside canon quotations. Passages and Meaning units cover 6:1-22 once each; canonCoverage values match the map. Naming: 'the creators in exile' for benei ha-elohim (6:2, 6:4); 'the creators' for YHWH (6:3, 6:5-8); 'those who came from the sky' at the first Elohim mention (6:9), then 'the Sky People' (6:11-12, 6:13, 6:17, 6:18, 6:22); no Meaning card contains 'Elohim'; verbatim quotations keep 'Elohim'/'Yahweh'. Silence marker present for 6:9-12. Layer 2 untouched (digest matches). Coordinator rulings respected: no ETTMTTP 2:104/2:123, no LWTE-1:18, 2:62 cited only for the stages. The 6:1-4 note (13 segments, c. 4,750 characters) is dense but each segment carries philology or reception history the canon reading needs; tone is neutral and scholarly, canon stated directly, criticism in its own voice. No trim required.",
+      "consistency": [
+        "Chapter 5: Noah's naming (5:29, n-ch-m 'comfort') agrees with N p3s1 here; 'Japheth' spelling agrees; 'walked about with the Sky People' for Enoch matches M 6:9's construction and its inferred label.",
+        "Chapter 7: 'the creators' for YHWH, 'rocket', 'seven pairs' (7:2-3) and the exiles 'forewarned of the matter' agree; chapter 7 M 7:1 phrases the exiles' role more exactly than chapter 6 M 6:13 (revise proposed here, not there).",
+        "No disagreement found on the boarding: M 6:18 and 6:19-20 have Noah's household and the pairs enter 'the rocket', as chapter 7 M 7:7-9 and 7:13-15 do."
+      ],
+      "outsideScopeNotes": [
+        "TBWTT translation track: 2:54 English should open with '(…)' like the French (editor errata 1).",
+        "LWTE translation track: 2:27 English over-translates the French (see canonFidelityFlags).",
+        "Canon map: add LWTE-2:27 (opinion) to the 6:6-8 entry, where N p4s3 uses it (editor errata 2); concur.",
+        "Core: 0010@0.2.0 wording 'the two canon accounts' vs ADR 0018 (editor errata 4); concur."
+      ],
+      "adjustmentsAfterEditorReport": [
+        "Read after verdicts. The editor's Shem fix replaced a false statement with an imprecise one; the verification table confirms the 'two years after the Flood' detail, so the N p3s2 revise stands.",
+        "The editor's N p2s4 qualification ('in the description of the vessel') confirms that the 'two of each' swap exists; it strengthens, not changes, the N p4s3 revise (disclose the swap).",
+        "Editor founder items 1-4 (ETTMTTP 2:104/2:123 and LWTE-1:18 out; 2:62 second sentence out; LWTE-1:47 speculative cut; naming): concur with all four recommendations. No verdict changed."
+      ],
+      "founderItems": [
+        "Revise M 6:13: align the exiles' role with chapter 7 M 7:1 (proposed text in verdict).",
+        "Revise N 6:1-4 p3s2: Shem's 500 years run from Arpachshad's birth, two years after the Flood (proposed text in verdict).",
+        "Revise N 6:13-22 p4s3: acknowledge 6:21's 'for you and for them' and disclose the Reading's 'a living cell of each' (proposed text in verdict).",
+        "Confirm the coordinator/editor rulings: ETTMTTP 2:104/2:123 and LWTE-1:18 out of 6:1-4; TBWTT 2:62 second sentence out of chapter 6; LWTE-1:47 speculative segment cut.",
+        "Confirm naming: 'the creators in exile' (6:2, 6:4), 'those who came from the sky' first at 6:9, then 'the Sky People'.",
+        "Rule on LWTE chapter 2 narration (2:25-28): the lens treats it as author opinion (narrator-tagged, ADR 0018), core 0010@0.2.0 calls it a canon account; canon-map standingRules alignment with ADR 0019 is pending."
+      ]
+    }
+  },
+  "passages": [
+    {
+      "id": "gen-6-sons-of-the-elohim",
+      "range": [
+        "6:1",
+        "6:4"
+      ],
+      "title": {
+        "en": "The Sons of the Elohim"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "6:1-2"
+          ],
+          "text": {
+            "en": "When humankind began to multiply on the face of the ground, and daughters were born to them, the creators in exile saw that the daughters of the human were good; and they took wives for themselves — any they chose."
+          }
+        },
+        {
+          "refs": [
+            "6:3"
+          ],
+          "text": {
+            "en": "The creators said, \"My breath shall not abide in the human forever — since he is flesh after all. His days shall be one hundred and twenty years.\""
+          }
+        },
+        {
+          "refs": [
+            "6:4"
+          ],
+          "text": {
+            "en": "The Nephilim were on the land in those days — and also afterward, when the creators in exile came in to the daughters of the human and they bore to them. These were the mighty ones who were from of old, men of name."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "6:1-2"
+          ],
+          "text": {
+            "en": "Humankind began to multiply on the face of the ground, and daughters were born to them. The creators in exile saw that these human daughters were beautiful, and took as wives any they chose. In the Messages’ words, “The creators in exile took from the men their most beautiful daughters and made them their wives.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:50",
+            "TBWTT-2:51"
+          ],
+          "coreClaim": "woh-claim-0012"
+        },
+        {
+          "refs": [
+            "6:3"
+          ],
+          "text": {
+            "en": "The creators declared that their breath would not remain in humankind forever, since humans are flesh: their days would be a hundred and twenty years. The Messages read the verse with the long lives granted to the first chiefs: “Longevity is not hereditary, and the children of men did not automatically benefit from the ‘tree of life,’ to the great relief of the authorities of the distant planet. Thus the secret was lost and the progress of men slowed.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:49",
+            "TBWTT-2:52",
+            "TBWTT-2:53"
+          ],
+          "coreClaim": "woh-claim-0019"
+        },
+        {
+          "refs": [
+            "6:4"
+          ],
+          "text": {
+            "en": "The Nephilim were on the land in those days, and afterwards too; the verse does not say who they were. When the creators in exile came to the daughters of men, the women bore them children: the mighty ones of old, the men of renown. In the Messages’ words, this is “the proof that the creators could mate with the daughters of the men they had created in their image and have exceptional children by them.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:54",
+            "TBWTT-2:55"
+          ],
+          "coreClaim": "woh-claim-0012"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The four verses of Genesis 6:1–4 are among the most debated in the Hebrew Bible. Their actors are the *benei ha-elohim*, “the sons of the Elohim”. The phrase recurs in Job 1:6 and 2:1 (and, without the article, in Job 38:7), where it names members of a heavenly court."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Ancient readers divided over who they were. Targum Onkelos renders *benei ravrevaya*, “the sons of the rulers”. In Genesis Rabbah (26:5) Rabbi Shimon bar Yochai calls them “the children of judges”, and Rabbi Chanina and Rabbi Shimon ben Lakish explain the name: “It is because they lived long lives without pain and without suffering.” The Book of the Watchers (*1 Enoch* 6–7) makes them angels, “the children of the heaven”, who take wives and father “great giants”. Augustine (*City of God* 15.23) took them for “the sons of Seth”, and much Christian reading followed him. Most modern commentators take them as divine beings."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages quote verses 1–2 and say who the sons of the Elohim were: “The creators in exile took from the men their most beautiful daughters and made them their wives” (« Les créateurs en exil prirent aux hommes leurs filles les plus belles et en firent leurs femmes »). The exiles are the small group of creators that the Messages identify with the serpent of Genesis 3, “condemned by the government of the original planet to live on Earth in exile”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:50",
+                "TBWTT-2:51",
+                "TBWTT-2:39"
+              ],
+              "coreClaim": "woh-claim-0008"
+            },
+            {
+              "text": {
+                "en": "Commenting on Job 1:6, the Messages give the phrase its general sense: “The sons of Elohim, therefore the creators who watch over men”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-3:251"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Reading renders the phrase “the creators in exile” in 6:2 and 6:4, the two verses the Messages explain. “The daughters of the human” stays as printed, because the Messages keep “the daughters of men”."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 3 holds two rare forms. *Yadon* occurs only here, and its sense is disputed: “strive”, “judge”, “abide” or “remain”. The project’s English text of the Messages quotes the King James wording, “My spirit shall not always strive with man”; the French quotation reads « Mon esprit ne restera pas toujours dans l’homme » (“shall not remain”), and the literal translation has “abide”. *Beshaggam* is usually read as “since … also”: “since he is flesh after all”. *Ruach* is breath or spirit."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The hundred and twenty years have been read in two ways: as a limit on the length of a human life, or as a delay before the Flood. Rashi takes the second: “For 120 years I will be long-suffering with them, and if they repent not I shall bring a flood upon them.” Moses dies at 120 (Deuteronomy 34:7), but the lives recorded after the Flood still run longer: Shem lives five hundred years after fathering Arpachshad, two years after the Flood (11:10–11)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages read the verse with the long lives of Genesis 5. The chiefs of the first men had been granted the “tree of life”; their children were not: “Longevity is not hereditary, and the children of men did not automatically benefit from the ‘tree of life,’ to the great relief of the authorities of the distant planet. Thus the secret was lost and the progress of men slowed.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:49",
+                "TBWTT-2:52",
+                "TBWTT-2:53"
+              ],
+              "coreClaim": "woh-claim-0019"
+            },
+            {
+              "text": {
+                "en": "On that reading, the breath that will not remain in humankind is the long life that the creators had granted and that did not pass to the next generation. The Messages do not gloss *ruach* and do not comment on the number 120."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:53"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Nephilim appear only here and in Numbers 13:33, where the spies sent into Canaan say that the Anakites are of the Nephilim. The name is often derived from *n-p-l*, “to fall”, but the derivation is uncertain; the Septuagint renders it *gigantes*, “giants”. The syntax leaves open whether the Nephilim are the children of the unions or were already on the land “in those days, and also afterward”. The children are called *gibborim*, “mighty ones”, and *anshei ha-shem*, “men of name”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages quote verse 4 from “When the sons of Elohim came in” and leave out the clause on the Nephilim. The French marks the cut with « (...) »; the project’s English text has no ellipsis there. The Messages do not say who the Nephilim were, and neither the Reading nor the Meaning gives the word a decoding."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:54"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Messages read the verse as evidence of the unions: “There you have the proof that the creators could mate with the daughters of the men they had created in their image and have exceptional children by them” (« des enfants exceptionnels »). They go on: “All this was becoming dangerous in the eyes of the distant planet. Scientific progress was enormous on Earth, and they decided to suppress their creation.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:54",
+                "TBWTT-2:55"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Wheel of Heaven corpus reads the Watchers of *1 Enoch* and the Nephilim of this verse as the fathers and the children of one episode, and identifies that episode with the exiled creators’ unions. The identification is the corpus’s: the Messages name neither the Watchers nor the Nephilim, and *1 Enoch* is outside their canon."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:51",
+                "TBWTT-2:55"
+              ],
+              "coreClaim": "woh-claim-0012"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-6-the-decision",
+      "range": [
+        "6:5",
+        "6:8"
+      ],
+      "title": {
+        "en": "The Decision to Destroy"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "6:5"
+          ],
+          "text": {
+            "en": "The creators saw that the wickedness of the human was great on the land, and that every inclination of the thoughts of his heart was only the desire to progress all day long."
+          }
+        },
+        {
+          "refs": [
+            "6:6"
+          ],
+          "text": {
+            "en": "The creators regretted that they had made the human on the land, and they were grieved to their heart."
+          }
+        },
+        {
+          "refs": [
+            "6:7"
+          ],
+          "text": {
+            "en": "The creators said, \"I will wipe out the human whom I shaped from the face of the ground — from human to cattle, to creeping thing, to bird of the skies — for I regret that I have made them.\""
+          }
+        },
+        {
+          "refs": [
+            "6:8"
+          ],
+          "text": {
+            "en": "And Noah found favor in the eyes of the creators."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "6:5"
+          ],
+          "text": {
+            "en": "The creators saw that human wickedness was great on the land, and that every inclination of human thought was only evil, all day long. The Messages explain the word “evil” from the creators’ side: “Evil—that is, the desire to become a people equal to its creators, a scientific and independent people.” For them, good meant that humans should stay primitive, and evil that they should want to make progress."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:56",
+            "TBWTT-2:57"
+          ]
+        },
+        {
+          "refs": [
+            "6:6"
+          ],
+          "text": {
+            "en": "The creators regretted that they had made humankind on the land, and they were grieved to the heart."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "6:7"
+          ],
+          "text": {
+            "en": "They resolved to wipe humankind off the face of the ground, and with it the cattle, the creeping things and the birds of the skies, for they regretted having made them. In the Messages, human progress had become dangerous in the eyes of the distant planet, and “they decided, from their distant planet, to destroy all life on Earth by sending nuclear missiles.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:55",
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "6:8"
+          ],
+          "text": {
+            "en": "But Noah found favour in the eyes of the creators. In the Messages, those who turned to Noah were the exiles, who learned of the decision and acted against it: “the exiles, forewarned of the matter, had asked Noah to build a rocket that was to orbit the Earth during the cataclysm”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "Verses 5–8 use the divine name *YHWH*; from verse 9 the chapter uses *Elohim*. Source critics assign 6:5–8 to the Yahwist source and 6:9–22 to the Priestly source, and read the Flood story as two accounts woven together."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Verse 5 has two words from the root *r-ʿ*: *raʿat ha-adam*, “the wickedness of the human”, and *raq raʿ*, “only evil”. The “inclination” is *yetser*, the word from which later rabbinic tradition built the *yetser ha-raʿ*, the evil inclination. After the Flood the same judgement returns: “the inclination of the heart of the human is evil from his youth” (8:21)."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages quote verse 5 and define its last word: “Evil—that is, the desire to become a people equal to its creators, a scientific and independent people. Good, for them, was that man should remain a primitive being vegetating on Earth. Evil was that he should want to make progress, risking one day being in a position to rejoin his creators.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:56",
+                "TBWTT-2:57"
+              ]
+            },
+            {
+              "text": {
+                "en": "The definition is given from the point of view of the creators who decided the destruction (“for them”, « pour eux »). The Reading therefore renders *raʿ* in this verse as “the desire to progress” and keeps “wickedness” (*raʿat*) as printed."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:57"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Messages decode the same word when they quote 8:21 (“the imagination of man’s heart is evil”): “Man’s goal is scientific progress.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:67",
+                "TBWTT-2:68"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "“Regretted” (*vayyinnachem*) is from the root *n-ch-m*, which 5:29 used to explain Noah’s name (“he will comfort us”). “He was grieved” (*vayyitʿatsev*) shares its root, *ʿ-ts-b*, with the “hardship” (*itsavon*) of 3:17 and 5:29."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages do not speak of regret or grief. They state the decision: “So they decided, from their distant planet, to destroy all life on Earth by sending nuclear missiles.” Verse 7 counts animals and birds among the victims, and the Messages’ “all life on Earth” covers them too."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Raël’s own commentary in *Extraterrestrials Took Me to Their Planet*, chapter 3 (“The Keys”), which is not part of the dictated Messages, gives a reason for the decision: the creators “believed they were only doing a scientific experiment without great interest, and that is why they destroyed almost all of humanity a first time”."
+              },
+              "claim": "inferred",
+              "canon": [
+                {
+                  "ref": "ETTMTTP-3:219",
+                  "standing": "author-opinion"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 8 closes the first weekly reading of the Torah, *Bereshit*, which ends at 6:8. Noah’s name (*Noach*, נח) and “favour” (*chen*, חן) are the same two letters in reverse order."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "In Genesis the one who decides the destruction is also the one who favours Noah. In the Messages the rescue is the exiles’ doing, carried out against the decision of the distant planet: “But the exiles, forewarned of the matter, had asked Noah to build a rocket”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Raël’s narration in *Let’s Welcome the Extraterrestrials*, which is his commentary and not dictated canon, gives the exiles’ reason for choosing Noah: “They still feel very strongly that among men there are some who are positive and non-violent, full of love and fraternity. Among these was Noah whom they helped build a space craft which would protect him from destruction, by staying in orbit around the earth.”"
+              },
+              "claim": "direct",
+              "canon": [
+                {
+                  "ref": "LWTE-2:27",
+                  "standing": "author-opinion"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-6-noah-and-the-corrupted-land",
+      "range": [
+        "6:9",
+        "6:12"
+      ],
+      "title": {
+        "en": "Noah and the Corrupted Land"
+      },
+      "canonCoverage": "silent",
+      "decoded": [
+        {
+          "refs": [
+            "6:9"
+          ],
+          "text": {
+            "en": "These are the begettings of Noah. Noah was a righteous man, blameless in his generations. Noah walked about with the Sky People."
+          }
+        },
+        {
+          "refs": [
+            "6:10"
+          ],
+          "text": {
+            "en": "Noah fathered three sons — Shem, Ham, and Yafet."
+          }
+        },
+        {
+          "refs": [
+            "6:11-12"
+          ],
+          "text": {
+            "en": "The land was corrupted before the Sky People, and the land was filled with violence. The Sky People saw the land, and behold — it was corrupted; for all flesh had corrupted its way upon the land."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "6:9"
+          ],
+          "text": {
+            "en": "This is the story of Noah’s line. Noah was a righteous man, blameless among the people of his time, and like Enoch before him he walked about with those who came from the sky."
+          },
+          "basis": "synthesis",
+          "claim": "inferred",
+          "coreClaim": "woh-claim-0009"
+        },
+        {
+          "refs": [
+            "6:10"
+          ],
+          "text": {
+            "en": "Noah fathered three sons: Shem, Ham and Japheth."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "6:11-12"
+          ],
+          "text": {
+            "en": "The land was corrupted before the Sky People and filled with violence. The Sky People looked at the land and saw that it was corrupted, for all flesh had corrupted its way on the land."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on this passage; what follows is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "“These are the begettings of Noah” is the third *toledot* heading in Genesis, after 2:4 and 5:1. Noah is the first person in the Hebrew Bible called *tsaddiq*, “righteous”; *tamim*, “blameless” or “whole”, is also the word for an unblemished animal (Leviticus 1:3). “In his generations” (*be-dorotav*) divided the rabbis. Rashi, citing Sanhedrin 108a, reports both views: some read it “to his credit: he was righteous even in his generation”, others “to his discredit: in comparison with his own generation he was accounted righteous, but had he lived in the generation of Abraham he would have been accounted as of no importance.”"
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "“Noah walked about with the Elohim” (*et-ha-elohim hithallech-Noach*) is the phrase used of Enoch in 5:22 and 5:24. Only these two men in Genesis 5–6 are said to walk with the Elohim."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "With the Messages’ reading of the Elohim as the creators, Noah, like Enoch, lived in the company of the Sky People. In the Messages’ account the only creators then living on Earth were the exiles, and they are the ones who later turned to Noah; read with that account, the Elohim Noah walked with would be the exiles. The Messages do not say this."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:39",
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0009"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verses 11–13 repeat the verb *shachat*: the land “was corrupted” (*vattishachet*, 11), it “was corrupted” (*nishchatah*) because all flesh “had corrupted” (*hishchit*) its way (12), and the Elohim are “about to destroy” (*mashchitam*) them (13; again *le-shachet* in 17). The land is filled with *chamas*, “violence”, a word that returns in verse 13. Genesis here gives the Flood a moral cause."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages give the cause differently: the creators’ children by human women and the scientific progress on Earth had become “dangerous in the eyes of the distant planet”, and “evil” was the desire “to become a people equal to its creators”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:55",
+                "TBWTT-2:57"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Raël’s narration in *Let’s Welcome the Extraterrestrials*, his commentary and not dictated canon, ties the destruction to violence: “Satan accumulates proof of Man’s aggression by observing the way in which humans kill each other with the weapons that are given to them by the sons of Lucifer’s exiled group of Elohim.” On that account, the violence of verse 11 would be the evidence gathered against humankind. Core claim 0010 records both motives side by side and does not merge them."
+              },
+              "claim": "inferred",
+              "canon": [
+                {
+                  "ref": "LWTE-2:25",
+                  "standing": "author-opinion"
+                }
+              ],
+              "coreClaim": "woh-claim-0010"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-6-the-instructions",
+      "range": [
+        "6:13",
+        "6:22"
+      ],
+      "title": {
+        "en": "The Instructions for the Ark"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "6:13"
+          ],
+          "text": {
+            "en": "The Sky People said to Noah, \"The end of all flesh has come before me, for the land is filled with violence because of them. Behold, I am about to destroy them with the land."
+          }
+        },
+        {
+          "refs": [
+            "6:14-15"
+          ],
+          "text": {
+            "en": "Make for yourself a rocket of gopher wood. Make the rocket with compartments, and coat it inside and out with pitch. This is how you shall make it: the length of the rocket three hundred cubits, its breadth fifty cubits, and its height thirty cubits."
+          }
+        },
+        {
+          "refs": [
+            "6:16"
+          ],
+          "text": {
+            "en": "Make a tsohar for the rocket, and finish it to a cubit from above. Set the door of the rocket in its side; make it with lower, second, and third stages."
+          }
+        },
+        {
+          "refs": [
+            "6:17"
+          ],
+          "text": {
+            "en": "As for me — behold, I am about to bring the deluge of waters upon the land, to destroy all flesh in which is the breath of life from under the skies. Everything that is on the land shall perish."
+          }
+        },
+        {
+          "refs": [
+            "6:18"
+          ],
+          "text": {
+            "en": "I will establish my covenant with you; and you shall come into the rocket — you, your sons, your wife, and your sons' wives with you."
+          }
+        },
+        {
+          "refs": [
+            "6:19-20"
+          ],
+          "text": {
+            "en": "Of every living thing, of all flesh, a living cell of each you shall bring into the rocket to keep alive with you — male and female they shall be. Of the birds according to their kind, and of the cattle according to their kind, and of every creeping thing of the ground according to its kind — a living cell of each shall come to you, to be kept alive."
+          }
+        },
+        {
+          "refs": [
+            "6:21"
+          ],
+          "text": {
+            "en": "Take for yourself every kind of food that is eaten, and gather it to you — and it shall be food for you and for them.\""
+          }
+        },
+        {
+          "refs": [
+            "6:22"
+          ],
+          "text": {
+            "en": "Noah did so — all that the Sky People commanded him, so he did."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "6:13"
+          ],
+          "text": {
+            "en": "The Sky People told Noah that the end of all flesh had come before them: the land was filled with violence because of humankind, and they were about to destroy them with the land. In the Messages the destruction was decided on the distant planet, and it was the exiles, “forewarned of the matter”, who turned to Noah."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "6:14-15"
+          ],
+          "text": {
+            "en": "Noah was to make himself a vessel of gopher wood, with compartments, coated with pitch inside and out, three hundred cubits long, fifty wide and thirty high. The Messages call it a rocket, built “to orbit the Earth during the cataclysm”. They do not explain the wood, the compartments or the pitch, which belong to a boat."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "6:16"
+          ],
+          "text": {
+            "en": "Noah was to make an opening for light in it (the *tsohar*), finish it to a cubit from above, set a door in its side and build it on three levels, lower, second and third. The Messages read the levels as the stages of the rocket: “the three-stage rocket (‘you shall arrange it in stages, the lower, the second, and the third’)”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:62"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "6:17"
+          ],
+          "text": {
+            "en": "The Sky People were about to bring the deluge of waters on the land, to destroy all flesh that has the breath of life under the skies; everything on the land would perish. In the Messages the destruction came from nuclear missiles sent from the distant planet, and the waters followed the explosion: “The continent was submerged by an immense tidal wave that destroyed all life on its surface.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "6:18"
+          ],
+          "text": {
+            "en": "With Noah the Sky People would establish their covenant, and he would enter the rocket with his sons, his wife and his sons’ wives."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "6:19-20"
+          ],
+          "text": {
+            "en": "Of every living thing Noah was to bring two of each kind into the rocket, male and female, to keep them alive with him: birds, cattle and every creeping thing of the ground, each according to its kind. The Messages call the pairs an image: “In reality—and your scientific knowledge will soon allow you to understand it—it is enough to have a living cell of each species, male and female, to then reconstitute the whole being.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "6:21"
+          ],
+          "text": {
+            "en": "Noah was also to gather every kind of food that is eaten and store it, as food for himself and for them."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "6:22"
+          ],
+          "text": {
+            "en": "Noah did everything the Sky People had commanded him. In the Messages’ words, “It was a colossal task, but one that was completed in time.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "In Genesis one speaker announces the destruction (13, 17) and orders the rescue (14–21). Core claim 0010 notes that Genesis 6–9 and the Book of the Watchers put destruction and rescue under one authority."
+              },
+              "claim": "direct",
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Messages separate the two. The decision came from the distant planet; the rescue came from the exiles, who acted against it: “So they decided, from their distant planet, to destroy all life on Earth by sending nuclear missiles. But the exiles, forewarned of the matter, had asked Noah to build a rocket that was to orbit the Earth during the cataclysm”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Read with the Messages, the instructions of verses 14–21 come from the exiles, while verse 13 reports a destruction decided elsewhere. The Messages do not divide the speech in this way, and the Meaning keeps the verse’s single speaker."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:58"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The word for the ark, *tevah*, occurs elsewhere only in Exodus 2:3 and 2:5, for the basket in which the infant Moses is set on the Nile; it is not the usual Hebrew word for a ship. *Gopher* occurs only here, and the wood is unidentified. “Pitch” is *kofer*, and “coat” is the verb *kafarta* from the same root. At about 45 centimetres to the cubit, the dimensions come to roughly 135 by 22.5 by 13.5 metres."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages call the ark a rocket (« une fusée qui devait tourner autour de la Terre durant le cataclysme »), and they quote verse 16 for its levels: “And the three-stage rocket (‘you shall arrange it in stages, the lower, the second, and the third’) landed on the Earth.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58",
+                "TBWTT-2:62"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Hebrew of verse 16 has only three plural adjectives, *tachtiyyim sheniyyim u-shelishim*, “lower, second and third”; the noun “decks” is supplied by the translation. The Messages quote the phrase in French as « tu la disposeras en étages, l’inférieur, le second et le troisième », and the French word *étage* means both the floor of a building and the stage of a rocket."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:62"
+              ]
+            },
+            {
+              "text": {
+                "en": "The other fittings belong to a boat and clash with a rocket: gopher wood, pitch inside and out, the door in the side, and the *tsohar*, a word found only here and taken as a window or an opening for light (Rashi records two views: “Some say this was a window; others say that it was a precious stone that gave light to them”). The Messages do not comment on them. In the description of the vessel the Reading swaps only “ark” and “decks” and leaves these words as printed."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "*Mabbul*, “the deluge”, is used in the Hebrew Bible only of this Flood: in Genesis 6–11 and once in Psalm 29:10. Verse 18 has the first *berit*, “covenant”, in the Bible; the word returns after the Flood, in 9:9–17."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages keep the waters real and give their cause: “When the explosion took place, life was preserved a few thousand kilometers above the Earth. The continent was submerged by an immense tidal wave that destroyed all life on its surface.” The Reading therefore keeps the word “deluge”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Messages record no covenant before the Flood. After it, the creators “promised never to try to destroy them in the future”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:66"
+              ],
+              "coreClaim": "woh-claim-0010"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verses 19–20 ask for two of every kind, male and female; 7:2 asks for seven pairs of every clean animal. Source critics take the two figures as the marks of two interwoven accounts. “According to its kind” (*le-minehu*) is the phrase of the creation of plants and animals in 1:11–25."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages call the pairs “an image” for “a living cell of each species, male and female”, from which the whole being can be reconstituted; after the Flood “each animal was recreated from the cell preserved in the ark.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58",
+                "TBWTT-2:68"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Reading therefore renders “two of each” in the instruction of verses 19–20 as “a living cell of each”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages do not mention the food of verse 21, which the verse gives “for you and for them”. If the animals travelled as cells, as the Messages say, the stores could only have served those who travelled in person; the verse itself does not draw that line."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:58"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 22 closes with a formula of obedience, “Noah did so — all that the Elohim commanded him, so he did”, which returns, with *YHWH*, in 7:5."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "In the third chapter of *Extraterrestrials Took Me to Their Planet* (“The Keys”), which is author-written and not dictated, Raël adds that Noah “was not believed and people mocked him when he prepared for the destruction.” Genesis says nothing of this."
+              },
+              "claim": "inferred",
+              "canon": [
+                {
+                  "ref": "ETTMTTP-3:234",
+                  "standing": "author-opinion"
+                }
+              ]
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

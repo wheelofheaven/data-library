@@ -1,0 +1,1335 @@
+{
+  "schemaVersion": 2,
+  "bookSlug": "genesis-woh",
+  "chapter": 7,
+  "basedOn": {
+    "translationVersion": "1.1.0",
+    "layer2Digest": "sha256:8936284afdf61fc3e2c7fc35b39fc85216a3ec23732cf2d346bbcc90838ad287",
+    "canonMapVersion": "1.1.0"
+  },
+  "lens": {
+    "track": "lens",
+    "version": "1.0.0",
+    "status": "stable",
+    "modelDrafts": [
+      "claude-opus-5-5 (lens writer)",
+      "claude-opus-5-5 (lens editor)",
+      "claude-opus-5-5 (decoded reading writer)"
+    ],
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as lens reviewer",
+      "reviewedAt": "2026-11-28T17:26:03Z",
+      "reviewedVersion": "0.2.0",
+      "method": "Initial verdicts formed on chapter-7.json, layer 1-2 genesis-woh/chapter-7.json (pointed Hebrew re-read for every verse), canon-map.json, decoding-glossary.json (Q6, Q7, tevah, shenayim-mi-kol) and the canon before opening chapter-7-editor-report.md. Every canon citation re-derived from the-book-which-tells-the-truth/chapter-2.json (French text and project English): 2:14, 2:55, 2:58, 2:59, 2:60, 2:61, 2:62 (checked for absence), 2:68, 2:76; every quotation matched verbatim, « audessus » kept as printed. LWTE 1:48 and 2:1-30 read (EN + FR) to assess standing under ADR 0018/0019 (core origin/main decisions/0019). Core claims 0010@0.2.0 and 0071@0.3.1 read from scratchpad/core-origin. Verified online: Rashi on Gen 7:2, 7:7, 7:16, 7:17, 7:20 (Sefaria API v3, Rosenbaum-Silbermann; Gen. Rabbah 32:6, 32:8, 32:9, 34:9; Yoma 76a as that edition cites); KJV 7:2 'by sevens' and 7:17 'lift up' (bible-api.com). Atrahasis (ATRA-WOH-III:ii.29, v.34-35) and Gilgamesh XI (GILG-WOH-11:90-93, 125-127) checked in the project texts. Decoded 7:16-7:18 checked in scratchpad/decoded/decoded-verses-6-9.txt. Consistency read against chapter-6.json and chapter-8.json (editor-review) and stable chapter-1.json. Validator run before and after writing.",
+      "counts": {
+        "approve": 48,
+        "revise": 5,
+        "flag-for-human": 1
+      },
+      "verdicts": [
+        {
+          "unit": "gen-7-command",
+          "status": "approve",
+          "citations": [
+            "canon-map 7:1-16 comments TBWTT-2:58"
+          ],
+          "reasoning": "Boundary 7:1-5 (the speech of YHWH and Noah's compliance) is the natural unit; canonCoverage 'comments' matches the map. Title neutral."
+        },
+        {
+          "unit": "gen-7-command/M 7:1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0 scope"
+          ],
+          "reasoning": "Hebrew re-read: vayyomer YHWH ... bo atah ve-khol beitkha el-hattevah ki otkha ra'iti tsaddiq. YHWH -> 'the creators' per ruling; both 2:58 fragments verbatim (EN; FR « prévenus de la chose », « avaient demandé à Noé de construire une fusée »). Framework correct. Strongest refutation: the verse makes the one speaker both judge and rescuer; the unit keeps that speaker and adds the canon's second party only as 'In the Messages', so the disagreement is declared, not harmonised (0010 excludes harmonisation)."
+        },
+        {
+          "unit": "gen-7-command/M 7:2-3",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:58",
+            "decoding-glossary Q7 (pairs -> cells only at 6:19-20)",
+            "Rashi on 7:2 (Gen. Rabbah 34:9), Sefaria"
+          ],
+          "reasoning": "Hebrew re-read: shiv'ah shiv'ah ish ve-ishto ... shenayim ish ve-ishto; 7:3 shiv'ah shiv'ah zakhar u-neqevah. The retelling is accurate, but 'The Messages call the pairs an image' set directly after 'seven pairs' implies the canon speaks of the seven pairs; 2:58 says 'a couple of each species ... This is an image', i.e. the instruction of 6:19-20. The chapter's own note (p2s4) says the Messages 'do not take up the seven pairs'. Canon fidelity, low.",
+          "proposed": {
+            "claim": "framework",
+            "basis": "canon",
+            "canon": [
+              "TBWTT-2:58"
+            ],
+            "coreClaim": "woh-claim-0010",
+            "text": "Of every clean animal he was to take seven pairs, each male with its female, and of the animals that are not clean one pair; of the birds, seven pairs as well, to keep their seed alive on the face of all the land. The Messages do not count pairs: they speak of “a couple of each species” and call it an image, for in reality a living cell of each species, male and female, is enough to reconstitute the whole being."
+          }
+        },
+        {
+          "unit": "gen-7-command/M 7:4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:55",
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0 excludes"
+          ],
+          "reasoning": "ki le-yamim od shiv'ah anokhi mamtir ... u-machiti. 'to destroy all life on Earth by sending nuclear missiles' verbatim; decision placed on the distant planet and rescue with the exiles, exactly 0010's 'the decision is destruction and the preservation is an act against it'. The seven and forty days kept as days (glossary day=age scope 1:5-2:3). Strongest refutation: the verse's 'I' is one agent; the unit marks the split as the Messages'. Framework correct."
+        },
+        {
+          "unit": "gen-7-command/M 7:5",
+          "status": "approve",
+          "citations": [
+            "chapter-5 precedent (retellings applying naming = inferred, signed off)"
+          ],
+          "reasoning": "vayya'as noach ke-khol asher-tsivvahu YHWH. Plain retelling; YHWH -> 'the creators'; inferred matches the chapter 4-6 convention for units whose only lens content is the naming."
+        },
+        {
+          "unit": "gen-7-command/N p1s1",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:55",
+            "TBWTT-2:58",
+            "lenses/chapter-6.json gen-6-noah note p2s1 (renders the subject correctly)"
+          ],
+          "reasoning": "Quotations verbatim (EN and FR). The editor rightly saw that in 2:55 the subject of 'was becoming dangerous' is 'All this' (the creators' unions and their exceptional children), but the replacement 'the situation on Earth' still widens the subject; chapter 6 renders it correctly. Low.",
+          "proposed": {
+            "claim": "framework",
+            "canon": [
+              "TBWTT-2:55",
+              "TBWTT-2:58"
+            ],
+            "coreClaim": "woh-claim-0010",
+            "text": "The Messages do not quote these verses, but they tell the episode. After the creators’ unions with the daughters of men, “All this was becoming dangerous in the eyes of the distant planet. Scientific progress was enormous on Earth, and they decided to suppress their creation” (« ils décidèrent de supprimer leur création »). “So they decided, from their distant planet, to destroy all life on Earth by sending nuclear missiles. But the exiles, forewarned of the matter, had asked Noah to build a rocket that was to orbit the Earth during the cataclysm, containing a couple of each species to be safeguarded.”"
+          }
+        },
+        {
+          "unit": "gen-7-command/N p1s2",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:1, 7:4"
+          ],
+          "reasoning": "Textual fact: YHWH speaks in both 7:1 and 7:4. Direct."
+        },
+        {
+          "unit": "gen-7-command/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:55",
+            "TBWTT-2:58",
+            "woh-claim-0010@0.2.0 excludes ('the preservation is an act against it')"
+          ],
+          "reasoning": "'saved Noah against that decision': 2:58 says only that the exiles, 'forewarned', asked Noah to build the rocket; 'against' is the canon's evident sense and is the wording of 0010's own scope. Strongest refutation: the canon never says the exiles defied the planet; it reports a forewarning and a request. The core claim the segment binds adopts that reading, so framework stands."
+        },
+        {
+          "unit": "gen-7-command/N p1s4",
+          "status": "approve",
+          "citations": [
+            "chapter-5 reviewer convention (method sentences direct)"
+          ],
+          "reasoning": "Description of the lens's own handling. Direct."
+        },
+        {
+          "unit": "gen-7-command/N p2s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:2-3, 6:19 (pointed)",
+            "KJV Gen 7:2 'by sevens' (verified bible-api.com)",
+            "Rashi on 7:2, Sefaria (Rosenbaum-Silbermann)"
+          ],
+          "reasoning": "Verified: ish ve-ishto twice in 7:2, zakhar u-neqevah at 6:19 and 7:3; KJV 'by sevens' exact. The seven-pairs / seven-of-each ambiguity is the standard one (cf. Westermann, Genesis 1-11, on 7:2; Wenham, WBC Genesis 1-15, on 7:2). Direct."
+        },
+        {
+          "unit": "gen-7-command/N p2s2",
+          "status": "approve",
+          "citations": [
+            "Westermann, Genesis 1-11 (on 6:19-20, 7:1-5)",
+            "Speiser, AB Genesis (on 7:1-5)",
+            "Wenham, WBC Genesis 1-15 (reports and contests the J/P division)"
+          ],
+          "reasoning": "The P assignment of 6:19-20 and J assignment of 7:1-5 (YHWH, seven pairs, seven days, forty days) is the classic documentary division; 'commonly' is accurate, and Wenham's dissent is why 'commonly' rather than 'all'. Editor's correction (Elohim not in 6:19-20) checked: true, P's Elohim is at 6:12-13, 6:22. Direct."
+        },
+        {
+          "unit": "gen-7-command/N p2s3",
+          "status": "approve",
+          "citations": [
+            "Lev 11; Deut 14",
+            "Rashi on 7:2 'so many, in order that he might offer some of them as a sacrifice' (Gen. Rabbah 34:9), Sefaria"
+          ],
+          "reasoning": "Factual. 'the extra clean animals and birds are the ones Noah offers' slightly exceeds 8:20 ('of every clean animal and every clean bird') but is the classic reading Rashi gives at 7:2; acceptable as direct. Optional tightening: 'and clean animals and birds are what Noah offers on the altar (8:20); Rashi takes this as the reason for the seven pairs'."
+        },
+        {
+          "unit": "gen-7-command/N p2s4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "TBWTT-2:68"
+          ],
+          "reasoning": "Both quotations verbatim (EN; FR « Ceci est une image », « chaque animal fut recréé à partir de la cellule préservée dans l'arche »). Silence on the seven pairs and the clean/unclean distinction verified (TBWTT 2:54-68 read). Framework."
+        },
+        {
+          "unit": "gen-7-command/N p3s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:1, 6:9 (tsaddiq)",
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Verified; the statement of the canon's silence on the reason is true (2:55-58 give none). Direct (a fact about two texts)."
+        },
+        {
+          "unit": "gen-7-command/N p3s2",
+          "status": "flag-for-human",
+          "citations": [
+            "LWTE-2:27 (EN + FR verified)",
+            "core ADR 0019 decision 4 (2026-11-22)",
+            "woh-claim-0010@0.2.0 scope.includes ('LWTE 2:27' in 'the canonical layer')",
+            "lenses/chapter-6.json gen-6-noah note p3s2 (same quotation, labelled inferred)",
+            "canon-map standingRules (LWTE * = author-opinion)"
+          ],
+          "reasoning": "Quotation verbatim (EN and FR). Two problems the editor could not settle: (1) the segment says categorically that LWTE 2:27 is Raël's 'opinion and not part of the dictated Messages', but ADR 0019 makes the Elohim's words reported in LWTE ch. 2 canon, LWTE-2:1 frames the chapter as revelations Raël was not allowed to announce for three years, and claim 0010@0.2.0, which this chapter binds, lists LWTE 2:27 in its canonical layer. Whether 2:27 is reported Elohim content or Raël's narration is a founder call (ADR 0019 notes the speaker field reads 'Narrator' throughout). (2) Chapter 6 labels the same quotation inferred, chapter 7 direct; direct is right for a sentence reporting what a book says, so chapter 6 should follow.",
+          "proposed": {
+            "if_LWTE_2_27_stays_author_opinion": "unchanged text; label direct in both chapters 6 and 7",
+            "if_LWTE_2_27_is_canon_under_ADR_0019": {
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58",
+                "LWTE-2:27 (standing canon after canon-map alignment)"
+              ],
+              "coreClaim": "woh-claim-0010",
+              "text": "*Let’s Welcome the Extraterrestrials*, in the chapter of revelations Raël was allowed to make public only in 1979, supplies one: the exiles were sure “that among men there are some who are positive and non-violent, full of love and fraternity. Among these was Noah” (« parmi les hommes il y en a qui ne sont pas violents et qui sont au contraire pleins d'amour et de fraternité. Parmi eux se trouve Noé »)."
+            },
+            "interim_neutral_wording": "*Let’s Welcome the Extraterrestrials*, outside the first two books, supplies one: … (rest unchanged; drops the 'his opinion' assertion until the ADR 0019 alignment of the canon map)"
+          }
+        },
+        {
+          "unit": "gen-7-command/N p3s3",
+          "status": "approve",
+          "citations": [
+            "decoding-glossary days=ages scope 1:5-2:3",
+            "layer 2 6:7, 7:4, 7:23 (machah)"
+          ],
+          "reasoning": "Method statement plus verified Hebrew (emcheh 6:7, u-machiti 7:4, vayyimach 7:23). Direct."
+        },
+        {
+          "unit": "gen-7-boarding",
+          "status": "approve",
+          "citations": [
+            "canon-map 7:1-16 comments"
+          ],
+          "reasoning": "Boundary 7:6-16 (boarding to the shut door) sound; canonCoverage 'comments' (2:58 only) correct; title neutral."
+        },
+        {
+          "unit": "gen-7-boarding/M 7:6",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:6"
+          ],
+          "reasoning": "ve-noach ben-shesh me'ot shanah ve-hammabbul hayah mayim. No lens content; direct with basis synthesis is right."
+        },
+        {
+          "unit": "gen-7-boarding/M 7:7-9",
+          "status": "approve",
+          "citations": [
+            "decoding-glossary Q7 ('two by two' literal)",
+            "naming ruling (first Elohim -> 'those who came from the sky')"
+          ],
+          "reasoning": "mippenei mei hammabbul rendered 'because of'; 7:9 is the chapter's first Elohim, correctly 'those who came from the sky'; 'two by two' literal per Q7. Inferred per convention."
+        },
+        {
+          "unit": "gen-7-boarding/M 7:10-12",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "woh-claim-0010 excludes 'mechanism details beyond what the canon states'"
+          ],
+          "reasoning": "nivqe'u kol-ma'yenot tehom rabbah va-arubbot hashamayim niftachu. Retelling exact; the canon sentence uses only 2:58's own elements (missiles, 'the explosion'), no causal mechanism added. Strongest refutation: 'speak of neither rain nor springs' may read as denying the waters; the Messages do have waters (the tidal wave), which M 7:19-20 gives. Acceptable. Framework."
+        },
+        {
+          "unit": "gen-7-boarding/M 7:13-15",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:13-15"
+          ],
+          "reasoning": "be'etsem hayyom hazzeh; shenayim shenayim mi-kol habbasar asher-bo ruach chayyim. Faithful; 'Japheth' matches chapters 5-6 Meaning. Inferred (rocket decoding)."
+        },
+        {
+          "unit": "gen-7-boarding/M 7:16",
+          "status": "approve",
+          "citations": [
+            "naming ruling",
+            "decoded 7:16 (scratchpad/decoded/decoded-verses-6-9.txt)"
+          ],
+          "reasoning": "ka'asher tsivvah oto Elohim vayyisgor YHWH ba'ado: second Elohim -> 'the Sky People', YHWH -> 'the creators', matching the decoded Reading. Inferred."
+        },
+        {
+          "unit": "gen-7-boarding/N p1s1",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "'Of the preparation they say only' overstates: 2:58 also says what the rocket was for (to orbit during the cataclysm) and what it carried (a couple of each species / a cell). The quotation is verbatim. Low.",
+          "proposed": {
+            "claim": "framework",
+            "canon": [
+              "TBWTT-2:58"
+            ],
+            "coreClaim": "woh-claim-0010",
+            "text": "The Messages do not tell the boarding. Of the preparation they say: “It was a colossal task, but one that was completed in time.”"
+          }
+        },
+        {
+          "unit": "gen-7-boarding/N p1s2",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:7, 7:13"
+          ],
+          "reasoning": "Eight people, verified. Coordinator ruling 1 (2:62 race couples out) applied; the silence is the ruling's consequence and is a founder item, not a fidelity defect of this segment."
+        },
+        {
+          "unit": "gen-7-boarding/N p2s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:7, 7:10, 7:11, 7:13, 7:9, 7:15, 7:2",
+            "Westermann, Genesis 1-11, on 7:6-16"
+          ],
+          "reasoning": "Doublet correctly described (mippenei / le-shiv'at hayyamim vs be'etsem hayyom hazzeh). Two-strand explanation hedged 'commonly'. Direct."
+        },
+        {
+          "unit": "gen-7-boarding/N p2s2",
+          "status": "approve",
+          "citations": [
+            "Rashi on Gen 7:7 (Gen. Rabbah 32:6), Sefaria API v3, Rosenbaum-Silbermann: VERIFIED verbatim"
+          ],
+          "reasoning": "Quotation exact; the eleventh-century Troyes identification correct. Direct."
+        },
+        {
+          "unit": "gen-7-boarding/N p3s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 1:2, 1:7, 1:9, 7:11, 8:4-14",
+            "Clines, The Theme of the Pentateuch (uncreation reading of the Flood)",
+            "Blenkinsopp, The Pentateuch (1992), on Gen 7:11"
+          ],
+          "reasoning": "Hebrew verified (tehom rabbah, arubbot ha-shamayim). 'undoes the second and third days' is an interpretation, but the standard 'uncreation' reading of mainstream scholarship and grounded in the cited verbal echoes; direct acceptable. Dates 7:11, 8:4, 8:5, 8:13, 8:14 confirm the series."
+        },
+        {
+          "unit": "gen-7-boarding/N p3s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Silence on 7:11-12 verified; 'the explosion' verbatim. Framework."
+        },
+        {
+          "unit": "gen-7-boarding/N p3s3",
+          "status": "approve",
+          "citations": [
+            "atrahasis-woh chapter-3 ATRA-WOH-III:v.34-35 (VERIFIED)",
+            "gilgamesh-woh tablet-11 GILG-WOH-11:125-127 (VERIFIED)"
+          ],
+          "reasoning": "Both quotations exact in the project texts; 'storm abated' paraphrases 11:127 correctly. Direct. Not a canon parallel (ADR 0015 respected)."
+        },
+        {
+          "unit": "gen-7-boarding/N p4s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:16",
+            "Rashi on Gen 7:16, Sefaria: 'But the literal meaning of the text is: He shut the door in front of him against the waters' VERIFIED"
+          ],
+          "reasoning": "Accurate; 'as the plain sense' correctly separates Rashi's peshat from the bears-and-lions midrash (Gen. Rabbah 32:8) he gives first. Direct."
+        },
+        {
+          "unit": "gen-7-boarding/N p4s2",
+          "status": "approve",
+          "citations": [
+            "ATRA-WOH-III:ii.29 (VERIFIED)",
+            "GILG-WOH-11:90-93 (VERIFIED)"
+          ],
+          "reasoning": "Quotations exact; Puzur-Amurri wording now matches 11:91-93. 'In Genesis the door is shut from outside' is a fair gloss of YHWH closing him in (ba'ado). Direct."
+        },
+        {
+          "unit": "gen-7-boarding/N p4s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Inferred and honest ('The Messages do not mention the door'). Strongest refutation: in the canon the 'colossal task' is the exiles' work on the cells, whereas 7:16 gives the closing to YHWH, the speaker who in 7:4 decides the destruction, so linking door and task blurs the two parties the 7:1-5 note separates; chapter 6 also uses the same quotation at 6:22 for completion. The juxtaposition is labelled inferred and claims nothing about the door, so it stands."
+        },
+        {
+          "unit": "gen-7-rising",
+          "status": "approve",
+          "citations": [
+            "canon-map 7:17-23 quotes TBWTT-2:59"
+          ],
+          "reasoning": "Boundary 7:17-20 (the rise) sound; 'quotes' correct (2:59 quotes 7:17). Title is lens-flavoured, as in chapter 1; acceptable."
+        },
+        {
+          "unit": "gen-7-rising/M 7:17",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "TBWTT-2:59",
+            "TBWTT-2:60"
+          ],
+          "reasoning": "vayyirbu hammayim vayyis'u et-hattevah vattarom me'al ha'arets. The unit omits the waters lifting the ark (which the canon elides) but does not misstate the verse, and the note p1s3 restores it. All three quotations verbatim. Framework."
+        },
+        {
+          "unit": "gen-7-rising/M 7:18",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:60",
+            "decoding-glossary Q6 A"
+          ],
+          "reasoning": "vattelekh hattevah al-penei hammayim stated, then the canon's 'rose above the Earth and not upon the waters' (verbatim). The clash is shown, not hidden, as Q6 requires. Framework."
+        },
+        {
+          "unit": "gen-7-rising/M 7:19-20",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "gaveru me'od me'od ... chamesh esreh ammah milma'lah. 'fifteen cubits above the peaks' follows the common construal (Rashi 7:20; NRSV 'fifteen cubits deep'). Tidal-wave quotation verbatim. Framework."
+        },
+        {
+          "unit": "gen-7-rising/N p1s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:59",
+            "TBWTT-2:60"
+          ],
+          "reasoning": "Both verbatim. Framework."
+        },
+        {
+          "unit": "gen-7-rising/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:59 FR",
+            "TBWTT-2:60 FR"
+          ],
+          "reasoning": "« (...) l'arche (...) s'éleva au-dessus de la terre » and « qu'elle s'éleva audessus de la Terre et non pas sur les eaux » verbatim, « audessus » kept as printed. Direct (fact about the French text)."
+        },
+        {
+          "unit": "gen-7-rising/N p1s3",
+          "status": "approve",
+          "citations": [
+            "KJV Gen 7:17 (VERIFIED bible-api.com)",
+            "Rashi on Gen 7:17, Sefaria: 'It was eleven cubits deep in the water like a laden ship ... (Genesis Rabbah 32:9)' VERIFIED"
+          ],
+          "reasoning": "Exact. This is the strongest refutation of the canon reading, given in the apparatus in its own voice. Direct."
+        },
+        {
+          "unit": "gen-7-rising/N p2s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:18"
+          ],
+          "reasoning": "Hebrew verified; silence of the Messages on 7:18 verified. Direct."
+        },
+        {
+          "unit": "gen-7-rising/N p2s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:60"
+          ],
+          "reasoning": "Framework, verbatim."
+        },
+        {
+          "unit": "gen-7-rising/N p2s3",
+          "status": "approve",
+          "citations": [
+            "decoded 7:18 'the rocket went on the face of the waters' (verified in decoded-verses-6-9.txt)",
+            "decoding-glossary Q6"
+          ],
+          "reasoning": "Accurate method statement. Direct."
+        },
+        {
+          "unit": "gen-7-rising/N p3s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:18-20, 7:24, 6:15",
+            "Rashi on Gen 7:20 (Yoma 76a per the Rosenbaum-Silbermann note), Sefaria VERIFIED"
+          ],
+          "reasoning": "gavar at 7:18 (vayyigberu), 19, 20 (gaveru), 24 verified; 30 cubits at 6:15. Direct."
+        },
+        {
+          "unit": "gen-7-rising/N p3s2",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:14",
+            "TBWTT-2:58",
+            "TBWTT-2:76",
+            "founder ruling 2026-11-27 (Flood-dating of the breakup speculative)",
+            "lenses/chapter-1.json gen-1-day-3 note p1s4 (stable)"
+          ],
+          "reasoning": "Both quotations verbatim. But 'there was then a single continent' is the reviewer's step, not the canon's: 2:14 says 'Originally', 2:58 says 'the continent'. The definite singular supports it, and 2:76 still has 'the whole continent' at Babel, so the reading is fair, but stated as framework it is the premise the speculative Flood-dating rests on. Keep to the canon's words and add the silence, which also gives the stable Gen 1 pointer '(see Genesis 7)' a landing point without reinstating the cut speculative segment.",
+          "proposed": {
+            "claim": "framework",
+            "canon": [
+              "TBWTT-2:14",
+              "TBWTT-2:58"
+            ],
+            "text": "The Messages speak of a single continent: “Originally there was only one continent on Earth”, and at the Flood “the continent was submerged”. They do not say when it broke apart."
+          }
+        },
+        {
+          "unit": "gen-7-prevailing",
+          "status": "approve",
+          "citations": [
+            "canon-map 7:17-23 quotes; 7:24 quotes TBWTT-2:61"
+          ],
+          "reasoning": "Boundary 7:21-24 sound; coverage 'quotes' correct for 7:24."
+        },
+        {
+          "unit": "gen-7-prevailing/M 7:21-22",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "woh-claim-0010"
+          ],
+          "reasoning": "vayyigva kol-basar ... kol asher nishmat-ruach chayyim be'appav. Retelling exact; quotation verbatim; framework per 0010."
+        },
+        {
+          "unit": "gen-7-prevailing/M 7:23",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "TBWTT-2:68"
+          ],
+          "reasoning": "vayyimach ... vayyisha'er akh-noach. Cells clause paraphrases 2:58/2:68 faithfully and as a report ('In the Messages'). Not exclusive of chapter 8's live animals (2:64-65). Framework."
+        },
+        {
+          "unit": "gen-7-prevailing/M 7:24",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:60",
+            "TBWTT-2:61",
+            "lenses/chapter-8.json gen-8 M 8:1-3 (same identification, labelled inferred)"
+          ],
+          "reasoning": "vayyigberu hammayim ... chamishim u-me'at yom. The canon places its quotation of 7:24 right after 'it was necessary to wait until there was no more dangerous fallout', but does not say the hundred and fifty days are that wait; the unit asserts the identity as framework. Strongest refutation: the canon's wait concerns radioactive fallout, the verse's days concern waters prevailing. Chapter 8 makes the same identification and labels it inferred; the two must agree. Label inconsistency.",
+          "proposed": {
+            "claim": "inferred",
+            "basis": "synthesis",
+            "canon": [
+              "TBWTT-2:60",
+              "TBWTT-2:61"
+            ],
+            "text": "The waters prevailed over the land for a hundred and fifty days. The Messages quote this verse straight after saying that “it was necessary to wait until there was no more dangerous fallout”; read with them, these were days of waiting.",
+            "alternative": "keep framework here and raise chapter 8 M 8:1-3 to framework; either way, one label for both"
+          }
+        },
+        {
+          "unit": "gen-7-prevailing/N p1s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 6:17, 2:7, 6:7, 7:21-23"
+          ],
+          "reasoning": "Verified: yigva 6:17 / vayyigva 7:21; nishmat ruach chayyim vs nishmat chayyim; 6:7 and 7:23 share me'adam ad-behemah ad-remes ve'ad-'of hashamayim. Direct."
+        },
+        {
+          "unit": "gen-7-prevailing/N p1s2",
+          "status": "approve",
+          "citations": [
+            "BDB/HALOT s.v. sha'ar, she'erit"
+          ],
+          "reasoning": "Correct etymology. Direct."
+        },
+        {
+          "unit": "gen-7-prevailing/N p2s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Verbatim; framework, 0010."
+        },
+        {
+          "unit": "gen-7-prevailing/N p2s2",
+          "status": "approve",
+          "citations": [
+            "LWTE-1:48 (EN verified; speaker Raël answering questions, author opinion under ADR 0018 and not affected by ADR 0019)"
+          ],
+          "reasoning": "Quotation exact; paraphrase of the argument accurate; standing and label correct."
+        },
+        {
+          "unit": "gen-7-prevailing/N p3s1",
+          "status": "approve",
+          "citations": [
+            "layer 2 7:11, 8:3, 8:4",
+            "Westermann, Genesis 1-11, on 7:24 and 8:3-4"
+          ],
+          "reasoning": "The J forty / P hundred-and-fifty assignment is standard and hedged; arithmetic (17/II to 17/VII = 5 x 30) checked. Direct."
+        },
+        {
+          "unit": "gen-7-prevailing/N p3s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:60",
+            "TBWTT-2:61"
+          ],
+          "reasoning": "Verbatim EN and FR. Reports the juxtaposition without asserting the identity, which is why M 7:24 should match it (see revise). Framework."
+        }
+      ],
+      "canonFidelityFlags": [
+        {
+          "unit": "gen-7-command/N p3s2",
+          "severity": "medium",
+          "concern": "Calls LWTE 2:27 Raël's 'opinion and not part of the dictated Messages', while ADR 0019 makes the Elohim's words reported in LWTE ch. 2 canon and woh-claim-0010@0.2.0 (bound by this chapter) lists LWTE 2:27 in its canonical layer. The lens and the core claim it binds disagree on the standing of the same paragraph. Founder call; canon-map standingRules alignment already pending."
+        },
+        {
+          "unit": "gen-7-command/M 7:2-3",
+          "severity": "low",
+          "concern": "Attaches the canon's 'image' remark to Genesis's seven pairs; the canon speaks of 'a couple of each species' and does not take up the seven pairs."
+        },
+        {
+          "unit": "gen-7-command/N p1s1",
+          "severity": "low",
+          "concern": "'the situation on Earth' generalises the subject of 2:55 ('All this')."
+        },
+        {
+          "unit": "gen-7-rising/N p3s2",
+          "severity": "low",
+          "concern": "'there was then a single continent' is a reading of the definite singular, framed as canon; it is the premise of the speculative Flood-dating, so it should stay in the canon's words with the silence stated."
+        }
+      ],
+      "labelFlags": [
+        {
+          "unit": "gen-7-prevailing/M 7:24",
+          "current": "framework (canon 2:61, 2:60; 0010)",
+          "proposed": "inferred (synthesis; canon 2:60, 2:61)",
+          "reason": "Juxtaposition, not identification; chapter 8 M 8:1-3 labels the same identification inferred. One label for both chapters."
+        },
+        {
+          "unit": "gen-7-command/N p3s2 vs chapter-6 gen-6-noah note p3s2",
+          "current": "direct (ch7) / inferred (ch6), same LWTE-2:27 quotation",
+          "proposed": "direct in both (reporting what a book says), or framework in both if the founder rules 2:27 canon under ADR 0019",
+          "reason": "Cross-chapter inconsistency."
+        },
+        {
+          "unit": "Meaning retellings 7:5, 7:7-9, 7:13-15, 7:16 inferred; 7:6 direct",
+          "current": "as drafted",
+          "proposed": "no change",
+          "reason": "Matches the signed-off chapter 5 and chapter 6 convention: units whose only lens content is naming or the rocket decoding are inferred; 7:6 has none."
+        }
+      ],
+      "lensLeakageFlags": [],
+      "voiceAndCoverage": "15 Meaning units cover 7:1-24 once each; 4 passages, canonCoverage matches the map. Meaning in third person; no 'Elohim' in Meaning; YHWH -> 'the creators' (7:1, 7:4, 7:5, 7:16); first Elohim (7:9) 'those who came from the sky', then 'the Sky People' (7:16); ark -> 'the rocket'; 'two by two' literal (Q7). Silence stated where the canon is silent (boarding, verse 11 and rain, door, seven pairs, clean animals, 7:18). Every canon-vs-Hebrew disagreement (7:1/7:4 one speaker vs two parties; 7:17 waters bear the ark; 7:18 'on the face of the waters'; 7:24 days) is shown in the note with the Hebrew and mainstream reading in their own voice (Rashi 7:17 'like a laden ship'). No canon content presented as what the Hebrew says. Claim 0010 exclusions honoured (no reset-as-decision, no mechanism beyond 2:58, no geology bound to 0010, no Mesopotamian two-party parallel per ADR 0015). Zero speculative segments; coordinator rulings 1-3 applied (2:62 race couples, ETTMTTP 2:23, breakup dating out).",
+      "outsideScopeNotes": [
+        "Decoded Reading (coordinator): 7:1 'The creators said ... I have seen you righteous before me' and 7:4 'I will cause it to rain ... I have made' keep first-person singular after plural 'the creators' (inside direct speech, so arguably correct; listed in the glossary agreement note for human check).",
+        "Layer-2 erratum (editor item 1) confirmed: Rashi on 7:20 (Sefaria) says only 'above the summits of all the mountains when once the waters reached the level of the mountains'; the half-height symmetry attributed to Rashi in GEN-WOH-7:20 notes is not his (7:17 has eleven cubits).",
+        "TBWTT 2:60 French « audessus » vs « au-dessus » in 2:58-59: erratum candidate for the TBWTT track (editor item 2).",
+        "Chapter 6 6:22 Meaning already uses the 'colossal task' quotation for completion; chapter 7 uses it once in the 7:6-16 note. No contradiction; keep both or drop the note's inferred door link if the founder wants the quotation once.",
+        "Chapter 8 no longer quotes 2:62's race couples (checked); the canon-map 7:1-16 note on 2:62 still needs the map fix with the ADR 0019 alignment."
+      ],
+      "adjustmentsAfterEditorReport": [
+        "N 7:1-5 p1s1: the editor had already diagnosed the 'All this' subject; the substituted 'the situation on Earth' still generalises it. Revise kept, wording aligned with chapter 6.",
+        "Gen 1 pointer: the editor recommends A (keep the cut; '(see Genesis 7)' lands on the Flood account). I agree with A and do not ask to restore the speculative segment; my N 7:17-20 p3s2 revise adds 'They do not say when it broke apart', which makes the pointer land on an explicit statement and keeps chapter 7 free of the dating.",
+        "LWTE 2:27: the editor kept it author-opinion and direct, without reference to ADR 0019 or to 0010's canonical layer; flag kept.",
+        "Editor's verification table matches my independent checks (Rashi x4, KJV, Atrahasis, Gilgamesh, Hebrew). No verdict changed."
+      ],
+      "founderItems": [
+        "LWTE 2:27 standing under ADR 0019 (affects chapter 6 and 7 notes, claim 0010's canonical layer and the canon-map standingRules): reported Elohim content (canon) or Raël's narration (opinion)? Until ruled, the label should be the same in both chapters (direct).",
+        "Gen 1 day-3 pointer '(see Genesis 7)': keep the cut (editor and reviewer recommend A), with the reviewer's added silence sentence in the 7:17-20 note.",
+        "Confirm coordinator ruling 1: TBWTT 2:62 'a couple of each human race' kept out of Genesis 7 (the note lists Genesis's eight people with no canon contrast).",
+        "M 7:24 and chapter 8 M 8:1-3: one label for the 150 days = waiting identification (reviewer: inferred)."
+      ],
+      "founderRulings": []
+    },
+    "signedOffBy": "zarazinsfuss",
+    "signedOffAt": "2026-11-28T21:00:00Z",
+    "coreClaims": {
+      "woh-claim-0010": "0.2.0"
+    }
+  },
+  "passages": [
+    {
+      "id": "gen-7-command",
+      "range": [
+        "7:1",
+        "7:5"
+      ],
+      "title": {
+        "en": "The Command to Enter"
+      },
+      "canonCoverage": "comments",
+      "decoded": [
+        {
+          "refs": [
+            "7:1"
+          ],
+          "text": {
+            "en": "The creators said to Noah, \"Come — you and all your household — into the rocket; for I have seen you righteous before me in this generation."
+          }
+        },
+        {
+          "refs": [
+            "7:2-3"
+          ],
+          "text": {
+            "en": "Of every clean animal you shall take with you seven pairs, male and his female; and of every animal that is not clean, two, male and his female; Also of the birds of the skies — seven pairs, male and female — to keep seed alive on the face of all the land."
+          }
+        },
+        {
+          "refs": [
+            "7:4"
+          ],
+          "text": {
+            "en": "For in seven more days I will cause it to rain on the land for forty days and forty nights; and I will wipe out every living thing that I have made from the face of the ground.\""
+          }
+        },
+        {
+          "refs": [
+            "7:5"
+          ],
+          "text": {
+            "en": "Noah did all that the creators commanded him."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "7:1"
+          ],
+          "text": {
+            "en": "The creators told Noah to go into the rocket with his whole household, for they had seen that he was righteous among the people of his time. In the Messages it was the exiles, “forewarned of the matter”, who “had asked Noah to build a rocket”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:2-3"
+          ],
+          "text": {
+            "en": "Of every clean animal he was to take seven pairs, each male with its female, and of the animals that are not clean one pair; of the birds, seven pairs as well, to keep their seed alive on the face of all the land. The Messages do not count pairs: they speak of “a couple of each species” and call it an image, for in reality a living cell of each species, male and female, is enough to reconstitute the whole being."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:4"
+          ],
+          "text": {
+            "en": "In seven days, the creators said, they would send rain on the land for forty days and forty nights and wipe from the face of the ground every living thing they had made. In the Messages the decision was taken on the distant planet: “to destroy all life on Earth by sending nuclear missiles”. The rescue of Noah was the exiles’ work."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:55",
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:5"
+          ],
+          "text": {
+            "en": "Noah did everything the creators had commanded him."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not quote these verses, but they tell the episode. After the creators’ unions with the daughters of men, “All this was becoming dangerous in the eyes of the distant planet. Scientific progress was enormous on Earth, and they decided to suppress their creation” (« ils décidèrent de supprimer leur création »). “So they decided, from their distant planet, to destroy all life on Earth by sending nuclear missiles. But the exiles, forewarned of the matter, had asked Noah to build a rocket that was to orbit the Earth during the cataclysm, containing a couple of each species to be safeguarded.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:55",
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Genesis gives the rescue and the threat to one speaker: *YHWH* calls Noah into the ark (7:1) and announces that he will wipe out every living thing (7:4)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "In the Messages they belong to two parties. The destruction was decided on the distant planet, and the exiles, forewarned, saved Noah against that decision."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:55",
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Meaning keeps the verse’s single speaker, the creators, and adds the two parties where the Messages name them."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 2 changes the count given at 6:19–20. There Noah was to bring two of each, male and female. Here he takes seven pairs of every clean animal and of the birds, and one pair of the animals that are not clean. The Hebrew *shiv’ah shiv’ah*, “seven seven”, is read either as seven pairs or as seven of each kind; the King James Version has “by sevens”. In verse 2 each pair is *ish ve-ishto*, literally “a man and his wife”, where 6:19 and 7:3 have *zakhar u-neqevah*, “male and female”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Source critics commonly assign the two-of-each instruction (6:19–20) to the Priestly strand (P), which names God *Elohim*, and 7:1–5, with *YHWH*, the seven pairs, the seven days and the forty days of rain, to the Yahwist strand (J)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The distinction between clean and unclean animals is not explained here. The laws that define it come later (Leviticus 11; Deuteronomy 14), and the extra clean animals and birds are the ones Noah offers on the altar after the Flood (8:20)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages say of the couple of each species: “This is an image. In reality—and your scientific knowledge will soon allow you to understand it—it is enough to have a living cell of each species, male and female, to then reconstitute the whole being.” After the Flood “each animal was recreated from the cell preserved in the ark”. They do not take up the seven pairs or the clean and unclean animals."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58",
+                "TBWTT-2:68"
+              ],
+              "coreClaim": "woh-claim-0010"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 1 gives the reason for the choice: Noah is righteous (*tsaddiq*) in his generation, as 6:9 already said. The dictated Messages give no reason."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:58"
+              ]
+            },
+            {
+              "text": {
+                "en": "Raël’s own commentary in *Let’s Welcome the Extraterrestrials*, which is his opinion and not part of the dictated Messages, supplies one: the exiles were sure “that among men there are some who are positive and non-violent, full of love and fraternity. Among these was Noah” (« parmi les hommes il y en a qui ne sont pas violents et qui sont au contraire pleins d'amour et de fraternité. Parmi eux se trouve Noé »)."
+              },
+              "claim": "direct",
+              "canon": [
+                {
+                  "ref": "LWTE-2:27",
+                  "standing": "author-opinion"
+                }
+              ]
+            },
+            {
+              "text": {
+                "en": "The Meaning keeps the seven days and the forty days and nights as days: the reading of the creation days as ages covers Genesis 1:5–2:3 only. The verb of verse 4, *machah*, “wipe out”, takes up the decision of 6:7 and returns at 7:23, where it is carried out."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-7-boarding",
+      "range": [
+        "7:6",
+        "7:16"
+      ],
+      "title": {
+        "en": "The Boarding and the Closed Door"
+      },
+      "canonCoverage": "comments",
+      "decoded": [
+        {
+          "refs": [
+            "7:6"
+          ],
+          "text": {
+            "en": "Noah was six hundred years old when the deluge of waters came upon the land."
+          }
+        },
+        {
+          "refs": [
+            "7:7-9"
+          ],
+          "text": {
+            "en": "Noah came into the rocket — and his sons, his wife, and his sons' wives with him — because of the waters of the deluge. Of the clean animals, and of the animals that are not clean, and of the birds, and of everything that creeps on the ground — they came to Noah into the rocket, two by two, male and female, as the Sky People commanded Noah."
+          }
+        },
+        {
+          "refs": [
+            "7:10-12"
+          ],
+          "text": {
+            "en": "After the seven days, the waters of the deluge came upon the land. In the six hundredth year of Noah's life, in the second month, on the seventeenth day of the month — on this very day — all the fountains of the great deep burst open, and the floodgates of the skies were opened. The rain was upon the land forty days and forty nights."
+          }
+        },
+        {
+          "refs": [
+            "7:13-15"
+          ],
+          "text": {
+            "en": "On that very same day Noah came in — and Shem, Ham, and Yafet, Noah's sons, and Noah's wife, and the three wives of his sons with them — into the rocket, they and every wild animal according to its kind, and every domesticated animal according to its kind, and every creeping thing that creeps on the land according to its kind, and every bird according to its kind — every bird, every winged thing. They came to Noah into the rocket, two by two, of all flesh in which is the breath of life."
+          }
+        },
+        {
+          "refs": [
+            "7:16"
+          ],
+          "text": {
+            "en": "Those that came in, male and female of all flesh, came in as the Sky People had commanded him; and the creators closed him in."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "7:6"
+          ],
+          "text": {
+            "en": "Noah was six hundred years old when the deluge of waters came upon the land."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "7:7-9"
+          ],
+          "text": {
+            "en": "Because of the waters of the deluge, Noah went into the rocket with his sons, his wife and his sons’ wives. Clean animals and unclean, birds and everything that creeps on the ground came to Noah into the rocket, two by two, male and female, as those who came from the sky had commanded him."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "7:10-12"
+          ],
+          "text": {
+            "en": "After the seven days the waters of the deluge came. In Noah’s six hundredth year, on the seventeenth day of the second month, all the fountains of the great deep burst open and the floodgates of the skies were opened, and rain fell on the land for forty days and forty nights. The Messages speak of neither rain nor springs: in their account the cataclysm was the explosion of the nuclear missiles sent from the distant planet."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:13-15"
+          ],
+          "text": {
+            "en": "On that very same day Noah went in with his sons Shem, Ham and Japheth, his wife and his sons’ three wives, and with them every kind of creature, wild and tame, creeping and winged. They came to Noah into the rocket two by two, of all flesh that has the breath of life."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        },
+        {
+          "refs": [
+            "7:16"
+          ],
+          "text": {
+            "en": "Those that went in, male and female of all flesh, went in as the Sky People had commanded, and the creators shut Noah in."
+          },
+          "basis": "synthesis",
+          "claim": "inferred"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not tell the boarding. Of the preparation they say: “It was a colossal task, but one that was completed in time.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Genesis names eight people on board: Noah, his wife, his three sons and their three wives (7:7, 7:13)."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The passage tells the entry twice. In verses 7–9 Noah goes in “because of the waters of the deluge”, and the waters come “after the seven days” (7:10). In verses 13–16 he goes in “on that very same day”, the day dated in verse 11. The animals come “two by two” (7:9, 7:15), without the seven pairs of clean animals of 7:2. Source critics commonly explain the doubled account as two strands, J and P, woven together."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Rashi, the eleventh-century commentator of Troyes, follows Genesis Rabbah 32:6 on “because of the waters”: Noah “believed and he did not believe that the Flood would come, and he would not enter the Ark until the waters forced him to do so”."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 11 undoes the second and third days of creation. The dome had separated the waters below it from the waters above it (1:7), and the waters below had been gathered to one place so that the dry ground appeared (1:9). Now “all the fountains of the great deep” (*tehom rabbah*, the deep of 1:2) burst open from below, and “the floodgates of the skies” (*arubbot ha-shamayim*) open from above. The date is the first of a series that runs through the Flood to 8:14."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages do not comment on verse 11 or on the rain of verse 12. Their account has the nuclear missiles and “the explosion”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The older Mesopotamian flood stories give the storm a shorter span. In Atrahasis, “For seven days and seven nights / the Flood went on”; in Gilgamesh, Tablet XI, “For six days and seven nights / the wind blew”, and “When the seventh day arrived” the storm abated (both quoted from the project’s translations)."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 16 has both names: those who entered came “as the Elohim had commanded him”, and then “YHWH closed him in” (*vayyisgor YHWH ba’ado*). The Reading and the Meaning render them, as throughout these chapters, as the Sky People and the creators. Rashi gives as the plain sense of the text: “He shut the door in front of him against the waters.”"
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "In the Mesopotamian stories the hero shuts his own door. Atrahasis “brought pitch to seal his door”. In Gilgamesh XI Utnapishtim says: “I entered the boat and sealed up my doors”, and for the sealing-up of the boat he hands his palace to the boatman Puzur-Amurri. In Genesis the door is shut from outside."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Read with the Messages, the shut door marks the end of the “colossal task” of preparing the rocket. The Messages do not mention the door."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:58"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-7-rising",
+      "range": [
+        "7:17",
+        "7:20"
+      ],
+      "title": {
+        "en": "Lifted Above the Earth"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "7:17"
+          ],
+          "text": {
+            "en": "The deluge was on the land forty days; the waters increased and lifted up the rocket, and it rose above the land."
+          }
+        },
+        {
+          "refs": [
+            "7:18"
+          ],
+          "text": {
+            "en": "The waters prevailed and increased greatly on the land, and the rocket went on the face of the waters."
+          }
+        },
+        {
+          "refs": [
+            "7:19-20"
+          ],
+          "text": {
+            "en": "The waters prevailed more and more upon the land, and all the high mountains under all the skies were covered. The waters prevailed fifteen cubits upward, and the mountains were covered."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "7:17"
+          ],
+          "text": {
+            "en": "For forty days the deluge was on the land, and the waters increased. The Messages quote the verse, “(…) the ark (…) was lift up above the earth”: the rocket rose above the Earth, and life “was preserved a few thousand kilometers above the Earth”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:59",
+            "TBWTT-2:60",
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:18"
+          ],
+          "text": {
+            "en": "The waters prevailed and rose high over the land, and the verse has the ark go on the face of the waters. The Messages exclude that picture: the craft “rose above the Earth and not upon the waters”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:60"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:19-20"
+          ],
+          "text": {
+            "en": "The waters prevailed more and more, until all the high mountains under all the skies were covered, and they stood fifteen cubits above the peaks. In the Messages “the continent was submerged by an immense tidal wave”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages quote verse 17, “(…) the ark (…) was lift up above the earth”, and comment: “You can see that it is indeed said that it rose above the Earth and not upon the waters.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:59",
+                "TBWTT-2:60"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "In the French the quoted verse has an intransitive verb, « l’arche (...) s’éleva au-dessus de la terre », “the ark rose above the earth”, and the comment repeats it: « qu’elle s’éleva audessus de la Terre et non pas sur les eaux »."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:59",
+                "TBWTT-2:60"
+              ]
+            },
+            {
+              "text": {
+                "en": "The project’s English text quotes the King James wording, which reads in full “the waters increased, and bare up the ark, and it was lift up above the earth”; the quotation leaves out the words around “the ark”. In the Hebrew the waters lift the ark (*vayyis’u et-hattevah*), and then *vattarom me’al ha’arets*, “and it rose above the land”. Jewish commentary reads the phrase of a ship afloat: Rashi, after Genesis Rabbah 32:9, says the ark was eleven cubits deep in the water “like a laden ship”."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 18 says what the Messages exclude: *vattelekh hattevah al-penei hammayim*, “the ark went on the face of the waters”. The Messages do not quote this verse."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Their comment on verse 17, “above the Earth and not upon the waters”, rules out this picture."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:60"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The decoded Reading swaps the word only and keeps the sentence, so it reads “the rocket went on the face of the waters”. The Meaning gives the Messages’ correction."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The verb *gavar*, “to be strong, prevail”, carries verses 18, 19, 20 and 24. The fifteen cubits are half the ark’s height of thirty cubits (6:15). Rashi, after the Talmud (Yoma 76a), takes them as fifteen cubits “above the summits of all the mountains when once the waters reached the level of the mountains”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages speak of a single continent: “Originally there was only one continent on Earth”, and at the Flood “the continent was submerged”. They do not say when it broke apart."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:14",
+                "TBWTT-2:58"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-7-prevailing",
+      "range": [
+        "7:21",
+        "7:24"
+      ],
+      "title": {
+        "en": "All Flesh Perished"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "7:21-22"
+          ],
+          "text": {
+            "en": "All flesh that moved on the land perished — birds, cattle, wild animals, every swarming creature that swarms on the land — and every human. Everything in whose nostrils was the breath of the spirit of life, of all that was on the dry ground, died."
+          }
+        },
+        {
+          "refs": [
+            "7:23"
+          ],
+          "text": {
+            "en": "They wiped out every living thing on the face of the ground — from human to cattle, to creeping thing, to bird of the skies — they were wiped out from the land. Only Noah remained, and those with him in the rocket."
+          }
+        },
+        {
+          "refs": [
+            "7:24"
+          ],
+          "text": {
+            "en": "The waters prevailed upon the land one hundred and fifty days."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "7:21-22"
+          ],
+          "text": {
+            "en": "Every living creature that moved on the land perished: birds, cattle, wild animals, every swarming thing, and every human being. Everything on the dry ground that had the breath of life in its nostrils died. In the Messages this was the distant planet’s decision carried out: “to destroy all life on Earth”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:23"
+          ],
+          "text": {
+            "en": "Every living thing on the face of the ground was wiped out, people and cattle, creeping things and birds. Only Noah was left, and those with him in the rocket. In the Messages the rocket held a living cell of each species, from which each animal was later recreated."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58",
+            "TBWTT-2:68"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "7:24"
+          ],
+          "text": {
+            "en": "The waters prevailed over the land for a hundred and fifty days. The Messages quote this verse straight after saying that “it was necessary to wait until there was no more dangerous fallout”; read with them, these were days of waiting."
+          },
+          "basis": "synthesis",
+          "claim": "inferred",
+          "canon": [
+            "TBWTT-2:60",
+            "TBWTT-2:61"
+          ],
+          "coreClaim": "woh-claim-0010"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The deaths are told three times over. Verse 21 uses *gava’*, “expire”, the verb that 6:17 announced (“Everything that is on the land shall perish”). Verse 22 speaks of all “in whose nostrils was the breath of the spirit of life” (*nishmat ruach chayyim*), recalling the “breath of life” (*nishmat chayyim*) breathed into the human’s nostrils at 2:7. Verse 23 carries out the decision of 6:7 in its own words, “from human to cattle, to creeping thing, to bird of the skies”, with the same verb, *machah*, “wipe out”."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "“Only Noah remained” (*vayyisha’er akh-noach*) uses the verb *sha’ar*, from which the prophets’ word for the remnant, *she’erit*, is formed."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "In the Messages the death of all flesh is the distant planet’s decision carried out: “to destroy all life on Earth by sending nuclear missiles”. After the explosion, “the continent was submerged by an immense tidal wave that destroyed all life on its surface.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Raël’s commentary in *Let’s Welcome the Extraterrestrials*, his opinion and not dictated, uses the survivors of this verse to argue that the Flood was no long rainfall, since rain alone would have spared every boat: “Now it is clearly written that only those who were in Noah’s Ark survived, which makes sense, it being the only spaceship!”"
+              },
+              "claim": "direct",
+              "canon": [
+                {
+                  "ref": "LWTE-1:48",
+                  "standing": "author-opinion"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The hundred and fifty days of verse 24 sit uneasily beside the forty days of 7:12 and 7:17. Source critics commonly give the forty days to J and the hundred and fifty to P. In P’s dates the waters prevail a hundred and fifty days and then diminish (8:3), and the ark comes to rest on the mountains of Ararat on the seventeenth day of the seventh month (8:4), five months after the seventeenth day of the second month (7:11): a hundred and fifty days in months of thirty days."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages quote the verse, “(…) the waters prevailed upon the earth an hundred and fifty days”, directly after the sentence “Then it was necessary to wait until there was no more dangerous fallout” (« Ensuite il fallut attendre qu’il n’y ait plus de retombées dangereuses »)."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:60",
+                "TBWTT-2:61"
+              ],
+              "coreClaim": "woh-claim-0010"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}

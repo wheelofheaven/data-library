@@ -1,0 +1,1321 @@
+{
+  "schemaVersion": 2,
+  "bookSlug": "genesis-woh",
+  "chapter": 8,
+  "basedOn": {
+    "translationVersion": "1.1.0",
+    "layer2Digest": "sha256:64208ef0cfc4c7c99ea9e41b3922892819531d0a9a8e8bf8f557d73e22eff202",
+    "canonMapVersion": "1.1.0"
+  },
+  "lens": {
+    "track": "lens",
+    "version": "1.0.0",
+    "status": "stable",
+    "modelDrafts": [
+      "claude-opus-5-5 (lens writer)",
+      "claude-opus-5-5 (lens editor)",
+      "claude-opus-5-5 (decoded reading writer)"
+    ],
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as lens reviewer",
+      "reviewedAt": "2026-11-28T17:27:56Z",
+      "reviewedVersion": "0.2.0",
+      "method": "Every canon citation re-derived from the-book-which-tells-the-truth/chapter-2.json (2:48, 2:55-76) and chapter-3.json (3:72-74), French text and project English; ETTMTTP 2:21-25 and 3:218-220 and LWTE 2:24-29 read in both languages with the speaker field and voice checked; every quotation matched verbatim by eye against both languages. Hebrew claims checked against the pointed text of layer 2 (genesis-woh/chapter-8.json; 7:2-3). Comparative quotations checked against atrahasis-woh/chapter-3.json (III iv 19, v 34-48) and gilgamesh-woh/tablet-11.json (XI 138-159). Labels checked against .claude/rules/content.md, the canon-map standing rules, ADR 0018/0019 (core origin/main) and core records 0010 @0.2.0 and 0008 @0.1.0 from the origin/main export. Verified online: Rashi on 8:14 (Hebrew), Targum Onkelos 8:4, NJPS and other Jewish translations of 8:21 (Sefaria v3 API); NIV 8:21 (BibleGateway); Brenton LXX 8:7 (biblehub); Wenham VT 28 (1978) bibliographic record (Crossref, DOI 10.1163/156853378x00572; article text not fetched). reach nichoach counted in the project's ASV Torah files. Consistency read against lenses/chapter-7.json and chapter-9.json (both editor-review) and the stable chapter-4 reviewer report (4:3-5 offerings). Initial verdicts formed before opening chapter-8-editor-report.md. Units use 1-based paragraph/segment indices (N p1s1 = first segment of the first note paragraph); M = Meaning unit. Validator 0 errors before and after writing.",
+      "counts": {
+        "approve": 51,
+        "revise": 3,
+        "flag-for-human": 0
+      },
+      "verdicts": [
+        {
+          "unit": "gen-8-waters-recede",
+          "status": "approve",
+          "citations": [
+            "canon-map 8:1-3 quotes (TBWTT-2:63), 8:4-14 comments (2:62, 2:64)"
+          ],
+          "reasoning": "Boundary 8:1-5 and canonCoverage 'quotes' (2:63 quotes 8:1) are right; the passage takes the strongest relation present. Title neutral."
+        },
+        {
+          "unit": "gen-8-waters-recede/M 8:1",
+          "status": "approve",
+          "citations": [
+            "Layer-2 Hebrew 8:1 וַיִּזְכֹּר ... וַיַּעֲבֵר אֱלֹהִים רוּחַ ... וַיָּשֹׁכּוּ",
+            "TBWTT-2:63",
+            "TBWTT-2:64 (EN 'After monitoring the radioactivity and making it disappear scientifically'; FR « Après avoir surveillé la radio-activité et fait disparaître celle-ci scientifiquement »)",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "First Elohim mention in the chapter rendered 'those who came from the sky' (naming ruling); 'rocket' per glossary tevah. The 2:64 opening is verbatim and introduced only as the next sentence, so no wind = radiation identification is asserted. 'Wind' follows the canon quotation (« un vent »); ruach allows it (BDB s.v. rûaḥ). Framework + 0010 correct."
+        },
+        {
+          "unit": "gen-8-waters-recede/M 8:2-3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:60 (« Ensuite il fallut attendre qu'il n'y ait plus de retombées dangereuses »)",
+            "TBWTT-2:61 (quotes Gen 7:24)",
+            "Layer-2 8:3 מִקְצֵה חֲמִשִּׁים וּמְאַת יוֹם"
+          ],
+          "reasoning": "Quote verbatim. The canon juxtaposes the fallout wait with the 150 days of 7:24; that 8:3's 150 days close the same span is Genesis-internal, so the identification is a reading and inferred is the honest label. Strongest refutation: 2:61 quotes the waters 'prevailing' 150 days, which in Genesis is the rising phase, not a wait after destruction; the unit says 'read with them', which concedes it. See labelFlags for the chapter-7 disagreement."
+        },
+        {
+          "unit": "gen-8-waters-recede/M 8:4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:62 (FR « Et la fusée à trois étages (…) se posa sur la Terre »)",
+            "Layer-2 8:4"
+          ],
+          "reasoning": "Elision '(…)' stands for the canon's own parenthetical quotation of 6:16, so the clause is faithful; the race sentence is out per coordinator ruling. Dates and 'mountains of Ararat' kept as Genesis gives them."
+        },
+        {
+          "unit": "gen-8-waters-recede/M 8:5",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:5"
+          ],
+          "reasoning": "Faithful retelling; canon silent, direct correct."
+        },
+        {
+          "unit": "gen-8-waters-recede/N p1s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:63",
+            "TBWTT-2:64"
+          ],
+          "reasoning": "Both quotations verbatim against the project English; framework for reported canon content, 0010 binding fits the post-event phase."
+        },
+        {
+          "unit": "gen-8-waters-recede/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:63 FR « fit passer un vent sur la terre »",
+            "Layer-2 8:1 'a breath'",
+            "BDB/HALOT s.v. rûaḥ (breath, wind, spirit)"
+          ],
+          "reasoning": "The ellipsis does cut 'and every living thing, and all the cattle that was with him in the ark'; 'wind' vs layer-2 'breath' correctly stated; direct right."
+        },
+        {
+          "unit": "gen-8-waters-recede/N p1s3",
+          "status": "revise",
+          "citations": [
+            "decoding-glossary.json 1.0.0 (no ruach entry; tevah exceptions)",
+            "Layer-2 8:1 'caused a breath to pass'"
+          ],
+          "reasoning": "The substance is right (editor dropped the wind = radioactivity pairing; the canon only juxtaposes). But 'the Reading keeps the word' follows a sentence about 'the wind', and the decoded Reading will print layer 2's 'a breath', since the glossary has no ruach entry. A reader will expect 'wind' in lens 3.",
+          "proposed": {
+            "text": "The Messages do not say what the wind was, and the Reading keeps the literal translation’s “breath”. What they describe for this stretch of time is the radioactivity being monitored and removed “scientifically” (« scientifiquement »).",
+            "claim": "direct",
+            "canon": [
+              "TBWTT-2:63",
+              "TBWTT-2:64"
+            ]
+          }
+        },
+        {
+          "unit": "gen-8-waters-recede/N p2s1",
+          "status": "approve",
+          "citations": [
+            "G. J. Wenham, 'The Coherence of the Flood Narrative', Vetus Testamentum 28.3 (1978) 336-348, DOI 10.1163/156853378x00572 (bibliographic data verified via Crossref; the palistrophe with 8:1 at its centre from reviewer's knowledge of the article, text not fetched)",
+            "Gen 30:22 וַיִּזְכֹּר אֱלֹהִים אֶת־רָחֵל",
+            "Gen 1:2, 7:11"
+          ],
+          "reasoning": "Attribution now correct and the article exists as cited. 1:2 ruach and the 7:11 / 8:2 reversal are standard observations (Wenham, Genesis 1-15 WBC on 8:1-2; Cassuto). 'The Elohim' in a note discussing the Hebrew follows chapters 1-7 practice."
+        },
+        {
+          "unit": "gen-8-waters-recede/N p3s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58 (« tourner autour de la Terre durant le cataclysme »; 'life was preserved a few thousand kilometers above the Earth')",
+            "TBWTT-2:60",
+            "TBWTT-2:62"
+          ],
+          "reasoning": "All three quotations verbatim; 'orbited the Earth while the destruction took place' paraphrases 2:58 faithfully. Framework + 0010."
+        },
+        {
+          "unit": "gen-8-waters-recede/N p3s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:62",
+            "Gen 7:11, 7:24, 8:3, 8:4",
+            "Wenham, Genesis 1-15 (1987) on 8:3-4"
+          ],
+          "reasoning": "Canon silence on date and place correctly stated; 17/II to 17/VII = five 30-day months = 150 days is the standard reckoning."
+        },
+        {
+          "unit": "gen-8-waters-recede/N p4s1",
+          "status": "approve",
+          "citations": [
+            "2 Kgs 19:37; Isa 37:38 (אֶרֶץ אֲרָרָט)",
+            "Jer 51:27 (מַמְלְכוֹת אֲרָרָט)",
+            "Targum Onkelos 8:4 טוּרֵי קַרְדּוּ (Sefaria, verified)",
+            "GILG-WOH-11:138-142 (Nimush)",
+            "A. R. George, The Babylonian Gilgamesh Epic (2003) on XI 142 (Nimush, formerly read Nisir)"
+          ],
+          "reasoning": "All identifications checked; 'generally identified with Urartu' is the right strength; Qardu verified on Sefaria; Ağrı Dağı as later tradition is the consensus (Westermann, Genesis 1-11 on 8:4)."
+        },
+        {
+          "unit": "gen-8-birds",
+          "status": "approve",
+          "citations": [
+            "canon-map 8:4-14 comments (2:64 'Animals let out to test the atmosphere')"
+          ],
+          "reasoning": "canonCoverage 'comments' matches the map; the silence marker opens the note. Title neutral."
+        },
+        {
+          "unit": "gen-8-birds/M 8:6-7",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64 (FR « laisser sortir des animaux pour voir s'ils supporteraient l'atmosphère »)",
+            "Layer-2 8:6-7"
+          ],
+          "reasoning": "Quote verbatim; the pairing is hedged ('can be read as') and labelled inferred. Strongest refutation: Genesis' birds test whether the waters have gone down (8:8, 8:11), not the air, and 2:64 places the test after the radioactivity is removed, with no species named; the note (p1s3) states both. Grantable as a reading, not more."
+        },
+        {
+          "unit": "gen-8-birds/M 8:8-9",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:8-9"
+          ],
+          "reasoning": "Faithful; canon silent; direct."
+        },
+        {
+          "unit": "gen-8-birds/M 8:10-11",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:11 טָרָף"
+          ],
+          "reasoning": "Faithful; 'freshly plucked' matches taraf (BDB)."
+        },
+        {
+          "unit": "gen-8-birds/M 8:12",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:12"
+          ],
+          "reasoning": "Editor's removal of the stacked 'was a success' pairing is right; direct, verse's own point."
+        },
+        {
+          "unit": "gen-8-birds/M 8:13-14",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:13-14"
+          ],
+          "reasoning": "Faithful, 'face of the ground' kept; direct."
+        },
+        {
+          "unit": "gen-8-birds/N p1s1",
+          "status": "approve",
+          "citations": [
+            "canon-map 8:4-14"
+          ],
+          "reasoning": "Required silence marker, correctly worded and scoped to the birds and the dates."
+        },
+        {
+          "unit": "gen-8-birds/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64"
+          ],
+          "reasoning": "Verbatim; framework + 0010."
+        },
+        {
+          "unit": "gen-8-birds/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64",
+            "Layer-2 8:8 לִרְאוֹת הֲקַלּוּ הַמַּיִם"
+          ],
+          "reasoning": "Honest about the pairing being the project's and about what the Genesis test asks; inferred correct."
+        },
+        {
+          "unit": "gen-8-birds/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:6 חַלּוֹן; 6:16 צֹהַר; 8:13 מִכְסֵה",
+            "Exod 26:14 מִכְסֶה לָאֹהֶל (BDB s.v. mikseh)"
+          ],
+          "reasoning": "All three words verified; 'outer coverings of the tabernacle' is accurate for 26:14."
+        },
+        {
+          "unit": "gen-8-birds/N p2s2",
+          "status": "approve",
+          "citations": [
+            "decoding-glossary.json tevah exceptions ('8:6 window; 8:13 covering' stay literal)"
+          ],
+          "reasoning": "Matches the signed-off glossary; direct."
+        },
+        {
+          "unit": "gen-8-birds/N p3s1",
+          "status": "approve",
+          "citations": [
+            "GILG-WOH-11:143-152",
+            "Brenton LXX Gen 8:7 'it went forth and returned not' (biblehub, verified)",
+            "A. R. George (2003) XI 145-154",
+            "Westermann, Genesis 1-11, on 8:6-12"
+          ],
+          "reasoning": "Order dove-swallow-raven, 'no resting-place appeared', and the raven that eats and does not return verified against the project edition; LXX verified. The relation statement is appropriately hedged."
+        },
+        {
+          "unit": "gen-8-birds/N p4s1",
+          "status": "approve",
+          "citations": [
+            "Rashi on Gen 8:14 (Sefaria, Hebrew: אֵלּוּ י\"א יָמִים שֶׁהַחַמָּה יְתֵרָה עַל הַלְּבָנָה ... שָׁנָה תְמִימָה; verified)",
+            "Gen 7:11, 8:4, 8:5, 8:13, 8:14"
+          ],
+          "reasoning": "Calendar correct; 'a year and ten days' by the dates and Rashi's inclusive eleven are both stated accurately; the editor's ten→eleven correction is confirmed from the Hebrew."
+        },
+        {
+          "unit": "gen-8-birds/N p4s2",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "True; direct."
+        },
+        {
+          "unit": "gen-8-birds/N p5s1",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:11 טָרָף, 8:13 חָרְבוּ, 8:14 יָבְשָׁה; 1:9-10 יַבָּשָׁה",
+            "BDB s.v. ṭārāp, yābēš"
+          ],
+          "reasoning": "Lexical points verified."
+        },
+        {
+          "unit": "gen-8-open-air",
+          "status": "approve",
+          "citations": [
+            "canon-map 8:15-19 comments (2:64, 2:68)"
+          ],
+          "reasoning": "Coverage right. Title quotes 2:64's « à l'air libre » without a lens claim."
+        },
+        {
+          "unit": "gen-8-open-air/M 8:15-16",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64",
+            "Layer-2 8:15 וַיְדַבֵּר אֱלֹהִים"
+          ],
+          "reasoning": "'The Sky People' at the second Elohim mention follows the naming ruling; quote verbatim; framework + 0010."
+        },
+        {
+          "unit": "gen-8-open-air/M 8:17",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58"
+          ],
+          "reasoning": "Quote fragment verbatim ('to then reconstitute the whole being'); basis synthesis is correct since 2:58 is mapped to 6:19-20. Strongest refutation: 8:17 speaks of living creatures 'with you', not pairs or cells; 'In the Messages the pairs were an image' brings the 6:19-20 gloss forward, which the framework label and N p2 carry. Consistent with chapter 7 M 7:2-3."
+        },
+        {
+          "unit": "gen-8-open-air/M 8:18-19",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:68 (FR « chaque animal fut recréé à partir de la cellule préservée dans l'arche »)"
+          ],
+          "reasoning": "Verbatim; the race clause is omitted per the coordinator ruling, and the omission does not alter the animal clause. Framework + 0010 (scope includes 2:66-68)."
+        },
+        {
+          "unit": "gen-8-open-air/N p1s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64"
+          ],
+          "reasoning": "Verbatim; the pointer to 9:1 and 9:7 agrees with chapter 9's treatment of 2:64."
+        },
+        {
+          "unit": "gen-8-open-air/N p1s2",
+          "status": "approve",
+          "citations": [
+            "Gen 1:22, 1:28, 8:17 וְשָׁרְצוּ ... וּפָרוּ וְרָבוּ"
+          ],
+          "reasoning": "Accurate; direct."
+        },
+        {
+          "unit": "gen-8-open-air/N p2s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:58",
+            "TBWTT-2:68"
+          ],
+          "reasoning": "Elided quotation faithful (the elision drops the parenthetical 'and your scientific knowledge...'); the « arche » observation verified in the French."
+        },
+        {
+          "unit": "gen-8-open-air/N p2s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64 (« laisser sortir des animaux »)",
+            "TBWTT-2:68"
+          ],
+          "reasoning": "The two paragraphs do imply live animals as well as cells; inferred and stated without harmonising. Strongest refutation: 2:64's animals might be the first animals recreated from cells; but 2:64 precedes the exit and 2:68 places recreation after it, so the reading holds."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge",
+          "status": "approve",
+          "citations": [
+            "canon-map 8:20 quotes (2:65), 8:21-22 quotes (2:67)"
+          ],
+          "reasoning": "Coverage right; 8:22 silence marked inside the note."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/M 8:20",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64 (« pour leur subsistance »)",
+            "TBWTT-2:65",
+            "TBWTT-2:48",
+            "TBWTT-3:74",
+            "decoding-glossary minchah exception Q9",
+            "lenses/chapter-4.json reviewer report, 4:3-5"
+          ],
+          "reasoning": "The food reading is the coordinator's ruling and the canon supports it without stating it for 8:20; inferred is the right label, and 'altar' and 'whole burnt offerings' stay in the retelling as ruled. Strongest refutation: the olah is burnt whole and the pledge is a future undertaking about harvests and livestock, not a gloss on this altar; 3:74's extraction-by-flame answers the first objection, the 'read with that pledge' hedge the second."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/M 8:21",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:57",
+            "TBWTT-2:66",
+            "TBWTT-2:67",
+            "TBWTT-2:68",
+            "decoding-glossary ra-evil (8:21)",
+            "woh-claim-0010@0.2.0"
+          ],
+          "reasoning": "Quotes verbatim; 'evil = the desire to progress' follows the founder ruling and the signed-off glossary; 'for' follows layer 2 while the note sets out ki. Framework + 0010 within scope (2:66-68)."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/M 8:22",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:22"
+          ],
+          "reasoning": "Faithful; direct."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p1s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64",
+            "TBWTT-2:65"
+          ],
+          "reasoning": "Both quotations verbatim, French pledge verified; 'whole' is accurate (2:65 quotes 8:20 entire, no ellipsis)."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p1s2",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:65",
+            "decoding-glossary Q9"
+          ],
+          "reasoning": "True and matches the glossary."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p1s3",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:48",
+            "TBWTT-3:72-74 (Judges 6:21)"
+          ],
+          "reasoning": "Both quotations verbatim (guillemets normalised to quotation marks); Gideon context verified at 3:72-73. Framework right."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p1s4",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:64",
+            "TBWTT-2:65"
+          ],
+          "reasoning": "Says plainly that the canon supports without stating; inferred correct; consistent with M 8:20."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p2s1",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:20 מִזְבֵּחַ, עֹלֹת",
+            "Gen 7:2-3"
+          ],
+          "reasoning": "First mizbeach and first olah in the Bible correct (4:3-4 is minchah). 7:3 birds carry no 'clean' in the MT; 'seven pairs of each clean animal and of the birds' does not add it."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p2s2",
+          "status": "approve",
+          "citations": [
+            "ATRA-WOH-III:iv.19, v.41-43",
+            "GILG-WOH-11:157-159",
+            "Lambert & Millard, Atra-ḫasīs (1969) III v 34-36",
+            "BDB s.v. nîḥōaḥ (from nûaḥ)",
+            "Count: ASV 'sweet savor' Gen 1, Exod 3, Lev 16, Num 18 in the project PD files; with Lev 26:31 (rendered 'sweet odors') 39 in the Torah"
+          ],
+          "reasoning": "Quotations verified against the project editions; 'some forty times in the Torah, almost all in the sacrificial laws' confirmed by count; derivation hedged correctly."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p2s3",
+          "status": "approve",
+          "citations": [
+            "ATRA-WOH-III:v.43",
+            "TBWTT-2:48",
+            "TBWTT-3:74"
+          ],
+          "reasoning": "A comparison of texts, honestly labelled and disclaiming canon use of Atrahasis. Strongest refutation: Mesopotamian divine feeding is cult theology (the gods' dependence on offerings, made explicit in Atrahasis I), not technology, so the resemblance is generic; inferred is the ceiling and is what is claimed."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s1",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:56",
+            "TBWTT-2:57",
+            "TBWTT-2:67",
+            "TBWTT-2:68"
+          ],
+          "reasoning": "Quotes verbatim; 2:57 is the canon's gloss on 2:56 (= Gen 6:5), so 'In their reading of 6:5' is exact."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s2",
+          "status": "approve",
+          "citations": [
+            "Sefaria: NJPS 8:21 'since' (verified); KJV 'for'; NIV 'even though' (BibleGateway, verified)",
+            "Layer-2 8:21 לְקַלֵּל; 3:17 אֲרוּרָה; 5:29 אֵרְרָהּ"
+          ],
+          "reasoning": "All translations and verbs verified; the ki ambiguity is fairly set out (cf. Wenham, Genesis 1-15, on 8:21)."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s3",
+          "status": "revise",
+          "citations": [
+            "TBWTT-2:55-57 (the judgement of 'the distant planet': « Le bien pour eux »)",
+            "TBWTT-2:66 (« Les créateurs ... avaient compris »)",
+            "TBWTT-2:74 (« Les gens de la planète ... s'étaient aperçus que la vie n'avait pas été détruite »)",
+            "lenses/chapter-9.json N gen-9-covenant-and-bow ('do not say which of the creators made the promise')"
+          ],
+          "reasoning": "Quote and French verbatim, but 'the creators changed their judgement of that same fact' makes the promisers the same party that judged progress evil. In the dictated text that judgement belongs to the distant planet (2:55-57), the promise is given by an unspecified 'the creators' (2:66), and at Babel the people of the planet only then notice that life was not destroyed (2:74). The identity is supplied by LWTE-2:28 (narration, not canon). Chapter 9 already says the Messages do not say which creators promised; chapter 8 should not say more.",
+          "proposed": {
+            "text": "On the Messages’ account the creators now accepted that same fact: they “had understood that it was normal for them to want to make progress” (« ils avaient compris qu’il était normal qu’ils veuillent faire des progrès »), and the Flood was not to be repeated. The Messages do not say which of the creators made the promise.",
+            "claim": "framework",
+            "canon": [
+              "TBWTT-2:66"
+            ],
+            "coreClaim": "woh-claim-0010"
+          }
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s4",
+          "status": "approve",
+          "citations": [
+            "ETTMTTP-2:21-23 (speaker Yahweh; FR « Il faut bien préciser que nous n'interviendrons pas »)"
+          ],
+          "reasoning": "Speaker and quotation verified; framework for dictated content."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s5",
+          "status": "approve",
+          "citations": [
+            "ETTMTTP-2:23",
+            "TBWTT-2:66",
+            "canon-map 8:15-19 (ETTMTTP-2:23 alludes)"
+          ],
+          "reasoning": "Honest inferred link. The same paragraph ends with survivors repeopling the earth 'as already happened at the time of Noah'; that clause is cut by the coordinator ruling, and its absence does not tilt the link against the canon (it would, if anything, strengthen a Flood connection). Statement 'do not connect this correction with verse 21' is literally true."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s6",
+          "status": "revise",
+          "citations": [
+            "ETTMTTP-3:219 (founder ruling 2026-11-27: 'The Keys' author-written)",
+            "LWTE-2:28 (third-person narration, no reported Elohim speech)",
+            "ADR 0018; ADR 0019 decision 4"
+          ],
+          "reasoning": "Standing author-opinion on both refs is right and the ETTMTTP quote is verbatim. But LWTE-2:28 is Raël's narration of the 1975 'new revelations', not commentary or an opinion; ADR 0019 calls it narration. Calling both 'commentary' and 'opinion' misdescribes the second passage.",
+          "proposed": {
+            "text": "Raël’s own writing, outside the dictated canon, gives a further reason: the creators decided never again to destroy humanity once they understood that they too had been created in the same way. It appears in “The Keys”, the closing chapter of *Extraterrestrials Took Me to Their Planet* (“when they understood that they had been created like us, they began to love us like their own children and swore never again to try to suppress us”), and in his narration of a later encounter in *Let’s Welcome the Extraterrestrials*. Neither passage is dictated canon; both are cited as the author’s own account.",
+            "claim": "direct",
+            "canon": [
+              {
+                "ref": "ETTMTTP-3:219",
+                "standing": "author-opinion"
+              },
+              {
+                "ref": "LWTE-2:28",
+                "standing": "author-opinion"
+              }
+            ]
+          }
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p4s1",
+          "status": "approve",
+          "citations": [
+            "canon-map 8:21-22 (2:67 quotes 8:21 only)"
+          ],
+          "reasoning": "Silence marker correct for verse 22."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p4s2",
+          "status": "approve",
+          "citations": [
+            "Layer-2 8:22 לֹא יִשְׁבֹּתוּ",
+            "BDB s.v. šābat"
+          ],
+          "reasoning": "Accurate; direct."
+        }
+      ],
+      "canonFidelityFlags": [
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s3",
+          "severity": "medium",
+          "concern": "'The creators changed their judgement' identifies the promisers with the distant planet's authorities who judged progress evil. The dictated text does not (2:66 unspecified 'the creators'; 2:74 the planet's people only later notice that life survived); the identity comes from LWTE-2:28 narration. Proposed wording in the verdict; aligns with chapter 9."
+        },
+        {
+          "unit": "gen-8-altar-and-pledge/N p3s6",
+          "severity": "low",
+          "concern": "LWTE-2:28 described as Raël's 'commentary'/'opinion'; it is narration of the 1975 encounter (ADR 0019). Standing author-opinion stays; only the description changes."
+        },
+        {
+          "unit": "gen-8-waters-recede/N p1s3",
+          "severity": "low",
+          "concern": "'The Reading keeps the word' after 'the wind' implies lens 3 prints 'wind'; it will print layer 2's 'breath' (no ruach glossary entry)."
+        }
+      ],
+      "labelFlags": [
+        {
+          "unit": "gen-8-waters-recede/M 8:2-3",
+          "concern": "Cross-chapter disagreement: chapter 7 M 7:24 states 'In the Messages these were days of waiting' as framework, chapter 8 labels the same 150-day/fallout link inferred. The canon only juxtaposes 2:60 and the 7:24 quotation (2:61). Recommend inferred in both chapters, or framework for 7:24 (the verse the canon quotes) and inferred for 8:3 with the chapter-7 wording softened to 'read with them'. Coordinator to harmonise."
+        }
+      ],
+      "lensLeakageFlags": [],
+      "voiceAndCoverage": "15 Meaning units cover 8:1-22 once each; all third person; first person only inside quotations. Naming: 'those who came from the sky' at 8:1, 'the Sky People' at 8:15, 'the creators' for YHWH at 8:20-21; no Elohim/YHWH/Yahweh in any Meaning unit. 'Rocket' for tevah per glossary; altar, whole burnt offerings, window, covering kept. Silence markers at 8:6-14 (birds, dates) and 8:22. Race wording of 2:62/2:68 absent everywhere; ETTMTTP 2:23 Noah clause absent. Layer 2 untouched. No leakage into the literal layer: decoded[] is empty and the Meaning carries the lens only as labelled retelling.",
+      "consistencyNotes": [
+        "Chapter 7 vs 8: 150 days/fallout label disagreement (labelFlags).",
+        "Chapter 9 vs 8: chapter 9 says the Messages do not say which creators promised; chapter 8 N p3s3 says the creators 'changed their judgement'. Revise chapter 8 (verdict).",
+        "Chapter 7 M 7:2-3 and chapter 8 M 8:17 / N p2s1 state the pairs-as-image gloss in matching terms; chapter 9 N on 2:64 quotes the same sentence as chapter 8 N gen-8-open-air p1s1 verbatim. No disagreement.",
+        "Chapter 9 and chapter 8 both give 9:1/9:7 as Genesis' place for the 2:64 charge to multiply. Consistent."
+      ],
+      "raceContextAssessment": "The editor's optional 8:18-19 paragraph (not inserted) is sound if the founder wants it: both quotations (2:62, 2:68, with the French) are verbatim; 'Genesis 8:16 and 8:18 name only Noah, his wife, his sons and his sons' wives' is accurate; framework + 0010 is right (0010's scope names 2:62's 'couple of each human race' and 2:68). The context sentence is chapter 1's founder-approved wording verbatim, with the same 0076 binding, so 0076 @0.1.2 must be added to lens.coreClaims. Before inserting, run the validator: 2:62 is mapped to 8:4-14, not 8:15-19, and the canon map would need 2:62 added to the 8:15-19 entry if the validator checks note refs against the passage range. Decide 6, 7 and 9 together.",
+      "outsideScopeNotes": [
+        "ETTMTTP-3 speaker field reads 'Yahweh' for 258 of 266 paragraphs, including 3:219, whose 'nous' ('created like us') is Raël's voice; the founder ruling (The Keys = author-written) overrides the field. Data fix in extraterrestrials-took-me-to-their-planet/chapter-3.json is a library task.",
+        "woh-claim-0010 @0.2.0 states 'After the event the Council resolved never again to destroy humanity' and lists LWTE 2:25-28 in its canonical layer; under ADR 0018/0019 those paragraphs are narration, and the Council attribution is not in the dictated text (TBWTT 2:66 'the creators'; 2:74). Core follow-up, agreeing with the editor's item 6.",
+        "Layer-2 errata listed by the editor (8:1 Gen 21:1 has paqad; 8:4 1 Enoch 364-day year; 8:7 Atrahasis bird scene and hero; 8:21 hero, Rashi, qalal) checked: all six are correct observations. Layer 2 not edited."
+      ],
+      "adjustmentsAfterEditorReport": [
+        "No verdict changed by the report. Before reading it I had considered a revise on N p3s5 adding 2:23's Noah clause; the report shows that clause was cut by coordinator ruling because its main content is 'only the people who follow you will be saved'. The omission does not mislead, so approve stands (as drafted).",
+        "Editor's Wenham entry says 'not fetched'; I verified the bibliographic record via Crossref (VT 28.3, 336-348). The 8:1-centre reading is from knowledge in both reports.",
+        "Editor's Rashi ten/eleven correction, Onkelos Qardu, NJPS/NIV and LXX checks match mine.",
+        "Editor's LWTE-2:25-28 speaker table agrees with my reading (all narration); it supports both the p3s6 description revise and the p3s3 revise."
+      ],
+      "founderItems": [
+        "1. Race context at 8:18-19 (TBWTT 2:62/2:68): reviewer finds the editor's optional paragraph sound; insert or leave out (decide 6-9 together).",
+        "2. ETTMTTP 2:23: keep 'we will not intervene' at the 8:21 note as framework + inferred link (reviewer: approve), with the Noah clause left out.",
+        "3. Confirm M 8:20 inferred (food reading) with altar/whole burnt offerings kept (reviewer: approve).",
+        "4. Wind (8:1): reviewer agrees with dropping the wind = radioactivity identification; no restore.",
+        "5. Approve the three revise wordings (N p1s3 'breath'; N p3s3 promisers unspecified; N p3s6 LWTE as narration).",
+        "6. Core: claim 0010's Council attribution and LWTE 2:25-28 canonical-layer citation vs ADR 0018/0019 (outsideScopeNotes).",
+        "7. Harmonise the 150-day label between chapters 7 and 8."
+      ]
+    },
+    "signedOffBy": "zarazinsfuss",
+    "signedOffAt": "2026-11-28T21:00:00Z",
+    "coreClaims": {
+      "woh-claim-0010": "0.2.0"
+    }
+  },
+  "passages": [
+    {
+      "id": "gen-8-waters-recede",
+      "range": [
+        "8:1",
+        "8:5"
+      ],
+      "title": {
+        "en": "The Waters Recede"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "8:1"
+          ],
+          "text": {
+            "en": "The Sky People remembered Noah, and every wild animal and every domesticated animal that was with him in the rocket; and the Sky People caused a breath to pass over the land, and the waters subsided."
+          }
+        },
+        {
+          "refs": [
+            "8:2-3"
+          ],
+          "text": {
+            "en": "The fountains of the deep and the floodgates of the skies were closed, and the rain from the skies was held back. The waters receded from upon the land, going and returning; and at the end of one hundred and fifty days the waters had diminished."
+          }
+        },
+        {
+          "refs": [
+            "8:4"
+          ],
+          "text": {
+            "en": "In the seventh month, on the seventeenth day of the month, the rocket came to rest on the mountains of Ararat."
+          }
+        },
+        {
+          "refs": [
+            "8:5"
+          ],
+          "text": {
+            "en": "The waters continued to recede until the tenth month; in the tenth month, on the first day of the month, the tops of the mountains appeared."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "8:1"
+          ],
+          "text": {
+            "en": "Those who came from the sky remembered Noah and every animal, wild and tame, that was with him in the rocket. They sent a wind over the land, and the waters subsided. The Messages quote this verse, and their next sentence begins: “After monitoring the radioactivity and making it disappear scientifically”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:63",
+            "TBWTT-2:64"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "8:2-3"
+          ],
+          "text": {
+            "en": "The fountains of the deep and the floodgates of the skies were shut, and the rain stopped. Little by little the waters drew back from the land, and at the end of a hundred and fifty days they had gone down. The Messages quote the hundred and fifty days of 7:24 just after saying that “it was necessary to wait until there was no more dangerous fallout”; read with them, these are the days of that wait."
+          },
+          "basis": "synthesis",
+          "claim": "inferred",
+          "canon": [
+            "TBWTT-2:60",
+            "TBWTT-2:61"
+          ]
+        },
+        {
+          "refs": [
+            "8:4"
+          ],
+          "text": {
+            "en": "On the seventeenth day of the seventh month the rocket came to rest on the mountains of Ararat. The Messages tell the landing in their own words: “And the three-stage rocket (…) landed on the Earth.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:62"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "8:5"
+          ],
+          "text": {
+            "en": "The waters went on going down until the tenth month, and on its first day the tops of the mountains could be seen."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages quote verse 1: “And Elohim remembered Noah (…) and Elohim made a wind to pass over the earth, and the waters asswaged.” Their next paragraph begins: “After monitoring the radioactivity and making it disappear scientifically, the creators asked Noah to let some animals out to see whether they would tolerate the atmosphere, which was a success.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:63",
+                "TBWTT-2:64"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The quotation leaves out the animals that were with Noah. Where the site’s literal translation has “a breath”, the canon’s quotation has “a wind” (« fit passer un vent sur la terre »); the Hebrew *ruach* can mean either."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:63"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Messages do not say what the wind was, and the Reading keeps the literal translation’s “breath”. What they describe for this stretch of time is the radioactivity being monitored and removed “scientifically” (« scientifiquement »)."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:63",
+                "TBWTT-2:64"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "*Vayyizkor*, “remembered”, opens the turn of the Flood story: from here on the waters go down. The Old Testament scholar Gordon Wenham (“The Coherence of the Flood Narrative”, *Vetus Testamentum* 28, 1978) reads the whole story as a mirrored structure with this verse at its centre. The same verb marks later turns in Genesis, as in “Elohim remembered Rachel” (30:22). The *ruach* passing over the land recalls the *ruach* of the Elohim hovering over the waters in 1:2, and the closing of “the fountains of the deep and the floodgates of the skies” in verse 2 reverses their opening in 7:11."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "In the Messages the craft orbited the Earth while the destruction took place: “When the explosion took place, life was preserved a few thousand kilometers above the Earth.” Then “it was necessary to wait until there was no more dangerous fallout”, and “the three-stage rocket (…) landed on the Earth”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58",
+                "TBWTT-2:60",
+                "TBWTT-2:62"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The Messages give no dates and name no place for the landing. Genesis has the ark come to rest on the seventeenth day of the seventh month, five months to the day after the Flood began on the seventeenth day of the second month (7:11). With months of thirty days, those five months are the hundred and fifty days of 7:24 and 8:3."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "*Harei Ararat*, “the mountains of Ararat”, names a region. Elsewhere in the Bible Ararat is a land, where the sons of Sennacherib fled after killing him (2 Kings 19:37; Isaiah 37:38), and a kingdom (Jeremiah 51:27). The name is generally identified with Urartu of the Assyrian inscriptions, a kingdom centred on Lake Van in eastern Anatolia. The Aramaic Targum Onkelos places the landing on “the mountains of Qardu”, and the identification with the single peak now called Mount Ararat (Ağrı Dağı) is a later tradition. In Gilgamesh XI the boat is held fast by Mount Nimush (older editions read Nisir)."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-8-birds",
+      "range": [
+        "8:6",
+        "8:14"
+      ],
+      "title": {
+        "en": "The Raven, the Dove and the Dry Ground"
+      },
+      "canonCoverage": "comments",
+      "decoded": [
+        {
+          "refs": [
+            "8:6-7"
+          ],
+          "text": {
+            "en": "At the end of forty days, Noah opened the window of the rocket which he had made. He sent out the raven, and it went out, going to and fro, until the waters dried up from the land."
+          }
+        },
+        {
+          "refs": [
+            "8:8-9"
+          ],
+          "text": {
+            "en": "Then he sent out the dove from him, to see whether the waters had lightened from the face of the ground. But the dove found no resting place for the sole of her foot, and she returned to him to the rocket, for the waters were on the face of all the land. He put out his hand and took her, and brought her to him into the rocket."
+          }
+        },
+        {
+          "refs": [
+            "8:10-11"
+          ],
+          "text": {
+            "en": "He waited another seven days, and again sent the dove out from the rocket. The dove came to him at evening time — and behold, a fresh olive leaf in her mouth! Noah knew that the waters had lightened from upon the land."
+          }
+        },
+        {
+          "refs": [
+            "8:12"
+          ],
+          "text": {
+            "en": "He waited another seven days, and sent out the dove; and she did not return to him again."
+          }
+        },
+        {
+          "refs": [
+            "8:13-14"
+          ],
+          "text": {
+            "en": "In the six hundred and first year, on the first day of the first month, the waters dried up from on the land. Noah removed the covering of the rocket and looked — and behold, the face of the ground had dried. In the second month, on the twenty-seventh day of the month, the land was dry."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "8:6-7"
+          ],
+          "text": {
+            "en": "Forty days later Noah opened the window he had made and sent out the raven. It flew back and forth until the waters had dried from the land. In the Messages the creators “asked Noah to let some animals out to see whether they would tolerate the atmosphere”; the birds can be read as that test."
+          },
+          "basis": "synthesis",
+          "claim": "inferred",
+          "canon": [
+            "TBWTT-2:64"
+          ]
+        },
+        {
+          "refs": [
+            "8:8-9"
+          ],
+          "text": {
+            "en": "Then he sent out the dove to see whether the waters had gone down from the ground. She found no place to rest her foot, because water still covered the land, and she came back. Noah put out his hand and took her back in."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "8:10-11"
+          ],
+          "text": {
+            "en": "He waited seven more days and sent the dove out again. She came back in the evening with a freshly plucked olive leaf in her beak, and Noah knew that the waters had gone down from the land."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "8:12"
+          ],
+          "text": {
+            "en": "After another seven days he sent her out once more, and she did not come back to him."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        },
+        {
+          "refs": [
+            "8:13-14"
+          ],
+          "text": {
+            "en": "On the first day of the first month of Noah’s six hundred and first year the waters had dried from the land. Noah took off the covering and looked out, and the face of the ground was dry. On the twenty-seventh day of the second month the land was dry."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on the birds or on the dates; what follows on them is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "They do say what came before the exit: “After monitoring the radioactivity and making it disappear scientifically, the creators asked Noah to let some animals out to see whether they would tolerate the atmosphere, which was a success. They could then go out into the open air.”"
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:64"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "Genesis also has birds sent out before the exit, each a check on conditions outside. Reading the raven and the dove as the animals let out to test the atmosphere is the project’s pairing. The Messages name no species, and in Genesis the question the birds answer is whether the waters have gone down."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:64"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Two fittings of the vessel appear here: a window (*challon*, 8:6), a different word from the *tsohar* of 6:16, and a covering (*mikhseh*, 8:13), the word used for the outer coverings of the tabernacle (Exodus 26:14)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages mention neither. The Reading keeps both words, as the decoding glossary rules, and the Meaning does not interpret them."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Gilgamesh XI has a bird scene as well. When the seventh day arrives after the boat is held fast by Mount Nimush, Utnapishtim releases a dove, which finds no resting place and returns; then a swallow, which also returns; then a raven, which sees the waters receding, eats and does not return. Genesis has the raven first and the dove last, and it is the dove that does not return. The dove of 8:9 that “found no resting place” matches the Akkadian line “no resting-place appeared”. The Hebrew does not say whether the raven came back to the ark; the Greek Septuagint says that it did not. Most scholars see the Genesis Flood story as related to this Mesopotamian tradition, and they debate whether it draws on Gilgamesh itself or on the wider tradition."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The dates make a calendar of the Flood year. The Flood began on the seventeenth day of the second month of Noah’s six hundredth year (7:11). The ark came to rest on the seventeenth of the seventh month (8:4), and the mountain tops appeared on the first of the tenth month (8:5). The waters had dried on the first of the first month of the six hundred and first year (8:13), and the land was dry on the twenty-seventh of the second month (8:14). By the dates, the Flood lasted a year and ten days. Rashi, on 8:14, counts the days from the seventeenth to the twenty-seventh as eleven, the number by which the solar year exceeds the lunar year, so that the judgement of the Flood generation lasted a full year."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Messages give no calendar for the Flood, and the Meaning keeps the dates as dates."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The olive leaf is *taraf*, “freshly plucked”: new growth, the first sign that plants are growing again on the land. Verse 13 says the waters had “dried up” (*charevu*), and verse 14 that the land was “dry” (*yaveshah*), from the root of *yabbashah*, the dry land of 1:9–10."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-8-open-air",
+      "range": [
+        "8:15",
+        "8:19"
+      ],
+      "title": {
+        "en": "Out into the Open Air"
+      },
+      "canonCoverage": "comments",
+      "decoded": [
+        {
+          "refs": [
+            "8:15-16"
+          ],
+          "text": {
+            "en": "The Sky People spoke to Noah, saying, \"Come out of the rocket — you, your wife, your sons, and your sons' wives with you."
+          }
+        },
+        {
+          "refs": [
+            "8:17"
+          ],
+          "text": {
+            "en": "Bring out with you every living thing that is with you, of all flesh — birds, cattle, every creeping thing that creeps upon the land — that they may swarm on the land, and be fruitful and multiply on the land.\""
+          }
+        },
+        {
+          "refs": [
+            "8:18-19"
+          ],
+          "text": {
+            "en": "Noah came out — his sons, his wife, and his sons' wives with him. Every living thing, every creeping thing, and every bird — everything that moves upon the land — went out from the rocket by their families."
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "8:15-16"
+          ],
+          "text": {
+            "en": "Then the Sky People told Noah to come out of the rocket with his wife, his sons and his sons’ wives. In the Messages, once the test with the animals had succeeded, “They could then go out into the open air.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:64"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "8:17"
+          ],
+          "text": {
+            "en": "They were to bring out with them every living creature, birds, cattle and everything that creeps on the land, so that these would swarm on the land, be fruitful and multiply. In the Messages the pairs were an image: a living cell of each species, male and female, was enough “to then reconstitute the whole being”."
+          },
+          "basis": "synthesis",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:58"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "8:18-19"
+          ],
+          "text": {
+            "en": "Noah came out with his sons, his wife and his sons’ wives, and every living thing went out of the rocket, family by family. In the Messages “each animal was recreated from the cell preserved in the ark”."
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:68"
+          ],
+          "coreClaim": "woh-claim-0010"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages tell the exit in one paragraph: the creators removed the radioactivity and had animals let out to test the atmosphere, “which was a success. They could then go out into the open air.” The paragraph goes on: “The creators asked them to work and to multiply, showing their gratitude to their benefactors, who had created them and saved them from destruction.” Genesis gives the charge to be fruitful and multiply to Noah and his sons at 9:1 and 9:7."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:64"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "In verse 17 the charge to “swarm on the land, and be fruitful and multiply” is given to the animals, in the words of the creation blessings of 1:22 and 1:28."
+              },
+              "claim": "direct"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "On the Messages’ account the pairs of the instruction (6:19–20) are an image: “This is an image. In reality (…) it is enough to have a living cell of each species, male and female, to then reconstitute the whole being.” After the landing “each animal was recreated from the cell preserved in the ark”. Here the canon itself keeps the word “ark” (« la cellule préservée dans l’arche »)."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:58",
+                "TBWTT-2:68"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The paragraph on the test also has live animals on board to be let out. Read together, the Messages have some living animals in the craft as well as the preserved cells; Genesis 8:19 has a single procession of living creatures out of the ark."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:64",
+                "TBWTT-2:68"
+              ]
+            }
+          ]
+        ]
+      }
+    },
+    {
+      "id": "gen-8-altar-and-pledge",
+      "range": [
+        "8:20",
+        "8:22"
+      ],
+      "title": {
+        "en": "The Altar and the Promise"
+      },
+      "canonCoverage": "quotes",
+      "decoded": [
+        {
+          "refs": [
+            "8:20"
+          ],
+          "text": {
+            "en": "Noah built an altar to the creators; and he took some of every clean animal and of every clean bird, and offered whole burnt offerings on the altar."
+          }
+        },
+        {
+          "refs": [
+            "8:21"
+          ],
+          "text": {
+            "en": "The creators smelled the soothing aroma, and the creators said in their heart, \"I will not again curse the ground because of the human, for the inclination of the heart of the human is the desire to progress from his youth; and I will not again strike down every living thing as I have done."
+          }
+        },
+        {
+          "refs": [
+            "8:22"
+          ],
+          "text": {
+            "en": "While the land yet endures, seedtime and harvest, cold and heat, summer and winter, day and night — these shall not cease.\""
+          }
+        }
+      ],
+      "meaning": [
+        {
+          "refs": [
+            "8:20"
+          ],
+          "text": {
+            "en": "Noah built an altar to the creators, took some of every clean animal and every clean bird, and offered them as whole burnt offerings on the altar. The Messages quote this verse. Just before the quotation they record that “Noah committed to giving a share of all the harvests or livestock to the creators for their subsistence”. Read with that pledge, the animals on the altar were a share of the livestock given to the creators as food."
+          },
+          "basis": "canon",
+          "claim": "inferred",
+          "canon": [
+            "TBWTT-2:64",
+            "TBWTT-2:65"
+          ]
+        },
+        {
+          "refs": [
+            "8:21"
+          ],
+          "text": {
+            "en": "The creators smelled the soothing aroma and resolved never again to curse the ground because of the humans, for the inclination of the human heart is evil from youth, and never again to strike down every living thing as they had done. The Messages quote the clause on the human heart and say what had changed: the creators “were happy to see that the men wished them well, and promised never to try to destroy them in the future, for they had understood that it was normal for them to want to make progress.” The “evil” of the human heart is the desire to progress. The next paragraph begins: “Man’s goal is scientific progress.”"
+          },
+          "basis": "canon",
+          "claim": "framework",
+          "canon": [
+            "TBWTT-2:57",
+            "TBWTT-2:66",
+            "TBWTT-2:67",
+            "TBWTT-2:68"
+          ],
+          "coreClaim": "woh-claim-0010"
+        },
+        {
+          "refs": [
+            "8:22"
+          ],
+          "text": {
+            "en": "As long as the earth lasts, sowing and harvest, cold and heat, summer and winter, day and night will not cease."
+          },
+          "basis": "synthesis",
+          "claim": "direct"
+        }
+      ],
+      "note": {
+        "paragraphs": [
+          [
+            {
+              "text": {
+                "en": "The Messages quote verse 20 whole: “And Noah builded an altar unto Yahweh; and took of every clean beast, and of every clean fowl, and offered burnt offerings on the altar.” The paragraph before it records Noah’s pledge: “Noah committed to giving a share of all the harvests or livestock to the creators for their subsistence” (« Noé s’engagea à verser une part de toutes les récoltes ou élevages aux créateurs pour leur subsistance »)."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:64",
+                "TBWTT-2:65"
+              ]
+            },
+            {
+              "text": {
+                "en": "They do not gloss the altar or the burnt offerings, and the Reading keeps both words."
+              },
+              "claim": "direct",
+              "canon": [
+                "TBWTT-2:65"
+              ]
+            },
+            {
+              "text": {
+                "en": "Elsewhere the Messages read offerings as food. At 4:3–4 the exiled creators “urged the men to bring them food”. At Gideon’s offering (Judges 6:21) they explain that the creators, “who cannot ‘eat’ in the open air because of their suits, can if need be use the various ‘offerings’ to extract the essential from them”, and that the flames this gives off “make the men of that time believe it is a matter of ‘sacrifices to God’”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:48",
+                "TBWTT-3:74"
+              ]
+            },
+            {
+              "text": {
+                "en": "Read with the pledge of 2:64, the clean animals burnt on Noah’s altar were food for the creators. The canon supports this reading of verse 20 without stating it."
+              },
+              "claim": "inferred",
+              "canon": [
+                "TBWTT-2:64",
+                "TBWTT-2:65"
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "Verse 20 has the first altar (*mizbeach*) and the first whole burnt offering (*olah*, from the root “to go up”) in the Bible. Only clean animals are offered, the distinction made in 7:2–3, where Noah took seven pairs of each clean animal and of the birds."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "The Mesopotamian flood stories end with the same scene. In Atrahasis the gods sit “in thirst and hunger” while the flood lasts; when the survivor makes his offering, “The gods smelled the savor; like flies they gathered over the offering”, and the text goes on, “After they had eaten the offering”. Gilgamesh XI has the gods smell the savour and gather “like flies” as well. Genesis keeps the smell, *reach ha-nichoach*, “the soothing aroma”, and says nothing of eating. The phrase recurs some forty times in the Torah, almost all of them in the sacrificial laws of Exodus 29, Leviticus and Numbers. *Nichoach* is usually derived from *nuach*, “rest”, the root of Noah’s name (5:29) and of the ark’s coming to rest (8:4)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "In Atrahasis the gods eat the offering, and in that the Babylonian text stands closer to the Messages’ reading of offerings as food than Genesis does. This is a comparison of the texts; the Messages do not cite Atrahasis."
+              },
+              "claim": "inferred"
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages quote the clause of verse 21 on the human heart, “(…) the imagination of man’s heart is evil”, and their next paragraph begins: “Man’s goal is scientific progress.” In their reading of 6:5, evil is “the desire to become a people equal to its creators, a scientific and independent people”."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:57",
+                "TBWTT-2:67",
+                "TBWTT-2:68"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "The clause repeats 6:5, where “every inclination of the thoughts of his heart was only evil”: the observation that led to the Flood now stands beside the promise. The particle *ki* can mean “for” or “although”. The King James Version has “for” and the Jewish Publication Society’s translation (NJPS) “since”, which make the clause the reason for the promise; the NIV has “even though”, which makes it a concession. The promise not to “curse” the ground again uses *qalal*, a different verb from the *arar* of 3:17 and 5:29, and it recalls the hope spoken at Noah’s naming, comfort from the ground that YHWH had cursed (5:29)."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "On the Messages’ account the creators now accepted that same fact: they “had understood that it was normal for them to want to make progress” (« ils avaient compris qu’il était normal qu’ils veuillent faire des progrès »), and the Flood was not to be repeated. The Messages do not say which of the creators made the promise."
+              },
+              "claim": "framework",
+              "canon": [
+                "TBWTT-2:66"
+              ],
+              "coreClaim": "woh-claim-0010"
+            },
+            {
+              "text": {
+                "en": "In the second message Yahweh corrects a passage of the first “concerning an eventual intervention on our part to destroy humanity”: “It must be made quite clear that we will not intervene” (« Il faut bien préciser que nous n’interviendrons pas »)."
+              },
+              "claim": "framework",
+              "canon": [
+                "ETTMTTP-2:23"
+              ]
+            },
+            {
+              "text": {
+                "en": "The Messages do not connect this correction with verse 21. Reading it as a restatement of the promise of 2:66 is the project’s link."
+              },
+              "claim": "inferred",
+              "canon": [
+                "ETTMTTP-2:23",
+                "TBWTT-2:66"
+              ]
+            },
+            {
+              "text": {
+                "en": "Raël’s own writing, outside the dictated canon, gives a further reason: the creators decided never again to destroy humanity once they understood that they too had been created in the same way. It appears in “The Keys”, the closing chapter of *Extraterrestrials Took Me to Their Planet* (“when they understood that they had been created like us, they began to love us like their own children and swore never again to try to suppress us”), and in his narration of a later encounter in *Let’s Welcome the Extraterrestrials*. Neither passage is dictated canon; both are cited as the author’s own account."
+              },
+              "claim": "direct",
+              "canon": [
+                {
+                  "ref": "ETTMTTP-3:219",
+                  "standing": "author-opinion"
+                },
+                {
+                  "ref": "LWTE-2:28",
+                  "standing": "author-opinion"
+                }
+              ]
+            }
+          ],
+          [
+            {
+              "text": {
+                "en": "The Messages do not comment on verse 22; what follows on it is a Wheel of Heaven reading."
+              },
+              "claim": "direct"
+            },
+            {
+              "text": {
+                "en": "Four pairs name the cycles of the year and of the day: seedtime and harvest, cold and heat, summer and winter, day and night. “Shall not cease”, *lo yishbotu*, uses the verb *shavat*, from which *shabbat* comes."
+              },
+              "claim": "direct"
+            }
+          ]
+        ]
+      }
+    }
+  ]
+}
