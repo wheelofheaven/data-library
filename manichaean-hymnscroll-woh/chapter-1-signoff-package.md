@@ -33,6 +33,7 @@
 
 ## Open checks carried forward
 1. The manuscript **S.2659** (IDP images) at vv. 1 (鳥/烏), 11, 15, 18, 32, 33, 41 and 53.
+   - 2026-11-30: attempted. The IDP record [Or.8210/S.2659](https://idp.bl.uk/collection/007FA6BD11B34762943ABB5649900B6E/) is online (paper scroll, 700–799, 28.5 × 1021 cm), but it shows no images and its IIIF manifest does not load. The check stays open until the images are back.
 2. **Tsui Chi 1943** (BSOAS 11) with **Henning's** notes: 耶俱孚, 劫傷怒思, the incipit and the attribution.
 3. **Mikkelsen 2006** (*Dictionary of Manichaean Texts* III.4): the same items.
 4. Citation shelf: add the Classical Chinese and Manichaean references the reviewer listed.

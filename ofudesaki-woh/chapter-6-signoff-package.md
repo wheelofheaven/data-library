@@ -23,3 +23,4 @@
 
 ## Open checks carried forward
 - The 1928 附・釈義 vol. 3 (Parts 6–9) is still uninspected (Niigata Prefectural Library).
+  - 2026-11-30: re-checked. NDL Digital has only vol. 2 (Parts 3–5, pid 1025691) and vol. 4 (Parts 10–13, pid 1109285). Vol. 3 (Parts 6–9, pp. 139–244, June 1928) is still paper only: Niigata Prefectural Library (110-52) and the university holdings in CiNii. Not digitised yet, so the check stays open.
