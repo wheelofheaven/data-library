@@ -319,6 +319,17 @@ class ValidatorTests(unittest.TestCase):
         self.fx.canon_map['entries'][2]['refs'][0]['standing'] = 'canon'
         self.assertFails('LWTE refs must carry standing "author-opinion"')
 
+    def test_lwte_rule_canon_rejected(self):
+        self.fx.canon_map['standingRules'].insert(
+            0, {'book': 'LWTE', 'speaker': '*', 'standing': 'canon'})
+        self.assertFails('LWTE standing must be "author-opinion"')
+
+    def test_lwte_chapter_2_elohim_rule_accepted(self):
+        # ADR 0019: Elohim speech in LWTE chapter 2 may be canon.
+        self.fx.canon_map['standingRules'].insert(
+            0, {'book': 'LWTE', 'chapter': 2, 'speaker': 'Elohim', 'standing': 'canon'})
+        self.assertEqual(self.fx.run().errors, [])
+
     def test_canon_map_unknown_ref(self):
         self.fx.canon_map['entries'][0]['refs'][0]['ref'] = 'TBWTT-9:1'
         self.assertFails('paragraph does not exist')

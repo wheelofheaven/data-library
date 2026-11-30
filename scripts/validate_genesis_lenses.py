@@ -211,8 +211,14 @@ def validate_canon_map(cmap, counts, speakers, rep):
     for i, rule in enumerate(rules):
         if rule.get('book') not in CANON_BOOKS or rule.get('standing') not in STANDINGS:
             rep.error(where, f'standingRules[{i}] needs a known book and standing')
-        if rule.get('book') == 'LWTE' and rule.get('standing') != 'author-opinion':
-            rep.error(where, f'standingRules[{i}]: LWTE standing must be "author-opinion" (ADR 0018)')
+        # ADR 0018: LWTE is Raël's commentary. ADR 0019: words that LWTE
+        # chapter 2 reports as spoken by the Elohim are dictated Message, so
+        # a rule naming that chapter and a speaker may grant them canon.
+        if rule.get('book') == 'LWTE' and rule.get('standing') != 'author-opinion' and not (
+                rule.get('standing') == 'canon' and rule.get('chapter') == 2
+                and rule.get('speaker', '*') != '*'):
+            rep.error(where, f'standingRules[{i}]: LWTE standing must be "author-opinion" '
+                             '(ADR 0018), except Elohim speech in chapter 2 (ADR 0019)')
 
     for i, entry in enumerate(cmap.get('entries', [])):
         ew = f"{where} entries[{i}] {entry.get('range')}"
@@ -260,7 +266,7 @@ def validate_canon_map(cmap, counts, speakers, rep):
             derived = standing_of(ref, rules, speakers)
             if r.get('standing') != derived:
                 rep.error(rw, f'standing {r.get("standing")!r} != rule-derived {derived!r}')
-            if ref.startswith('LWTE-'):
+            if ref.startswith('LWTE-') and derived != 'canon':
                 if r.get('standing') != 'author-opinion':
                     rep.error(rw, 'LWTE refs must carry standing "author-opinion"')
                 if r.get('relation') != 'opinion':
@@ -329,7 +335,7 @@ def normalise_canon_refs(items, where, ctx, rep):
             rep.error(where, f'canon ref {ref!r} does not exist in the canon chapter files')
             continue
         derived = standing_of(ref, ctx['rules'], ctx['speakers'])
-        if ref.startswith('LWTE-') and stated != 'author-opinion':
+        if ref.startswith('LWTE-') and derived != 'canon' and stated != 'author-opinion':
             rep.error(where, f'{ref}: LWTE citations must be {{"ref", "standing": "author-opinion"}}')
         elif derived != 'canon' and stated != derived:
             rep.error(where, f'{ref}: standing is {derived!r}; cite it as {{"ref", "standing": "{derived}"}}')
