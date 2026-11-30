@@ -37,7 +37,9 @@ WWW = "https://www.wheelofheaven.world"
 # these translate the scriptures of living religious movements. Do not publish
 # without an explicit rights decision. (The Raëlian canon is already excluded by
 # the versionLicense != CC0-1.0 gate.)
-HELD = {"hidden-words-woh", "oomoto-shinyu-woh", "thanh-ngon-hiep-tuyen-woh"}
+# thanh-ngon-hiep-tuyen-woh released 2026-11-30 (founder ruling): its source
+# text now rests on the public-domain 1928 Tây Ninh print (BnF 8-INDOCH-808).
+HELD = {"hidden-words-woh", "oomoto-shinyu-woh"}
 
 # Books once held for a rights decision on their reconstructed source layer
 # (Atrahasis, Adapa, Baal Cycle, Gilgamesh). Founder ruling 2026-11-25:
@@ -63,7 +65,29 @@ def discover_books():
 
 # ISO-639 code -> human name (for the card).
 LANG_NAME = {"he": "Hebrew", "arc": "Aramaic", "grc": "Ancient Greek",
-             "akk": "Akkadian", "sux": "Sumerian", "ar": "Arabic"}
+             "akk": "Akkadian", "sux": "Sumerian", "ar": "Arabic", "arb": "Arabic",
+             "fa": "Persian", "gez": "Geʿez", "cop": "Coptic", "uga": "Ugaritic",
+             "ave": "Avestan", "ja": "Japanese", "vi": "Vietnamese",
+             "lzh": "Classical Chinese", "pka": "Ardhamāgadhī Prakrit"}
+
+# Catalog tradition per book: the card's subject tag says "biblical-studies"
+# only for biblical and related traditions, "religious-studies" otherwise.
+BIBLICAL_TRADITIONS = {"hebrew-bible", "christian", "apocrypha", "judaic"}
+try:
+    TRADITION = {b["slug"]: b.get("tradition") for b in
+                 json.load(open(ROOT / "catalog.json", encoding="utf-8"))["books"]}
+except (OSError, ValueError, KeyError):
+    TRADITION = {}
+
+
+def ascii_tag(name):
+    import unicodedata
+    folded = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode()
+    return folded.lower().replace(" ", "-")
+
+
+def subject_tag(slug):
+    return "biblical-studies" if TRADITION.get(slug) in BIBLICAL_TRADITIONS else "religious-studies"
 
 
 # Source editions that are openly licensed but NOT public domain. When a book's
@@ -349,7 +373,7 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         "language:\n" + langs + "\n"
         "task_categories:\n- translation\n"
         "tags:\n- translation\n" + ("" if withheld else "- parallel-corpus\n") + "- religious-text\n"
-        f"- {orig_name.lower().replace(' ', '-')}\n- biblical-studies\n- digital-humanities\n"
+        f"- {ascii_tag(orig_name)}\n- {subject_tag(slug)}\n- digital-humanities\n"
         + ("- public-domain\n" if has_ref and (not src_lic or withheld) else "")
         + "---\n\n"
     )
