@@ -68,7 +68,7 @@ LANG_NAME = {"he": "Hebrew", "arc": "Aramaic", "grc": "Ancient Greek",
              "akk": "Akkadian", "sux": "Sumerian", "ar": "Arabic", "arb": "Arabic",
              "fa": "Persian", "gez": "Geʿez", "cop": "Coptic", "uga": "Ugaritic",
              "ave": "Avestan", "ja": "Japanese", "vi": "Vietnamese",
-             "lzh": "Classical Chinese", "pka": "Ardhamāgadhī Prakrit", "pli": "Pāli"}
+             "lzh": "Classical Chinese", "pka": "Ardhamāgadhī Prakrit", "pli": "Pāli", "sa": "Vedic Sanskrit"}
 
 # Catalog tradition per book: the card's subject tag says "biblical-studies"
 # only for biblical and related traditions, "religious-studies" otherwise.
