@@ -1,9 +1,9 @@
 # Aggañña Sutta, chapter 1 — sign-off package
 
-**Status:** `stable` 1.0.0. Signed off by zarazinsfuss on 2026-12-01 ("sign-off ok", confirmed "yes": all as recommended, given in advance of the review on the condition that anything needing a human ruling comes back; nothing did).
+**Status:** `stable` 1.0.1 (1.0.0 signed off; 1.0.1 = notes erratum, see `translation.revisions`). Signed off by zarazinsfuss on 2026-12-01 ("sign-off ok", confirmed "yes": all as recommended, given in advance of the review on the condition that anything needing a human ruling comes back; nothing did).
 **Text:** the whole Aggañña Sutta (Dīgha Nikāya 27): the opening formula, §§1–32 and the closing formula with the colophon, 34 units, from the Pali Text Society edition (Carpenter 1911, pp. 80–98; PD).
 **Source:** two blind transcriptions from the page images (reader A front to back, reader B back to front), diffed word by word; 15 disagreements in about 3,500 words, each settled against the image. The SuttaCentral Mahāsaṅgīti text is a collation witness only (its licence is unconfirmed).
-**Glossary:** per-book overlay v1.0.1, 25 entries (6 direct, 19 inferred, 0 speculative). The central glossary (6.0.0) is untouched.
+**Glossary:** per-book overlay v1.0.2 (1.0.2: the bandhu entry's commentary attribution corrected), 25 entries (6 direct, 19 inferred, 0 speculative). The central glossary (6.0.0) is untouched.
 
 ## Summary
 
@@ -34,12 +34,12 @@
 
 ## Open checks carried forward
 1. Gombrich 1992 (*IIJ* 35), on the refrain answering *BĀU* 1.4.14: cited as an attribution, article not opened.
-2. The Pāli commentary (Sumaṅgalavilāsinī) glosses (*bandhu* = Brahmā, *acchādesi*, *seṭṭhi*, *liṅga*) are cited from Sujato's notes, not from an edition.
-3. Before publishing: a Buddhist tradition icon (the catalog uses `game-lotus` as a stand-in) and the `buddhist` tradition hub page.
+2. ~~The Pāli commentary glosses~~ — checked at source 2026-12-01 (Chaṭṭha Saṅgāyana text): *acchādesi* and *seṭṭhi* = ash confirmed; *bandhu* was misattributed (the commentary reads Māra's kinsmen) and is corrected in version 1.0.1 (notes only); *liṅga* incl. beard stays attributed to the Vinaya commentary via Sujato.
+3. ~~Tradition icon~~ — done at publish (`faith-dharma-wheel`).
 
 ## Files
 - `source-pli-1.json` (copy text, print notes, page map, witnesses)
 - `collation-ms-1.txt` (PTS vs Mahāsaṅgīti, section by section)
 - `chapter-1.json` (translation, notes, reviewer report, human ruling)
-- `_translation-glossary.json` (overlay 1.0.1)
+- `_translation-glossary.json` (overlay 1.0.2)
 - `chapter-1-editor-report.md`

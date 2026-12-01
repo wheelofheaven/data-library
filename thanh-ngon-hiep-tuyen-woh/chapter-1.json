@@ -6,7 +6,7 @@
   "title": "Quyển Nhứt (Volume One)",
   "translation": {
     "track": "translation",
-    "version": "1.1.0",
+    "version": "1.1.1",
     "sourceText": "Thánh-Ngôn Hiệp-Tuyển, Bổn thứ nhứt (Tòa-Thánh Tây-Ninh; Imprimerie Tam-Thanh, Saigon, 1928), printed pp. 7–17 — BnF 8-INDOCH-808 (Gallica ark:/12148/bpt6k4229235h); text read from the page images, see source-vi-1.json printCollation.",
     "sourceLicense": "Public Domain (1928 Tây Ninh print; BnF rights field 'Public domain'; PD in Vietnam and, since 1 Jan 2024, in the US — see source-vi-1.json). English rendering original to this project (CC0-1.0).",
     "sourceUrl": "https://gallica.bnf.fr/ark:/12148/bpt6k4229235h",
@@ -54,6 +54,12 @@
         "date": "2026-11-29",
         "by": "zarazinsfuss (human sign-off), applied by claude-opus-5-5",
         "change": "1.1.0-rc1 -> 1.1.0 stable. English changed in one verse (v56, printed dotted line). Commentary revised in vv. 34, 55 (stale 'flagged' wording), 56, 69, 71, 83, 95, 98, 111. Overlay 3.0.0 (see glossary changelog). See humanRuling."
+      },
+      {
+        "version": "1.1.1",
+        "date": "2026-12-01",
+        "by": "claude-opus-5-5 (follow-up, founder-requested)",
+        "change": "Crux (d) at TNHT-1:40 resolved: mỗi gặt = mỗi gật, 'at each bow of the head' (Hộ-Pháp's commentary: three prostrations of four bows each before the Master). English line changed from 'at each [prostration]' to 'at each bow of the head'; note rewritten. Crux (f) at TNHT-1:92 (Xữ = Xử, Giáng-Ma-Xử) was already resolved in the note under the hook/tilde rule. Previous version 1.1.0."
       }
     ],
     "reviewerReport": {
@@ -1294,7 +1300,7 @@
       "refId": "TNHT-1:40",
       "text": "Con làm lễ trúng, song mỗi gặt, con nhớ niệm câu chú của THẦY :\n«NAM-MÔ CAO-ĐÀI TIÊN-ÔNG ĐẠI-BỒ-TÁT MA-HA-TÁT»",
       "i18n": {
-        "en": "You perform the rite correctly, but at each [prostration], remember to recite the Master's invocation: \"NAM-MÔ CAO-ĐÀI TIÊN-ÔNG ĐẠI-BỒ-TÁT MA-HA-TÁT\" [Homage to Cao Đài, the Immortal Elder, the Great Bodhisattva Mahāsattva]."
+        "en": "You perform the rite correctly, but at each bow of the head, remember to recite the Master's invocation: \"NAM-MÔ CAO-ĐÀI TIÊN-ÔNG ĐẠI-BỒ-TÁT MA-HA-TÁT\" [Homage to Cao Đài, the Immortal Elder, the Great Bodhisattva Mahāsattva]."
       },
       "glossaryRefs": [
         "han-viet-deity-and-loan-names-tnht-woh",
@@ -1302,7 +1308,7 @@
         "cao-dai-and-divine-names-tnht-woh"
       ],
       "notes": {
-        "official": "The core invocation / mantra, retained untranslated with a bracketed gloss: *NAM-MÔ CAO-ĐÀI TIÊN-ÔNG ĐẠI-BỒ-TÁT MA-HA-TÁT* — *Nam-mô* is Sino-Vietnamese for Sanskrit *namaḥ* 'homage to'. The 1928 print reads *ĐẠI-BỒ-TÁT* (the former e-text slip *Đ I* is gone). CRUX (d), unchanged by the print: *mỗi gặt* is obscure (probably for *mỗi [khi]* 'each time' or 'at each prostration'); read 'at each [prostration]' and flagged."
+        "official": "The core invocation / mantra, retained untranslated with a bracketed gloss: *NAM-MÔ CAO-ĐÀI TIÊN-ÔNG ĐẠI-BỒ-TÁT MA-HA-TÁT* — *Nam-mô* is Sino-Vietnamese for Sanskrit *namaḥ* 'homage to'. The 1928 print reads *ĐẠI-BỒ-TÁT* (the former e-text slip *Đ I* is gone). CRUX (d), resolved 2026-12-01: the print's *mổi gặt* (normalised *mỗi gặt*) is *mỗi gật*, 'at each bow of the head'; the printer interchanges ă and â as elsewhere (see the source file's transcription policy), and the *vi* keeps the printed form. Each prostration (*lạy*) before the Master is made of four head-bows (*gật*), each with the invocation: the Hộ-Pháp's commentary on this passage gives 'three prostrations, each of four bows = 12 bows', adding that the Supreme Being lets each bow count as one prostration (Phạm Công Tắc, *Lời thuyết đạo*, daotam.info nltl7), and the received liturgy recites 'Nam mô Cao Đài Tiên Ông Đại Bồ Tát Ma Ha Tát' at each bow. This also explains the twelve prostrations to the Master at TNHT-1:51."
       }
     },
     {
