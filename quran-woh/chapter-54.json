@@ -6,88 +6,282 @@
   "title": "Sūrat al-Qamar 1 — The Moon: the Hour has drawn near and the moon has split",
   "translation": {
     "track": "translation",
-    "version": "1.0.0",
-    "sourceText": "Arabic Qur'anic text from earliest-attested Hijazi-script manuscripts (Tübingen Ma VI 165 for Sūrat al-Anbiyāʾ; Codex Parisino-petropolitanus for Sūrat al-Qamar and Sūrat al-Wāqiʿah); modern Cairo Hafs reference vocalization",
-    "sourceLicense": "Best-effort reconstruction; scholarly editions cited as references; English original to this project",
-    "sourceUrl": "(see source-ar-54.json citations)",
-    "sourceAccessedVia": "Best-effort reconstruction via Corpus Coranicum + Sadeghi-Bergmann 2010 + Sadeghi-Goudarzi 2010 + Hilali 2017 + Déroche 2009/2014 + Cairo Hafs reference",
-    "verificationStatus": "best-effort reconstruction; verification pending against Tübingen / BnF original codicology + Sadeghi-Goudarzi 2010 + Hilali 2017 + Déroche 2009/2014 apparatus",
-    "glossaryVersion": "2.60.0",
-    "overlayGlossaryVersion": "1.1.0",
+    "version": "2.0.0",
+    "sourceText": "Sūrat al-Qamar 1: the project's own diplomatic transcription of the oldest reachable manuscript witness of each ayah (dotless rasm as written; witnesses: Wetzstein = Berlin, Staatsbibliothek, Wetzstein II 1913 (Ahlwardt 305) (kūfī B.Ia; radiocarbon 661–774 / 658–705 / 661–708 CE on three folios (Marx & Jocham 2019); Corpus Coranicum estimate 660–710)); vocalised reading layer from the Cairo 1924 first printing (Ḥafṣ ʿan ʿĀṣim). See source-ar-54.json.",
+    "sourceLicense": "Manuscript text public domain; transcription CC0 (project's own); Cairo 1924 print public domain; English translation CC0-1.0.",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D9%82%D8%B1%D8%A2%D9%86_%D8%A7%D9%84%D9%83%D8%B1%D9%8A%D9%85_(%D8%A7%D9%84%D9%85%D8%B7%D8%A7%D8%A8%D8%B9_%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1%D9%8A%D8%A9%D8%8C_1342%D9%87%D9%80).pdf",
+    "sourceAccessedVia": "Manuscript page images via Corpus Coranicum (BBAW) and the holding libraries (images not republished); Cairo 1924 scan via Wikimedia Commons; data-library quran-woh/source-ar-54.json (schemaVersion 3).",
+    "referenceTranslation": "Pickthall, The Meaning of the Glorious Koran (London: Allen & Unwin / New York: Knopf, 1930)",
+    "translationPolicy": "Translate the received reading (reading.text, Cairo 1924, Ḥafṣ ʿan ʿĀṣim) wherever the witness's rasm allows it; where the witness's rasm genuinely supports a different word or form, translate the witness only when it is a real variant, and raise an editorial question in every such case. Defective alif (e.g. ٯل for qāla) and missing dots are not variants. Canonical reading alternatives (qirāʾāt) are noted as questions for the Editor.",
+    "glossaryVersion": "6.1.0",
+    "overlayGlossaryVersion": "2.0.0",
     "modelDrafts": [
-      "claude-opus-4-7 (translator)",
-      "claude-opus-4-7 (editor)",
-      "claude-opus-4-7 (reviewer)"
+      "claude-opus-5-5 (translator)",
+      "claude-opus-5-5 (editor)"
     ],
     "reviewer": "zarazinsfuss",
-    "reviewedAt": "2026-06-03T00:00:00Z",
+    "reviewedAt": "2026-12-01T18:00:00Z",
     "status": "stable",
+    "revisions": [
+      {
+        "track": "translation",
+        "version": "1.0.0",
+        "sourceText": "Arabic Qur'anic text from earliest-attested Hijazi-script manuscripts (Tübingen Ma VI 165 for Sūrat al-Anbiyāʾ; Codex Parisino-petropolitanus for Sūrat al-Qamar and Sūrat al-Wāqiʿah); modern Cairo Hafs reference vocalization",
+        "sourceLicense": "Best-effort reconstruction; scholarly editions cited as references; English original to this project",
+        "sourceUrl": "(see source-ar-54.json citations)",
+        "sourceAccessedVia": "Best-effort reconstruction via Corpus Coranicum + Sadeghi-Bergmann 2010 + Sadeghi-Goudarzi 2010 + Hilali 2017 + Déroche 2009/2014 + Cairo Hafs reference",
+        "verificationStatus": "best-effort reconstruction; verification pending against Tübingen / BnF original codicology + Sadeghi-Goudarzi 2010 + Hilali 2017 + Déroche 2009/2014 apparatus",
+        "glossaryVersion": "2.60.0",
+        "overlayGlossaryVersion": "1.1.0",
+        "modelDrafts": [
+          "claude-opus-4-7 (translator)",
+          "claude-opus-4-7 (editor)",
+          "claude-opus-4-7 (reviewer)"
+        ],
+        "reviewer": "zarazinsfuss",
+        "reviewedAt": "2026-06-03T00:00:00Z",
+        "status": "stable",
+        "reviewerReport": {
+          "reviewer": "claude-opus-4-7 acting as woh-reviewer",
+          "reviewedAt": "2026-06-03T19:01:45+00:00",
+          "verdicts": [
+            {
+              "refId": "QUR-WOH-54:1",
+              "status": "approve",
+              "citations": [
+                "Bukhārī Ṣaḥīḥ 3637, 3869, 4864-4868 (Bāb inshiqāq al-qamar)",
+                "Muslim Ṣaḥīḥ 2800-2803",
+                "al-Ṭabarī Jāmiʿ al-Bayān ad loc. (preserving both past-miracle and prophetic-perfect readings)",
+                "Sayyid Quṭb Fī Ẓilāl al-Qurʾān ad loc. (modernist eschatological-future reading)",
+                "al-Ṭabāṭabāʾī al-Mīzān fī Tafsīr al-Qurʾān ad loc. (Shīʿī eschatological-future reading)",
+                "Joel 2:30-31 / Acts 2:19-20 / Mark 13:24-25 / Rev 6:12-13 cosmic-portent cross-corpus",
+                "Neuwirth 2014 Scripture, Poetry on the Meccan eschatological surahs"
+              ],
+              "reasoning": "THE HIGHEST-LENS-RISK SITE IN THE WHOLE CORPUS. 'The Hour has drawn near, and the moon has split' is exemplary: (1) the Form VII perfect *inšaqqa* is rendered with the English present-perfect 'has split' which preserves the past-accomplished / prophetic-perfect ambiguity native to the Arabic — neither past-tense closure ('split') nor future ('will split') is forced. (2) The three reading-strata (mainstream Sunni past-miracle / modernist eschatological-future / Near-Eastern cosmic-portent typology) are documented at the glossary entry without adjudication. (3) The Raëlian-canon ET-propulsion / Sitchin / ancient-astronaut disavowal is verbatim and unambiguous: 'this entry does NOT support a Sitchin / Anunnaki / ancient-astronaut reading.' (4) The popular-fringe 'NASA confirmed moon-split' apologetic is explicitly disavowed as geologically false. (5) The Christian-supersessionist 'this proves the Day-of-the-Lord doctrine' pre-resolution is disavowed. (6) Bukhārī 4864-4868 and Muslim 2800-2803 ḥadīth references verified-accurate to the standard Wensinck *Concordance et Indices*. The surface English would pass scholarly inspection as an Asad/Arberry-register translation; a credentialed reader cold to WoH would not detect the canon-context."
+            }
+          ],
+          "glossaryReview": [
+            {
+              "glossary_id": "inshiqaq-al-qamar-splitting-of-the-moon-sura-54-1-multiple-readings-preserved-cross-corpus",
+              "status": "approve",
+              "citations": [
+                "Bukhārī Ṣaḥīḥ 3637, 3869, 4864-4868; Muslim Ṣaḥīḥ 2800-2803 (Wensinck Concordance verified)",
+                "al-Ṭabarī Jāmiʿ al-Bayān; Ibn Kathīr Tafsīr; Sayyid Quṭb Fī Ẓilāl; Ṭabāṭabāʾī al-Mīzān (the four-tafsīr survey)",
+                "Neuwirth 2014; Reynolds 2008/2011; Donner 2010 (modern Quranic-studies grounding)"
+              ],
+              "reasoning": "THE corpus's single most-load-bearing entry. claim_type=direct defensible: the three reading-strata are direct citations of (1) the mainstream Sunni ḥadīth tradition (Bukhārī/Muslim with chapter-and-ḥadīth numbers verified), (2) the modernist rationalist tafsīr (Manār school, Quṭb, Ṭabāṭabāʾī correctly named), and (3) the Near-Eastern cosmic-portent typological tradition (Joel 2 / Mark 13 / Acts 2 / Rev 6 / Isa 13:10 / Ezek 32:7-8 correctly cited). The four-fold disavowal (Sitchin/Anunnaki/ancient-astronaut; Christian-supersessionist; NASA-apologetic; past-miracle-vs-future-sign adjudication) is verbatim and named-specifically. The Apollo 1968-1972 lunar-geology apparatus is correctly framed as apparatus-not-adjudication (it bears on the literal-physical reading, not on the tafsīr-tradition theological claim of a miracle-then-reverted, and not on the future-eschatological reading). Acknowledgment-without-endorsement of the Raëlian canon citation matches the SHQM-WOH-1:31 parasangs precedent verbatim."
+            },
+            {
+              "glossary_id": "as-saa-the-hour-quranic-eschatology-cross-corpus-yom-yhwh-parousia",
+              "status": "approve",
+              "citations": [
+                "49-occurrence count of *as-sāʿa* in the Qurʾān (Wensinck Concordance / Corpus Coranicum verified)",
+                "Joel 2:1; Amos 5:18-20; Zeph 1:14-16 yôm YHWH (HALOT s.v. yôm)",
+                "Mark 13; 1 Thess 5:2; 2 Pet 3:10 parousia / hēmera kuriou (BDAG s.v. ἡμέρα, παρουσία)"
+              ],
+              "reasoning": "claim_type=direct defensible: *as-sāʿa* as technical eschatological term is explicit and frequent. Cross-corpus to Hebrew *yôm YHWH* and NT *parousia* / *hēmera kuriou* documented as typological-shared Near-Eastern apocalyptic-imminence tradition, NOT collapsed. No date-setting for the Hour (Sura 7:187; 31:34; 33:63 cited as Quranic self-bar)."
+            }
+          ],
+          "lens-leakage-flags": []
+        },
+        "title": "Sūrat al-Qamar 1 — The Moon: the Hour has drawn near and the moon has split",
+        "paragraphs": [
+          {
+            "n": 1,
+            "refId": "QUR-WOH-54:1",
+            "rasm": "اقتربت الساعه وانشق القمر",
+            "text": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ",
+            "translit": "iqtarabati s-sāʿatu wa-nšaqqa l-qamaru",
+            "i18n": {
+              "en": "The Hour has drawn near, and the moon has split."
+            },
+            "notes": {
+              "official": "Sūrat al-Qamar opens with the *iqtaraba* + *as-sāʿa* pairing — structurally parallel to Sūrat al-Anbiyāʾ 21:1 (these are the only two Quranic suras opening with *iqtaraba*; Ṭabarī, Zamakhsharī, Rāzī foreground the parallel). *As-sāʿa* 'the Hour' is the technical Quranic eschatological term (49 occurrences across the corpus); cross-corpus to Hebrew *yôm YHWH* (Joel 2:1; Amos 5:18-20; Zeph 1:14-16) and NT *parousia* / *hē hēmera kuriou* (Mark 13; 1 Thess 5; 2 Pet 3) — typological-shared, not Christian-supersessionist pre-resolution.\n\nThe *inshiqāq al-qamar* 'splitting of the moon' clause is the single most contested verse in the WoH-translated Quranic corpus. Three reading-strata are documented in the glossary apparatus and preserved without adjudication: (a) mainstream Sunni tafsīr (Ṭabarī, Zamakhsharī, Qurṭubī, Ibn Kathīr, Rāzī) reads the perfect-aspect *wa-nshaqqa* as a past-tense miracle of the Prophet at Mecca, anchored in the *ḥadīth* corpus (Bukhārī 3637, 3869, 4864-4868; Muslim 2800-2803); (b) modernist rationalist tafsīr (Manār school; Sayyid Quṭb; Ṭabāṭabāʾī's *al-Mīzān*) reads the perfect as prophetic-perfect describing a future eschatological cosmic-sign at the End of the Hour; (c) cross-corpus to the broader Near-Eastern eschatological cosmic-portent tradition (Joel 2:30-31 / Acts 2:19-20; Mark 13:24-25; Rev 6:12-13; Isa 13:10; Ezek 32:7-8) — the Quranic *inshiqāq* is a distinctive Arabic-Quranic inflection (*split* / *cleave* verb) within the broader cosmic-darkening / blood-moon topos.\n\nLens-discipline disavowals (per glossary entry *inshiqaq-al-qamar-...-cross-corpus*): (i) The Raëlian canon's explicit citation of this ayah in *Extra-Terrestrials Took Me To Their Planet* as a literal observation of an Elohim-spacecraft propulsion-event physically splitting the moon is acknowledged as a source-of-record reading that the WoH-Translation does not endorse as the source-text's primary meaning. The translation does NOT collapse Sura 54:1 into the Sitchin / Anunnaki / ancient-astronaut framework. (ii) No Christian-supersessionist 'this proves the Day-of-the-Lord doctrine' pre-resolution. (iii) The popular 'NASA confirmed the moon was split' apologetic reading is geologically false and not endorsed. (iv) Both the past-miracle (Reading-Stratum 1) and the future-eschatological-sign (Reading-Stratum 2) readings are internally well-grounded tafsīr positions; the WoH-Translation preserves the perfect-aspect ambiguity of the Arabic in the English rendering ('the moon has split') rather than pre-resolving between them.",
+              "community": []
+            },
+            "glossaryRefs": [
+              "inshiqaq-al-qamar-splitting-of-the-moon-sura-54-1-multiple-readings-preserved-cross-corpus",
+              "iqtaraba-eschatological-reckoning-draws-near-quranic-hebrew-bible-nt-cross-corpus",
+              "as-saa-the-hour-quranic-eschatology-cross-corpus-yom-yhwh-parousia",
+              "rasm-paleographic-convention-quran-woh-tashkil-strip-hamza-collapse-ta-marbutah-as-hah",
+              "dmg-ala-lc-transliteration-convention-quran-woh-arabic",
+              "early-hijazi-manuscript-witnesses-tübingen-ma-vi-165-codex-parisino-petropolitanus-paleographic-attestation"
+            ]
+          }
+        ],
+        "editorial_questions": [],
+        "supersededBy": "2.0.0-rc1",
+        "supersededReason": "Copy text re-based to the oldest reachable manuscript witness (founder rule 2026-12-01); the 1.0.0 source carried a modern received text described as early-manuscript rasm."
+      }
+    ],
+    "editorReport": "chapter-2-11-15-21-54-56-editor-report.md",
     "reviewerReport": {
-      "reviewer": "claude-opus-4-7 acting as woh-reviewer",
-      "reviewedAt": "2026-06-03T19:01:45+00:00",
+      "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+      "reviewedAt": "2026-12-01T18:00:00+00:00",
       "verdicts": [
         {
           "refId": "QUR-WOH-54:1",
-          "status": "approve",
+          "status": "revise",
           "citations": [
-            "Bukhārī Ṣaḥīḥ 3637, 3869, 4864-4868 (Bāb inshiqāq al-qamar)",
-            "Muslim Ṣaḥīḥ 2800-2803",
-            "al-Ṭabarī Jāmiʿ al-Bayān ad loc. (preserving both past-miracle and prophetic-perfect readings)",
-            "Sayyid Quṭb Fī Ẓilāl al-Qurʾān ad loc. (modernist eschatological-future reading)",
-            "al-Ṭabāṭabāʾī al-Mīzān fī Tafsīr al-Qurʾān ad loc. (Shīʿī eschatological-future reading)",
-            "Joel 2:30-31 / Acts 2:19-20 / Mark 13:24-25 / Rev 6:12-13 cosmic-portent cross-corpus",
-            "Neuwirth 2014 Scripture, Poetry on the Meccan eschatological surahs"
+            "source-ar file (witness rasm, uncertainty notes, Cairo 1924 reading) read in full",
+            "al-Ṭabarī, Jāmiʿ al-bayān, ad loc. (Arabic text, cached quran.com resource 15, checked by reviewer): reports via Anas and others that the moon split in Mecca, checked",
+            "data-library extraterrestrials-took-me-to-their-planet, ETTMTTP 2:104-112 and 3:230-239 (FR + EN, checked)"
           ],
-          "reasoning": "THE HIGHEST-LENS-RISK SITE IN THE WHOLE CORPUS. 'The Hour has drawn near, and the moon has split' is exemplary: (1) the Form VII perfect *inšaqqa* is rendered with the English present-perfect 'has split' which preserves the past-accomplished / prophetic-perfect ambiguity native to the Arabic — neither past-tense closure ('split') nor future ('will split') is forced. (2) The three reading-strata (mainstream Sunni past-miracle / modernist eschatological-future / Near-Eastern cosmic-portent typology) are documented at the glossary entry without adjudication. (3) The Raëlian-canon ET-propulsion / Sitchin / ancient-astronaut disavowal is verbatim and unambiguous: 'this entry does NOT support a Sitchin / Anunnaki / ancient-astronaut reading.' (4) The popular-fringe 'NASA confirmed moon-split' apologetic is explicitly disavowed as geologically false. (5) The Christian-supersessionist 'this proves the Day-of-the-Lord doctrine' pre-resolution is disavowed. (6) Bukhārī 4864-4868 and Muslim 2800-2803 ḥadīth references verified-accurate to the standard Wensinck *Concordance et Indices*. The surface English would pass scholarly inspection as an Asad/Arberry-register translation; a credentialed reader cold to WoH would not detect the canon-context."
+          "reasoning": "English 'The Hour has drawn near, and the moon has split' is literal and keeps the perfect open. The Comparative note misattributes the canon: ETTMTTP 3:232 quotes the ayah as a sign of the present age, between 3:231 (the energies that reached the Moon can destroy all life) and 3:233 (humanity may destroy itself). It does not treat the ayah as 'the observation of a spacecraft's propulsion event'."
         }
       ],
       "glossaryReview": [
         {
           "glossary_id": "inshiqaq-al-qamar-splitting-of-the-moon-sura-54-1-multiple-readings-preserved-cross-corpus",
-          "status": "approve",
+          "status": "flag-for-human",
           "citations": [
-            "Bukhārī Ṣaḥīḥ 3637, 3869, 4864-4868; Muslim Ṣaḥīḥ 2800-2803 (Wensinck Concordance verified)",
-            "al-Ṭabarī Jāmiʿ al-Bayān; Ibn Kathīr Tafsīr; Sayyid Quṭb Fī Ẓilāl; Ṭabāṭabāʾī al-Mīzān (the four-tafsīr survey)",
-            "Neuwirth 2014; Reynolds 2008/2011; Donner 2010 (modern Quranic-studies grounding)"
+            "data-library ETTMTTP 2:104-112, 3:230-239 (checked)",
+            "Sayyid Quṭb, Fī ẓilāl al-Qurʾān; al-Ṭabāṭabāʾī, al-Mīzān; Riḍā, Tafsīr al-Manār, ad 54:1 (none opened)"
           ],
-          "reasoning": "THE corpus's single most-load-bearing entry. claim_type=direct defensible: the three reading-strata are direct citations of (1) the mainstream Sunni ḥadīth tradition (Bukhārī/Muslim with chapter-and-ḥadīth numbers verified), (2) the modernist rationalist tafsīr (Manār school, Quṭb, Ṭabāṭabāʾī correctly named), and (3) the Near-Eastern cosmic-portent typological tradition (Joel 2 / Mark 13 / Acts 2 / Rev 6 / Isa 13:10 / Ezek 32:7-8 correctly cited). The four-fold disavowal (Sitchin/Anunnaki/ancient-astronaut; Christian-supersessionist; NASA-apologetic; past-miracle-vs-future-sign adjudication) is verbatim and named-specifically. The Apollo 1968-1972 lunar-geology apparatus is correctly framed as apparatus-not-adjudication (it bears on the literal-physical reading, not on the tafsīr-tradition theological claim of a miracle-then-reverted, and not on the future-eschatological reading). Acknowledgment-without-endorsement of the Raëlian canon citation matches the SHQM-WOH-1:31 parasangs precedent verbatim."
+          "reasoning": "Two problems. (1) The canon attribution is wrong: ETTMTTP 3:232 uses the ayah as a sign of the present age, not as an observed 'ET propulsion' event; replace the rationale sentence and the wohChoice clause as specified (revise-level). (2) 'Reading-stratum 2' names Manār, Quṭb and Ṭabāṭabāʾī as holders of the future-sign reading. The Editor removed this from the chapter note as unverifiable, and the reviewer's recollection is that at least al-Mīzān and Ẓilāl affirm the past event. Recommend rewording stratum 2 to 'a minority view' without names unless verified.",
+          "scope": "central (cited, pre-6.1.0)"
         },
         {
-          "glossary_id": "as-saa-the-hour-quranic-eschatology-cross-corpus-yom-yhwh-parousia",
+          "glossary_id": "iqtaraba-eschatological-reckoning-draws-near-quranic-hebrew-bible-nt-cross-corpus",
+          "status": "revise",
+          "citations": [
+            "data-library ETTMTTP 2:104-112, 3:230-239 (checked)"
+          ],
+          "reasoning": "Pre-existing error (not in the 6.1.0 diff): the canon quotes 21:1-5 at ETTMTTP 2:106-109 about the mockery of prophets, not 'as a marker of the impending Elohim-return / Age-of-Apocalypse'. Replace disavowal (ii) as specified.",
+          "scope": "central (cited, pre-6.1.0)"
+        },
+        {
+          "glossary_id": "oldest-witness-diplomatic-transcription-convention-quran-woh",
           "status": "approve",
           "citations": [
-            "49-occurrence count of *as-sāʿa* in the Qurʾān (Wensinck Concordance / Corpus Coranicum verified)",
-            "Joel 2:1; Amos 5:18-20; Zeph 1:14-16 yôm YHWH (HALOT s.v. yôm)",
-            "Mark 13; 1 Thess 5:2; 2 Pet 3:10 parousia / hēmera kuriou (BDAG s.v. ἡμέρα, παρουσία)"
+            "Déroche, La transmission écrite du Coran … le codex Parisino-petropolitanus (2009) (not opened)",
+            "library-sources.md founder rule 2026-12-01 (read)",
+            "source-ar-{2,11,15,21,54,56}.json (read)"
           ],
-          "reasoning": "claim_type=direct defensible: *as-sāʿa* as technical eschatological term is explicit and frequent. Cross-corpus to Hebrew *yôm YHWH* and NT *parousia* / *hēmera kuriou* documented as typological-shared Near-Eastern apocalyptic-imminence tradition, NOT collapsed. No date-setting for the Hour (Sura 7:187; 31:34; 33:63 cited as Quranic self-bar)."
+          "reasoning": "The convention matches what the files contain, and the received-reading-where-the-rasm-allows policy is the standard scholarly treatment. Direct is right for a project convention. Its application failed once, at 11:48 (see that verdict).",
+          "scope": "overlay 2.0.0 (added)"
+        },
+        {
+          "glossary_id": "qiraat-canonical-reading-variants-recorded-in-notes-quran-woh",
+          "status": "approve",
+          "citations": [
+            "al-Dānī, al-Taysīr (attributions match the reviewer's knowledge; not opened)",
+            "Ibn al-Jazarī, al-Nashr (not opened)"
+          ],
+          "reasoning": "Every attribution the reviewer could check from knowledge of the Seven is right (2:36, 2:37, 11:25, 11:27, 11:28, 11:40, 11:41, 11:46, 15:40, 15:44, 21:4, 56:19 with 37:47, 56:22). The two unverified Yaʿqūb items are honestly marked.",
+          "scope": "overlay 2.0.0 (added)"
+        },
+        {
+          "glossary_id": "divine-epithets-supplement-quran-woh",
+          "status": "approve",
+          "citations": [
+            "Pickthall 1930 (OCR checked)",
+            "Gimaret, Les noms divins en Islam (1988) (not opened)"
+          ],
+          "reasoning": "Pickthall's epithets are confirmed in the OCR ('the Beneficent, the Merciful'; 'the Most Just of Judges'); one rendering per epithet.",
+          "scope": "overlay 2.0.0 (added)"
+        },
+        {
+          "glossary_id": "rasm-paleographic-convention-quran-woh-tashkil-strip-hamza-collapse-ta-marbutah-as-hah",
+          "status": "approve",
+          "citations": [
+            "source-ar files and 1.0.0 revisions[0] (read)"
+          ],
+          "reasoning": "Retirement approved: the entries described layers and witnesses the files did not contain. They are kept in retired[] for the 1.0.0 audit trail, which is correct.",
+          "scope": "overlay retired[]"
+        },
+        {
+          "glossary_id": "dmg-ala-lc-transliteration-convention-quran-woh-arabic",
+          "status": "approve",
+          "citations": [
+            "source-ar files and 1.0.0 revisions[0] (read)"
+          ],
+          "reasoning": "Retirement approved: the entries described layers and witnesses the files did not contain. They are kept in retired[] for the 1.0.0 audit trail, which is correct.",
+          "scope": "overlay retired[]"
+        },
+        {
+          "glossary_id": "early-hijazi-manuscript-witnesses-tübingen-ma-vi-165-codex-parisino-petropolitanus-paleographic-attestation",
+          "status": "approve",
+          "citations": [
+            "source-ar files and 1.0.0 revisions[0] (read)"
+          ],
+          "reasoning": "Retirement approved: the entries described layers and witnesses the files did not contain. They are kept in retired[] for the 1.0.0 audit trail, which is correct.",
+          "scope": "overlay retired[]"
         }
       ],
-      "lens-leakage-flags": []
-    }
+      "lens-leakage-flags": [],
+      "summary": "1 ayahs: 0 approve, 1 revise, 0 flag-for-human (QUR-WOH-54:1). Glossary entries cited by this chapter and reviewed: 8 (6 approve, 1 revise, 1 flag-for-human, 0 downgrade-claim-type; no speculative entries). Lens leakage: none; no Raëlian, Elohim or craft vocabulary in any i18n.en line, and canon material appears only under 'Comparative note.' labels. Status set to awaiting-human.",
+      "replacements": [
+        {
+          "target": "chapter paragraphs[QUR-WOH-54:1].notes.official",
+          "find": "The Raëlian canon cites this ayah in *Extra-Terrestrials Took Me To Their Planet* as the observation of a spacecraft's propulsion event; this translation records the citation and does not adopt it as the meaning of the verse,",
+          "replace": "The Raëlian canon quotes this ayah in *Extra-Terrestrials Took Me To Their Planet* (ETTMTTP 3:232) as a sign of the present age, between the remark that the energies that took humanity to the Moon could also destroy all life on Earth (3:231) and the warning that humanity may destroy itself (3:233); this translation records the citation and does not adopt it as the meaning of the verse,"
+        },
+        {
+          "target": "central i18n/translation-glossary.json inshiqaq-al-qamar-splitting-of-the-moon-sura-54-1-multiple-readings-preserved-cross-corpus.rationale",
+          "find": "The Raëlian canon's explicit citation of this ayah in *Extra-Terrestrials Took Me To Their Planet* as a literal observation of pre-modern ET-technology is acknowledged as a source-of-record reading that this entry does not endorse as the source-text's primary meaning.",
+          "replace": "The Raëlian canon quotes this ayah in *Extra-Terrestrials Took Me To Their Planet* (ETTMTTP 3:232) as a sign of the present age, between the remark that the energies that took humanity to the Moon could also destroy all life on Earth (3:231) and the warning that humanity may destroy itself (3:233); this is acknowledged as a source-of-record reading that this entry does not endorse as the source-text's primary meaning."
+        },
+        {
+          "target": "central i18n/translation-glossary.json inshiqaq-al-qamar-splitting-of-the-moon-sura-54-1-multiple-readings-preserved-cross-corpus.wohChoice",
+          "find": "the Raëlian-canon literal-ET-propulsion reading is explicitly acknowledged-without-endorsement",
+          "replace": "the Raëlian-canon citation (ETTMTTP 3:232, the split moon as a sign of the present age) is explicitly acknowledged-without-endorsement"
+        },
+        {
+          "target": "central i18n/translation-glossary.json iqtaraba-eschatological-reckoning-draws-near-quranic-hebrew-bible-nt-cross-corpus.rationale",
+          "find": "(ii) **No Raëlian Age-of-Apocalypse pre-resolution.** The Raëlian-canon engagement with Sura 21:1 as a marker of the impending Elohim-return / Age-of-Apocalypse is acknowledged as a source-of-record reading that this entry does not endorse as the source-text's primary meaning.",
+          "replace": "(ii) **No Raëlian pre-resolution.** The Raëlian canon quotes 21:1–5 in *Extra-Terrestrials Took Me To Their Planet* (ETTMTTP 2:106–109), in a speech attributed to Yahweh that compares the mockery of earlier prophets with the reception of Raël's mission; this is acknowledged as a source-of-record reading that this entry does not endorse as the source-text's primary meaning."
+        }
+      ],
+      "postReportAdjustments": "The escalation report was read after the initial verdicts. No verdict changed. The report confirms that the canon sentences in the 21/54/56 Comparative notes were carried over from the signed-off 1.0.0 unchanged. They are still revised here because the reviewer checked them against the canon text in data-library and found them inaccurate. It asks the reviewer to check the Manār/Quṭb/Ṭabāṭabāʾī attribution in the central inshiqaq entry; this could not be verified and is flagged for the human reviewer. It lists 11:48 only as an open image check; the reviewer's image check resolves it toward ڡل and raises it to flag-for-human. On the escalated 2:30 fill presentation, the reviewer concurs with option A (unmarked English plus the Witness paragraph and data labels); a visible fill marker in the reader UI is a presentation choice for the founder. It states that the 'two lines of early exegesis' in Ṭabarī ground 'successor'; the cached Ṭabarī text shows a third, deputy-of-God line, so the 2:30 revise stands.",
+      "observations": [
+        "Witness choice for 21:1-5: Tübingen Ma VI 165 (radiocarbon 649-675 CE) contains the passage, and images were fetched (scratchpad Q21_MaVI165_f19v/f20r), but the source file does not say why BnF 328(c) was preferred. BnF 328(c) has an early date only through the unconfirmed identification with Mingana 1572a; otherwise the date rests on palaeography (ḥijāzī I). Under the oldest-witness rule, record the reason in source-ar-21.json and keep Ma VI 165 as a collation witness, especially at 21:4, where the Kufan and other regional codices differ (قال/قل).",
+        "Dates not independently re-verified by the reviewer: Wetzstein II 1913 radiocarbon (Marx & Jocham 2019), Emanet 13 650-750 palaeographic, BnF 328(a) Déroche 2009, and Fedeli's identification of BnF 328(c) with Mingana 1572a. All are worded as attributions. The BnF 328(c) caveat is present in the source files, in the 11:25 note (which 21:1 references) and in the convention entry.",
+        "Transliteration is mixed across the 2.0.0 book: the 21/54/56 notes keep DMG letters (Bašar, šāʿir, Ḏikr, muḥdaṯ, aḍġāṯ, wa-nšaqqa), while the 2/11/15 notes and the new glossary entries use sh/kh/dh/th/gh. The DMG convention entry is retired. Harmonise in a later pass (not blocking).",
+        "translation.revisions[0].supersededBy reads '2.0.0-draft' in chapters 21, 54 and 56, but the current version is '2.0.0-rc1'. Align when the version is finalised.",
+        "_meta.json descriptions.verificationNote / scriptNote still describe 1.0.0 (Editor report item 5); the reviewer concurs that they should be rewritten.",
+        "No reviewer edits were made to translation text, notes, glossaries or source files. Every revise below gives exact find/replace strings for the orchestrator to apply.",
+        "Cited glossary entries not re-reviewed (unchanged central entries outside the 6.1.0 diff, no issue seen in this chapter's use): as-saa-the-hour-quranic-eschatology-cross-corpus-yom-yhwh-parousia"
+      ],
+      "verifiedAgainst": "Source files read in full (witness rasm, uncertainty notes, Cairo 1924 reading layer) for every ayah; BnF 328(c) fol. 75v image checked at 11:44, 11:46, 11:48; al-Ṭabarī Arabic (cached) for 2:30, 11:40, 11:46, 15:26, 15:27, 21:1, 54:1, 56:15, 56:17, 56:19; Pickthall 1930 OCR for every quoted Pickthall rendering; canon quotations of the Qur'an checked in data-library ETTMTTP 2:104-112 and 3:230-239. Not opened: al-Dānī's Taysīr, Ibn Mujāhid, al-Nashr, Ibn Jinnī, Lane, Abdel Haleem, Arberry, al-Qāḍī 1988, Crone & Hinds, Madelung, van Ess, Goldziher, Neuwirth, Jarrar, the tafsīrs of Quṭb, Riḍā and al-Ṭabāṭabāʾī. The Corpus Coranicum variant database was not re-queried; qirāʾāt attributions were checked against the reviewer's knowledge of the Seven, and claims resting on these works are recorded as attributions."
+    },
+    "humanRuling": "2026-12-01, zarazinsfuss: signed off all as recommended. Re-signed the three changes to the 2026-06 English: 21:1 'Their reckoning' (ḥisābuhum carries the possessive), 21:4 'in the heaven and the earth' (samāʾ is singular), 56:19 'nor do they lose their senses' (the Ḥafṣ reading yunzifūn). 11:48 keeps the received reading 'It was said'; the witness's ڡل (the scribe's spelling of qāla) is recorded in the rasm and the note. The 2:30 fill from Topkapı Emanet 13 is labelled in the data and the note, not in the English line. All Reviewer revise items applied, including corrected descriptions of what the Raëlian canon says about 21:1–5 (ETTMTTP 2:106–109), 54:1 (3:232) and 56:15–23 (3:238–239). Copy text re-established under the founder's oldest-witness rule (2026-12-01).",
+    "verificationStatus": "oldest-witness diplomatic transcription, two blind readings + referee (2026-12-01); translator, editor and reviewer passes 2026-12-01; founder sign-off 2026-12-01"
   },
   "paragraphs": [
     {
       "n": 1,
       "refId": "QUR-WOH-54:1",
-      "rasm": "اقتربت الساعه وانشق القمر",
-      "text": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ",
-      "translit": "iqtarabati s-sāʿatu wa-nšaqqa l-qamaru",
+      "text": "ٱقْتَرَبَتِ ٱلسَّاعَةُ وَٱنشَقَّ ٱلْقَمَرُ ۝١",
+      "rasm": "اڡٮرٮٮ ا | لساعه وا ٮسٯ القمر",
+      "witness_primary": "Wetzstein",
+      "basmala": {
+        "rasm": "ٮسم الله الرحمں الرحٮم",
+        "note": "Written before the first ayah in the witness and kept outside the ayah numbering.",
+        "i18n": {
+          "en": "In the name of God, the Beneficent, the Merciful."
+        }
+      },
+      "referenceVerse": {
+        "chapter": 54,
+        "n": 1
+      },
       "i18n": {
         "en": "The Hour has drawn near, and the moon has split."
-      },
-      "notes": {
-        "official": "Sūrat al-Qamar opens with the *iqtaraba* + *as-sāʿa* pairing — structurally parallel to Sūrat al-Anbiyāʾ 21:1 (these are the only two Quranic suras opening with *iqtaraba*; Ṭabarī, Zamakhsharī, Rāzī foreground the parallel). *As-sāʿa* 'the Hour' is the technical Quranic eschatological term (49 occurrences across the corpus); cross-corpus to Hebrew *yôm YHWH* (Joel 2:1; Amos 5:18-20; Zeph 1:14-16) and NT *parousia* / *hē hēmera kuriou* (Mark 13; 1 Thess 5; 2 Pet 3) — typological-shared, not Christian-supersessionist pre-resolution.\n\nThe *inshiqāq al-qamar* 'splitting of the moon' clause is the single most contested verse in the WoH-translated Quranic corpus. Three reading-strata are documented in the glossary apparatus and preserved without adjudication: (a) mainstream Sunni tafsīr (Ṭabarī, Zamakhsharī, Qurṭubī, Ibn Kathīr, Rāzī) reads the perfect-aspect *wa-nshaqqa* as a past-tense miracle of the Prophet at Mecca, anchored in the *ḥadīth* corpus (Bukhārī 3637, 3869, 4864-4868; Muslim 2800-2803); (b) modernist rationalist tafsīr (Manār school; Sayyid Quṭb; Ṭabāṭabāʾī's *al-Mīzān*) reads the perfect as prophetic-perfect describing a future eschatological cosmic-sign at the End of the Hour; (c) cross-corpus to the broader Near-Eastern eschatological cosmic-portent tradition (Joel 2:30-31 / Acts 2:19-20; Mark 13:24-25; Rev 6:12-13; Isa 13:10; Ezek 32:7-8) — the Quranic *inshiqāq* is a distinctive Arabic-Quranic inflection (*split* / *cleave* verb) within the broader cosmic-darkening / blood-moon topos.\n\nLens-discipline disavowals (per glossary entry *inshiqaq-al-qamar-...-cross-corpus*): (i) The Raëlian canon's explicit citation of this ayah in *Extra-Terrestrials Took Me To Their Planet* as a literal observation of an Elohim-spacecraft propulsion-event physically splitting the moon is acknowledged as a source-of-record reading that the WoH-Translation does not endorse as the source-text's primary meaning. The translation does NOT collapse Sura 54:1 into the Sitchin / Anunnaki / ancient-astronaut framework. (ii) No Christian-supersessionist 'this proves the Day-of-the-Lord doctrine' pre-resolution. (iii) The popular 'NASA confirmed the moon was split' apologetic reading is geologically false and not endorsed. (iv) Both the past-miracle (Reading-Stratum 1) and the future-eschatological-sign (Reading-Stratum 2) readings are internally well-grounded tafsīr positions; the WoH-Translation preserves the perfect-aspect ambiguity of the Arabic in the English rendering ('the moon has split') rather than pre-resolving between them.",
-        "community": []
       },
       "glossaryRefs": [
         "inshiqaq-al-qamar-splitting-of-the-moon-sura-54-1-multiple-readings-preserved-cross-corpus",
         "iqtaraba-eschatological-reckoning-draws-near-quranic-hebrew-bible-nt-cross-corpus",
         "as-saa-the-hour-quranic-eschatology-cross-corpus-yom-yhwh-parousia",
-        "rasm-paleographic-convention-quran-woh-tashkil-strip-hamza-collapse-ta-marbutah-as-hah",
-        "dmg-ala-lc-transliteration-convention-quran-woh-arabic",
-        "early-hijazi-manuscript-witnesses-tübingen-ma-vi-165-codex-parisino-petropolitanus-paleographic-attestation"
-      ]
+        "oldest-witness-diplomatic-transcription-convention-quran-woh",
+        "qiraat-canonical-reading-variants-recorded-in-notes-quran-woh",
+        "divine-epithets-supplement-quran-woh"
+      ],
+      "notes": {
+        "official": "**Witness.** The copy text is Berlin, Staatsbibliothek, Wetzstein II 1913, fol. 185v (kūfī script; see the note at 2:30). The basmala precedes the ayah; it is rendered 'In the name of God, the Beneficent, the Merciful' (glossary `divine-epithets-supplement-quran-woh`). No verse divider is visible after *al-qamar*. The witness spaces *wa-nšaqqa* as وا ٮسٯ; the letters are complete.\n\nSūrat al-Qamar opens with *iqtaraba* and *al-sāʿa*, parallel to the opening of Sūrat al-Anbiyāʾ (21:1); these are the only two suras that open with *iqtaraba*. *Al-sāʿa* 'the Hour' is the Qur'an's technical term for the end (central glossary `as-saa-the-hour-quranic-eschatology-cross-corpus-yom-yhwh-parousia`).\n\nThe clause *wa-nšaqqa l-qamar* 'and the moon has split' is the most contested verse in this selection. Mainstream exegesis reads the perfect as a past event, a miracle of the Prophet at Mecca before the Hijra: al-Ṭabarī states that the reports and the exegetes agree on this, citing Anas b. Mālik among others, and the *ḥadīth* collections carry the reports (al-Bukhārī 3637, 3869, 4864–4868; Muslim 2800–2803). A minority view takes the perfect as a prophetic perfect announcing a sign still to come at the end (central glossary entry below). The English perfect 'has split' is the plain rendering of the Arabic tense and does not exclude either view. A non-canonical reading attributed to Ḥudhayfa b. al-Yamān, *wa-qadi nšaqqa l-qamaru* 'and the moon has already split', is reported by Ibn Khālawayh and Ibn Jinnī (verified in the Corpus Coranicum variant database); it is not followed here, but it shows that the past reading is old. The popular claim that spaceflight has confirmed a split in the moon is not supported by lunar geology and is not endorsed (central glossary `inshiqaq-al-qamar-splitting-of-the-moon-sura-54-1-multiple-readings-preserved-cross-corpus`).\n\n**Comparative note.** *Al-sāʿa* has counterparts in Hebrew *yôm YHWH* (Joel 2:1; Amos 5:18–20; Zeph 1:14–16) and the New Testament day of the Lord (Mark 13; 1 Thess 5; 2 Pet 3), and the split moon belongs to a wider Near Eastern set of cosmic signs (Joel 2:30–31 / Acts 2:19–20; Mark 13:24–25; Rev 6:12–13; Isa 13:10; Ezek 32:7–8). These are parallels of type, not a Christian reading of the verse. The Raëlian canon quotes this ayah in *Extra-Terrestrials Took Me To Their Planet* (ETTMTTP 3:232) as a sign of the present age, between the remark that the energies that took humanity to the Moon could also destroy all life on Earth (3:231) and the warning that humanity may destroy itself (3:233); this translation records the citation and does not adopt it as the meaning of the verse, and it does not read the verse in the Sitchin / Anunnaki framework."
+      },
+      "commentary": "",
+      "witness_label": "Berlin, Wetzstein II 1913, fol. 185v"
     }
   ],
   "editorial_questions": []

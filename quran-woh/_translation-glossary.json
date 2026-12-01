@@ -1,10 +1,580 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
+  "version": "2.0.0",
   "scope": "quran-woh",
-  "description": "Per-translation glossary overlay for the Wheel of Heaven Translation of selected Qur'anic suras from the earliest Hijazi-script manuscripts. Contains composition-specific entries (early-manuscript paleography, rasm-vs-Hafs variant conventions, sura-specific lexical items, the Raëlian-canon-citation acknowledgment-without-endorsement framework for Suras 21:1-5, 54:1, 56:15-24) that are not (yet) appropriate for promotion to the central production glossary. Entries here may be promoted to central via the standard overlay→central promotion pattern when they appear in subsequent Islamic-tradition compositions and acquire cross-corpus reach.",
-  "sourceLanguages": ["arb"],
+  "description": "Per-translation glossary overlay for the Wheel of Heaven Translation of six Qur'an passages (2:30–39, 11:25–49, 15:26–44, 21:1–5, 54:1, 56:15–24) from the oldest reachable manuscript of each passage, transcribed by the project, with the 1924 Cairo reading beside it. Version 2.0.0 (Editor pass 2026-12-01) retires the three 1.0.0 entries that described a rasm and transliteration layer the files did not contain, replaces them with one copy-text convention entry, adds a convention for recording canonical reading variants, and adds the lexical decisions for the 54 newly translated ayahs. 27 active entries (26 direct, 1 inferred, 0 speculative); 3 retired entries kept under `retired` for the audit trail. Cross-corpus Qur'anic terms (Allāh, the divine names, bašar, āya, iqtaraba, the Hour, the 56:15–24 paradise vocabulary, al-Jūdī) live in the central glossary.",
+  "sourceLanguages": [
+    "arb"
+  ],
   "entries": [
+    {
+      "id": "muhdath-newly-given-quran-21-2-mihna-controversy-theological-neutrality-convention",
+      "source": "مُّحْدَث",
+      "translit": "muḥdaṯ",
+      "strongs": null,
+      "lemma": "muḥdaṯ (Arabic; passive participle Form IV of ḥ-d-ṯ 'to be new, to come-to-be-newly'); the technical Quranic-term 'newly-given, newly-originated' at Sura 21:2 (also 26:5); the term carries a famous theological-history valence as the lexical-anchor of the Mu'tazila-vs-Ash'arī khalq al-Qurʾān 'createdness of the Qur'an' controversy under the Miḥna of al-Maʾmūn (827-848 CE)",
+      "partOfSpeech": "Quranic-theological technical term: 'newly-given / newly-originated'; the rendering choice carries a theological-history valence",
+      "literal": "newly-come-to-be / newly-given",
+      "standardEnglish": "fresh (Asad); new (Pickthall); newly-revealed (some translators)",
+      "wohChoice": "'newly-given' (Sura 21:2) — theologically neutral, does not commit to either the Mu'tazila 'newly-created' (khalq al-Qurʾān) or the Ash'arī 'eternally-existing-but-revealed-in-time' position; the Miḥna controversy is documented in commentary but not adjudicated",
+      "claim_type": "direct",
+      "rationale": "**The Arabic *muḥdaṯ* at Sura 21:2 ('no newly-given reminder comes to them from their Lord but they listen to it while they are at play') carries a famous theological-history valence.** The lexical sense of *muḥdaṯ* (Form IV passive participle of ḥ-d-ṯ 'to be new, to come-to-be-newly') is 'newly-come-to-be / newly-originated / newly-given'; the rendering choice in English is the lexical-anchor of the famous *khalq al-Qurʾān* 'createdness of the Qur'an' controversy.\n\n**The Miḥna controversy (827-848 CE).** The Caliph al-Maʾmūn instituted the *Miḥna* (the 'inquisition') in 218 AH / 833 CE, requiring the religious-scholarly establishment to profess the Mu'tazila doctrine of *khalq al-Qurʾān* — that the Qur'an is *muḥdaṯ* in the sense of 'created', i.e., not co-eternal with God. The Mu'tazila position was anchored in the rationalist-philosophical commitment to strict tawḥīd: anything other than God that is eternal would compromise the unity of God. The Ash'arī tradition (developed by al-Ashʿarī in the 10th c., grounded in the earlier Aḥmad ibn Ḥanbal position) maintained that the Qur'an is the *kalām Allāh* 'speech of God' and as such is one of God's eternal attributes, not a created thing; the Sura-21:2 *muḥdaṯ* is read in the Ash'arī tradition as 'newly-revealed-in-time' (rather than 'newly-created'), preserving the eternal-Qur'an doctrine. The Miḥna was effectively reversed by al-Mutawakkil (846 CE), and the Ash'arī position became the mainstream Sunni position; Aḥmad ibn Ḥanbal's resistance to the Miḥna is the foundational episode of the Sunni traditionalist tradition.\n\n**The translator's default of 'newly-given' is theologically neutral.** It does not commit to either the Mu'tazila *khalq al-Qurʾān* reading ('newly-created') or the Ash'arī 'eternally-existing-but-newly-revealed-in-time' reading. The Anglophone-Quranic-translation tradition has variants: Asad ('fresh' — closer to the Mu'tazila side without explicit commitment); Pickthall ('new' — neutral); some translators use 'newly-revealed' (Ash'arī-leaning). The WoH-Translation preserves the theological-neutrality by rendering 'newly-given'.\n\nNamed scholarship: **W. Madelung**, 'The Origins of the Controversy concerning the Creation of the Koran', in J. M. Barral (ed.), *Orientalia Hispanica*, vol. 1 (Leiden: Brill 1974), 504-525 — the foundational modern study; **W. Madelung**, *Religious Trends in Early Islamic Iran* (Albany 1988); **J. van Ess**, *Theologie und Gesellschaft im 2. und 3. Jahrhundert Hidschra*, 6 vols. (Berlin: de Gruyter 1991-1997) — the foundational comprehensive study of early Islamic theology; **R. Caspar**, *Traité de théologie musulmane*, vol. 1 (Rome 1987); **A. S. Tritton**, *Muslim Theology* (London: Luzac 1947); **W. Watt**, *Islamic Philosophy and Theology* (Edinburgh 1962); **G. Hourani**, *Islamic Rationalism: The Ethics of ʿAbd al-Jabbār* (Oxford 1971); **A. K. Reinhart**, *Before Revelation: The Boundaries of Muslim Moral Thought* (Albany 1995); **C. Melchert**, *Aḥmad ibn Ḥanbal* (Oxford 2006); **al-Ṭabarī**, *Tārīkh al-Rusul wa-l-Mulūk* (the historical narrative of the Miḥna); **al-Khaṭīb al-Baghdādī**, *Tārīkh Baghdād* (the prosopographical narrative).\n\n**Promotion candidate:** if subsequent WoH-Translation Islamic-tradition compositions activate the Miḥna controversy or the khalq al-Qurʾān doctrine, this overlay entry should be promoted to the central glossary as a project-wide convention.",
+      "appliesTo": [
+        "QUR-WOH-21:2"
+      ],
+      "status": "ratified (Editor pass 2026-06-03); carried forward unchanged 2026-12-01"
+    },
+    {
+      "id": "oldest-witness-diplomatic-transcription-convention-quran-woh",
+      "source": "[copy-text convention]",
+      "translit": "[rasm as written + Cairo 1924 reading layer]",
+      "strongs": null,
+      "lemma": "Copy-text convention for quran-woh 2.0.0 (founder rule 2026-12-01, oldest witness first). Copy text: the project's own diplomatic transcription of the oldest reachable manuscript of each passage, read twice blind from the page images with a referee on every disagreement: Paris, BnF Arabe 328(c) (ḥijāzī I; 7th c.; identified with Birmingham Mingana 1572a, radiocarbon 568–645 CE, identification to be confirmed before the date is cited) for Q 11:25–49 and 21:1–5; Paris, BnF Arabe 328(a), Codex Parisino-petropolitanus (ḥijāzī I; third quarter of the 7th c., Déroche 2009) for Q 15:26–44; Berlin, Wetzstein II 1913 (kūfī B.Ia; radiocarbon 658–774 CE on three folios, Marx & Jocham 2019) for Q 2:31–39, 54:1 and 56:15–24; Istanbul, Topkapı Emanet 13 (kūfī B.Ib; 650–750 CE palaeographic) as labelled secondary witness for the part of Q 2:30 lost from Wetzstein. Reading layer: the vocalised Ḥafṣ ʿan ʿĀṣim text of the 1924 Cairo first printing.",
+      "partOfSpeech": "Qur'an-translation copy-text and transcription convention",
+      "literal": "the oldest witness as written, with the received reading beside it",
+      "standardEnglish": "Anglophone Qur'an translations (Pickthall 1930, Arberry 1955, Abdel Haleem 2004) translate the received Cairo text and do not record the manuscript skeleton",
+      "wohChoice": "The rasm field is the witness's letter skeleton as written (dotless forms; alif only where written; no hamza, shadda or vowels; ⁝ divider where seen; ' | ' line end; ⟦x⟧ uncertain; [x] restored; [...] lost; later additions recorded in later_marks, not in the rasm). The English translates the received reading wherever the witness's rasm allows it, and the witness where it carries a real variant. Defective alif (ڡل for qāla) and missing dots are spelling, not variants. Wherever rasm and reading diverge beyond defective alif and dotting, or the rasm is uncertain, notes.official says so. There is no transliteration layer in 2.0.0.",
+      "claim_type": "direct",
+      "rationale": "Version 1.0.0 described its rasm layer as the skeleton of Tübingen Ma VI 165 and the Codex Parisino-petropolitanus, but the files carried a modern received text; the three entries that described that layer (`rasm-paleographic-convention-quran-woh-tashkil-strip-hamza-collapse-ta-marbutah-as-hah`, `dmg-ala-lc-transliteration-convention-quran-woh-arabic`, `early-hijazi-manuscript-witnesses-tübingen-ma-vi-165-codex-parisino-petropolitanus-paleographic-attestation`) are therefore retired and replaced by this one entry. The founder rule of 2026-12-01 makes the oldest reachable witness the copy text even where it is incomplete, fills gaps only where needed from a labelled later witness (here only Q 2:30, from Emanet 13), and allows a modern received text only as a reading aid; the 1924 Cairo print serves that role, as the public-domain first printing of the Ḥafṣ text on which modern Anglophone translations rest. Translating the received reading wherever the skeleton allows it follows the scholarly consensus that the early ḥijāzī and kūfī codices carry the same consonantal text as the received one with spelling differences (defective long ā, hamza seats, absence of dots), as documented by Déroche, *La transmission écrite du Coran dans les débuts de l'islam: le codex Parisino-petropolitanus* (Brill 2009) and *Qur'ans of the Umayyads* (Brill 2014), and in the Corpus Coranicum manuscript apparatus; where the skeleton genuinely differs or is uncertain (2:31, 11:31, 11:41, 11:48, 15:27, 15:44, 21:4) the note at the ayah states it. The page images belong to the holding libraries and are not republished; the transcription and its two blind readings are the project's own (CC0).",
+      "appliesTo": [
+        "QUR-WOH-2:30",
+        "QUR-WOH-2:31",
+        "QUR-WOH-2:32",
+        "QUR-WOH-2:33",
+        "QUR-WOH-2:34",
+        "QUR-WOH-2:35",
+        "QUR-WOH-2:36",
+        "QUR-WOH-2:37",
+        "QUR-WOH-2:38",
+        "QUR-WOH-2:39",
+        "QUR-WOH-11:25",
+        "QUR-WOH-11:26",
+        "QUR-WOH-11:27",
+        "QUR-WOH-11:28",
+        "QUR-WOH-11:29",
+        "QUR-WOH-11:30",
+        "QUR-WOH-11:31",
+        "QUR-WOH-11:32",
+        "QUR-WOH-11:33",
+        "QUR-WOH-11:34",
+        "QUR-WOH-11:35",
+        "QUR-WOH-11:36",
+        "QUR-WOH-11:37",
+        "QUR-WOH-11:38",
+        "QUR-WOH-11:39",
+        "QUR-WOH-11:40",
+        "QUR-WOH-11:41",
+        "QUR-WOH-11:42",
+        "QUR-WOH-11:43",
+        "QUR-WOH-11:44",
+        "QUR-WOH-11:45",
+        "QUR-WOH-11:46",
+        "QUR-WOH-11:47",
+        "QUR-WOH-11:48",
+        "QUR-WOH-11:49",
+        "QUR-WOH-15:26",
+        "QUR-WOH-15:27",
+        "QUR-WOH-15:28",
+        "QUR-WOH-15:29",
+        "QUR-WOH-15:30",
+        "QUR-WOH-15:31",
+        "QUR-WOH-15:32",
+        "QUR-WOH-15:33",
+        "QUR-WOH-15:34",
+        "QUR-WOH-15:35",
+        "QUR-WOH-15:36",
+        "QUR-WOH-15:37",
+        "QUR-WOH-15:38",
+        "QUR-WOH-15:39",
+        "QUR-WOH-15:40",
+        "QUR-WOH-15:41",
+        "QUR-WOH-15:42",
+        "QUR-WOH-15:43",
+        "QUR-WOH-15:44",
+        "QUR-WOH-21:1",
+        "QUR-WOH-21:2",
+        "QUR-WOH-21:3",
+        "QUR-WOH-21:4",
+        "QUR-WOH-21:5",
+        "QUR-WOH-54:1",
+        "QUR-WOH-56:15",
+        "QUR-WOH-56:16",
+        "QUR-WOH-56:17",
+        "QUR-WOH-56:18",
+        "QUR-WOH-56:19",
+        "QUR-WOH-56:20",
+        "QUR-WOH-56:21",
+        "QUR-WOH-56:22",
+        "QUR-WOH-56:23",
+        "QUR-WOH-56:24"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "qiraat-canonical-reading-variants-recorded-in-notes-quran-woh",
+      "source": "القراءات",
+      "translit": "al-qirāʾāt",
+      "strongs": null,
+      "lemma": "al-qirāʾāt, the canonical reading traditions (the Seven of Ibn Mujāhid and al-Dānī; the Ten of Ibn al-Jazarī); root q-r-ʾ, verbal noun of Form I qaraʾa 'to recite'",
+      "partOfSpeech": "Qur'an-translation apparatus convention",
+      "literal": "the readings",
+      "standardEnglish": "not recorded in Pickthall 1930 or most Anglophone translations, which follow Ḥafṣ silently",
+      "wohChoice": "The English follows the Ḥafṣ reading of the 1924 Cairo print. Every canonical reading that changes meaning and is compatible with the witness's rasm is recorded in notes.official with readers and source work; attributions are checked against the Corpus Coranicum variant database and marked unverified where they could not be checked. Purely phonetic differences (vowel of the possessive yāʾ, ishmām, assimilation) are not recorded. A non-canonical reading is recorded only where it bears on a known crux of interpretation (54:1).",
+      "claim_type": "direct",
+      "rationale": "The undotted, unvowelled skeleton of the early codices can carry more than one canonical reading, so the received Ḥafṣ text is one realisation of what the witness writes, not the only one; a translation from the oldest witness should say where the witness leaves the choice open. The project follows Ḥafṣ because it is the reading of the reading layer and of the Anglophone reference translations, and records the alternatives instead of choosing between canonical readings, which are all accepted in the tradition. Attributions in this pass were verified in the Corpus Coranicum variant-readings database (Berlin-Brandenburg Academy of Sciences and Humanities), consulted 2026-12-01, which records each reading with its source work: Ibn Mujāhid, *Kitāb al-Sabʿa* (ed. Shawqī Ḍayf, Cairo 1980); al-Dānī, *al-Taysīr*; Ibn al-Jazarī, *al-Nashr*; Abū ʿUbayd, *Faḍāʾil al-Qurʾān*; al-Ṭabarī, *Jāmiʿ al-bayān*; Ibn Jinnī, *al-Muḥtasab*. Verified: 2:36 (Ḥamza azālahumā), 2:37 (Ibn Kathīr Ādama … kalimātun), 11:25 (Ibn Kathīr, Abū ʿAmr, al-Kisāʾī annī), 11:27 (Abū ʿAmr bādiʾa), 11:28 (ʿamiyat: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Shuʿba), 11:40 (Ḥafṣ alone kullin), 11:41 (mujrāhā: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Shuʿba), 11:46 (al-Kisāʾī ʿamila ghayra), 15:40 (mukhliṣīn: Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir), 15:44 (Shuʿba juzuʾun), 21:4 (qul: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir, Shuʿba; Abū Jaʿfar and Yaʿqūb in al-Nashr; Kufan codex qāla, Basran codex qul per Abū ʿUbayd), 56:19 (yunzafūna: Nāfiʿ, Ibn Kathīr, Abū ʿAmr, Ibn ʿĀmir), 56:22 (Ḥamza, al-Kisāʾī ḥūrin ʿīnin). Not verified: Yaʿqūb at 11:46 (not in the database for this verse) and Yaʿqūb's ʿaliyyun at 15:41 as a canonical reading (recorded only from Ibn Jinnī's collection of non-canonical readings).",
+      "appliesTo": [
+        "QUR-WOH-2:36",
+        "QUR-WOH-2:37",
+        "QUR-WOH-11:25",
+        "QUR-WOH-11:27",
+        "QUR-WOH-11:28",
+        "QUR-WOH-11:40",
+        "QUR-WOH-11:41",
+        "QUR-WOH-11:46",
+        "QUR-WOH-15:40",
+        "QUR-WOH-15:41",
+        "QUR-WOH-15:44",
+        "QUR-WOH-21:4",
+        "QUR-WOH-54:1",
+        "QUR-WOH-56:19",
+        "QUR-WOH-56:22"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "divine-epithets-supplement-quran-woh",
+      "source": "ٱلرَّحْمَـٰن ٱلرَّحِيم · ٱلْحَكِيم · ٱلتَّوَّاب · غَفُور · أَحْكَمُ ٱلْحَـٰكِمِين",
+      "translit": "al-raḥmān al-raḥīm; al-ḥakīm; al-tawwāb; ghafūr; aḥkam al-ḥākimīn",
+      "strongs": null,
+      "lemma": "divine epithets not fixed in the central asmāʾ al-ḥusnā entry: al-raḥmān (r-ḥ-m, faʿlān), al-raḥīm (r-ḥ-m, faʿīl), al-ḥakīm (ḥ-k-m, faʿīl), al-tawwāb (t-w-b, faʿʿāl), ghafūr (gh-f-r, faʿūl), aḥkam al-ḥākimīn (elative of ḥ-k-m + active participle plural)",
+      "partOfSpeech": "divine epithets (adjectival names)",
+      "literal": "the merciful (intensive), the merciful; the wise; the one who turns (in forgiveness); much-forgiving; the most judging of judges",
+      "standardEnglish": "Pickthall: 'the Beneficent, the Merciful'; 'the Wise'; 'the Relenting'; 'Forgiving, Merciful'; 'the Most Just of Judges'. Arberry: 'the Merciful, the Compassionate'.",
+      "wohChoice": "basmala (before 21:1 and 54:1): 'In the name of God, the Beneficent, the Merciful'; al-raḥīm 'the Merciful' everywhere (2:37, 11:41); al-ḥakīm 'the Wise' (2:32); al-tawwāb 'the Relenting' (2:37); ghafūr 'Forgiving' (11:41); aḥkam al-ḥākimīn 'the most just of judges' (11:45). 'the All-Knowing', 'the All-Hearing', 'Lord' and 'God' stay as fixed by the central entries.",
+      "claim_type": "direct",
+      "rationale": "The central entry `asma-al-husna-divine-names-quranic-theological-framework` fixes 'the All-Hearing', 'the All-Knowing', 'the Lord' and 'God' but not the epithets that occur in the newly translated passages, so the Translator followed Pickthall for them; this entry records that decision so that each epithet has one rendering across the book. Pickthall is kept because his renderings are standard and keep al-raḥīm as 'the Merciful' in every occurrence, which the basmala and 2:37 and 11:41 then share; Arberry's 'the Merciful, the Compassionate' (which the central entry quotes descriptively in its partOfSpeech) assigns 'Merciful' to al-raḥmān instead, and mixing the two systems would give the same Arabic word two English forms. 'The Beneficent' does not show that al-raḥmān and al-raḥīm share the root r-ḥ-m; the note at 21:1 can say so, and Gimaret, *Les noms divins en Islam* (Paris 1988) is the standard study of the epithets.",
+      "appliesTo": [
+        "QUR-WOH-21:1",
+        "QUR-WOH-54:1",
+        "QUR-WOH-2:32",
+        "QUR-WOH-2:37",
+        "QUR-WOH-11:41",
+        "QUR-WOH-11:45"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "hisab-reckoning-quran-woh",
+      "source": "حِسَابُهُمْ",
+      "translit": "ḥisābuhum",
+      "strongs": null,
+      "lemma": "ḥisāb, verbal noun of Form I ḥasaba 'to count, reckon' (root ḥ-s-b) + suffix -hum 'their'",
+      "partOfSpeech": "noun with possessive suffix",
+      "literal": "their reckoning",
+      "standardEnglish": "Pickthall: 'Their reckoning draweth nigh for mankind'",
+      "wohChoice": "'Their reckoning has drawn near for humankind' (21:1); the possessive suffix is rendered (1.0.0 had 'The reckoning')",
+      "claim_type": "direct",
+      "rationale": "The Arabic has the pronoun suffix -hum on ḥisāb, referring back to al-nās 'humankind', which precedes it (li-l-nāsi ḥisābuhum), and every standard translation renders it ('Their reckoning', Pickthall; 'Nigh unto men has drawn their reckoning', Arberry). Version 1.0.0 dropped the pronoun, which made the reckoning impersonal and general where the Arabic ties it to the people addressed. The correction changes no lexical choice: ḥisāb remains 'reckoning' and iqtaraba remains 'has drawn near' as fixed by the central `iqtaraba-...` entry.",
+      "appliesTo": [
+        "QUR-WOH-21:1"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "sama-samawat-heaven-sky-quran-woh",
+      "source": "ٱلسَّمَآء / ٱلسَّمَـٰوَٰت",
+      "translit": "al-samāʾ / al-samāwāt",
+      "strongs": null,
+      "lemma": "samāʾ (root s-m-w 'to be high'), singular; plural samāwāt",
+      "partOfSpeech": "noun",
+      "literal": "the sky, heaven (that which is above) / the heavens",
+      "standardEnglish": "Pickthall: 'the heaven' (21:4), 'the heavens' (2:33), 'sky' (11:44)",
+      "wohChoice": "singular samāʾ in the merism with the earth: 'the heaven' (21:4); plural samāwāt: 'the heavens' (2:33); samāʾ addressed as the source of rain: 'sky' (11:44). The singular and the plural are kept distinct.",
+      "claim_type": "direct",
+      "rationale": "Arabic distinguishes the singular samāʾ from the plural samāwāt, and the Qur'an uses both in the pairing with the earth (singular at 21:4, plural at 2:33); version 1.0.0 rendered the singular at 21:4 as plural ('the heavens'), which the Arabic does not support. Pickthall keeps the distinction ('in the heaven and the earth' at 21:4; 'the secret of the heavens and the earth' at 2:33), and so does this entry. At 11:44 the word is the physical sky that is told to stop raining, and 'sky' is the plain English for that use (Pickthall also has 'sky').",
+      "appliesTo": [
+        "QUR-WOH-21:4",
+        "QUR-WOH-2:33",
+        "QUR-WOH-11:44"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "yunzifun-lose-their-senses-56-19-hafs-quran-woh",
+      "source": "يُنزِفُونَ",
+      "translit": "yunzifūna",
+      "strongs": null,
+      "lemma": "anzafa, Form IV of n-z-f, imperfect 3rd plural active (Ḥafṣ and the Kufans at 56:19); the other readers have the passive yunzafūna",
+      "partOfSpeech": "verb, imperfect active",
+      "literal": "they become drained (of their senses) / they run out (of drink)",
+      "standardEnglish": "Pickthall: 'nor any madness'",
+      "wohChoice": "'nor do they lose their senses' (56:19); version 1.0.0 had 'nor brought to depletion', which renders the passive of the non-Kufan readers",
+      "claim_type": "direct",
+      "rationale": "The reading layer is Ḥafṣ, who reads the active yunzifūna at 56:19 (but the passive yunzafūna at the parallel 37:47; both verified in the Corpus Coranicum database from al-Dānī, *al-Taysīr*), so the 1.0.0 rendering followed a reading that is not the received one here. Form IV anzafa has two senses in the lexical tradition, to lose one's senses through drink and to run out of drink; al-Ṭabarī reports that the Kufan readers took yunzifūna in the second sense, while the early exegetes he cites (Saʿīd b. Jubayr, Mujāhid, al-Ḍaḥḥāk, Qatāda) gloss the word as loss of reason. The English follows the exegetes and Pickthall, because the paired clause lā yuṣaddaʿūna ('not pained with headache') describes the effects of drink on the drinker; the other sense is given in the note.",
+      "appliesTo": [
+        "QUR-WOH-56:19"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "malak-malaika-angel-quran-woh",
+      "source": "مَلَك / مَلَـٰٓئِكَة",
+      "translit": "malak / malāʾika",
+      "strongs": null,
+      "lemma": "malak, plural malāʾika (root l-ʾ-k / m-l-k; cognate of Hebrew malʾāḵ and Ethiopic malʾak)",
+      "partOfSpeech": "noun",
+      "literal": "angel; etymologically 'one sent'",
+      "standardEnglish": "angel(s) (Pickthall, Arberry, Abdel Haleem)",
+      "wohChoice": "'angels' / 'an angel' throughout (2:30, 2:31, 2:34; 11:31; 15:28, 15:30)",
+      "claim_type": "direct",
+      "rationale": "The central glossary renders the Hebrew cognate malʾāḵ as 'messenger' (`malakh-yhwh-messenger`, `malakh-elohim-messenger`) because in the Hebrew Bible the word still means an envoy, human or divine, and the context decides. In Qur'anic Arabic malak is a fixed class term for heavenly beings, and the Qur'an has separate words for the human envoy (rasūl, mursal); at 11:31 Noah, himself a rasūl, says 'nor do I say: I am a malak', which 'messenger' would make self-contradictory. 'Angel' is therefore the accurate rendering of the Arabic, and the etymological link to malʾāḵ belongs in this rationale, not in the English line.",
+      "appliesTo": [
+        "QUR-WOH-2:30",
+        "QUR-WOH-2:31",
+        "QUR-WOH-2:34",
+        "QUR-WOH-11:31",
+        "QUR-WOH-15:28",
+        "QUR-WOH-15:30"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "khalifa-successor-quran-woh",
+      "source": "خَلِيفَة",
+      "translit": "khalīfa",
+      "strongs": null,
+      "lemma": "khalīfa, faʿīla form of kh-l-f 'to come after, take the place of'",
+      "partOfSpeech": "noun",
+      "literal": "one who comes after another and takes his place",
+      "standardEnglish": "Pickthall and Arberry: 'a viceroy'; Yusuf Ali: 'a vicegerent'; Abdel Haleem: 'a successor'",
+      "wohChoice": "'a successor' (2:30); the 'deputy of God' reading recorded in the note, not in the English",
+      "claim_type": "inferred",
+      "rationale": "The root kh-l-f means to come after and take the place of another, and al-Ṭabarī defines khalīfa in exactly that way (one who stands in another's place after him), citing 10:14 'then We made you successors (khalāʾif) in the earth after them'. Asked whom the khalīfa succeeded, he records two early answers: the jinn who had inhabited the earth before (Ibn ʿAbbās via al-Ḍaḥḥāk) and the generations of Adam's descendants succeeding one another (al-Ḥasan al-Baṣrī). He also reports, from Ibn Masʿūd and Ibn ʿAbbās via al-Suddī, the gloss khalīfa minnī yakhlufunī fī l-ḥukm bayna khalqī, 'a successor from Me who will take My place in judging between My creatures', which is the sense behind 'viceroy' and 'vicegerent' and which was later attached to the caliphal title (Crone and Hinds, *God's Caliph*, Cambridge 1986). The choice is inferred rather than direct because the deputy reading is just as early in al-Ṭabarī and is the traditional English one; 'a successor' renders the lexical core that all three early readings share and leaves the choice between them to the note.",
+      "appliesTo": [
+        "QUR-WOH-2:30"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "kafara-kafir-disbelieve-quran-woh",
+      "source": "كَفَرَ / كَـٰفِر",
+      "translit": "kafara / kāfir",
+      "strongs": null,
+      "lemma": "kafara, Form I of k-f-r ('to cover; to be ungrateful; to disbelieve'); active participle kāfir, plural kāfirūn / kāfirīn",
+      "partOfSpeech": "verb; active participle used as noun",
+      "literal": "to cover (over), to deny (a benefit); one who denies",
+      "standardEnglish": "Pickthall: 'disbelieve', 'the disbelievers'; Arberry: 'unbelievers'",
+      "wohChoice": "'disbelieve' / 'the disbelievers' throughout (2:34, 2:39; 11:27, 11:42)",
+      "claim_type": "direct",
+      "rationale": "In Qur'anic usage kafara is the standard opposite of āmana 'to believe', and the passages translated here (the refusal of Iblis, the chiefs who reject Noah, Noah's son) use it in that sense; 'disbelieve' is the established English. The older sense 'to be ungrateful' (as in kufr al-niʿma) is real and is the starting point of Izutsu's analysis in *Ethico-Religious Concepts in the Qur'an* (Montreal 1966), but rendering 'the ungrateful' here would replace the Qur'an's religious category with its etymology. One rendering across the book keeps the four occurrences recognisable as one word.",
+      "appliesTo": [
+        "QUR-WOH-2:34",
+        "QUR-WOH-2:39",
+        "QUR-WOH-11:27",
+        "QUR-WOH-11:42"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "zawj-spouse-pair-quran-woh",
+      "source": "زَوْج",
+      "translit": "zawj",
+      "strongs": null,
+      "lemma": "zawj (root z-w-j), 'one of a pair; mate, spouse'; grammatically masculine, used for either partner; dual zawjayn",
+      "partOfSpeech": "noun",
+      "literal": "mate, one of a pair",
+      "standardEnglish": "Pickthall and Arberry: 'thy wife' (2:35); 'a pair' (11:40)",
+      "wohChoice": "'your wife' for Adam's zawj (2:35); 'a pair' / 'two of every kind' for zawjayn (11:40)",
+      "claim_type": "direct",
+      "rationale": "Zawj is the general word for one member of a pair and does not itself mark gender or marriage; addressed to Adam it denotes his female partner, whom the Qur'an does not name. 'Your wife' is the rendering of Pickthall, Arberry and Abdel Haleem and is accurate in context; 'mate' would sound zoological and 'spouse' adds nothing the context does not already give. The same lemma at 11:40 ('two of every kind') is rendered by its pairing sense, and this entry records that both renderings are one Arabic word.",
+      "appliesTo": [
+        "QUR-WOH-2:35",
+        "QUR-WOH-11:40"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "al-shaytan-satan-quran-woh",
+      "source": "ٱلشَّيْطَـٰن",
+      "translit": "al-shayṭān",
+      "strongs": null,
+      "lemma": "shayṭān (root š-ṭ-n, or a loan of Ethiopic / Hebrew śāṭān; debated), with the article al-",
+      "partOfSpeech": "noun with article, functioning as a name",
+      "literal": "the satan, the devil",
+      "standardEnglish": "Pickthall, Arberry, Abdel Haleem: 'Satan'",
+      "wohChoice": "'Satan' (2:36); the same figure is named 'Iblis' at 2:34 and 15:31–32",
+      "claim_type": "direct",
+      "rationale": "The central glossary renders Hebrew ha-śāṭān in Job as 'the adversary' (`ha-satan`) because there the word is a title with the article, describing a member of the divine council. In the Qur'an al-shayṭān with the article denotes the one figure who at 2:34 is called by the proper name Iblīs, and it functions as a name; the plural shayāṭīn denotes a class. 'Satan' is the established English for that use, and 'the adversary' would introduce a Hebrew-Bible distinction that the Arabic passage does not make.",
+      "appliesTo": [
+        "QUR-WOH-2:36"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "habata-ihbitu-go-down-quran-woh",
+      "source": "ٱهْبِطُوا۟ / ٱهْبِطْ",
+      "translit": "ihbiṭū / ihbiṭ",
+      "strongs": null,
+      "lemma": "habaṭa, Form I of h-b-ṭ 'to go down, descend'; imperative plural ihbiṭū, singular ihbiṭ",
+      "partOfSpeech": "verb, imperative",
+      "literal": "go down, descend",
+      "standardEnglish": "Pickthall: 'Fall down' (2:36), 'Go down' (2:38, 11:48)",
+      "wohChoice": "'Go down' at every occurrence (2:36, 2:38, 11:48)",
+      "claim_type": "direct",
+      "rationale": "Habaṭa is the ordinary verb for moving from a higher to a lower place; it says nothing about falling, so Pickthall's 'Fall down' at 2:36 adds a nuance that his own 'Go down' two verses later does not have. The verb is also used for going down into a settled land (ihbiṭū miṣran, 2:61; Noah leaving the ship, 11:48), so a single plain rendering lets the reader see the same verb in all three places. Where the Garden of 2:35 lies is a question for the commentary literature; the translation does not decide it by its choice of verb.",
+      "appliesTo": [
+        "QUR-WOH-2:36",
+        "QUR-WOH-2:38",
+        "QUR-WOH-11:48"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "al-insan-human-being-quran-woh",
+      "source": "ٱلْإِنسَـٰن",
+      "translit": "al-insān",
+      "strongs": null,
+      "lemma": "insān (root ʾ-n-s), with the generic article",
+      "partOfSpeech": "noun, generic",
+      "literal": "the human being, humankind",
+      "standardEnglish": "Pickthall and Arberry: 'man'; Abdel Haleem: 'man'",
+      "wohChoice": "'the human being' (15:26)",
+      "claim_type": "direct",
+      "rationale": "Al-insān with the generic article denotes the human species, not a male individual, and the passage goes on to speak of a bashar 'mortal' (15:28) who is Adam. Older English expressed the generic sense with 'man', which modern readers easily take as male; 'the human being' says what the Arabic says and matches the chapter title ('the human from clay') and the central glossary's 'the human' for Hebrew hā-ʾādām (`adam-adamah`). The cognate relation of the two words is not claimed; the entry records only that both generic terms are rendered alike.",
+      "appliesTo": [
+        "QUR-WOH-15:26"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "salsal-hama-masnun-ringing-clay-quran-woh",
+      "source": "صَلْصَـٰلٍ مِّنْ حَمَإٍ مَّسْنُونٍ",
+      "translit": "ṣalṣālin min ḥamaʾin masnūnin",
+      "strongs": null,
+      "lemma": "ṣalṣāl (reduplicated root ṣ-l-l 'to ring, clatter'); ḥamaʾ (root ḥ-m-ʾ, 'black mud'); masnūn (passive participle of s-n-n)",
+      "partOfSpeech": "noun phrase",
+      "literal": "dry clay that rings, from black mud that is masnūn (altered / shaped / poured)",
+      "standardEnglish": "Pickthall: 'potter's clay of black mud altered'; Arberry: 'a clay of mud moulded'; Abdel Haleem: 'dried clay, formed from dark mud'",
+      "wohChoice": "'from ringing clay, from black mud altered' (15:26, 15:28, 15:33)",
+      "claim_type": "direct",
+      "rationale": "Al-Ṭabarī reports ṣalṣāl as dry clay that gives a sound when struck and prefers that sense over 'stinking', arguing from 55:14, which compares it to pottery (ka-l-fakhkhār); 'ringing clay' renders the word itself, while Pickthall's 'potter's clay' imports the comparison of 55:14 into this verse. For ḥamaʾ masnūn al-Ṭabarī gives 'clay turned black' and 'altered' (gone foul), and records the grammarians' alternatives 'shaped' (from sunna 'form') and 'poured out' (from sanna 'to pour'); Pickthall's 'black mud altered' follows al-Ṭabarī's preference and is kept. The phrase recurs three times in the passage and is rendered identically each time.",
+      "appliesTo": [
+        "QUR-WOH-15:26",
+        "QUR-WOH-15:28",
+        "QUR-WOH-15:33"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "al-jann-nar-al-samum-quran-woh",
+      "source": "ٱلْجَآنّ … نَّارِ ٱلسَّمُومِ",
+      "translit": "al-jānn … nāri l-samūm",
+      "strongs": null,
+      "lemma": "jānn (root j-n-n), collective or 'father of the jinn'; samūm (root s-m-m), the hot, poisonous wind",
+      "partOfSpeech": "noun; construct phrase",
+      "literal": "the jinn … the fire of the scorching (poisonous) wind",
+      "standardEnglish": "Pickthall: 'the Jinn … essential fire'; Arberry: 'the jinn … fire flaming'",
+      "wohChoice": "'the jinn … from the fire of the scorching wind' (15:27)",
+      "claim_type": "direct",
+      "rationale": "Samūm is the hot desert wind that kills, and al-Ṭabarī reports that sense first ('the hot samūm that kills', Ibn ʿAbbās), with 'the flame of the samūm fire' as an alternative; 'the fire of the scorching wind' keeps the construct and the wind, which Pickthall's 'essential fire' and the draft's 'the scorching fire' leave out. Al-jānn is taken by al-Ṭabarī as Iblis, father of the jinn, and by others as the jinn collectively; 'the jinn' covers both and is the standard English. The witness writes الحں without the alif of the received spelling, a skeleton that could also be read al-jinn; the English is the same either way.",
+      "appliesTo": [
+        "QUR-WOH-15:27"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "ruh-spirit-quran-woh",
+      "source": "رُوحِى",
+      "translit": "rūḥī",
+      "strongs": null,
+      "lemma": "rūḥ (root r-w-ḥ) + suffix -ī 'my'",
+      "partOfSpeech": "noun with possessive suffix",
+      "literal": "my spirit",
+      "standardEnglish": "Pickthall, Arberry, Abdel Haleem: 'of My spirit'",
+      "wohChoice": "'breathed into him of My spirit' (15:29)",
+      "claim_type": "direct",
+      "rationale": "In Qur'anic Arabic rūḥ is the word for spirit (used also of the spirit that descends with revelation, e.g. al-rūḥ al-amīn 26:193), while breath is nafas and the act of breathing is the verb nafakha; in 15:29 the image of breath is carried by nafakhtu 'I breathed', and rūḥ is what is breathed. 'Of My spirit' is the rendering of all the reference translations. The central entries for Hebrew rûaḥ and nišmat ḥayyîm (`ruach-elohim`, `neshamah-chayim`) govern Genesis and are not extended here, because the Arabic distinguishes rūḥ from breath where the Hebrew rûaḥ covers both.",
+      "appliesTo": [
+        "QUR-WOH-15:29"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "rajim-outcast-quran-woh",
+      "source": "رَجِيم",
+      "translit": "rajīm",
+      "strongs": null,
+      "lemma": "rajīm, faʿīl (passive sense) of r-j-m 'to stone'",
+      "partOfSpeech": "adjective",
+      "literal": "stoned; hence driven away, accursed",
+      "standardEnglish": "Pickthall: 'outcast'; Arberry: 'accursed'",
+      "wohChoice": "'outcast' (15:34)",
+      "claim_type": "direct",
+      "rationale": "Rajīm literally means 'stoned', and the exegetical tradition explains it as 'driven away (as with stones)' and 'cursed'; the literal 'stoned' would suggest to an English reader an execution that the verse does not describe. Pickthall's 'outcast' gives the sense of expulsion that the verse requires ('Then go out from here, for you are rajīm'). The literal sense is recorded here so that a reader of the epithet al-shayṭān al-rajīm can find it.",
+      "appliesTo": [
+        "QUR-WOH-15:34"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "ibad-servants-quran-woh",
+      "source": "عِبَاد",
+      "translit": "ʿibād",
+      "strongs": null,
+      "lemma": "ʿabd (root ʿ-b-d), plural ʿibād",
+      "partOfSpeech": "noun, plural",
+      "literal": "slaves, servants; worshippers",
+      "standardEnglish": "Pickthall: 'slaves'; Arberry, Yusuf Ali, Abdel Haleem: 'servants'",
+      "wohChoice": "'servants' (15:40, 15:42)",
+      "claim_type": "direct",
+      "rationale": "ʿAbd means slave in the social sense, but ʿibād with God as possessor is the Qur'an's term for God's devotees, and the same root gives ʿibāda 'worship'; most English translations render it 'servants' in this sense. Pickthall's 'slaves' is literal but in English suggests chattel bondage, which is not the point of 'Your servants among them who have been made pure'. The entry records the literal sense so that the choice is visible.",
+      "appliesTo": [
+        "QUR-WOH-15:40",
+        "QUR-WOH-15:42"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "mukhlasin-made-pure-hafs-quran-woh",
+      "source": "ٱلْمُخْلَصِين",
+      "translit": "al-mukhlaṣīn",
+      "strongs": null,
+      "lemma": "mukhlaṣ, passive participle of Form IV akhlaṣa (root kh-l-ṣ 'to be pure'); the readers Ibn Kathīr, Abū ʿAmr and Ibn ʿĀmir have the active mukhliṣ",
+      "partOfSpeech": "passive participle, plural",
+      "literal": "those made pure, set apart",
+      "standardEnglish": "Pickthall: 'perfectly devoted'; Arberry: 'Thy servants among them that are devoted'",
+      "wohChoice": "'who have been made pure' (15:40), the Ḥafṣ passive",
+      "claim_type": "direct",
+      "rationale": "The reading layer is Ḥafṣ, who with Nāfiʿ, Ḥamza and al-Kisāʾī reads the passive al-mukhlaṣīn, 'made pure' (by God), while Ibn Kathīr, Abū ʿAmr and Ibn ʿĀmir read the active al-mukhliṣīn, 'sincere, devoting themselves wholly' (al-Dānī, *al-Taysīr*, verified in Corpus Coranicum). The draft's 'the wholly devoted' and Pickthall's 'perfectly devoted' sit closer to the active reading; the policy of this book is to translate the received reading where the rasm allows it, and the rasm المحلصٮں allows both. The active reading is recorded in the note.",
+      "appliesTo": [
+        "QUR-WOH-15:40"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "jahannam-hell-quran-woh",
+      "source": "جَهَنَّم",
+      "translit": "jahannam",
+      "strongs": null,
+      "lemma": "jahannam, proper noun (diptote), a loan ultimately from Hebrew gê hinnōm via Aramaic / Ethiopic",
+      "partOfSpeech": "proper noun",
+      "literal": "Jahannam (the place of punishment)",
+      "standardEnglish": "Pickthall, Arberry, Abdel Haleem: 'Hell'",
+      "wohChoice": "'Hell' (15:43)",
+      "claim_type": "direct",
+      "rationale": "In the Qur'an jahannam is the proper name of the place of punishment and is rendered 'Hell' by all the reference translations. 'Gehenna' would bring out the loan from Hebrew gê hinnōm, the valley of Hinnom, which the central entry `gehenna-valley-of-hinnom-1-enoch-27-nt-cross-corpus` documents for 1 Enoch and the New Testament, but it is a learned word in English and would mark the Qur'anic term as foreign where the Arabic uses it as its own. The loan relation is recorded here and not in the English line.",
+      "appliesTo": [
+        "QUR-WOH-15:43"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "wahy-awha-inspire-quran-woh",
+      "source": "أُوحِىَ / وَحْي / نُوحِيهَا",
+      "translit": "ūḥiya / waḥy / nūḥīhā",
+      "strongs": null,
+      "lemma": "awḥā, Form IV of w-ḥ-y 'to communicate (quickly, secretly), to inspire'; verbal noun waḥy",
+      "partOfSpeech": "verb; verbal noun",
+      "literal": "to make known by a hidden communication; inspiration",
+      "standardEnglish": "Pickthall: 'inspire', 'inspiration'; Arberry: 'reveal', 'revelation'",
+      "wohChoice": "'inspire' / 'inspiration' throughout (11:36, 11:37, 11:49)",
+      "claim_type": "direct",
+      "rationale": "Awḥā is the Qur'an's verb for God's communication to prophets and also to others (to the bee, 16:68; to the mother of Moses, 28:7), and its root sense is a quick or hidden communication. 'Inspire' (Pickthall) keeps that wider range, while 'reveal' (Arberry) narrows it to prophetic revelation; both are standard. One rendering is kept across the three occurrences so that the reader can see that the same verb is used of Noah (11:36–37) and of the Prophet (11:49).",
+      "appliesTo": [
+        "QUR-WOH-11:36",
+        "QUR-WOH-11:37",
+        "QUR-WOH-11:49"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "fulk-ship-quran-woh",
+      "source": "ٱلْفُلْك",
+      "translit": "al-fulk",
+      "strongs": null,
+      "lemma": "fulk (root f-l-k), singular and plural",
+      "partOfSpeech": "noun",
+      "literal": "ship, ships",
+      "standardEnglish": "Pickthall: 'the ship'; Arberry: 'the Ark'",
+      "wohChoice": "'the ship' (11:37, 11:38)",
+      "claim_type": "direct",
+      "rationale": "Fulk is the Qur'an's ordinary word for a ship or ships of any kind (e.g. ships on the sea, 2:164), and in the Noah passages it carries no special term; Pickthall's 'the ship' renders it. 'The ark' is the English convention for Hebrew tēḇâ (central `tevah`) and would import the Genesis term into the Arabic; the Sumerian and Akkadian flood vessels are rendered 'the great boat' in the central entry `ma-gur-eleppu-tevah-flood-vessel-cross-corpus`. Keeping each tradition's own word visible is the project convention for flood vessels.",
+      "appliesTo": [
+        "QUR-WOH-11:37",
+        "QUR-WOH-11:38"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "tannur-oven-quran-woh",
+      "source": "فَارَ ٱلتَّنُّورُ",
+      "translit": "fāra l-tannūr",
+      "strongs": null,
+      "lemma": "tannūr, loanword shared with Aramaic and Hebrew tannûr 'oven'; fāra, Form I of f-w-r 'to boil, gush'",
+      "partOfSpeech": "noun; verb",
+      "literal": "the oven boiled / gushed",
+      "standardEnglish": "Pickthall: 'the oven gushed forth water'; Arberry: 'the Oven boiled'",
+      "wohChoice": "'the oven gushed forth' (11:40)",
+      "claim_type": "direct",
+      "rationale": "Al-Ṭabarī records four early readings of al-tannūr: the face of the earth (Ibn ʿAbbās via al-Ḍaḥḥāk, noting that the Arabs call the surface 'the tannūr of the earth'), the break of dawn (ʿAlī), the highest place of the earth (Qatāda), and the baking oven (Ibn ʿAbbās by another chain). He prefers the oven because it is the common meaning of the word and the Qur'an is to be read in its common sense unless there is proof otherwise. The English keeps the common sense, as Pickthall and Arberry do, and the note records the alternatives.",
+      "appliesTo": [
+        "QUR-WOH-11:40"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "aqlii-hold-back-quran-woh",
+      "source": "أَقْلِعِى",
+      "translit": "aqliʿī",
+      "strongs": null,
+      "lemma": "aqlaʿa, Form IV of q-l-ʿ, imperative feminine singular (addressed to the sky)",
+      "partOfSpeech": "verb, imperative",
+      "literal": "desist! leave off!",
+      "standardEnglish": "Pickthall: 'be cleared of clouds'; Arberry: 'abate'",
+      "wohChoice": "'hold back!' (11:44)",
+      "claim_type": "direct",
+      "rationale": "Aqlaʿa means to leave off or desist, and is used of rain that stops; addressed to the sky it is a command to stop raining. Pickthall's 'be cleared of clouds' paraphrases the result rather than the verb, and 'hold back' renders the verb while keeping the short imperative that parallels 'swallow your water!' addressed to the earth. The rendering matches the sense of 'and the water was made to subside' that follows.",
+      "appliesTo": [
+        "QUR-WOH-11:44"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "muttaqin-those-who-ward-off-evil-quran-woh",
+      "source": "ٱلْمُتَّقِين",
+      "translit": "al-muttaqīn",
+      "strongs": null,
+      "lemma": "muttaqī, active participle of Form VIII ittaqā (root w-q-y 'to guard, protect')",
+      "partOfSpeech": "active participle, plural",
+      "literal": "those who guard themselves",
+      "standardEnglish": "Pickthall: 'those who ward off (evil)'; Arberry: 'the godfearing'; Abdel Haleem: 'those who are mindful of God'",
+      "wohChoice": "'those who ward off evil' (11:49)",
+      "claim_type": "direct",
+      "rationale": "Ittaqā is the reflexive Form VIII of w-q-y 'to guard', so the participle means those who guard themselves (against wrongdoing and its punishment); Pickthall's 'those who ward off evil' keeps the root image. 'The God-fearing' and 'those mindful of God' add a word for God that is not in the Arabic and translate the religious attitude rather than the verb. Pickthall's rendering is kept without his brackets.",
+      "appliesTo": [
+        "QUR-WOH-11:49"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    },
+    {
+      "id": "badiya-l-ray-without-reflection-quran-woh",
+      "source": "بَادِىَ ٱلرَّأْى",
+      "translit": "bādiya l-raʾy",
+      "strongs": null,
+      "lemma": "bādī, active participle of badā (b-d-w 'to appear'), Ḥafṣ; Abū ʿAmr reads bādiʾa (b-d-ʾ 'to begin'); raʾy 'opinion, view'",
+      "partOfSpeech": "adverbial accusative",
+      "literal": "at the first appearance of opinion; superficially",
+      "standardEnglish": "Pickthall: 'without reflection'",
+      "wohChoice": "'without reflection' (11:27), placed at the end of the clause as in the Arabic",
+      "claim_type": "direct",
+      "rationale": "Ḥafṣ's bādiya means 'as it appears at first', and Abū ʿAmr's bādiʾa 'at the first thought' (verified in Corpus Coranicum from al-Dānī, *al-Taysīr*); the rasm ٮادى fits both and the sense is close. The phrase can qualify the following ('they followed you without thinking') or the speakers' view ('as we see it at first sight'); Pickthall's 'without reflection' takes the first, which is the reading most exegetes give, and the English keeps the phrase at the end of the clause so that its attachment stays as open as in the Arabic. The variant is recorded in the note.",
+      "appliesTo": [
+        "QUR-WOH-11:27"
+      ],
+      "status": "added (Editor pass 2026-12-01)"
+    }
+  ],
+  "retired": [
     {
       "id": "rasm-paleographic-convention-quran-woh-tashkil-strip-hamza-collapse-ta-marbutah-as-hah",
       "source": "[rasm-paleographic-convention]",
@@ -34,7 +604,10 @@
         "QUR-WOH-56:22",
         "QUR-WOH-56:23",
         "QUR-WOH-56:24"
-      ]
+      ],
+      "status": "retired 2026-12-01",
+      "supersededBy": "oldest-witness-diplomatic-transcription-convention-quran-woh",
+      "retiredReason": "Retired 2026-12-01 (overlay 2.0.0). The entry described a rasm layer said to come from Tübingen Ma VI 165 and the Codex Parisino-petropolitanus and a DMG transliteration layer; the 1.0.0 files carried a modern received text, and the 2.0.0 copy text is the project's own transcription of different witnesses with no transliteration layer. Superseded by oldest-witness-diplomatic-transcription-convention-quran-woh. Kept here for the audit trail; 1.0.0 (translation.revisions[0] of chapters 21, 54, 56) still cites it."
     },
     {
       "id": "dmg-ala-lc-transliteration-convention-quran-woh-arabic",
@@ -65,23 +638,10 @@
         "QUR-WOH-56:22",
         "QUR-WOH-56:23",
         "QUR-WOH-56:24"
-      ]
-    },
-    {
-      "id": "muhdath-newly-given-quran-21-2-mihna-controversy-theological-neutrality-convention",
-      "source": "مُّحْدَث",
-      "translit": "muḥdaṯ",
-      "strongs": null,
-      "lemma": "muḥdaṯ (Arabic; passive participle Form IV of ḥ-d-ṯ 'to be new, to come-to-be-newly'); the technical Quranic-term 'newly-given, newly-originated' at Sura 21:2 (also 26:5); the term carries a famous theological-history valence as the lexical-anchor of the Mu'tazila-vs-Ash'arī khalq al-Qurʾān 'createdness of the Qur'an' controversy under the Miḥna of al-Maʾmūn (827-848 CE)",
-      "partOfSpeech": "Quranic-theological technical term: 'newly-given / newly-originated'; the rendering choice carries a theological-history valence",
-      "literal": "newly-come-to-be / newly-given",
-      "standardEnglish": "fresh (Asad); new (Pickthall); newly-revealed (some translators)",
-      "wohChoice": "'newly-given' (Sura 21:2) — theologically neutral, does not commit to either the Mu'tazila 'newly-created' (khalq al-Qurʾān) or the Ash'arī 'eternally-existing-but-revealed-in-time' position; the Miḥna controversy is documented in commentary but not adjudicated",
-      "claim_type": "direct",
-      "rationale": "**The Arabic *muḥdaṯ* at Sura 21:2 ('no newly-given reminder comes to them from their Lord but they listen to it while they are at play') carries a famous theological-history valence.** The lexical sense of *muḥdaṯ* (Form IV passive participle of ḥ-d-ṯ 'to be new, to come-to-be-newly') is 'newly-come-to-be / newly-originated / newly-given'; the rendering choice in English is the lexical-anchor of the famous *khalq al-Qurʾān* 'createdness of the Qur'an' controversy.\n\n**The Miḥna controversy (827-848 CE).** The Caliph al-Maʾmūn instituted the *Miḥna* (the 'inquisition') in 218 AH / 833 CE, requiring the religious-scholarly establishment to profess the Mu'tazila doctrine of *khalq al-Qurʾān* — that the Qur'an is *muḥdaṯ* in the sense of 'created', i.e., not co-eternal with God. The Mu'tazila position was anchored in the rationalist-philosophical commitment to strict tawḥīd: anything other than God that is eternal would compromise the unity of God. The Ash'arī tradition (developed by al-Ashʿarī in the 10th c., grounded in the earlier Aḥmad ibn Ḥanbal position) maintained that the Qur'an is the *kalām Allāh* 'speech of God' and as such is one of God's eternal attributes, not a created thing; the Sura-21:2 *muḥdaṯ* is read in the Ash'arī tradition as 'newly-revealed-in-time' (rather than 'newly-created'), preserving the eternal-Qur'an doctrine. The Miḥna was effectively reversed by al-Mutawakkil (846 CE), and the Ash'arī position became the mainstream Sunni position; Aḥmad ibn Ḥanbal's resistance to the Miḥna is the foundational episode of the Sunni traditionalist tradition.\n\n**The translator's default of 'newly-given' is theologically neutral.** It does not commit to either the Mu'tazila *khalq al-Qurʾān* reading ('newly-created') or the Ash'arī 'eternally-existing-but-newly-revealed-in-time' reading. The Anglophone-Quranic-translation tradition has variants: Asad ('fresh' — closer to the Mu'tazila side without explicit commitment); Pickthall ('new' — neutral); some translators use 'newly-revealed' (Ash'arī-leaning). The WoH-Translation preserves the theological-neutrality by rendering 'newly-given'.\n\nNamed scholarship: **W. Madelung**, 'The Origins of the Controversy concerning the Creation of the Koran', in J. M. Barral (ed.), *Orientalia Hispanica*, vol. 1 (Leiden: Brill 1974), 504-525 — the foundational modern study; **W. Madelung**, *Religious Trends in Early Islamic Iran* (Albany 1988); **J. van Ess**, *Theologie und Gesellschaft im 2. und 3. Jahrhundert Hidschra*, 6 vols. (Berlin: de Gruyter 1991-1997) — the foundational comprehensive study of early Islamic theology; **R. Caspar**, *Traité de théologie musulmane*, vol. 1 (Rome 1987); **A. S. Tritton**, *Muslim Theology* (London: Luzac 1947); **W. Watt**, *Islamic Philosophy and Theology* (Edinburgh 1962); **G. Hourani**, *Islamic Rationalism: The Ethics of ʿAbd al-Jabbār* (Oxford 1971); **A. K. Reinhart**, *Before Revelation: The Boundaries of Muslim Moral Thought* (Albany 1995); **C. Melchert**, *Aḥmad ibn Ḥanbal* (Oxford 2006); **al-Ṭabarī**, *Tārīkh al-Rusul wa-l-Mulūk* (the historical narrative of the Miḥna); **al-Khaṭīb al-Baghdādī**, *Tārīkh Baghdād* (the prosopographical narrative).\n\n**Promotion candidate:** if subsequent WoH-Translation Islamic-tradition compositions activate the Miḥna controversy or the khalq al-Qurʾān doctrine, this overlay entry should be promoted to the central glossary as a project-wide convention.",
-      "appliesTo": [
-        "QUR-WOH-21:2"
-      ]
+      ],
+      "status": "retired 2026-12-01",
+      "supersededBy": "oldest-witness-diplomatic-transcription-convention-quran-woh",
+      "retiredReason": "Retired 2026-12-01 (overlay 2.0.0). The entry described a rasm layer said to come from Tübingen Ma VI 165 and the Codex Parisino-petropolitanus and a DMG transliteration layer; the 1.0.0 files carried a modern received text, and the 2.0.0 copy text is the project's own transcription of different witnesses with no transliteration layer. Superseded by oldest-witness-diplomatic-transcription-convention-quran-woh. Kept here for the audit trail; 1.0.0 (translation.revisions[0] of chapters 21, 54, 56) still cites it."
     },
     {
       "id": "early-hijazi-manuscript-witnesses-tübingen-ma-vi-165-codex-parisino-petropolitanus-paleographic-attestation",
@@ -112,7 +672,27 @@
         "QUR-WOH-56:22",
         "QUR-WOH-56:23",
         "QUR-WOH-56:24"
-      ]
+      ],
+      "status": "retired 2026-12-01",
+      "supersededBy": "oldest-witness-diplomatic-transcription-convention-quran-woh",
+      "retiredReason": "Retired 2026-12-01 (overlay 2.0.0). The entry described a rasm layer said to come from Tübingen Ma VI 165 and the Codex Parisino-petropolitanus and a DMG transliteration layer; the 1.0.0 files carried a modern received text, and the 2.0.0 copy text is the project's own transcription of different witnesses with no transliteration layer. Superseded by oldest-witness-diplomatic-transcription-convention-quran-woh. Kept here for the audit trail; 1.0.0 (translation.revisions[0] of chapters 21, 54, 56) still cites it."
+    }
+  ],
+  "changelog": [
+    {
+      "version": "1.0.0",
+      "date": "2026-06-03",
+      "change": "Initial overlay (Editor pass, chapters 21, 54, 56)."
+    },
+    {
+      "version": "1.1.0",
+      "date": "2026-06-03",
+      "change": "Four entries: rasm convention, DMG transliteration convention, muḥdaṯ, early Hijazi witnesses."
+    },
+    {
+      "version": "2.0.0",
+      "date": "2026-12-01",
+      "change": "Major: retired the rasm-convention, transliteration-convention and Tübingen/Parisino-petropolitanus witness entries (moved to `retired`, superseded by oldest-witness-diplomatic-transcription-convention-quran-woh). Added 26 entries for the oldest-witness re-base and the extension to 70 ayahs (Editor pass 2026-12-01)."
     }
   ]
 }
