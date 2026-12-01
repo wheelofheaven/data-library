@@ -166,7 +166,7 @@ def load_source_map(book_dir):
             d = json.load(open(f, encoding="utf-8"))
         except Exception:
             continue
-        for seg in d.get("verses") or d.get("paragraphs") or []:
+        for seg in d.get("verses") or d.get("paragraphs") or d.get("ayahs") or []:
             rid = seg.get("refId")
             if not rid:
                 continue
@@ -300,8 +300,11 @@ def rows_for(book_dir, meta, ref=None, orig_lic="", withhold=False):
                 "reference_license": ref_lic if ref_text else "",
                 "commentary": commentary or "",
                 "glossary_refs": p.get("glossaryRefs") or [],
-                "witness_primary": s.get("witness_primary", ""),
+                "witness_primary": p.get("witness_label") or s.get("witness_primary", ""),
                 "witness_secondary": s.get("witness_secondary", ""),
+                # Oldest-witness books (quran-woh): the manuscript text as written,
+                # beside the vocalised reading in `original`.
+                "manuscript_rasm": "" if withhold else (p.get("rasm") or ""),
             })
     return rows
 
@@ -428,7 +431,7 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         "`english` (WoH translation), `reference_english` (aligned "
         "public-domain translation; empty where none is available), `reference_version`, "
         "`reference_license`, `commentary` (translator's note; populated only for verses the "
-        "editor annotated), `glossary_refs`, `witness_primary`, `witness_secondary`.\n\n"
+        "editor annotated), `glossary_refs`, `witness_primary`, `witness_secondary`, `manuscript_rasm` (oldest-witness books: the manuscript text as written; `original` is then the vocalised received reading).\n\n"
         + ref_section
         + "## Method & provenance\n\n"
         f"Produced under the Wheel of Heaven Translation Program (translator → editor → "
@@ -517,7 +520,7 @@ def kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss, ref_ver, ref_lic, re
         f"{ref_line}\n\n"
         f"**Rows:** {n_rows} (one per verse). **Columns:** ref, chapter, verse, original, "
         f"original_license, original_lang, original_attestation, transliteration, cuneiform, cuneiform_confidence, english (WoH), reference_english, reference_version, "
-        f"reference_license, commentary, glossary_refs, witness_primary, witness_secondary.\n\n"
+        f"reference_license, commentary, glossary_refs, witness_primary, witness_secondary, manuscript_rasm.\n\n"
         + (f"**License: {src_lic['name']}.** The `original` column reproduces a {src_lic['name']} "
            f"edition; reusing it requires {src_lic['terms']}: {src_lic['credit']}\n\n" if src_lic else "")
         + f"**{'Other columns' if src_lic else 'License'}:** the Wheel of Heaven layer (translation, "
@@ -657,7 +660,7 @@ def build_corpus(kaggle_owner=None):
         "`original_license`, `original_lang`, `original_attestation` (`complete-witness`, "
         "`fragment-with-reconstruction`, `reconstruction`, `composite-reconstruction`), `transliteration`, "
         "`cuneiform`, `cuneiform_confidence`, `english`, `reference_english`, `reference_version`, "
-        "`reference_license`, `commentary`, `glossary_refs`, `witness_primary`, `witness_secondary`.\n\n"
+        "`reference_license`, `commentary`, `glossary_refs`, `witness_primary`, `witness_secondary`, `manuscript_rasm`.\n\n"
         "Transliterations are partly machine-generated (each book card says which); cuneiform is "
         "back-rendered from the transliteration with the OGSL sign list, a reading aid rather than an "
         "attested tablet. Where a source edition is not openly licensed (ETCSL) the `original`, "
