@@ -1,0 +1,978 @@
+{
+  "schemaVersion": 2,
+  "bookCode": "ENUM-WOH",
+  "bookSlug": "enuma-elish-woh",
+  "n": 5,
+  "title": "Enūma eliš Tablet V:1–26 — the stations of the gods, the year and the moon",
+  "translation": {
+    "track": "translation",
+    "version": "1.0.0",
+    "status": "stable",
+    "sourceText": "Enūma eliš, Tablet V, oldest public-domain witness per line, witness-filtered (akkadian-oldest-witness-witness-filtered); see source-akk-5.json",
+    "sourceLicense": "The ancient text is in the public domain; the hand copies are public domain (published 1901–1919); the transliteration is the project's own (CC0).",
+    "sourceUrl": "CT 13: L. W. King, Cuneiform Texts from Babylonian Tablets … in the British Museum, part XIII (London 1901), pls. 14–25 — archive.org cuneiform-texts-from-babylonian-tablets-c.-in-the-british-museum.-part-xiii (public domain); KAR: E. Ebeling, Keilschrifttexte aus Assur religiösen Inhalts I (Leipzig 1915–19), no. 164, pp. 285–289; II, no. 356 — archive.org keilschrifttexte-aus-assur-religiosen-inhalts-* (public domain); King 1902 II: L. W. King, The Seven Tablets of Creation, vol. II (London 1902), pls. XXXV–XXXVII (BM 92629) — archive.org seventabletsofcr02kinguoft",
+    "sourceAccessedVia": "Hand copies (CT 13, 1901; KAR, 1915–19; King 1902 vol. II) read by two blind readers and a referee; reading aids King 1902 vol. I and Langdon 1923 (composites, checks only)",
+    "verificationStatus": "transcribed-from-PD-hand-copies-two-blind-readers-refereed (witness-filtered sign values)",
+    "glossaryVersion": "6.4.1",
+    "modelDrafts": [
+      "claude-opus-5-5",
+      "claude-opus-5-5 (editor)"
+    ],
+    "reviewer": "zarazinsfuss",
+    "reviewedAt": "2026-12-02T12:00:00Z",
+    "fillConvention": "[ ] marks English standing on signs that a labelled later witness preserves (the line's `fills`; the witness is named in the note); […] marks a gap that no listed public-domain witness fills; damaged-but-readable signs are translated as ordinary text; ( ) marks English supplied for idiom only. Readings that King 1902 or Langdon 1923 print but no listed witness has are given in the notes, never in the English (overlay entry `fill-notation-witness-filtered-enuma-elish`; central `lacuna-bracket-convention-sumerian-mesopotamian-project-standard`). Editor ruling 2026-12-02, replacing the Translator's ⟨ ⟩, which other books use for editorial supply.",
+    "overlayGlossaryVersion": "1.0.1",
+    "glossaryNote": "Central production glossary v6.4.0: three new central entries (Tiamat, Marduk, and lullû promoted from atrahasis-woh), corrected Enūma eliš quotations in the imḫullu and dullu entries, an undivinised-wind rule in the cardinal-winds entry, and appliesTo extensions for the DINGIR, diĝir, lacuna, name-romanisation, An–Enlil–Nudimmud, nam (destiny) and Anunnaki entries. All text-specific decisions are in the per-book overlay _translation-glossary.json v1.0.0 (23 entries: 18 direct, 4 inferred, 1 speculative; the speculative entry is apparatus-only and awaits founder sign-off).",
+    "editor": "claude-opus-5-5 (editor), 2026-12-02",
+    "editorNote": "13/13 editorial questions resolved (glossary entries or notes; escalations in chapter-4-5-6-editor-report.md). notes.official written on 26 of 26 lines, each with a witness paragraph where a fill or an unadopted King/Langdon reading is involved (textual_note is not rendered by the reader). English changed on 14 lines, all governed by glossary entries: fill brackets ⟨ ⟩ → [ ]. No translit, fills or witness field changed. || Revision 2026-12-02 after review (founder sign-off 'all as recommended'; status unchanged; overlay 1.0.1; central 6.4.1): notes at V:18 and V:22 — šutamḫurat is 3rd fem. sg. (2nd m. would be šutamḫurāta), Langdon restores šapattu; the English 'you shall be' kept with the grammar stated. No English, translit, fills, witness or reviewerReport field changed.",
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+      "reviewedAt": "2026-12-02T06:56:31Z",
+      "verdicts": [
+        {
+          "refId": "ENUM-WOH-V:1",
+          "status": "approve",
+          "citations": [
+            "CAD M/1 s.v. manzāzu",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ubaššim manzāza ana ilāni rabûti: 'great' stands on the copy text's GAL, [for the]/[gods] on K.8526. Correct filtering."
+        },
+        {
+          "refId": "ENUM-WOH-V:2",
+          "status": "approve",
+          "citations": [
+            "CAD L s.v. lumāšu",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "kakkabī tamšīlšunu lumāši ušziz; [their] and [the constellations] from K.8526; 'constellations' avoids King's anachronistic 'Zodiac'."
+        },
+        {
+          "refId": "ENUM-WOH-V:3",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "uaddi šatta … umaṣṣir; K.8526's -ra-ta too little to translate, King's miṣrāta kept to the note. Correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:4",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line",
+            "TBWTT ch. 2 (TBWTT-2:17–18, verified)"
+          ],
+          "reasoning": "12 arḫī kakkabī 3.TA.A.AN ušziz: distributive 'three each' is correct. The WoH note quotes TBWTT-2:18 accurately and states the difference in kind; it is apparatus only."
+        },
+        {
+          "refId": "ENUM-WOH-V:5",
+          "status": "approve",
+          "citations": [
+            "CAD U/W s.v. uṣurtu",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ištu ūmi ša šatti uṣ-[…] uṣurāti: verb left as gap; correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:6",
+          "status": "approve",
+          "citations": [
+            "CAD N/2 s.v. nēberu",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line",
+            "TBWTT ch. 5 (TBWTT-5:52, verified)"
+          ],
+          "reasoning": "ušaršid manzaz Nēberi ana uddû riksīšun: correct, fills labelled. The labelled Sitchin/Nibiru note is accurate (Sitchin 1976, 3,600-year orbit) and the canon citation TBWTT-5:52 resolves ('a little less than a light-year'). The English carries no lens."
+        },
+        {
+          "refId": "ENUM-WOH-V:7",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ana lā epēš anni lā egû manāma: correct; [no one] labelled."
+        },
+        {
+          "refId": "ENUM-WOH-V:8",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "manzaz Bēl u Ea ukīn ittišu: {d}EN rendered Bēl as written, with Enlil explained in the note. Agree with the Editor's option A (escalation)."
+        },
+        {
+          "refId": "ENUM-WOH-V:9",
+          "status": "approve",
+          "citations": [
+            "CAD Ṣ s.v. ṣēlu",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "iptēma abullāti ina ṣēli kilallān 'gates on both sides': correct, [both] labelled."
+        },
+        {
+          "refId": "ENUM-WOH-V:10",
+          "status": "approve",
+          "citations": [
+            "CAD Š/2 s.v. šigaru",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "šigarū uddannina šumēla u imna: correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:11",
+          "status": "approve",
+          "citations": [
+            "CAD K s.v. kabattu",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ina kabittiša(ma) ištakan elâti: 'in her midst' keeps the feminine reference without over-deciding. Correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:12",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "Nannaru uštēpâ mūša iqtīpa: Š of (w)apû 'made shine forth', iqtīpa 'entrusted'. Correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:13",
+          "status": "approve",
+          "citations": [
+            "CAD Š/3 s.v. šuknatu",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "uaddišumma šuknat mūši ana uddû ūmē: correct, uncertainty of šuknatu stated."
+        },
+        {
+          "refId": "ENUM-WOH-V:14",
+          "status": "approve",
+          "citations": [
+            "CAD A/1 s.v. agû",
+            "CAD E s.v. eṣēru",
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ina agê uṣ(ṣ)ir: the copy's -ṣir supports a 3rd-person preterite against an imperative reading; rendering acceptable with King."
+        },
+        {
+          "refId": "ENUM-WOH-V:15",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ina rēš arḫi(ma) napāḫi […] māti: correct; quotation marks opened editorially and declared."
+        },
+        {
+          "refId": "ENUM-WOH-V:16",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line",
+            "Langdon 1923, V:16 note on nabâta (permansive of nabû 'shine')"
+          ],
+          "reasoning": "qarnī nabâta (2ms stative) 'you shall shine with horns' to mark six [days]: correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:17",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ina ūmi 7.KAM agâ [...]-la: verb lost and left as gap; King's [šumšu]la in note. Correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:18",
+          "status": "revise",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line ('On the fourteenth day thou shalt stand opposite')",
+            "Langdon 1923 V:18 ([ša]pattu lū šutamḫurat)"
+          ],
+          "reasoning": "English follows King and is defensible, but the note does not mention that šutamḫurat is morphologically 3fs stative (2ms would be šutamḫurāta); Langdon restores a feminine subject (šapattu). The note should state the form and why a second-person rendering is kept (context of V:16, King)."
+        },
+        {
+          "refId": "ENUM-WOH-V:19",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "Shamash ina išid šamê […] -ka: correct, gaps preserved."
+        },
+        {
+          "refId": "ENUM-WOH-V:20",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "šutakṣibamma (Št imperative 'wane') and bini (imperative of banû): correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:21",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "ana ḫarrān Šamaš šutaqrib: correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:22",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line ('thou shalt stand opposite, and the Sun-god shall …')"
+          ],
+          "reasoning": "Follows King's construal; the note's caution on conjunction vs opposition is appropriate. Same 3fs-form remark as V:18 applies to the note (advisory)."
+        },
+        {
+          "refId": "ENUM-WOH-V:23",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "bāʾi urḫaša 'going along her way', feminine flagged. Correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:24",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "[šu]taqribamma dīna dīnā: correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:25",
+          "status": "approve",
+          "citations": [
+            "CAD Ḫ s.v. ḫabālu"
+          ],
+          "reasoning": "Only ḫabāla survives; 'wrongdoing' correct."
+        },
+        {
+          "refId": "ENUM-WOH-V:26",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I), translation and transliteration of the line"
+          ],
+          "reasoning": "Only iāti 'me' survives; correct."
+        }
+      ],
+      "glossaryReview": [
+        {
+          "glossary_id": "fill-notation-witness-filtered-enuma-elish",
+          "status": "approve",
+          "citations": [
+            "central lacuna-bracket-convention entry (Black et al. 2004 ETCSL usage)",
+            "library-sources.md founder rule 2026-12-01"
+          ],
+          "reasoning": "Audited mechanically: every bracketed English word corresponds to a listed fill, and every line with a gap carries […]; V:3, VI:3, VI:7 have fills too small to translate and say so. No King/Langdon restoration appears in the English. The [ ] choice over ⟨ ⟩ is sound; the founder may still confirm (Editor's ruling 1)."
+        },
+        {
+          "glossary_id": "body-of-tiamat-anatomical-vocabulary-enuma-elish",
+          "status": "approve",
+          "citations": [
+            "CAD K s.v. karšu",
+            "CAD I/J s.v. išdu",
+            "CAD K s.v. kabattu"
+          ],
+          "reasoning": "Literal body vocabulary; cautious choices at IV:100 and V:11 are disclosed."
+        },
+        {
+          "glossary_id": "divine-and-temple-names-akkadian-romanisation-enuma-elish",
+          "status": "approve",
+          "citations": [
+            "King 1902 (The Seven Tablets of Creation I)",
+            "Langdon 1923 (The Babylonian Epic of Creation)"
+          ],
+          "reasoning": "Coherent dual register; Bēl at V:8 as written is correct."
+        },
+        {
+          "glossary_id": "stations-stars-and-year-tablet-v-vocabulary-enuma-elish",
+          "status": "approve",
+          "citations": [
+            "CAD M/1 s.v. manzāzu",
+            "CAD L s.v. lumāšu",
+            "King 1902 (The Seven Tablets of Creation I)"
+          ],
+          "reasoning": "Dictionary senses; distributive correctly analysed."
+        },
+        {
+          "glossary_id": "moon-phase-vocabulary-v-12-24-enuma-elish",
+          "status": "approve",
+          "citations": [
+            "CAD M/1 s.v. maḫāru (Št)",
+            "King 1902 (The Seven Tablets of Creation I)"
+          ],
+          "reasoning": "Approve. Advisory: add that šutamḫurat (V:18, V:22) is a 3fs stative form, Langdon restoring a feminine subject (šapattu), and that the second-person rendering follows King and the context."
+        },
+        {
+          "glossary_id": "neberu-crossing-star-not-sitchin-nibiru-enuma-elish",
+          "status": "approve",
+          "citations": [
+            "CAD N/2 s.v. nēberu",
+            "TBWTT-5:52 (verified)"
+          ],
+          "reasoning": "Lexically sound; the Sitchin disclaimer is accurate and the canon citation resolves."
+        },
+        {
+          "glossary_id": "v-stars-and-calendar-structural-parallel-woh-note-enuma-elish",
+          "status": "approve",
+          "citations": [
+            "TBWTT-2:17–18 (verified)"
+          ],
+          "reasoning": "inferred at the level of shared subject is honest; difference in kind stated."
+        }
+      ],
+      "lens-leakage-flags": [],
+      "escalationReportAdjustments": [
+        "After reading chapter-4-5-6-editor-report.md: no verdict changed. The report confirmed the Editor's options at IV:93 (A) and V:8 (A), both approved independently; the Ebeling ib-[lul] attribution the report marks as 'cited as the Translator reported it' was verified by the Reviewer in Langdon 1923's note to VI 26. The Reviewer endorses the report's escalation of the central anunnaki-igigi entry (canon 'no pre-resolution' wording and the 1974/1976 chronology error) and the atrahasis-woh lullû duplicate; the King 1902 'a savage' error found in the promoted lullû entry is new and is added for that same follow-up."
+      ]
+    },
+    "humanRuling": "2026-12-02, zarazinsfuss: signed off all as recommended (\"Sign off, all as recommended\"; VI:33 \"Keep, notes only\"; publish). Method ruled 2026-12-02: witness-filtered, labelled — line structure from the hand copies of the oldest public-domain witness, sign values after King 1902 / Langdon 1923 on the same tablets, checked against the copies. Applied: the Reviewer's four revisions (IV:113 English — tubqāti oblique plural, malû masc. pl. stative; notes at IV:139, IV:144, V:18), two glossary fixes (overlay sky-structures rationale; central lullû entry: King 1902 renders 'man', not 'a savage'), and the advisories (IV:100, IV:116 third PD witness for gallê, IV:122 'held', IV:124 'appear', central dullu quotation, King named for 'my blood'). Rulings: [word] marks fills from later witnesses (central lacuna convention); Bēl kept at V:8 with Enlil in the note; Tablet VI titled for what KAR 164 keeps (god's name and verb of making damaged); the speculative VI:33 reading ships in the labelled note only."
+  },
+  "segments": [
+    {
+      "id": "v-stations",
+      "label": "The stations of the gods, the year and the moon",
+      "preceding_lacuna": null,
+      "following_lacuna": {
+        "type": "editorial-selection",
+        "text": "V:27–158 follow (the further ordering of the cosmos, including the parts made from Tiamat's body). The public-domain witnesses preserve only scraps of them; they are not in this pilot.",
+        "i18n": {
+          "en": "[V:27–158 follow (the further ordering of the cosmos, including the parts made from Tiamat's body). The public-domain witnesses preserve only scraps of them; they are not in this pilot.]"
+        }
+      },
+      "lines": [
+        {
+          "n": 1,
+          "refId": "ENUM-WOH-V:1",
+          "translit": "u₂-ba-aš-šim man-⸢za⸣ [...] ⸢x⸣ GAL",
+          "cuneiform": "𒌑𒁀𒀸𒋆 𒎙   𒃲",
+          "i18n": {
+            "en": "He fashioned stations [for the] great [gods];"
+          },
+          "notes": {
+            "official": "*Manzāzu* 'station, position' (CAD M/1 s.v. *manzāzu*), King 1902 'stations', again at V:6 and V:8: the great gods are given fixed places in the sky. *Ubaššim* 'he fashioned'.\n\n*Witnesses.* [for the … gods]: the copy text breaks after man-⸢za⸣ and keeps only a trace and GAL; [...]-⸢x⸣ an DINGIR.DINGIR (ana ilāni) is from K.8526 obv. 1 (CT 13 pl. 23), which also writes GAL.MEŠ."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "digir-sumerian-divine-lexeme-cross-corpus",
+            "fill-notation-witness-filtered-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 1 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 1 (CT 13 pl. 23)",
+              "translit": "[...]-⸢x⸣ an DINGIR.DINGIR GAL.MEŠ",
+              "closes": "gap after man-⸢za⸣ (za an DINGIR); K.8526 adds .MEŠ"
+            }
+          ],
+          "textual_note": "[for the … gods]: the copy text breaks after man-⸢za⸣ and keeps only a trace and GAL; [...]-⸢x⸣ an DINGIR.DINGIR (ana ilāni) is from K.8526 obv. 1 (CT 13 pl. 23), which also writes GAL.MEŠ.",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 2,
+          "refId": "ENUM-WOH-V:2",
+          "translit": "MUL.MEŠ tam-šil-šu-⸢x⸣ [...] ⸢x⸣ uš-zi-iz",
+          "cuneiform": " 𒌓𒋻𒋗   𒍑𒍣𒄑",
+          "i18n": {
+            "en": "the stars, [their] likeness, [the constellations], he set up."
+          },
+          "notes": {
+            "official": "*Tamšīlu* 'likeness' (as at IV:144): the stars are the likeness of the gods. *Lumāšu* is a star-group, a constellation (CAD L s.v. *lumāšu*). King 1902's 'the stars of the Zodiac' narrows it to a later category. *Ušziz* 'he set up'.\n\n*Witnesses.* [their] [the constellations]: the copy text has tam-šil-šu-⸢x⸣ and a gap; -nu and lu-ma-ši are from K.8526 obv. 2 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 2 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 2 (CT 13 pl. 23)",
+              "translit": "[...]-⸢nu⸣ lu-ma-ši uš-zi-iz",
+              "closes": "⸢x⸣ after šu (nu) and the gap (lu-ma-ši)"
+            }
+          ],
+          "textual_note": "[their] [the constellations]: the copy text has tam-šil-šu-⸢x⸣ and a gap; -nu and lu-ma-ši are from K.8526 obv. 2 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 3,
+          "refId": "ENUM-WOH-V:3",
+          "translit": "u₂-ad-di MU.AN.NA ⸢x⸣ [...] ⸢u₂⸣-ma-aṣ-ṣir",
+          "cuneiform": "𒌑𒀜𒁲 𒈬𒀭𒈾   𒈠𒊍𒈲",
+          "i18n": {
+            "en": "He marked out the year, defined […]:"
+          },
+          "notes": {
+            "official": "*Uaddi* 'he marked out' (*uddû*); *umaṣṣir* 'he defined' (D-stem of *maṣāru*, to set boundaries).\n\n*Witnesses.* […]: an unread trace and a gap. K.8526 obv. 3 (CT 13 pl. 23) keeps only ⸢ra⸣-ta here, too little to translate; King 1902's mi-iṣ-ra-ta ('boundaries') is not on either tablet."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish",
+            "v-stars-and-calendar-structural-parallel-woh-note-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 3 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 3 (CT 13 pl. 23)",
+              "translit": "[...]-⸢ra⸣-ta u₂-ma-aṣ-ṣir",
+              "closes": "the gap after ⸢x⸣ (K.8526 preserves only ⸢ra⸣-ta there; King's mi-iṣ- is not on either tablet)"
+            }
+          ],
+          "textual_note": "[…]: an unread trace and a gap. K.8526 obv. 3 (CT 13 pl. 23) keeps only ⸢ra⸣-ta here, too little to translate; King 1902's mi-iṣ-ra-ta ('boundaries') is not on either tablet.",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 4,
+          "refId": "ENUM-WOH-V:4",
+          "translit": "12 ITI.MEŠ MUL.MEŠ 3.⸢TA⸣ [...] uš-zi-iz",
+          "cuneiform": "     𒍑𒍣𒄑",
+          "i18n": {
+            "en": "for the twelve months he set up stars, three [each]."
+          },
+          "notes": {
+            "official": "'Three each' renders the distributive 3.TA.A.AN: three stars for each of the twelve months, thirty-six in all, the scheme of the star lists Assyriologists call 'Three Stars Each'. King 1902 has 'he fixed three stars', without the distributive.\n\n**Wheel of Heaven note** (inferred, structural parallel only). In the canon the Elohim, on a planet new to them, 'by observing the stars and the sun … were able to measure the length of days, months, and years on Earth' (TBWTT-2:18, on Genesis 1:14 at TBWTT-2:17). V:1–24 also tie the stars, the year, the months and the moon's phases together. The parallel is in the subject only: here a god sets up the stars as stations of the gods and orders the calendar by decree, while in the canon the makers observe stars that already exist in order to measure time (overlay entry `v-stars-and-calendar-structural-parallel-woh-note-enuma-elish`).\n\n*Witnesses.* [each]: the copy text has 3.⸢TA⸣ and a gap; .A.AN (the full distributive 3.TA.A.AN) is from K.8526 obv. 4 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish",
+            "v-stars-and-calendar-structural-parallel-woh-note-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 4 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 4 (CT 13 pl. 23)",
+              "translit": "[...]-⸢A⸣.AN uš-zi-iz",
+              "closes": "gap after 3.⸢TA⸣ (A.AN)"
+            }
+          ],
+          "textual_note": "[each]: the copy text has 3.⸢TA⸣ and a gap; .A.AN (the full distributive 3.TA.A.AN) is from K.8526 obv. 4 (CT 13 pl. 23).",
+          "cuneiform_confidence": "low"
+        },
+        {
+          "n": 5,
+          "refId": "ENUM-WOH-V:5",
+          "translit": "iš-tu u₄-mi ša MU.AN.⸢NA⸣ ⸢uṣ⸣-⸢x⸣ [...] ⸢u₂⸣-ṣu-ra-ti",
+          "cuneiform": "𒅖𒌅 𒌓𒈪 𒊭    𒍮𒊏𒋾",
+          "i18n": {
+            "en": "From the day of the year […] the designs."
+          },
+          "notes": {
+            "official": "*Uṣurtu* 'design, drawing, plan'.\n\n*Witnesses.* […]: the verb is damaged (⸢uṣ⸣-⸢x⸣) and followed by a gap that no listed witness fills (King 1902 uṣ-ṣ[i . . .])."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 5 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the verb is damaged (⸢uṣ⸣-⸢x⸣) and followed by a gap that no listed witness fills (King 1902 uṣ-ṣ[i . . .]).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 6,
+          "refId": "ENUM-WOH-V:6",
+          "translit": "u₂-šar-šid man-za-az {d}ni-bi-ri ana ⸢ud⸣-⸢x⸣-[...]-⸢si⸣-šu-un",
+          "cuneiform": "𒌑𒊬𒋃 𒎙𒍝𒊍 𒁉𒊑 𒁹 𒋗𒌦",
+          "i18n": {
+            "en": "He founded the station of Nēberu, to [mark] their [bonds];"
+          },
+          "notes": {
+            "official": "*Nēberu*, written {d}ni-bi-ri, is 'crossing, ford, crossing-point' (CAD N/2 s.v. *nēberu*). As a star-name it marks a point of passage in the sky, and the astronomical tradition identifies it with Marduk's star, often Jupiter (King 1902 'Nibir'). The name is kept untranslated in its normalised form. *Riksu* 'bond, tie': from this station the others are held in place.\n\n**Wheel of Heaven note.** The popular spelling 'Nibiru' carries Zecharia Sitchin's reading (*The 12th Planet*, 1976) of a hidden planet on a 3,600-year orbit. That planet is not in this line, which describes a star-station set among the others. Wheel of Heaven does not adopt it (see the article 'Are the Anunnaki the Elohim?'). The canon places the Elohim's planet at a little less than a light-year from Earth (TBWTT-5:52).\n\n*Witnesses.* [mark] [bonds]: the copy text has ana ⸢ud⸣-⸢x⸣-[...]-⸢si⸣-šu-un; -u (completing ud-du-u, uddû) and rik- (riksī) are from K.8526 obv. 6 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "fill-notation-witness-filtered-enuma-elish",
+            "divine-and-temple-names-akkadian-romanisation-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish",
+            "neberu-crossing-star-not-sitchin-nibiru-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 6 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 6 (CT 13 pl. 23)",
+              "translit": "[...]-⸢u⸣ rik-si-šu-un",
+              "closes": "gap after ud-⸢x⸣ (-u rik-)"
+            }
+          ],
+          "textual_note": "[mark] [bonds]: the copy text has ana ⸢ud⸣-⸢x⸣-[...]-⸢si⸣-šu-un; -u (completing ud-du-u, uddû) and rik- (riksī) are from K.8526 obv. 6 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 7,
+          "refId": "ENUM-WOH-V:7",
+          "translit": "a-na la e-piš an-ni la e-⸢gu⸣-⸢u⸣ [...]-⸢na⸣-ma",
+          "cuneiform": "𒀀𒈾 𒆷 𒂊𒄫 𒀭𒉌 𒆷 𒂊 𒈠",
+          "i18n": {
+            "en": "so that [no one] should do wrong or be negligent,"
+          },
+          "notes": {
+            "official": "*Ana lā epēš anni lā egû* 'so that none should do wrong (*annu*) or be negligent (*egû*)'.\n\n*Witnesses.* [no one]: the copy text ends [...]-⸢na⸣-ma; ma-na-ma (manāma) is completed from K.8526 obv. 7 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 7 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 7 (CT 13 pl. 23)",
+              "translit": "[...]-⸢gu⸣-u₂ ma-na-ma",
+              "closes": "gap after ⸢u⸣ (ma)"
+            }
+          ],
+          "textual_note": "[no one]: the copy text ends [...]-⸢na⸣-ma; ma-na-ma (manāma) is completed from K.8526 obv. 7 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 8,
+          "refId": "ENUM-WOH-V:8",
+          "translit": "man-za-az {d}EN u {d}e₂-a u₂-⸢x⸣-[...]-⸢ti⸣-šu",
+          "cuneiform": "𒎙𒍝𒊍  𒌋 𒀀 𒌑𒋗",
+          "i18n": {
+            "en": "he [fixed] the station of Bēl and Ea [with] it."
+          },
+          "notes": {
+            "official": "{d}EN: the referee reads one sign, EN, not EN.LIL₂, and the English gives Bēl 'Lord', as King 1902 does. Paired with Ea and set beside Nēberu, the title here most likely denotes Enlil: the astronomical texts divide the sky into the 'ways' of Anu, Enlil and Ea. In the later first millennium Bēl usually means Marduk. The English keeps what the tablet writes. *Ukīn* 'he fixed'.\n\n*Witnesses.* [fixed] [with]: the copy text has u₂-⸢x⸣-[...]-⸢ti⸣-šu; kin (ukīn) and it (itti-) are from K.8526 obv. 8 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "fill-notation-witness-filtered-enuma-elish",
+            "divine-and-temple-names-akkadian-romanisation-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 8 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 8 (CT 13 pl. 23)",
+              "translit": "[...] ⸢kin⸣ it-⸢ti⸣-šu",
+              "closes": "⸢x⸣ and gap (kin it)"
+            }
+          ],
+          "textual_note": "[fixed] [with]: the copy text has u₂-⸢x⸣-[...]-⸢ti⸣-šu; kin (ukīn) and it (itti-) are from K.8526 obv. 8 (CT 13 pl. 23).",
+          "cuneiform_confidence": "low"
+        },
+        {
+          "n": 9,
+          "refId": "ENUM-WOH-V:9",
+          "translit": "ip-te-ma KA₂.GAL.MEŠ ina ṣi-li [x x]-la-an",
+          "cuneiform": "𒅁𒋼𒈠 𒆍𒃲 𒀸 𒍢𒇷  𒆷𒀭",
+          "i18n": {
+            "en": "He opened gates on [both] sides,"
+          },
+          "notes": {
+            "official": "*Abullāti* (KA₂.GAL.MEŠ) 'gates'. In *ina ṣēli kilallān*, *ṣēlu* is 'rib, side' (CAD Ṣ s.v. *ṣēlu*). 'On both sides' keeps King 1902's neutral rendering; 'ribs' or 'flanks' would recall that the sky is Tiamat's body.\n\n*Witnesses.* [both]: the copy text has [x x]-la-an; ki-lal (kilallān) is from K.8526 obv. 9 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 9 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 9 (CT 13 pl. 23)",
+              "translit": "[...]-⸢ki⸣-lal-la-an",
+              "closes": "after ṣi-li (ki-lal)"
+            }
+          ],
+          "textual_note": "[both]: the copy text has [x x]-la-an; ki-lal (kilallān) is from K.8526 obv. 9 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 10,
+          "refId": "ENUM-WOH-V:10",
+          "translit": "ši-ga-ru ud-dan-ni-na šu-me-la [...] ⸢x⸣-na",
+          "cuneiform": "𒅆𒂵𒊒 𒌓𒆗𒉌𒈾 𒋗𒈨𒆷  𒈾",
+          "i18n": {
+            "en": "he made the bolts strong, left [and right]."
+          },
+          "notes": {
+            "official": "*Šigāru* 'bolt'; *uddannina* 'he made strong'; *šumēla u imna* 'left and right'.\n\n*Witnesses.* [and right]: the copy text keeps only a trace and -na; u im- is from K.8526 obv. 10 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 10 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 10 (CT 13 pl. 23)",
+              "translit": "[...]-⸢la⸣ u im-na",
+              "closes": "gap after šu-me-la (u im)"
+            }
+          ],
+          "textual_note": "[and right]: the copy text keeps only a trace and -na; u im- is from K.8526 obv. 10 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 11,
+          "refId": "ENUM-WOH-V:11",
+          "translit": "ina ka-bit-ti-ša₂-ma iš-ta-kan ⸢x⸣ [...]-⸢a⸣-ti",
+          "cuneiform": "𒀸 𒅗𒂍𒋾𒃻𒈠 𒅖𒋫𒃶  𒋾",
+          "i18n": {
+            "en": "In her midst he set [the heights]."
+          },
+          "notes": {
+            "official": "*Kabittu* is literally 'liver, inner body' (CAD K s.v. *kabattu*), and *-ša* is feminine: the sky is still Tiamat's body (IV:138). 'In her midst' keeps the feminine reference without choosing between 'liver' and 'belly'; King 1902 has 'in the midst thereof'. *Elâti* 'heights', King 'the zenith'.\n\n*Witnesses.* [the heights]: the copy text has a trace, a gap and -⸢a⸣-ti; e-la- (elâti) is from K.8526 obv. 11 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "body-of-tiamat-anatomical-vocabulary-enuma-elish",
+            "stations-stars-and-year-tablet-v-vocabulary-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 11 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 11 (CT 13 pl. 23)",
+              "translit": "[...] e-la-a-ti",
+              "closes": "⸢x⸣ and gap (e-la)"
+            }
+          ],
+          "textual_note": "[the heights]: the copy text has a trace, a gap and -⸢a⸣-ti; e-la- (elâti) is from K.8526 obv. 11 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 12,
+          "refId": "ENUM-WOH-V:12",
+          "translit": "{d}ŠEŠ.KI-ru uš-te-pa-a mu-ša₂ ⸢x⸣-[...]-⸢x⸣-pa",
+          "cuneiform": "𒊒 𒍑𒋼𒉺𒀀 𒈬𒃻 𒉺",
+          "i18n": {
+            "en": "He made Nannaru shine forth, [entrusted] the night (to him);"
+          },
+          "notes": {
+            "official": "Nannaru ({d}ŠEŠ.KI-ru) is a name of the moon-god, kept as a name, as Shamash is (overlay names entry). *Uštēpâ* 'he made shine forth'; *iqtīpa* 'he entrusted'.\n\n*Witnesses.* [entrusted]: the copy text has ⸢x⸣-[...]-⸢x⸣-pa; ik-ti- (iqtīpa) is from K.8526 obv. 12 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "fill-notation-witness-filtered-enuma-elish",
+            "divine-and-temple-names-akkadian-romanisation-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 12 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 12 (CT 13 pl. 23)",
+              "translit": "[...] ik-ti-pa",
+              "closes": "⸢x⸣-[...]-⸢x⸣ (ik-ti)"
+            }
+          ],
+          "textual_note": "[entrusted]: the copy text has ⸢x⸣-[...]-⸢x⸣-pa; ik-ti- (iqtīpa) is from K.8526 obv. 12 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 13,
+          "refId": "ENUM-WOH-V:13",
+          "translit": "u₂-ad-di-šum-ma šu-uk-nat mu-ši a-na ud-⸢du⸣-[...] ⸢x⸣-me",
+          "cuneiform": "𒌑𒀜𒁲𒋳𒈠 𒋗𒊌𒆳 𒈬𒅆 𒀀𒈾 𒌓 𒈨",
+          "i18n": {
+            "en": "he appointed him a being of the night, to [mark] the [days]:"
+          },
+          "notes": {
+            "official": "*Šuknat mūši*: *šuknatu* is uncertain, either 'creature, being' or 'ornament' of the night. The line keeps King 1902's 'a being of the night'. *Ana uddû ūmē* 'to mark the days'.\n\n*Witnesses.* [mark] [days]: the copy text has ud-⸢du⸣-[...] ⸢x⸣-me; -u₂ (uddû) and u₄ (ūmē) are from K.8526 obv. 13 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 13 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 13 (CT 13 pl. 23)",
+              "translit": "[...]-⸢du⸣-u₂ u₄-me",
+              "closes": "gap (u₂) and ⸢x⸣ (u₄)"
+            }
+          ],
+          "textual_note": "[mark] [days]: the copy text has ud-⸢du⸣-[...] ⸢x⸣-me; -u₂ (uddû) and u₄ (ūmē) are from K.8526 obv. 13 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 14,
+          "refId": "ENUM-WOH-V:14",
+          "translit": "ar-ḫi-šam la na-par-ka-a ina a-⸢gi⸣-[x] ⸢u₂⸣-ṣir",
+          "cuneiform": "𒅈𒌑 𒆷 𒈾𒌓𒅗𒀀 𒀸 𒀀 𒈲",
+          "i18n": {
+            "en": "monthly, without ceasing, he marked (him) out with a [crown]:"
+          },
+          "notes": {
+            "official": "*Ina agê uṣṣir*: *eṣēru* 'to draw, design, mark out' with *agû* 'crown', the lunar disc (CAD A/1 s.v. *agû*). King 1902 has 'with the crown he covered(?) him'. *Arḫišam lā naparkâ* 'monthly, without ceasing'.\n\n*Witnesses.* [crown]: the copy text has a-⸢gi⸣-[x]; e (agê) is from K.8526 obv. 14 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 14 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 14 (CT 13 pl. 23)",
+              "translit": "[...]-⸢e⸣ u₂-ṣir",
+              "closes": "after a-⸢gi⸣- (e)"
+            }
+          ],
+          "textual_note": "[crown]: the copy text has a-⸢gi⸣-[x]; e (agê) is from K.8526 obv. 14 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 15,
+          "refId": "ENUM-WOH-V:15",
+          "translit": "i-na SAG ITI-ma na-pa-ḫi ⸢x⸣ [...]-ti",
+          "cuneiform": "𒄿𒈾 𒊕 𒌗𒈠 𒈾𒉺  𒋾",
+          "i18n": {
+            "en": "“At the beginning of the month, shining forth […] the [land],"
+          },
+          "notes": {
+            "official": "Marduk's address to the moon begins here. The quotation marks are the editor's: no verb of speaking survives, but second-person forms follow from V:16 (*nabâta* 'you shall shine'), and King 1902 opens the address at the same place. *Napāḫu* 'to flare up, shine forth'.\n\n*Witnesses.* […]: a trace (King 1902 [i-na], 'over') not filled by any listed witness. [land]: the copy text ends [...]-ti; ma-a- (māti) is from K.8526 obv. 15 (CT 13 pl. 23)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 15 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 15 (CT 13 pl. 23)",
+              "translit": "[...] ma-a-ti",
+              "closes": "gap (na ma-a)"
+            }
+          ],
+          "textual_note": "[…]: a trace (King 1902 [i-na], 'over') not filled by any listed witness. [land]: the copy text ends [...]-ti; ma-a- (māti) is from K.8526 obv. 15 (CT 13 pl. 23).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 16,
+          "refId": "ENUM-WOH-V:16",
+          "translit": "qar-ni na-ba-a-ta ana ud-du-u₂ ⸢6⸣ [...]-mi",
+          "cuneiform": "𒃼𒉌 𒈾𒁀𒀀𒋫 𒁹 𒌓𒁺𒌑  𒈪",
+          "i18n": {
+            "en": "you shall shine with horns to mark six [days];"
+          },
+          "notes": {
+            "official": "*Qarnī nabâta* 'you shall shine with horns': the crescent, for six days.\n\n*Witnesses.* [days]: the copy text has ⸢6⸣ [...]-mi; u₄ is from K.8526 obv. 16 (CT 13 pl. 23), which writes the variant [u₄]-mu."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 16 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "fills": [
+            {
+              "witness": "K.8526 obv. 16 (CT 13 pl. 23)",
+              "translit": "[...]-⸢u₄⸣-mu",
+              "closes": "gap (u₄); K.8526 has the variant -mu"
+            }
+          ],
+          "textual_note": "[days]: the copy text has ⸢6⸣ [...]-mi; u₄ is from K.8526 obv. 16 (CT 13 pl. 23), which writes the variant [u₄]-mu.",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 17,
+          "refId": "ENUM-WOH-V:17",
+          "translit": "i-na u₄ 7.KAM₂ a-ga-a [...]-la",
+          "cuneiform": "𒄿𒈾 𒌓 𒆚 𒀀𒂵𒀀 𒆷",
+          "i18n": {
+            "en": "on the seventh day the crown […]."
+          },
+          "notes": {
+            "official": "*Agû* 'crown', the moon's disc on the seventh day; the verb is lost.\n\n*Witnesses.* […]: the verb is lost but for -la (King 1902 [šum-šu]-la, 'halve')."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 17 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the verb is lost but for -la (King 1902 [šum-šu]-la, 'halve').",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 18,
+          "refId": "ENUM-WOH-V:18",
+          "translit": "⸢x⸣-mu 14-tu lu-u šu-tam-ḫu-rat meš-⸢li⸣ [...]-u₂",
+          "cuneiform": "𒈬 𒌅 𒇻𒌋 𒋗𒌓𒋥 𒎌 𒌑",
+          "i18n": {
+            "en": "[…] the fourteenth: you shall be in opposition, half […]."
+          },
+          "notes": {
+            "official": "*Šutamḫurat* (Št of *maḫāru*) 'stand opposite, be equal': the moon's opposition to the sun at full moon. The form is 3rd person feminine singular (the 2nd person masculine would be *šutamḫurāta*), so strictly 'she shall be in opposition'; Langdon 1923 restores a feminine subject, *šapattu* 'the fifteenth day, full moon'. The English keeps 'you shall be', the address to the moon that runs from V:16, and records the grammar here; the same applies at V:22. *Mešlu* 'half'.\n\n*Witnesses.* […]: the first sign is a trace (King 1902 [u]-mu, 'day'); the end of the line is lost but for -u₂."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 18 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the first sign is a trace (King 1902 [u]-mu, 'day'); the end of the line is lost but for -u₂.",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 19,
+          "refId": "ENUM-WOH-V:19",
+          "translit": "[...]-⸢ma⸣ {d}UTU i-na i-šid AN-e ⸢x⸣ [...]-ka",
+          "cuneiform": "  𒄿𒈾 𒄿𒋃 𒀭𒂊  𒅗",
+          "i18n": {
+            "en": "[…] Shamash on the base of heaven […] you,"
+          },
+          "notes": {
+            "official": "Shamash ({d}UTU) is the sun-god, kept as a name, as in atrahasis-woh. *Išid šamê* 'the base of heaven', the horizon.\n\n*Witnesses.* […]: the start of the line and the verb are lost; -ka ('you') survives at the end."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "sumerian-proper-name-transliteration-convention",
+            "divine-and-temple-names-akkadian-romanisation-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 19 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the start of the line and the verb are lost; -ka ('you') survives at the end.",
+          "cuneiform_confidence": "low"
+        },
+        {
+          "n": 20,
+          "refId": "ENUM-WOH-V:20",
+          "translit": "[...]-⸢x⸣-ti šu-tak-ṣi-ba-am-ma bi-ni ar-⸢x⸣ [...]-uš",
+          "cuneiform": "𒋾 𒋗𒋳𒍢𒁀𒄠𒈠 𒁉𒉌 𒅈 𒍑",
+          "i18n": {
+            "en": "[…] wane, and form […]."
+          },
+          "notes": {
+            "official": "*Šutakṣibamma* 'wane, grow less'; *bini* 'form' (imperative).\n\n*Witnesses.* […]: the line start is lost; after bi-ni ar-⸢x⸣ the rest is broken (King 1902 ar-[ . . ]-uš)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-witness-filtered-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 20 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the line start is lost; after bi-ni ar-⸢x⸣ the rest is broken (King 1902 ar-[ . . ]-uš).",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 21,
+          "refId": "ENUM-WOH-V:21",
+          "translit": "[...]-⸢x⸣ a-na ḫar-ra-an {d}UTU šu-tak-rib-⸢x⸣",
+          "cuneiform": " 𒀀𒈾 𒊏𒀭  𒋗𒋳𒆗",
+          "i18n": {
+            "en": "[…] draw near to the path of Shamash;"
+          },
+          "notes": {
+            "official": "*Ḫarrān Šamaš* 'the path of Shamash': as the moon wanes it approaches the sun. *Šutaqrib* 'draw near'.\n\n*Witnesses.* […]: the line start is lost."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "sumerian-proper-name-transliteration-convention",
+            "divine-and-temple-names-akkadian-romanisation-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 21 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the line start is lost.",
+          "cuneiform_confidence": "low"
+        },
+        {
+          "n": 22,
+          "refId": "ENUM-WOH-V:22",
+          "translit": "[...]-⸢KAM₂⸣ lu šu-tam-ḫu-rat {d}UTU lu ša₂-na-[...]",
+          "cuneiform": " 𒇻 𒋗𒌓𒋥  𒇻 𒃻𒈾",
+          "i18n": {
+            "en": "[…] day you shall be in opposition, and Shamash shall […]."
+          },
+          "notes": {
+            "official": "The same verb and form as V:18 (3rd fem. sg.; see the note there). At the end of the month it may denote the moon's meeting with the sun rather than opposition; the day number is lost.\n\n*Witnesses.* […]: the start is lost but for -⸢KAM₂⸣ (ordinal day); the end breaks after lu ša₂-na-."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "sumerian-proper-name-transliteration-convention",
+            "divine-and-temple-names-akkadian-romanisation-enuma-elish",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 22 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the start is lost but for -⸢KAM₂⸣ (ordinal day); the end breaks after lu ša₂-na-.",
+          "cuneiform_confidence": "low"
+        },
+        {
+          "n": 23,
+          "refId": "ENUM-WOH-V:23",
+          "translit": "[...]-ši-um ba-'-i u₂-ru-uḫ-⸢ša⸣",
+          "cuneiform": "𒅆𒌝 𒁀𒄿 𒌑𒊒",
+          "i18n": {
+            "en": "[…] going along her way,"
+          },
+          "notes": {
+            "official": "*Urḫaša* 'her way' is feminine as written; its referent is unclear (the moon-god is masculine). *Bāʾi* 'going'.\n\n*Witnesses.* […]: the line start is lost but for -ši-um."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 23 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the line start is lost but for -ši-um.",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 24,
+          "refId": "ENUM-WOH-V:24",
+          "translit": "[...]-⸢x⸣-tak-ri-ba-⸢ma⸣ di-na di-na",
+          "cuneiform": "𒋳𒊑𒁀 𒁲𒈾 𒁲𒈾",
+          "i18n": {
+            "en": "[…] draw near, and give judgment."
+          },
+          "notes": {
+            "official": "*Dīna dīnā* 'give judgment'.\n\n*Witnesses.* […]: the line start is lost but for -⸢x⸣-tak-ri-ba-⸢ma⸣."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "moon-phase-vocabulary-v-12-24-enuma-elish"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 24 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: the line start is lost but for -⸢x⸣-tak-ri-ba-⸢ma⸣.",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 25,
+          "refId": "ENUM-WOH-V:25",
+          "translit": "[...] ḫa-ba-la",
+          "cuneiform": " 𒁀𒆷",
+          "i18n": {
+            "en": "[…] wrongdoing."
+          },
+          "notes": {
+            "official": "*Ḫabālu* 'wrongdoing, violence'."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 25 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "cuneiform_confidence": "partial"
+        },
+        {
+          "n": 26,
+          "refId": "ENUM-WOH-V:26",
+          "translit": "[...] ⸢x⸣ ia-a-ti",
+          "cuneiform": "  𒅀𒀀𒋾",
+          "i18n": {
+            "en": "[…] me."
+          },
+          "notes": {
+            "official": "*Iāti* 'me'. The speech goes on beyond the pilot; V:27–158 are not translated here.\n\n*Witnesses.* […]: only a trace and ia-a-ti ('me') survive."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard"
+          ],
+          "witness_primary": "K.3567+K.8588 obv. 26 — Nineveh, Neo-Assyrian (Ashurbanipal library) — CT 13 pl. 22",
+          "textual_note": "[…]: only a trace and ia-a-ti ('me') survive.",
+          "cuneiform_confidence": "partial"
+        }
+      ]
+    }
+  ],
+  "editorial_questions": []
+}

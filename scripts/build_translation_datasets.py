@@ -166,7 +166,11 @@ def load_source_map(book_dir):
             d = json.load(open(f, encoding="utf-8"))
         except Exception:
             continue
-        for seg in d.get("verses") or d.get("paragraphs") or d.get("ayahs") or []:
+        units = list(d.get("verses") or d.get("paragraphs") or d.get("ayahs") or [])
+        # Mesopotamian source files nest their lines under segments / tablets.
+        for grp in (d.get("segments") or []) + (d.get("tablets") or []):
+            units.extend(grp.get("lines") or [])
+        for seg in units:
             rid = seg.get("refId")
             if not rid:
                 continue
@@ -231,7 +235,7 @@ def load_reference(book_slug):
     return ref_map, ver, lic, "ok"
 
 
-COMPOSITE_BOOKS = {"atrahasis-woh", "gilgamesh-woh", "adapa-woh", "baal-cycle-woh"}
+COMPOSITE_BOOKS = {"atrahasis-woh", "gilgamesh-woh", "adapa-woh", "baal-cycle-woh", "enuma-elish-woh"}
 FRAGMENT_BOOKS = {"book-of-enoch-woh", "jubilees-woh"}
 # Source layer failed verification against the edition it cites (2026-11-26);
 # every original line counts as reconstruction until re-sourced. See the
