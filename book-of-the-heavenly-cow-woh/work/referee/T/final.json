@@ -1,0 +1,1655 @@
+{
+ "referee": "T (Tutankhamun shrine referee, 2026-12-05; S-01..S-13 and W-panel read by two forks of the referee under the same brief, merged and checked here)",
+ "witness": "TUT: Tutankhamun, first (outermost) gilded shrine, Carter 207, JE 60664, interior south (S) and west (W); Burton photographs, Griffith Institute TAA i.3.24.26-30, 32-37 (working witness only; © Griffith Institute, not for reproduction)",
+ "inputs": [
+  "readings/tut-A/reading.json (forward)",
+  "readings/tut-B/reading.json (reverse)",
+  "referee/S1, S1b, S2b final.json (Seti I, parallel recension; used only to identify partly visible signs)"
+ ],
+ "direction": {
+  "verdict": "Reader A is right about the signs and the memo is right about the column order, for different reasons. On the whole S panel (S-left, S-top, scene, S-right) the birds, the hare, the vipers and the two standing figures face RIGHT. The columns are nevertheless read LEFT TO RIGHT: the text is retrograde. Text joins prove it: S-04 to S-05 \"rḫ.n=k | ꜣḫ?.w=sn\" and S-06 to S-07 \"r ꞽꜣ | nb.t n ḥfꜣw=k n.tt ꞽm r ḏd\" (= Seti 57-58), and S-15 to S-16 \"dd.w n=f Ḏḥwtꞽ | ꞽꜣw … pt\" (= Seti 91). Within a row of a quadrat the right-hand sign is read first. On the W panel, W-left (W-01-03) and W-top (W-04-18) face LEFT and read left to right (normal); W-right (W-19-21) faces RIGHT and reads right to left (normal): W-21 > W-20 > W-19 = Seti 62 > 63-64 > 64-67.",
+  "effect_on_order": "Column ids stay physical. The Cow text runs: S-01..S-13 (Seti 56-62) > W-21, W-20, W-19 (Seti 62-67) > S-25..S-37 (between Seti 67 and 91; not aligned column by column; ends with the king's prenomen) > S-14..S-24 (Seti 91-92). The scene captions and the vignette captions stand outside the running text; W-01..W-08 are royal framing and W-09..W-18 deity captions. Field reading_order gives this sequence.",
+  "evidence": [
+   "referee/T/crops/direction-S-scene.jpg (figures and caption birds face right)",
+   "referee/T/crops/direction-S-28-S-07.jpg (hare, vipers, birds face right)",
+   "referee/T/crops/direction-W-right.jpg (W-21 birds face right)"
+  ]
+ },
+ "recrop": "S-30..S-37: the map boxes are vertical but the incised dividers on TAA i.3.24.37 lean about 50-60 px to the right from top to foot, so at the top each box held its column in its left part plus a strip of the next. Re-cropped with a per-row lean correction (dividers top x = 240,480,710,940,1160,1390,1620,1870,2130; foot x = 300,540,770,1000,1230,1460,1690,1910,2140; y 480-3290): referee/T/crops/S-30-recrop.jpg ... S-37-recrop.jpg. Not shifted by a whole column. The boxes on photos 033-036 also include about 60 px of the right-hand neighbour but are not column-shifted.",
+ "notation": "signs: Gardiner codes in reading order (right sign of a row first, since signs face right on S), quadrats in parentheses; [x] one lost sign, [...] lost stretch, ? doubtful; T28 = the \"trapezoid with inner triangle\" (A) / \"bell-shaped sign\" / \"ARCH\" (B). translit: Leiden Unified, ꞽ for yod as in the Seti files, no restorations, [...] lost, ⸢⸣ damaged. decision: which reader the image supports. seti_parallel.cols empty = no column-level parallel claimed.",
+ "summary": {
+  "kinds": {
+   "cow-text": 57,
+   "illegible": 1,
+   "framing": 8
+  },
+  "confidence": {
+   "medium": 25,
+   "low": 37,
+   "high": 4
+  },
+  "decisions": {
+   "mixed": 32,
+   "B": 17,
+   "agreed": 9,
+   "A": 7,
+   "neither": 1
+  },
+  "framing": [
+   "W-01",
+   "W-02",
+   "W-03",
+   "W-04",
+   "W-05",
+   "W-06",
+   "W-07",
+   "W-08",
+   "S-37 foot (framing_foot)"
+  ],
+  "not_framing_note": "S-25 carries nswt nb tꜣ.wy <Nb-ḫprw-Rꜥ> inside a speech introduced by ḏd.ꞽn and runs on into text, so it is kept as cow-text (royal name substituted into the Cow text)."
+ },
+ "columns": [
+  {
+   "col": "S-01",
+   "kind": "cow-text",
+   "signs": "(I10 [x large damaged sign under the cobra, D46?] M17?) [x bird?] U36? N35 (R8 A40) Q3 N35 N35 G26 (X1 Z4) N35 (M17 S29) A26? (G17 D36?) N35 A1 D21 (Z1 U36) N35 G38 (D58 A40)",
+   "translit": "⸢ḏd⸣ [...] ⸢ḥm⸣ n nṯr pn n Ḏḥwtj nꞽs m⸢ꜥ⸣ n=ꞽ r ḥm n Gb",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     56
+    ],
+    "span": "Seti 56 \"ḏd.ꞽn ḥm n nṯr pn\" – 56 \"ḥm n Gb\" (first)"
+   },
+   "seti_units": [
+    "S2b 56-68 U1"
+   ],
+   "variants_vs_seti": [
+    "nṯr pn: shrine writes nṯr with A40 determinative (R8 A40), Seti (R8 Q3) without"
+   ],
+   "uncertain": [
+    "pos 1-3: cobra I10 clear; the large sign under it is damaged (figure-like strokes, D46? not secure); U36 identified with Seti col. 56 (Z1 U36) — crop referee/T/crops/S-01-top.jpg, referee/T/crops/S-01-03-top.jpg",
+    "A26 (man calling) after (M17 S29): seated man with raised arm, identified with Seti col. 56 (M17 S29 A26)",
+    "G17 + following small sign read (G17 D36?) = mꜥ, identified with Seti col. 56 (G17 ?)"
+   ],
+   "note": "Opening column of the S-left block: Re tells Thoth to summon Geb. Both readers saw C3/T7 or A40 at the nṯr group; the figure here is human (A40); contrast S-03 where the same group has an ibis-headed figure. A and B both missed the nꞽs/n=ꞽ r ḥm n Gb sequence (A read the G38 goose as G38?, B as G?).",
+   "reading_order": 1
+  },
+  {
+   "col": "S-02",
+   "kind": "cow-text",
+   "signs": "D21 (I10 D46) G1? [horizontal sign, D36?/D41?] [x] D54? (S38? [x]) [x tall dark sign] [arch/loop sign] [x] K?? N35 D54? W?? [x tall dark sign] [bar] [x dark bird] [striding legs, D54?] G1? N35 [x tall sign] D21 [...] N35 G38 A40?",
+   "translit": "r ḏd ꜣ? [...] n [...] r [...] n ⸢Gb⸣",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     56
+    ],
+    "span": "Seti 56 \"r ḏd\" – 56 \"ꞽw ꞽn r=f ḥm n Gb\" (second Gb)"
+   },
+   "seti_units": [
+    "S2b 56-68 U1"
+   ],
+   "variants_vs_seti": [
+    "Seti has ?bar D36 after ḏd; shrine has a large bird (G1?) before the bar"
+   ],
+   "uncertain": [
+    "upper half (D21 I10 D46) secure; middle stained (cols 2-3) — referee/T/crops/S-01-03-top.jpg",
+    "foot: long-necked goose G38 + seated god = Gb, identified with Seti col. 56 (G38 D58 A40) (second writing)"
+   ],
+   "note": "Mostly stained; content is the Seti 56 clause in which Geb is fetched in haste (ḥr-ꜥ.wy) and arrives. B is closer for the upper signs (D21 (I10 D36?) G1? D41?); A’s translit \"r ḏ? … n … r … n\" agrees in outline.",
+   "reading_order": 2
+  },
+  {
+   "col": "S-03",
+   "kind": "cow-text",
+   "signs": "(I10 D46 M17) (Z1? U36) N35 (R8 C3) Q3 N35 [hooked arch sign] [tall rounded stick] G1 [L-shaped base] [x] G43? Z1 [x] [...] [crossed-legs sign, D54?] [long bar] X1 G5? I14 Z3 V31 Z11 G17? [x x] [...]",
+   "translit": "ḏd.ꞽ ḥm n nṯr pn [...] ꜣ [...] w [...] t [...] =k ꞽm [...]",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     56,
+     57
+    ],
+    "span": "Seti 56 \"ḏd.ꞽn ḥm n nṯr pn\" (second) – 57 \"ꞽmy.wt=k\""
+   },
+   "seti_units": [
+    "S2b 56-68 U1",
+    "S2b 56-68 U2"
+   ],
+   "variants_vs_seti": [
+    "nṯr written R8 + ibis-headed seated god C3 (Seti R8 Q3); possibly a writing error or a play on Thoth, who is addressed in the episode",
+    "ḏd.ꞽn written (I10 D46 M17) with no visible n (Seti (I10 D46)(M17 curl)); probably for ḏd.ꞽn",
+    "ḥfꜣw group: shrine [bar] X1 G5? before I14 (Seti (D2 Z1) I9 (V28 X1 G43) I14)"
+   ],
+   "uncertain": [
+    "C3: ibis head with long curved beak clear — referee/T/crops/S-01-03-top.jpg",
+    "arch sign + G1 + L-base identified with Seti col. 56 \"?box (G1 ?base) G43\"",
+    "snake I14 drawn as a looped undulating line over Z3 — referee/T/crops/S-03-low.jpg",
+    "bird after Z11 taken as owl G17 (frontal round head)"
+   ],
+   "note": "Upper third clear, middle stained. A’s \"long-bodied cobra… over a seated figure\" = I10 over D46 M17; both readers misread the ibis-headed C3 (B: C3? correct).",
+   "reading_order": 3
+  },
+  {
+   "col": "S-04",
+   "kind": "cow-text",
+   "signs": "G17 [x] [bar, D36?] V31 I1 A2 N35 O34 N35 (Z1 [Π] Z1) N35 A1 G17 [bar, D36?] [x dark, E34?] N35 A1 [x] (G43 M17) T28 D21 D21 Aa1 Y1 N35 V31 G25?",
+   "translit": "m [...] =k ꜥšꜣ [...] n sn n=ꞽ m [...] n=ꞽ [...] ꞽw ẖr r ḫ(r) rḫ.n=k ꜣḫ?",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     57
+    ],
+    "span": "Seti 57 \"… ꜥ=k ꜥšꜣ\" – 57 \"rḫ.n=k\" (+ ꜣḫ?)"
+   },
+   "seti_units": [
+    "S2b 56-68 U2"
+   ],
+   "variants_vs_seti": [
+    "sn written O34 N35 (door-bolt s) where Seti has S29 N35",
+    "plural strokes written Z1 + Π-shaped sign + Z1 (Seti Z3)"
+   ],
+   "uncertain": [
+    "recumbent creature = lizard I1 (ꜥšꜣ), identified with Seti col. 57 I1",
+    "dark sign before N35 A1 (wn=ꞽ) not visible; E34 expected from Seti col. 57 but not seen — left as [x]",
+    "last sign: small low bird with crest, G25? — referee/T/crops/S-04-05-join.jpg (left)"
+   ],
+   "note": "\"bar with knob\" of both readers = O34. B is closer in sign sequence; A’s Π-sign and N35 Z1 observations confirmed.",
+   "reading_order": 4
+  },
+  {
+   "col": "S-05",
+   "kind": "cow-text",
+   "signs": "F12? Y1 Z1 Z1 Z1 O34 N35 (Z1 [Π] Z1) D4 D21 V31 T28 D21 M8 G1 O34 D54? [x crack] (G43? D58?) N35 [x x] X1 A40? B1? W24 W24 W24 N35 N35 (A40? M17?) [basket with object, V31?] V30? N35",
+   "translit": "wsr? .w=sn ꞽr=k ẖr r šꜣs [...] n [...] t [...] Nw [...] k? n",
+   "decision": "B",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     57
+    ],
+    "span": "Seti 57 \"ꜣḫ.w=sn\" – 57 \"ḏd=k n=f\""
+   },
+   "seti_units": [
+    "S2b 56-68 U2"
+   ],
+   "variants_vs_seti": [
+    "Seti (G25 Aa1) Y1 Z3 \"ꜣḫ.w\": shrine has a head-on-neck sign (F12?) before Y1 Z3 — possible wsr.w for ꜣḫ.w, unless G25 ends S-04",
+    "Seti D21 after T28 X1: shrine T28 D21 without X1 (\"ẖr r šꜣs\" for \"ẖr.t r šꜣs\")",
+    "s of šꜣs written O34 (Seti S29)",
+    "Nw written W24 W24 W24 + N35 N35 (Seti adds N1 and three N35)"
+   ],
+   "uncertain": [
+    "top sign: head on a neck with tall ears, F12?; profile unclear — referee/T/crops/S-04-05-join.jpg (middle)",
+    "D54 after O34 is a humped sign, identified with Seti col. 57 (S29 D54)",
+    "foot: stacked basket signs not identified; ḏd=k n=f of Seti not visible as such — referee/T/crops/S-05-foot.jpg"
+   ],
+   "note": "Upper two thirds clear. B reads this column best (F12?, D21 D21 V31 T28, M8 G1 O34, W24×3); A misses M8 and T28.",
+   "reading_order": 5
+  },
+  {
+   "col": "S-06",
+   "kind": "cow-text",
+   "signs": "A47 G1 [x, Z7? bier?] Z11 G17 (Z1 X1) [pointed bar] (Z1 G40?) N35 N35 N35 I14 Z3 V28 N35 [x, D36?] T28 D21 X1 D4 Y3 [box with inner lines] Z3 N35 V31 D21 (M17 G1) [recumbent sign at foot]",
+   "translit": "sꜣw [...] ꞽm [...] t [...] mw ḥfꜣw ḥn[ꜥ] ẖr.t ꞽr.t zš [...] n=k r ꞽꜣ [...]",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     57,
+     58
+    ],
+    "span": "Seti 57 \"sꜣw\" – 58 \"r ꞽꜣ.t\""
+   },
+   "seti_units": [
+    "S2b 56-68 U2",
+    "S2b 56-68 U3"
+   ],
+   "variants_vs_seti": [
+    "mw written N35 N35 N35 in both; Seti adds N16 tꜣ group before it — shrine has [pointed bar] (Z1 G40?) there, tꜣ not secured",
+    "Y3 (palette) for zš as in Seti; shrine adds a box with inner lines after Y3 (Seti Z3 only)"
+   ],
+   "uncertain": [
+    "top: seated herdsman with staff A47 (sꜣw), identified with Seti col. 57 A47 — referee/T/crops/S-06-head.jpg",
+    "Y3: tall round-topped palette with water-pot attached (A: \"tall round-topped loop with small pot\"; B: \"tall rounded sign with round object\")",
+    "sign after V28 N35 lost in crack; D36 (ꜥ of ḥnꜥ) expected from Seti col. 58 but not visible"
+   ],
+   "note": "S-06→S-07 continuity (r ꞽꜣ.t | nb.t n ḥfꜣw) confirms the left-to-right column order. A and B agree on most signs; neither identified A47 or Y3.",
+   "reading_order": 6
+  },
+  {
+   "col": "S-07",
+   "kind": "cow-text",
+   "signs": "V30 X1 N35 V28 I9 G1 X1 I14 Z3 V31 N35 (X1 X1) (G17 M17) D21 I10? [x dark] [two signs, D58? D46?] G17 G? [box with raised ends] (Z1 [x] Z1) [long rounded bar] N35 Z3 A2? G? Z7?",
+   "translit": "nb.t n ḥfꜣ.t ḥfꜣw=k n.tt ꞽm r ḏ⸢d⸣ [...] m [...] n [...]",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     58
+    ],
+    "span": "Seti 58 \"nb.t n ḥfꜣw=k\" – 58 \"=tn\""
+   },
+   "seti_units": [
+    "S2b 56-68 U3"
+   ],
+   "variants_vs_seti": [
+    "nb.t written V30 X1 (Seti V30 alone)",
+    "ḥfꜣw written V28 I9 G1 X1 + I14 Z3 (Seti V28 ?box-on-arch G43 I14 Z3)",
+    "n.tt written N35 X1 X1 (Seti N35 X1 Z4, n.tꞽ)"
+   ],
+   "uncertain": [
+    "I9 lies horizontally (A: \"thin horizontal sign with head at right\"; B: I9) — yes I9",
+    "long curved sign after D21 taken as cobra I10 (ḏd), identified with Seti col. 58 (I10 D46); the hand is not visible",
+    "the A47 of Seti \"ḏd sꜣw\" is not visible (dark patch); lower half faint"
+   ],
+   "note": "Top half clear and decisive for retrograde order. A and B agree on the top; foot uncertain in both.",
+   "reading_order": 7
+  },
+  {
+   "col": "S-08",
+   "kind": "cow-text",
+   "signs": "D36? (S39? D36? V28) D36? Aa1 X1 Y1 Z3 V30 X1 D21 Aa1 Y1 O34 N35 Z3 N35 [x] G1? A2 [arrow-ended bar] [box] G? (M44 M44?) [bar] G17 V30? V30 G43?",
+   "translit": "[...] ḥ [...] ḫ.t nb.t r ḫ rḫ=sn n [...] ꜣ? [...] m nb [...] w?",
+   "decision": "B",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     58,
+     59
+    ],
+    "span": "Seti 58 \"ḥ… ꜥb\" – 59 \"ꜥ=k wꞽ\""
+   },
+   "seti_units": [
+    "S2b 56-68 U3",
+    "S2b 56-68 U4"
+   ],
+   "variants_vs_seti": [
+    "ḫ.t nb.t written Aa1 X1 Y1 Z3 V30 X1 (Seti X1 Y1 Z1 V30 X1)",
+    "rḫ=sn with O34 for s (Seti O34 too: agreed)"
+   ],
+   "uncertain": [
+    "the L-shaped signs at the top read D36? (both readers: D58?/D41?) — identified with Seti col. 58 (D36 D58)(D36 Aa1?)",
+    "arrow-ended bar identified with Seti col. 58 ?arrow-bar",
+    "two small triangles (M44?) on bars and the following owl: no secure Seti counterpart; Seti 58 end has D36 Y1 U38 (mḫꜣ)"
+   ],
+   "note": "B sees the Aa1/Y1 groups (A has N5?/Aa1 and \"long bar\"); B preferred.",
+   "reading_order": 8
+  },
+  {
+   "col": "S-09",
+   "kind": "cow-text",
+   "signs": "A1? G43? [stand sign, D58?] N35 N5? A2? N35 [x] N35 Z3? G17? [x] V30? T28 D21 X1 (M17 D21) T28? [...] [bar] [bar] [bar] N35 N35 [x] X1 E34 N35 N35 [x] [strokes] G17 Z1?",
+   "translit": "ꞽ? wbn? ꞽ n [...] n [...] m? [...] ẖr.t ꞽr? ẖr [...] n n [...] t wn n [...] m",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     59
+    ],
+    "span": "Seti 59 \"wbn=ꞽ n=sn\" – 59 \"wn=k tf tꜣ pn\""
+   },
+   "seti_units": [
+    "S2b 56-68 U4"
+   ],
+   "variants_vs_seti": [
+    "wn=k: shrine E34 N35 N35 (Seti E34 N35 V31) — second N35 uncertain"
+   ],
+   "uncertain": [
+    "ring sign at top read N5? (A: W24?/V9?, B: V9?) — wbn identified with Seti col. 59 (G43 D58) N35 (N5 A1)",
+    "T28 groups identified with Seti col. 59 T28 D21 X1 D21 (M17 T28)",
+    "foot partly stained"
+   ],
+   "note": "Seated figure at top holds a stick (A: A24?/A2?); taken as A1/A2 (ꞽ). Low confidence throughout.",
+   "reading_order": 9
+  },
+  {
+   "col": "S-10",
+   "kind": "cow-text",
+   "signs": "[bar with bent end] [rectangle with inner horizontal lines] N35 (A40? S38?) [x stain] G1? G1? [small recumbent sign] G1? T28 D21 X1 D21 N35 [stepped sign] G43? N35? V28 [x] G1? (M17 M17) G43? A2 [...]",
+   "translit": "[...] n [...] ꜣ? ꜣ? [...] ẖr.t r n [...] w? n? ḥ [...] ꞽꞽ w? ꞽ [...]",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     59
+    ],
+    "span": "Seti 59 \"sꜣw.tw ẖr.t r n … nw ḥkꜣ ꞽꞽw=ꞽ r\""
+   },
+   "seti_units": [
+    "S2b 56-68 U4"
+   ],
+   "variants_vs_seti": [
+    "seated figure with a hooked staff (S38?) where Seti 59 has (W24? G43) (V28 N35) D28 G1 — ḥqꜣ for ḥkꜣ? not secure"
+   ],
+   "uncertain": [
+    "rectangle with inner lines and \"stepped sign\" identified with Seti col. 59 ?stepped",
+    "T28 D21 X1 D21 secure (A: trapezoid D21 X1? D21; B: bell-shaped D21 X1 D21)",
+    "top register under a dark stain"
+   ],
+   "note": "B gives the better sequence (T28 D21 X1 D21 N35); the stain across cols 10-11 hides the upper quarter.",
+   "reading_order": 10
+  },
+  {
+   "col": "S-11",
+   "kind": "cow-text",
+   "signs": "D21 Aa1 (M17? [tall hatched sign]) [...] G1? D21 D21 D21 N35 ([tall crook] Z2) G17 [bar, D36?] V31 V28 [x, D28?] G1 [x] A2 A? G17 [bar, D36?] I9 G17 [x] [bars] V30? D21",
+   "translit": "r ḫ [...] r r r n [...] m [...] =k ḥ[...] ꜣ [...] m [...] f m [...] nb? r",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     60
+    ],
+    "span": "Seti 60 \"rḫ.w r(ꜣ).w=sn\" – 60 \"ꞽm ḏd=f … ꜥ=k ꞽr\""
+   },
+   "seti_units": [
+    "S2b 56-68 U5"
+   ],
+   "variants_vs_seti": [
+    "Seti (Y1 Z3)(D21 Z3) for rḫ.w rꜣ.w; shrine has a run D21 D21 D21 N35 there — spelling of rꜣ.w not secured"
+   ],
+   "uncertain": [
+    "circle under D21 is plain (Aa1 or N5); A: N5, B: N5? — read Aa1 for rḫ, identified with Seti col. 60 Aa1?",
+    "ḥkꜣ.w: V28 + G1 + A2 seen; D28 not visible"
+   ],
+   "note": "Both readers have the same skeleton (D21 N5 … D21 D21 D21 N35 … G17 … V31 … I9 G17 … V30 D21).",
+   "reading_order": 11
+  },
+  {
+   "col": "S-12",
+   "kind": "cow-text",
+   "signs": "D58? G1? [...] S40? A2 [x] (G? M23?) [bar with hooked end] V31 G1 R4 N35 [x small] L1 X1? G1? [x] G? A40? G1 G5? [x] [bars] D21 D21",
+   "translit": "b? [...] [...] =k ꜣ ḥtp n ḫpr [...] ꜣ [...] r r",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     60,
+     61
+    ],
+    "span": "Seti 60 \"wḏ ꞽw … ꜥ=k ḥtp n ḫpr\" – 61 (start)"
+   },
+   "seti_units": [
+    "S2b 56-68 U5"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "R4 (ḥtp) on a mat: B \"ARCH?\", A \"Π-shaped sign on a base\" — identified with Seti col. 60 R4",
+    "L1 scarab clear (both readers)",
+    "top register under the cols 10-12 stain"
+   ],
+   "note": "Anchored by ḥtp n ḫpr (Seti 60). Upper third mostly lost.",
+   "reading_order": 12
+  },
+  {
+   "col": "S-13",
+   "kind": "cow-text",
+   "signs": "[bar] D58? O34? [bar] D58? (O4? G38?) G39? (W? Z1) N35 N35 A19? D21 N35 (D21? M36?) [bar] G17 V28? [x] [box] D54? G1 G? A2 [x] N35 [x] Z11 (G43? Z3) F32? (X1 Z3) [...] N35 Z3",
+   "translit": "[...] zꜣ? [...] n n [...] r n r ḏr? [...] m [...] n [...] ꞽm(y)w ẖ.t [...] n",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     61,
+     62
+    ],
+    "span": "Seti 61 \"zꜣ=k Wsꞽr?\" – 62 \"ꞽmy.w ẖ.t=sn\""
+   },
+   "seti_units": [
+    "S2b 56-68 U5",
+    "S2b 56-68 U6"
+   ],
+   "variants_vs_seti": [
+    "Seti 61 Wsꞽr (D4 Q1 A40) not identified on the shrine; the shrine has a lugged jar (W-sign) + Z1 in that area"
+   ],
+   "uncertain": [
+    "pintail/sparrow G39 (zꜣ) small bird near top, identified with Seti col. 61 G39",
+    "\"T-stem\" group read M36 (ḏr), identified with Seti col. 62 D21 M36 D21",
+    "bar with knob at right = belly F32 (ẖ.t), identified with Seti col. 62 F32? X1 Z3"
+   ],
+   "note": "Ends at Seti 62 \"ꞽmy.w ẖ.t=sn\", i.e. just before \"ḏd.ꞽn ḥm n nṯr pn nꞽs n=ꞽ Ḏḥwtꞽ\", which should open the S-top strip (S-14/15: \"… n=f Ḏḥwtj\"). The block therefore ends at a sentence boundary.",
+   "reading_order": 13
+  },
+  {
+   "col": "S-14",
+   "kind": "illegible",
+   "signs": "[...] [x tall faint sign] [...]",
+   "translit": "[...]",
+   "decision": "agreed",
+   "confidence": "high",
+   "seti_parallel": {
+    "cols": [
+     "90?"
+    ],
+    "span": "end of Seti 90 (\"sd=f ḥr tꜣ\"?) if the strip begins with Seti 91 in S-15; not verifiable"
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "abraded almost blank; a faint tall sign mid-column only (A: M13?/M17?, B: S40?); not identifiable (crop referee/T/crops/S-15-16.jpg shows the S-14/S-15 divider; S-14 is the column at photo 035 x 673-931)"
+   ],
+   "note": "First column of the top strip in reading order. S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 30
+  },
+  {
+   "col": "S-15",
+   "kind": "cow-text",
+   "signs": "(M44?/X8? G43?) N35 I9 (G26 R12) (Z4 X1)",
+   "translit": "⸢dꞽ?⸣ ⸢w?⸣ n=f Ḏḥwtꞽ",
+   "decision": "B",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 \"dd n=f Ḏḥwtꞽ\""
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [
+    "dd.w written with one tall cone (X8?/M44?) + bird (G43?) where Seti 91 has D37 D37 G43",
+    "Ḏḥwtꞽ written (G26 R12)(Z4 X1): Seti 91 (G26 Z3?)"
+   ],
+   "uncertain": [
+    "top quadrat: tall cone with an inner line at right (read first in this right-facing text) beside a round-bodied bird; A M44?, B M44; it may be X8 (dꞽ) - crop referee/T/crops/S-15-16.jpg",
+    "the ibis stands on the R12 standard (B) - A left the pole undetermined",
+    "bottom: two short strokes and X1 beside the foot of the standard; read as the Z4 X1 of Ḏḥwtꞽ"
+   ],
+   "note": "Identified by the run \"dꞽ.w n=f Ḏḥwtꞽ\" + S-16 \"ꞽꜣw … pt\" = Seti 91 opening (S2b gist: \"to whom Thoth gives praise\"). S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 31
+  },
+  {
+   "col": "S-16",
+   "kind": "cow-text",
+   "signs": "(A30? [tall staff] [x stained]) N1 (S34 [horseshoe-shaped loop]) (Q3 [X1 crossed by a slanting stick]) N1",
+   "translit": "⸢ꞽꜣw?⸣ [x] pt? ꜥnḫ [x] pt",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 \"ꞽꜣw … ꜥnḫ ḥ p.t\""
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [
+    "ꞽꜣw written A30 + tall staff with no M17 G1 G43 X1 phonetic group (Seti (M17 G1)(G43 X1)(A30 notched-stick Z3))",
+    "an extra N1 before (S34 …): Seti has (V28 S34) (Q3 X1) N1 only",
+    "horseshoe loop beside S34 where Seti has V28: identified with Seti col. 91 as the same slot, sign not V28-shaped"
+   ],
+   "uncertain": [
+    "top: a standing man with arm raised (A30?) and a tall staff, partly under stain; B \"A?? S38?\", A \"standing figure holding an object\" - crop referee/T/crops/S-15-16.jpg",
+    "B reads two ꜥnḫ: the left sign is only a horseshoe loop with a short bar, no shaft visible; recorded as unidentified, not as a second S34",
+    "the sign under it: a small dome/X1 crossed by a slanting stick, unidentified"
+   ],
+   "note": "Seti 91 = (A30 notched-stick) (V28 S34) (Q3 X1) N1; the shrine has the same frame. S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 32
+  },
+  {
+   "col": "S-17",
+   "kind": "cow-text",
+   "signs": "[round jar on a ring stand, W?/or D2?] D21 [long bar] D37? [long bar] Z7? N35 [x]",
+   "translit": "[...] r [...] dꞽ? [...] w? n [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 \"ḥr=f … n=f Šw\" (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top sign: a round-bodied vessel on a ring foot (A: vessel on stand; B: W??); a frontal face D2 is not excluded - crop referee/T/crops/S-17-18.jpg",
+    "L-shaped bar with a small cone at its right end: read D37 (forearm giving a loaf), as in S-19; A read D58 + M44, B D41? + M44?",
+    "the coil: Z7 (A) rather than V1 (B)",
+    "top sign identified with Seti col. 91 (D2 D21 I9 \"ḥr=f\" follows pt there) as possibly D2; the shrine shows a round vessel-like outline"
+   ],
+   "note": "S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 33
+  },
+  {
+   "col": "S-18",
+   "kind": "cow-text",
+   "signs": "(R8 [crook with a spiral top, S39?] C3) D41?/D58? [x] N35 V31? D41?/D58?",
+   "translit": "nṯr? [x] ⸢Šw? / Ḏḥwtꞽ?⸣ [x] n k? [...]",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 \"n=f Šw ꜥ.wy=fy\" (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top: the seated figure has a long down-curving ibis bill (C3, as B suggests \"Ḏḥwtj?\"); A took it for a stick with a spiral top beside A40 - crop referee/T/crops/S-17-18.jpg",
+    "U-shaped container with an inner dot: V31? (B) - A \"U-shaped container\"",
+    "the curved element on the seated god's head may be Shu's feather H6 (Seti 91 has (H6 G43) A40 at this point) rather than an ibis bill (C3); identified with Seti col. 91, low"
+   ],
+   "note": "S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 34
+  },
+  {
+   "col": "S-19",
+   "kind": "cow-text",
+   "signs": "V31 (Z1 Z7) D37? ([bird] R8?) [hatched sign] [x] ([tall rectangle] Z1?) [tall dark sign] [...]",
+   "translit": "k [x] w? dꞽ? [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 middle (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "coil after Z1: Z7 (A Z7?/V1?, B V1) - crop referee/T/crops/S-19-20.jpg",
+    "L-bar with cone: D37 (A: D58 M44?, B: D41? M44?)",
+    "lower third stained; B saw a hatched sign and a tall rectangle, confirmed"
+   ],
+   "note": "S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 35
+  },
+  {
+   "col": "S-20",
+   "kind": "cow-text",
+   "signs": "G36 D21 (Z1 Z1 Z7) [long bar with a knob] (Z7 [crescent/bowl]) ([kneeling man, arms forward] [flat sign]) [long bar with a knotted end]",
+   "translit": "wr r [...] w [...]",
+   "decision": "A",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 middle (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "coils read Z7 (A) not V1 (B) - crop referee/T/crops/S-19-20.jpg",
+    "G36 swallow (both)"
+   ],
+   "note": "S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 36
+  },
+  {
+   "col": "S-21",
+   "kind": "cow-text",
+   "signs": "([x] F35) D2 (X1 N1) (R8 R8 [falcon head on a curved post]) [x x stain] (Z1 Z1 Z1) N1",
+   "translit": "[...] nfr ḥr t? pt nṯr nṯr? [...] pt",
+   "decision": "B",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 \"… m-ꜥ nṯr.wy … ꞽꜣb.t n.t p.t\" (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top left: a small dome-shaped sign over F35 (A: F35 under a small dome; B: fan-like sign + F35?) - crop referee/T/crops/S-21-22.jpg",
+    "third sign of the middle group is a falcon head on a curved post, not A40 (B) nor M17 (A)",
+    "stain across the middle (2-3 signs lost)"
+   ],
+   "note": "S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 37
+  },
+  {
+   "col": "S-22",
+   "kind": "cow-text",
+   "signs": "(R8 R8 A40?) Z1 [x stain] D21 [long bar, curved end] [x] (Z1 Z1 Z1 [loop crossed by a slanting stroke] Z7)",
+   "translit": "nṯr nṯr? [...] r [...] w",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     "91"
+    ],
+    "span": "Seti 91 \"nṯr.wy\" (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U10"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top: two flags R8 R8 (B), not two reeds M17 M17 (A) - crop referee/T/crops/S-21-22.jpg",
+    "loop sign at the foot unidentified (A loop with diagonal stroke, B loop sign)"
+   ],
+   "note": "S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 38
+  },
+  {
+   "col": "S-23",
+   "kind": "cow-text",
+   "signs": "[long rectangle, N37?/O39?] (Z3 [small jar] X1) (I10 D46) N5 D21 O34 N35 Z3",
+   "translit": "[...] t ḏd ⸢Rꜥ?⸣ r s n [...]",
+   "decision": "B",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     "92"
+    ],
+    "span": "Seti 92 \"(I10 D21 N5?) D21\" area (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U11"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "the cobra lies over a horizontal hand: (I10 D46) ḏd (B \"I10 D36?\"); A read I10 alone - crop referee/T/crops/S-23-24.jpg",
+    "N5: sun disc (Rꜥ or rꜥ \"day\")",
+    "bar with central knot = O34 (B)",
+    "cobra + N5 + D21 recalls Seti 92 (I10 D21 N5?) D21; the shrine has D46 under the cobra"
+   ],
+   "note": "S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 39
+  },
+  {
+   "col": "S-24",
+   "kind": "cow-text",
+   "signs": "(Z7 [plant with curled top and two leaves] Z7) ([inverted-U, V20?] Z1 Z1) D21 [long horizontal sign with forked end] D4 [lens-shaped eye with a hooked stroke] W24 W24 W24 [long bar, curved end]",
+   "translit": "w [...] w [...] r [...] ꞽr [...] nw nw nw [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [
+     "92"
+    ],
+    "span": "Seti 92 (block-level)"
+   },
+   "seti_units": [
+    "S2b 84-95 U11"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top coils: Z7 (A) - B read them as numerals V1 (100) round a lotus M12 (1000) and V20 Z1 Z1 (12), giving a number; the image cannot exclude a numeral group, so both readings stay open - crop referee/T/crops/S-23-24.jpg",
+    "the plant is not clearly M12: stem with a curled top and two basal leaves",
+    "D4 eye with pupil (B D4?) vs A \"eye-like sign\"; next sign a lens with a hooked tail at left, unidentified"
+   ],
+   "note": "Last column of the strip in reading order. S-top strip (S-14..S-24): short retrograde columns above the two-figure scene. S-15/S-16 closely match the opening of Seti 91 (\"dd.w n=f Ḏḥwtꞽ ꞽꜣw … pt\"), so the strip is the Thoth/Shu invocation, Seti 91 and probably 92, read AFTER the S-right block (W-19 ends at Seti 67; S-right lies between). Column spans after S-16 are block-level only.",
+   "reading_order": 40
+  },
+  {
+   "col": "S-25",
+   "kind": "cow-text",
+   "signs": "(I10 D46) (M17? Z7?) [x stain] [long sign with a head at one end] ([seated figure] U36?) (M23 X1) N35 V30 N16 N16 Z4 <N5 L1 Z2 V30> (G1? M17) D21 N5 V30 D21 N35 N35 (R8 A40) Z1? Q3 [bird] [large damaged sign]",
+   "translit": "ḏd.⸢ꞽn⸣ [...] ⸢ḥm?⸣ nswt nb tꜣ.wy <Nb-ḫprw-Rꜥ> ꜣ? ꞽ r rꜥ nb r n n nṯr p[n?] [...]",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [
+    "The king's prenomen stands inside the Cow text (cf. Seti 19/21 \"ḥm n nswt-bꞽty <Rꜥ>\"); recension variant if the formula is the same, not verifiable"
+   ],
+   "uncertain": [
+    "ḏd: cobra with the hand D46 at right (both readers I10); the group under the cobra (M17 + curl) is the ꞽn of Seti's (M17 ?curl) writing of ḏd.ꞽn - crop referee/T/crops/S-25-top.jpg",
+    "nswt: M23 + X1 + N35 (A: M23 X1 / L2?; B X1 M26?); no bee L2 visible, so nswt not nswt-bꞽty",
+    "cartouche N5 L1 Z2 V30 = Nb-ḫprw-Rꜥ (both); B read it in the opposite order",
+    "after the cartouche: bird + M17 (A G5?/G39?, B G43?) - crop referee/T/crops/S-25-lower.jpg"
+   ],
+   "note": "Not a framing column: the titulary is embedded in a speech introduced by ḏd.ꞽn and the column runs on into text (\"r rꜥ nb\", \"nṯr pn\"). First column of the S-right block. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 17
+  },
+  {
+   "col": "S-26",
+   "kind": "cow-text",
+   "signs": "E34? N35 N35 [lugged jar on a foot, W?] D21 N37? I9 (G1? Q3) W24 V31 [hourglass sign, Z9?/Aa?] O34? (Z7? D58?) N35 I9? (Z1 G5?) [bird] G17 [x] [bird] D58? [flat sign] N37? D21 [large bird] [T-shaped sign] W24 V31 Z1",
+   "translit": "wn? n n [...] r š? f ꜣp? nw=k [...] s? [...] n f? [...] m [...] r [...] nw=k [...]",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top sign under the stain: hare E34 (B); A \"lying animal\" - crop referee/T/crops/S-25-27-top-view.jpg",
+    "I9 vs I14 before (Z1 G5?): unsettled",
+    "the L-bar is read D58 (b) by A, D41 by B; on this hand the vertical stroke is short (an elbow?) - left as D58?"
+   ],
+   "note": "S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 18
+  },
+  {
+   "col": "S-27",
+   "kind": "cow-text",
+   "signs": "D21 D58? ([bird] N5) ([seated sign] Z1) [flat bar] (R8? Aa1) (Z3 X1) I9 (M17 [hatched tall sign] V28) (Z3 X1) I9 G17 ([open box] V28) (Z7 [x]) (Z1 D54? Z9?) [x] ([seated figure]) (Z1 [bird]) (V30 [stand]) ([hatched tall sign] [bird]) W24 V30 N35 ([tall hooked staff with a knob and cross-bar near its foot] Z9) X1 ([ibis without standard] [small footed pot]) (Z7 Q3?)",
+   "translit": "r b? [...] ⸢nṯr?⸣ ḫ [...] t=f ꞽ[...] ḥ [...] t=f m [...] ḥ w [...] nb [...] nw nb n [...] t [ibis] pw?",
+   "decision": "A",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [
+    "\"[ibis] pw\" at the foot (Z7 + box for pw) where Seti 71/72 write (Q3 G43) \"pw\": w written Z7 on the shrine"
+   ],
+   "uncertain": [
+    "(Z3 X1) I9 twice: both readers - crop referee/T/crops/S-27foot-S-28head.jpg",
+    "the tall hooked staff with knob and cross-bar recurs at the top of S-28; unidentified (A \"inverted-U loop with knob\", B \"loop on stand\")",
+    "ibis: G26-type bird standing on the ground, no standard (A G26A?, B G26?)",
+    "identified with Seti col. 71/72: the ibis + pw group, low"
+   ],
+   "note": "S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 19
+  },
+  {
+   "col": "S-28",
+   "kind": "cow-text",
+   "signs": "([tall hooked staff with knob and cross-bar] N5) X1 T28 N35 E34 N35 N35 I9 N5 M17 M17 ([bent bar] [bird] Z3) [long bar, curved end] D21 [two rods joined, knobbed] (A40? A2?) Z3 R8 R8 R8 [x] (D21? G26A?) ([seated figure with wig] M44?) (Z1 Z1) [flat bar] (N5? G5?) [x] [...] [bird] (X1 N5?) [flat bar] Z3 V30 [bird, head lost]",
+   "translit": "[...] ⸢Rꜥ?⸣ t ẖr n wnn=f Rꜥ? ꞽꞽ [...] r [...] nṯr.w [...] t [...] nb [...]",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [
+    "\"ẖr … wnn=f\" where Seti 74 has \"wnn=k ẖr r\" (E34 N35 N35 V31 T28 D21 D21): suffix =f for =k and different word order, if the passages correspond"
+   ],
+   "uncertain": [
+    "T28: the \"arch on a base\" of both readers (A R4??, B ARCH) is the butcher's block T28 - crop referee/T/crops/S-27foot-S-28head.jpg",
+    "E34 N35 N35 I9 = wnn=f (both); A had \"wn n n f\"",
+    "two tall reeds M17 M17 after N5 (A: M17 + tall round-topped sign)"
+   ],
+   "note": "S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 20
+  },
+  {
+   "col": "S-29",
+   "kind": "cow-text",
+   "signs": "([slanted tool sign] Z1) [square with inner sign] N35 D21 [jar with crenellated rim] D21 I9 (I10 T30? Z1) [x] N35 ([portico/Π-sign] [Π-sign]) ([box with inner lines] [tall sign]) N35 G5? [bird] [...] N35 N35 S34 N5? D21 ([rectangle] Z1) D4? N5? [x] [two tall posts] D58? D58? (G1? Z1 Z1)",
+   "translit": "[...] n r [...] r=f ḏ [...] n [...] n [...] n n ꜥnḫ Rꜥ? r [...] ꞽr? Rꜥ? [...] b? b? [...]",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "D4 vs N5 near the foot: B D4? N5?, A D21 N5?/Aa1 - view referee/T/crops/S-28-29-view.jpg",
+    "the ibis-like bird of A in the middle is not clear on the photo"
+   ],
+   "note": "S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 21
+  },
+  {
+   "col": "S-30",
+   "kind": "cow-text",
+   "signs": "[...] N35 ([dark box] Z1 Z1) [flat sign] (F34 F34) F34 O34? N35 Z3 (D58 M44?) Z9 [x x] G5? [triangle on a base] [x] (Z1 F34?/W14?) [funnel sign] [bar on a stand] (Z1 X1) [x] [scarab? L1] D21 N35 [flat curled sign] [bar] (Z9? [tall hooked staff] X1) Q3? G1? G17? Q3 X1 Z3 [...]",
+   "translit": "[...] n [...] ꞽb ꞽb ꞽb s? n [...] b? [...] ꞽb? [...] t [...] ḫpr? r n [...] t p [...] m? pt [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "three heart-vessels F34 (A); B read the first two as jars W?? - photo 037 re-crop referee/T/crops/S-30-recrop.jpg",
+    "the scarab (A) under damage: B \"A??\"",
+    "the tall hooked staff with knob again (cf. S-27, S-28) - A \"tall inverted-U loop\", B \"tall inverted-J\""
+   ],
+   "note": "The map crop was shifted right (text in its left part); read from the lean-corrected re-crop. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 22
+  },
+  {
+   "col": "S-31",
+   "kind": "cow-text",
+   "signs": "M17? D21 (U38 [hanging pan]) V30 (M17? [domed sign]) [flat bar] D21 N5 [flat bar] (Z1 T7?/T3?) D46? G5?/G1? [x] A2?/A40? (Z1 Z1 [x]) ([tall rectangle] [beehive-shaped sign]) (M17 [tall sign]) G43? D21 Z1 [flat sign] (G1? A?) [rectangle with inner lines] [...]",
+   "translit": "ꞽ? r mḫꜣ.t? nb ꞽ? [...] r Rꜥ [...] d? [...] ꞽ [...] w r [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "U38 balance: post, cross-beam and hanging pan (A U38?, B U38?) - re-crop referee/T/crops/S-31-recrop.jpg",
+    "the balance also occurs twice in Seti 94 (mḫꜣ.t) and at the end of Seti 58; neither position fits the block order, so no alignment is drawn from it"
+   ],
+   "note": "Read from the lean-corrected re-crop. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 23
+  },
+  {
+   "col": "S-32",
+   "kind": "cow-text",
+   "signs": "D54? [flat bar] O1 [crested bird, G25?] (D54? I9?) G17 [x legs] N35 (G1? W24) O1? [box] (X1 [long rectangle]) T28? N35 (M44? [dark rectangle]) D21 (Z1 [x dark]) N35 (G43? M23?) N35 [x animal] [Π-sign] (G43? W24) N35 (X1 G?) (X1 Z1 Z1?) X1 [wavy-bottomed sign]",
+   "translit": "[...] pr ꜣḫ? [...] m [...] n nw pr? [...] t ẖr? n [...] r [...] n [...] n [...] nw n t [...] t t [...]",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "crested bird G25 (ꜣḫ) - both readers saw a crest - re-crop referee/T/crops/S-32-recrop.jpg",
+    "B's \"ARCH\" here is T28? (cf. S-28)"
+   ],
+   "note": "Read from the lean-corrected re-crop; A noted the original crop shifted. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 24
+  },
+  {
+   "col": "S-33",
+   "kind": "cow-text",
+   "signs": "X1? T28 G5? [tall hooked staff with knob] N35 N35 N35 N35 N35 D21 [x dark] I9 I10? N35 I9? [oval body on two legs] (D58 X1) N35 (G1? [dome on stem]) (Z1 W24?) I9 G17 [...] (G? W24) [long rounded bar] [long rounded bar] (Z4? [arch]) (G1? [bird head] T3?) [two bars] D58? [x]",
+   "translit": "t? ẖr [...] n n n n n r [...] f ḏ n f [...] b t n [...] nw f m [...] nw [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "B's \"bell-shaped sign\" at the top is T28 - re-crop referee/T/crops/S-33-recrop.jpg",
+    "five N35 in a row (both)",
+    "fourth sign: the same tall hooked staff as S-27/28/30"
+   ],
+   "note": "Read from the lean-corrected re-crop. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 25
+  },
+  {
+   "col": "S-34",
+   "kind": "cow-text",
+   "signs": "I14? [x] (Z1 [flat sign]) D58 D58 ([two slanting strokes] G?) [...] N35 [jar on a stand] [jar on a stand] (X1 W24) Z3 [bird, long bill] ([triangle] [triangle]) I9 D21 [x] X1 G26A? [x] (G43? N5) ([figure seated on a chair] [small wavy snake]) Z3 N35 [loop sign] Z1 D21 N5 [flat bar with small sign] [crossed sticks over a bar] Z3",
+   "translit": "[...] b b [...] n [...] t nw [...] f r [...] t [...] Rꜥ? [...] n [...] r Rꜥ [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "two tall vessels on stands (B jar-on-stand; A pointed ovals): possibly W10A (the bꜣ-jar Seti writes in (W10A G29)) - re-crop referee/T/crops/S-34-recrop.jpg",
+    "the bird after them has a long bill: G29 jabiru not excluded",
+    "seated figure on a chair: A51? (A), A40? (B)"
+   ],
+   "note": "Read from the lean-corrected re-crop. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 26
+  },
+  {
+   "col": "S-35",
+   "kind": "cow-text",
+   "signs": "A2? ([flat bar] [small sign]) [flat bar] [flat bar] (D58 [recumbent sign]) (X1 X1) ([cord with a loop and long tail] Z1) [bar with two shoots] T28? [x] [...] N35 ([bird] M44?) D58 [looped cord, V6?/V13?] [bird, lower part] [...] [bark with superstructure] V30 D4 N35 I9 (Z1 D1) [long stick sign] ([flat bar] Z1) T28 X1 N37? D21 ([small bird G37?] M17) [box] D58? D21 [x]",
+   "translit": "[...] t t [...] ẖr? [...] n [...] b [...] nb ꞽr n=f tp [...] ẖr.t š? r [...] b? r [...]",
+   "decision": "A",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "A's \"trapezoid with inner triangle\" and B's \"ARCH\" are T28 - re-crop referee/T/crops/S-35-recrop.jpg",
+    "bark with superstructure (A): B \"V??\" - visible as a boat over V30",
+    "D4 N35 I9 (Z1 D1): ꞽr n=f tp (both)"
+   ],
+   "note": "Read from the lean-corrected re-crop. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 27
+  },
+  {
+   "col": "S-36",
+   "kind": "cow-text",
+   "signs": "(Z3? M17? [tall sign]) [flat bar] ([small sign] T28?) N35 [lugged jar on a foot] D21 ([L-sign] [tall hooked staff]) N35 [x] ([bird] [bird head]) (G5 M17?) [...] [bird in stain] D21 I9? (T28 M17?) [...] [box] (D58 M44?) X1? N35 Z3 N35 [standing man with a staff, A21?] V30 [figure seated on a chair, A51?] V30 N35 X1",
+   "translit": "[...] ẖr? n [...] r [...] n [...] r f? ẖr [...] b [...] t n [...] n [...] nb [šps?] nb n t",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "standing man over a basket and a noble seated on a chair over a basket (A21?, A51?) - B \"A?? V30 A?? V30\" - re-crop referee/T/crops/S-36-recrop.jpg",
+    "large dark stain mid-column"
+   ],
+   "note": "Read from the lean-corrected re-crop. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "reading_order": 28
+  },
+  {
+   "col": "S-37",
+   "kind": "cow-text",
+   "signs": "D4 D21 (N5 [tall loop with a long right leg]) D21 [flat bar with a small sign on top, R4?] Z3 N35 R4 (Z4 X1) G37 (T3? X1) [long rounded bar] Z3 I9 T28? V31 [...] [x x in stain] [box with small figure] [flat sign] N35 X1 [dome on a stem] [...] [three small signs] [legs, D54?] ([bird] [strokes]) D4 [flat bar with a small object] N35 Z3 ([bird] M23) <N5 L1 Z2 V30>",
+   "translit": "ꞽr r [...] r ḥtp? n ḥtp.tꞽ? [...] t [...] =f ẖr? k [...] n t [...] ꞽr [...] n [...] nswt? <Nb-ḫprw-Rꜥ>",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": "block Seti c. 67/68-90; column span not established"
+   },
+   "seti_units": [
+    "S2b 56-68 U11",
+    "S2b 69-83 U1-U11",
+    "S2b 84-95 U1-U9"
+   ],
+   "variants_vs_seti": [
+    "The column closes with the king's prenomen where the Seti text has no royal name: the shrine adapts the end of the invocation to Tutankhamun"
+   ],
+   "uncertain": [
+    "top sign: eye with pupil D4 (neither reader: A D21, B D21) - crop referee/T/crops/S-37-recrop.jpg",
+    "foot: the \"banded signs\" of A and B's \"stacked bars\" are the cartouche ring and its contents N5 L1 Z2 V30 (incised with multiple outlines); before it a bird + M23 (nswt?) - crop referee/T/crops/S-37-foot.jpg",
+    "R4 (ḥtp) with (Z4 X1): ḥtp.tꞽ? (A ḥtp, B ARCH)"
+   ],
+   "note": "Foot = royal framing (prenomen in a cartouche, preceded by nswt?); the rest of the column is Cow text. Marked cow-text with framing_foot. S-right block (S-25..S-37): full-height retrograde columns (signs face right, columns read left to right, as S-left). It must lie between W-19 (Seti 67 opening) and the strip (Seti 91), i.e. Seti c. 67/68-90: end of the Thoth chapter, the rubric, the ba litany and the invocation. Column-to-column alignment is NOT established: the Seti referee's own reading of 67-90 is fragmentary and no run of three words was matched. Anchors (all low): S-27 foot \"[ibis] pw\" (cf. Seti 71/72 \"[ibis] pw n Ḏḥwtꞽ\"); S-28 T28 … \"wnn=f\" (cf. Seti 74 \"wnn=k ẖr r\"); S-34 two jars on stands + bird (bꜣ?, cf. the ba litany 85-87); S-37 foot the king's prenomen, just before the strip's \"dd n=f Ḏḥwtꞽ\" (Seti 91), so the king stands where Seti 88-90 address the \"lord of eternity\". The \"bell-shaped / trapezoid\" sign of both readers is T28 (ẖr), as in Seti.",
+   "framing_foot": "([bird] M23) <N5 L1 Z2 V30> = nswt? Nb-ḫprw-Rꜥ",
+   "reading_order": 29
+  },
+  {
+   "col": "S-scene-1",
+   "kind": "cow-text",
+   "signs": "G38?/G39? (S34 N5 S34)",
+   "translit": "gb?/sꜣ? ꜥnḫ Rꜥ ꜥnḫ",
+   "decision": "agreed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": "two-figure scene of Seti pl. XVIII (male figure)"
+   },
+   "seti_units": [
+    "S2b 69-83 (scene; no unit)"
+   ],
+   "variants_vs_seti": [
+    "The male figure is not captioned nḥḥ here; caption bird + ꜥnḫ-Rꜥ-ꜥnḫ"
+   ],
+   "uncertain": [
+    "bird: long-necked, pointed tail: G38 (gb) or G39 (sꜣ); both readers G38?"
+   ],
+   "note": "Scene (S-scene): two standing figures facing right, a man (left) and a woman (right), each with a was-like staff; captions above the heads and repeated below the line. Seti has a two-figure pair in the same position (pl. XVIII, between cols 83/84, per the survey); the Seti figure captions are not in S2b final.json, so no word-level comparison is made.",
+   "reading_order": 41
+  },
+  {
+   "col": "S-scene-2",
+   "kind": "cow-text",
+   "signs": "I10 X1 N16",
+   "translit": "ḏt",
+   "decision": "agreed",
+   "confidence": "high",
+   "seti_parallel": {
+    "cols": [],
+    "span": "two-figure scene of Seti pl. XVIII (female figure)"
+   },
+   "seti_units": [
+    "S2b 69-83 (scene; no unit)"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [],
+   "note": "Caption over the woman: ḏt. Scene (S-scene): two standing figures facing right, a man (left) and a woman (right), each with a was-like staff; captions above the heads and repeated below the line. Seti has a two-figure pair in the same position (pl. XVIII, between cols 83/84, per the survey); the Seti figure captions are not in S2b final.json, so no word-level comparison is made.",
+   "reading_order": 42
+  },
+  {
+   "col": "S-scene-3",
+   "kind": "cow-text",
+   "signs": "(Z7 Z4?) M17? A40 A40 [bird, G1?] [jar on a stand] [kneeling man] D21? [x] [kneeling man, arms forward] G5 [flat bowl] [dark recumbent animal with long tail] D21? [kneeling man, arms forward] G5 Z1?",
+   "translit": "w ꞽ? [...] r? [...] ḥr? [...] r? [...] ḥr? [...]",
+   "decision": "A",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": "line under the figures; no Seti parallel read"
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "signs face right; read left to right (retrograde as the columns)",
+    "B's reading is a subset of A's; A's sign list fits the image better",
+    "view: referee/T/crops/S-scene-line-view.jpg"
+   ],
+   "note": "Scene (S-scene): two standing figures facing right, a man (left) and a woman (right), each with a was-like staff; captions above the heads and repeated below the line. Seti has a two-figure pair in the same position (pl. XVIII, between cols 83/84, per the survey); the Seti figure captions are not in S2b final.json, so no word-level comparison is made.",
+   "reading_order": 43
+  },
+  {
+   "col": "S-scene-4",
+   "kind": "cow-text",
+   "signs": "(S34 N5 S34) (G38?/G39? Q3?)",
+   "translit": "ꜥnḫ Rꜥ ꜥnḫ gb?/sꜣ? p?",
+   "decision": "agreed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": "repeat of the male caption under the line"
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "B grouping adopted; G38/G39 as in S-scene-1"
+   ],
+   "note": "Scene (S-scene): two standing figures facing right, a man (left) and a woman (right), each with a was-like staff; captions above the heads and repeated below the line. Seti has a two-figure pair in the same position (pl. XVIII, between cols 83/84, per the survey); the Seti figure captions are not in S2b final.json, so no word-level comparison is made.",
+   "reading_order": 44
+  },
+  {
+   "col": "S-scene-5",
+   "kind": "cow-text",
+   "signs": "(I10 X1 N16) (G1? Q3?)",
+   "translit": "ḏt ꜣ? p?",
+   "decision": "agreed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": "repeat of the female caption under the line"
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "the bird after ḏt: G1? (B) / G1?/G5? (A)"
+   ],
+   "note": "Scene (S-scene): two standing figures facing right, a man (left) and a woman (right), each with a was-like staff; captions above the heads and repeated below the line. Seti has a two-figure pair in the same position (pl. XVIII, between cols 83/84, per the survey); the Seti figure captions are not in S2b final.json, so no word-level comparison is made.",
+   "reading_order": 45
+  },
+  {
+   "col": "W-01",
+   "kind": "framing",
+   "signs": "M17 (I10 D46) N35 V13 X1 N35 N35 (A? M44) [x] (G5? X1) D21 [bar with upturned end] [...] (V31 ...) (G39 Z1) [tall sign] [tall sign] N35 [horizontal loop-on-stick] Z1 X1 [boat-shaped sign] [two tall signs] V30 [two long bars] <N5 L1 Z2 V30>",
+   "translit": "ꞽ ḏd? n ṯ.t nn [...] [...] r [...] [...] k? sꜣ [...] n [...] t [...] nb tꜣ.wy? <Nb-ḫprw-Rꜥ>",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top group: M17 + I10 over a tall D46-shaped sign; ꞽ ḏd(.ꞽn)? not secured",
+    "pos 5: knotted horizontal bar read V13 (A) rather than an unidentified knotted sign (B) - crop referee/T/crops/W-01-02-mid.jpg",
+    "kneeling figure + M44 and the falcon(?) with X1 unidentified",
+    "the two flat bars before the cartouche have no N16 grains visible: tꜣ.wy read on layout only"
+   ],
+   "note": "Royal framing text of the west end (W-left/W-top block, signs face left, columns read left to right W-01 -> W-07). Ends with nb tꜣwy <Nb-ḫprw-Rꜥ> (prenomen of Tutankhamun). No Seti parallel found. A and B agree on most signs; A gives V13 and the cartouche reading, B the honest gaps.",
+   "reading_order": 59
+  },
+  {
+   "col": "W-02",
+   "kind": "framing",
+   "signs": "E34 N35 N35 V31 (V28 N35) Q3? X1? [x] V31 D21 (Aa1? [tall stroke]) [horizontal knife/saw sign] Y3 [spoon-shaped sign] [...] M26? M26? N35 N35 [hooked sign] [hooked sign] N35 (X1 Z1 Z1 Z1?) ([comb-like sign] [tall inverted-U]) (G1? X1) N29 Z1 Z1 Z1 D4 [flat sign]",
+   "translit": "wn.n=k ḥn? p? t? [...] k r ḫ? [...] zš? [...] šmꜥ? šmꜥ? n n [...] [...] n t [...] [...] ꜣ? t q [...] ꞽr [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "Y3 (scribal kit) at mid-column: B (Y3?) against A ([comb- or rake-shaped sign]); image shows palette+pen case - crop referee/T/crops/W-01-02-mid.jpg",
+    "the two hooked signs after N35 N35: R8 (A, three) vs hook-signs/S38 (B, two); image shows two tall hooked signs, not clearly R8",
+    "plants read M26 (šmꜥ) with B; A [plant sign]"
+   ],
+   "note": "Royal framing text of the west end (W-left/W-top block, signs face left, columns read left to right W-01 -> W-07). Between the prenomen column W-01 and the nomen column W-03; no Seti wording identified, so kept as framing (royal speech/dedication).",
+   "reading_order": 60
+  },
+  {
+   "col": "W-03",
+   "kind": "framing",
+   "signs": "V13 (V28 X1 N35 N35) N35 (E? M44) (G37? X1) D21 ([tall sign] G38?) D4 (Z1 A40) (M23 X1) N35 <M17 Y5 N35 X1 S34 S38 O28 M26> (S34 N35) N5 R4 N35 G17 (X1 N5) [lasso-like sign] [long rounded sign] G17 [flat sign] [...]",
+   "translit": "ṯ? ḥ.t nnn [...] [...] r [...] ꞽr [...] nswt? n <ꞽmn twt ꜥnḫ ḥqꜣ ꞽwnw šmꜥ> ꜥnḫ n? Rꜥ ḥtp n m [...] [...] m [...]",
+   "decision": "agreed",
+   "confidence": "high",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "(M23 X1) before the cartouche: A reads sw t, B leaves M??; image shows sedge M23 over X1 (nswt-group?)",
+    "after the cartouche: R4 (A) vs arch sign (B): image shows a loaf on a mat, R4"
+   ],
+   "note": "Royal framing text of the west end (W-left/W-top block, signs face left, columns read left to right W-01 -> W-07). Carries the nomen cartouche Twt-ꜥnḫ-ꞽmn ḥqꜣ-ꞽwnw-šmꜥ (both readers).",
+   "reading_order": 61
+  },
+  {
+   "col": "W-04",
+   "kind": "framing",
+   "signs": "D21 N35 [bird, G5?] [x] [small ring] [...] Z1 Z1 Z1 V30 Z1 Z1 Z1?",
+   "translit": "r n [...] [...] nb [...]",
+   "decision": "agreed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "upper third under the dark stain band; bird unidentifiable - crop referee/T/crops/W-04-07.jpg"
+   ],
+   "note": "Royal framing text of the west end (W-left/W-top block, signs face left, columns read left to right W-01 -> W-07). First short column over the cow; precedes W-05 (nswt nb tꜣwy) and W-06 (prenomen). Classed framing by position in the royal formula; too damaged to confirm.",
+   "reading_order": 62
+  },
+  {
+   "col": "W-05",
+   "kind": "framing",
+   "signs": "N35 X1 [...] N35 N35 D4 ([tall stepped sign] A?) X1 (M23 X1 N35) V30 [two long bars]",
+   "translit": "n t [...] n n ꞽr [...] [...] t nswt nb tꜣ.wy?",
+   "decision": "A",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "sedge M23 over X1 with N35: nswt, as A (B: M2? N35) - crop referee/T/crops/W-04-07.jpg",
+    "the figure after D4 (A40 per A) is a seated/kneeling figure, partly lost"
+   ],
+   "note": "Royal framing text of the west end (W-left/W-top block, signs face left, columns read left to right W-01 -> W-07). Ends nswt nb tꜣwy and runs on into the cartouche at the top of W-06, which confirms left-to-right column order for the left-facing W-top signs.",
+   "reading_order": 63
+  },
+  {
+   "col": "W-06",
+   "kind": "framing",
+   "signs": "<N5 L1 Z2 V30> N35 V28 [bent L-shaped sign] O34? N35 Z1 Z1? [x] D21 (V28 N5 V28)",
+   "translit": "<Nb-ḫprw-Rꜥ> n ḥ [...] s? n [...] r ḥ Rꜥ? ḥ",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "horizontal bar with central knob: O34 (B) rather than V13 (A) - crop referee/T/crops/W-04-07.jpg",
+    "final V28 N5 V28: ḥḥ with sun (nḥḥ-type writing?) not secured"
+   ],
+   "note": "Royal framing text of the west end (W-left/W-top block, signs face left, columns read left to right W-01 -> W-07). Prenomen cartouche at the top (continuing nswt nb tꜣwy of W-05).",
+   "reading_order": 64
+  },
+  {
+   "col": "W-07",
+   "kind": "framing",
+   "signs": "[...] (S38? [horn-like sign on short stem]) D21? O34 O34 (Z1 Z1) D4 [bar with two shoots] X1? Z1 (S34 N35) N5",
+   "translit": "[...] ḥqꜣ? [...] r? s s [...] ꞽr [...] t? [...] ꜥnḫ n? Rꜥ",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "two knotted bars: O34 O34 (B) - A gives V13 twice",
+    "end S34 N35 N5 recurs at W-03 after the nomen: an epithet of the king, ꜥnḫ ... Rꜥ"
+   ],
+   "note": "Royal framing text of the west end (W-left/W-top block, signs face left, columns read left to right W-01 -> W-07). Epithet column closing the royal formula of W-05/06 (same closing group as W-03).",
+   "reading_order": 65
+  },
+  {
+   "col": "W-08",
+   "kind": "framing",
+   "signs": "S34 [x] N35 [long horizontal sign with hook] [T-shaped sign: bar on a post] ([long-necked bird] Z2) N35 N35 [x]",
+   "translit": "ꜥnḫ [...] n [...] [...] [...] n n",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "the oversized ankh at the top stands in the same register as the W-06 cartouche top; it may belong to the royal band (dꞽ ꜥnḫ) rather than to W-08 - crop referee/T/crops/W-08-11.jpg",
+    "long-necked bird G38/G39? with Z2"
+   ],
+   "note": "Royal band (ꜥnḫ) at the top; the rest unidentified. Framing on position, low confidence; could open the caption series W-09–W-18.",
+   "reading_order": 66
+  },
+  {
+   "col": "W-09",
+   "kind": "cow-text",
+   "signs": "([tall stroke] D58?) [x] (V28 [vertical wavy strands]) N35A [bar] Q3? [bird head?] [flat sign] (Aa1? Z1) V30",
+   "translit": "[...] b? ḥ [...] mw [...] p? [...] [...] nb",
+   "decision": "agreed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "dark band over the top; ḥ + wavy strands unidentified"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette. No god determinative preserved (ends V30).",
+   "reading_order": 49
+  },
+  {
+   "col": "W-10",
+   "kind": "cow-text",
+   "signs": "(Z1 N14) D41? [slanting stick] [small dome over a tick over a long bar] (M17 H5?) [hooked flat sign] A40/B1",
+   "translit": "sbꜣ [...] [...] ꞽ? [...] [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "last sign: seated figure with long wig; beard not visible (A40 per A, B1? per B) - crop referee/T/crops/W-08-11.jpg",
+    "H5 wing beside M17 - both readers"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette. Starts with the star (sbꜣ); Seti V5 (… .t.t sbꜣ ḥtp) shares only the word sbꜣ: no parallel claimed.",
+   "reading_order": 50
+  },
+  {
+   "col": "W-11",
+   "kind": "cow-text",
+   "signs": "[...] D2? D21 [bar with hooked end] [x] [...] A40?",
+   "translit": "[...] ḥr? r [...] [...]",
+   "decision": "A",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "face on a neck (A: D2-like) visible under the stain; B W10?? - crop referee/T/crops/W-08-11.jpg"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette.",
+   "reading_order": 51
+  },
+  {
+   "col": "W-12",
+   "kind": "cow-text",
+   "signs": "[...] [seated god with an object on the head, C-series] (V28 N35 D58) A40",
+   "translit": "[...] ḥ n b [...]",
+   "decision": "A",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "first figure: god with a head-emblem, unidentified - crop referee/T/crops/W-12-14.jpg",
+    "final A40 bearded (A) not B1 (B)"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette.",
+   "reading_order": 52
+  },
+  {
+   "col": "W-13",
+   "kind": "cow-text",
+   "signs": "[...] ([sign] Z1) N1 [seated man with arms forward, A30?] (N33? N33? N33?) A40",
+   "translit": "[...] pt? [...] [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "three drop-shaped signs: N33 grains (B) or plural drops (A) - crop referee/T/crops/W-12-14.jpg",
+    "flat N1 sky above the figure (B)"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette.",
+   "reading_order": 53
+  },
+  {
+   "col": "W-14",
+   "kind": "cow-text",
+   "signs": "(R8 G1?) N5? D21 (N33 N33 N33) V30 ([tall loop with a ball at the foot] [small dark animal] Z1) I10 X1 N17? A40",
+   "translit": "nṯr ꜣ? [...] r [...] nb [...] ḏ.t [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top: R8 flag (B), not M17 (A) - crop referee/T/crops/W-14-18-top.jpg",
+    "I10 X1 + long bar = ḏ.t (A); B read I9 - crop referee/T/crops/W-14-18.jpg"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette.",
+   "reading_order": 54
+  },
+  {
+   "col": "W-15",
+   "kind": "cow-text",
+   "signs": "(R8 G1?) [small circle] [tall narrow loop on a foot] D21 M44? V30 G38/G39 V31 (M17? [two flat bars]) A40?",
+   "translit": "nṯr ꜣ? [...] [...] r [...] nb [...] k [...] [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top R8 (B) - crop referee/T/crops/W-14-18-top.jpg",
+    "duck G38/G39 (both)"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette.",
+   "reading_order": 55
+  },
+  {
+   "col": "W-16",
+   "kind": "cow-text",
+   "signs": "(R8 G1?) [x] X1 I9? [flat bar] [flat bar] (N5 X1) N29? ([pot] [small seated figure]) (D58? [x]) A40?",
+   "translit": "nṯr ꜣ? [...] t f? [...] Rꜥ? t q? [...] b? [...]",
+   "decision": "mixed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top R8 (B) - crop referee/T/crops/W-14-18-top.jpg"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette.",
+   "reading_order": 56
+  },
+  {
+   "col": "W-17",
+   "kind": "cow-text",
+   "signs": "[bird] [x] T28? N35 X1 (G43? [flat bar]) N29 I9 [blank] A40?",
+   "translit": "[...] ẖr? n t [...] q f [...]",
+   "decision": "agreed",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "T28-like trapezoid under the stain (A: trapezoid with inner triangle) - crop referee/T/crops/W-14-18.jpg"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette.",
+   "reading_order": 57
+  },
+  {
+   "col": "W-18",
+   "kind": "cow-text",
+   "signs": "(R8 A40) Q3? G5? G1? (M17? [kneeling man, arms forward]) G38/G43? [x] [small dome]",
+   "translit": "nṯr p? [...] ꜣ? [...] [...] [...]",
+   "decision": "B",
+   "confidence": "low",
+   "seti_parallel": {
+    "cols": [],
+    "span": ""
+   },
+   "seti_units": [],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "top R8 + A40 (B) - crop referee/T/crops/W-14-18-top.jpg",
+    "second figure: R8+C3 (B) or M17+A30 (A): unresolved"
+   ],
+   "note": "Short caption column over the cow, ending in a seated-god determinative. Not identified with any Seti caption (V1–V19) or with the cow description cols 44–55; read as a divine name/caption of the vignette. Last W-top column; no seated-god determinative at the foot.",
+   "reading_order": 58
+  },
+  {
+   "col": "W-19",
+   "kind": "cow-text",
+   "signs": "A30? D4 X1 W17 O39? (N5 G25) [x] [bird, legs only] N8 A40 N1 (Z1 N14 X1) O1 (S34? N35) D58 [long rounded bar] (Z4 U21?) [flat hatched sign] E10? E? O49 (Z1 X1) (M13 [tall loop with a ball at the foot] Q3?) ([horned disk on a bar] V31) M17 G17 [bar]",
+   "translit": "[...] ꞽr.t ḫnt [...] Rꜥ ꜣḫ [...] [...] [...] pt sbꜣ.t? pr ꜥnḫ? n b [...] [...] [...] [...] [...] nꞽwt [...] wꜣḏ? [...] [...] k ꞽ? m [...]",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     64,
+     65,
+     66,
+     67
+    ],
+    "span": "64 final determinative – 65 \"r ꞽr.t … hbꞽ? w Rꜥ?\" – 66 whole (\"… sbꜣ … nꞽw.t\") – 67 opening \"nb m ꞽ\""
+   },
+   "seti_units": [
+    "S2b 56–68 units 8–11 (Thoth aetiologies, start of col 67)"
+   ],
+   "variants_vs_seti": [
+    "Seti 65 D21 before D4 not on the shrine",
+    "crested ibis G25 (ꜣḫ) where the Seti referee has G26? (65)",
+    "Seti 66 has two groups read (G? W?)(G? W?); the shrine has two horned quadrupeds (a ram E10? and a long-horned animal) - crop referee/T/crops/W-19-animals.jpg",
+    "W17 = Seti ?four-loops (65); N8 at the end of the first phrase = Seti (A? N8?) (65)"
+   ],
+   "uncertain": [
+    "W17 (B) not R1 (A)",
+    "N5 + G25 (B) not G26A (A)",
+    "N8 (A) after the bird; A40 det following",
+    "owl G17 near the foot (B) rather than G5 (A)",
+    "first sign kneeling man with raised arm (A30?): the Seti 64 final man determinative position"
+   ],
+   "note": "W-right: signs face RIGHT (ibis, crested bird, seated gods, birds look right); columns read right to left W-21 -> W-20 -> W-19 (normal order). Text continuity with Seti 62–67 confirms the order. The two quadrupeds are clear in the image; whether the Seti copy also has animals is for the Seti referee.",
+   "reading_order": 16
+  },
+  {
+   "col": "W-20",
+   "kind": "cow-text",
+   "signs": "(R8? Q3) N35 N35 (G26 R12 Z4 X1) A40 [bar with downturned end] [bar, D58?] (X1 N5) [x] G1? [x] [seated figure holding an object] [pointed bar] D58 G1? [x] [stand with a cup on top] [layered flat signs] O1? X1 [tall box] Z1 X1 [flat box with inner sign] [seated figure on a box pedestal] D21 N35 (X1 X1) G43?",
+   "translit": "nṯr pn n Ḏḥwtꞽ [...] t Rꜥ? [...] ꜣ? [...] [...] b ꜣ? [...] [...] pr? t [...] t [...] [...] r n t t w?",
+   "decision": "mixed",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     63,
+     64
+    ],
+    "span": "63 \"nṯr pn n Ḏḥwtꞽ … pt\" – 64 \"… zš r n … w t\""
+   },
+   "seti_units": [
+    "S2b 56–68 units 7–8 (Re speaks to Thoth; Thoth to write)"
+   ],
+   "variants_vs_seti": [
+    "shrine omits \"ḥm n\" between W-21 \"ḏd.ꞽn\" and \"nṯr pn\" (Seti 62/63: ḏd.ꞽn ḥm n | nṯr pn); the top of W-20 is preserved, so not a loss",
+    "Ḏḥwtꞽ with seated-god determinative (Seti 63 none)",
+    "no sign identifiable as Seti 64 Y3 (zš); the shrine has a seated figure on a box pedestal near the foot instead"
+   ],
+   "uncertain": [
+    "top two signs under the stain: banded rectangle = R8? and a box Q3 (A: rectangle + R8?, B: O39 O39) - crop referee/T/crops/W-20-21-top.jpg; identified with Seti col. 63 (nṯr pn)",
+    "G26 on R12 standard + Z4 X1: B right"
+   ],
+   "note": "W-right: signs face RIGHT (ibis, crested bird, seated gods, birds look right); columns read right to left W-21 -> W-20 -> W-19 (normal order). Text continuity with Seti 62–67 confirms the order.",
+   "reading_order": 15
+  },
+  {
+   "col": "W-21",
+   "kind": "cow-text",
+   "signs": "U36 [tall narrow sign] N35 (R8 Q3) N35 [x] (M17 [loop]) A2 [...] (M17? D36?) (G26 R12) (Z1 Z1 X1) [...] A40 [narrow standing figure] (M17 [crook-like sign] M17) (X1 G43?) I9 (Z1 D2) [dot] (Z1 D36?) (Z4 G43?) (I10 D46 M17 N35)",
+   "translit": "ḥm n nṯr pn [...] ꞽ? [...] Ḏḥwtꞽ [...] [...] ꞽ? [...] t w? =f ḥr ꜥ? [...] ḏd.ꞽn",
+   "decision": "neither",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     62
+    ],
+    "span": "62 \"ḥm n nṯr pn nꞽs … n=ꞽ n Ḏḥwtꞽ ꞽn.n.tw=f ḥr-ꜥ ḏd.ꞽn\" (the column starts after Seti's \"ḏd.ꞽn\")"
+   },
+   "seti_units": [
+    "S2b 56–68 unit 6 (Thoth summoned)"
+   ],
+   "variants_vs_seti": [
+    "Ḏḥwtꞽ followed by a seated-god determinative (Seti 62: none)",
+    "ḥr-ꜥ written (Z1 D2)(Z1 D36?) + (Z4 bird): Seti (D2 Z1)(D36 Z1); the Z4+bird group (=ḥr-ꜥ.wy?) has no counterpart in Seti 62"
+   ],
+   "uncertain": [
+    "top sign U36 (fuller's club) under the stain: neither reader (A: damaged head, B: W??) - crop referee/T/crops/W-20-21-top.jpg; identified with Seti col. 62 (ḥm n nṯr pn)",
+    "foot group read as I10+D46 framed + M17 + N35 = ḏd.ꞽn (A: shrine-like frame, B: [x large sign]) - crop referee/T/crops/W-21-foot.jpg; identified with Seti col. 62",
+    "nꞽs group not legible beyond M17 + A2"
+   ],
+   "note": "W-right: signs face RIGHT (ibis, crested bird, seated gods, birds look right); columns read right to left W-21 -> W-20 -> W-19 (normal order). Text continuity with Seti 62–67 confirms the order. The preceding \"ḏd.ꞽn\" of Seti 62 is not on the W panel (look for it at the end of the S-panel Geb section).",
+   "reading_order": 14
+  },
+  {
+   "col": "W-vig-1",
+   "kind": "cow-text",
+   "signs": "F35 F35 F35",
+   "translit": "nfr nfr nfr",
+   "decision": "B",
+   "confidence": "high",
+   "seti_parallel": {
+    "cols": [
+     "V1"
+    ],
+    "span": "V1 \"nfr nfr nfr\""
+   },
+   "seti_units": [
+    "S2b V1"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "reader ids differ: this is B's W-vig-1 (three objects in front of the cow's face, level with the horn base) = A's W-vig-3, which A took as pictorial - crop referee/T/crops/W-vig-head.jpg"
+   ],
+   "note": "Three nfr signs in a row in front of the cow's head, as Seti V1.",
+   "reading_order": 46
+  },
+  {
+   "col": "W-vig-2",
+   "kind": "cow-text",
+   "signs": "(C11 Z3) N35 G1?",
+   "translit": "ḥḥ n ꜣ?",
+   "decision": "B",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     "V2",
+     "V4"
+    ],
+    "span": "V2/V4 \"… n\" (only the n is shared; identification low)"
+   },
+   "seti_units": [
+    "S2b V-captions"
+   ],
+   "variants_vs_seti": [
+    "Seti V2/V4 preserve only \"… n\"; the shrine shows ḥḥ … n + bird"
+   ],
+   "uncertain": [
+    "caption between the horns (B's W-vig-2 = A's W-vig-1) - crop referee/T/crops/W-vig-head.jpg",
+    "C11 (Ḥḥ, raised arms) rather than A28; bird G1 or G14 not separable"
+   ],
+   "note": "Short caption between the horns, signs face left.",
+   "reading_order": 47
+  },
+  {
+   "col": "W-vig-3",
+   "kind": "cow-text",
+   "signs": "[x] (C11 Z3) N35 G1?",
+   "translit": "[...] ḥḥ n ꜣ?",
+   "decision": "B",
+   "confidence": "medium",
+   "seti_parallel": {
+    "cols": [
+     "V2",
+     "V4"
+    ],
+    "span": "as W-vig-2"
+   },
+   "seti_units": [
+    "S2b V-captions"
+   ],
+   "variants_vs_seti": [],
+   "uncertain": [
+    "caption in front of the chest under the muzzle (B's W-vig-3 = A's W-vig-2); damaged first sign unidentified"
+   ],
+   "note": "Repeats W-vig-2. No other legible captions in the vignette (both readers).",
+   "reading_order": 48
+  }
+ ]
+}

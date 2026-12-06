@@ -1,0 +1,509 @@
+{
+ "schemaVersion": 1,
+ "bookSlug": "book-of-the-heavenly-cow-woh",
+ "chapter": 4,
+ "composition": "Book of the Heavenly Cow, chapter 4: Rubrics, the ba litany, Heka, invocation and closing",
+ "source": {
+  "type": "egyptian-transliteration-from-pd-facsimile",
+  "composition": "Book of the Heavenly Cow (the Destruction of Mankind)",
+  "script": "Leiden Unified Transliteration of the hieroglyphic text, read from the Burton photographs of the Tutankhamun shrine and from the Lefébure 1886 / Naville 1876 facsimiles of Seti I",
+  "copyTextRule": "Founder rule 2026-12-01 (oldest witness first, .claude/rules/library-sources.md): per unit, the Tutankhamun shrine (TUT) wherever it has the passage, including passages it carries only by position; Seti I (Lefébure 1886, with Naville 1876 for the columns lost in the Lefébure scan gutter) fills the passages the shrine lacks. Every fill is labelled with its witness; gaps stay gaps; no restorations.",
+  "witnesses": [
+   {
+    "siglum": "TUT",
+    "role": "oldest witness; copy text wherever it has the passage",
+    "object": "Tutankhamun, first (outermost) gilded shrine, KV 62, Carter no. 207, Cairo JE 60664 (now Grand Egyptian Museum); interior south side (S-01-S-37, two-figure scene) and interior west end (W-01-W-21, cow vignette)",
+    "date": "late 18th Dynasty, c. 1325 BCE; about 40-50 years older than Seti I",
+    "readFrom": "Harry Burton's photographs (Egyptian Museum, Cairo, winter 1932-33), Griffith Institute, Tutankhamun Archive TAA i.3.24.26-30 (west end) and i.3.24.32-37 (south side), full-size scans",
+    "fetchedFrom": [
+     "https://tutankhamun.griffith.ox.ac.uk/scientific-notes/sepulchral-shrine-first-outermost-taa-i324",
+     "TAA i.3.24.26, .27, .28, .29, .30 (west end, interior)",
+     "TAA i.3.24.32 (overview), .33, .34, .35, .36, .37 (south side, interior details)"
+    ],
+    "licence": "The ancient text is in the public domain. Burton died in 1940, so the photographs' own copyright has expired (as the Institute states); the Griffith Institute holds reproduction rights in its digital scans, which are © Griffith Institute, University of Oxford, and not open source. The project uses the scans only as reading witnesses: no image, crop or mosaic is reproduced or distributed, and only the project's own transliteration is published. A courtesy notice describing this use was sent to the Griffith Institute.",
+    "column_ids": "Project ids, physical order per panel: S-01-S-13 (S-left), S-14-S-24 (S-top strip), S-25-S-37 (S-right), S-scene-1-5; W-01-W-03 (W-left), W-04-W-18 (W-top), W-19-W-21 (W-right), W-vig-1-3. Reading order of the Cow text: S-01…S-13 > W-21 > W-20 > W-19 > S-25…S-37 > S-14…S-24 (S text retrograde: signs face right, columns read left to right).",
+    "recension": "An abridged, different recension, not a damaged copy of the Seti I text: it carries Seti 56-67 (Geb and Thoth) securely, Seti c. 67/68-90 by position only, Seti 91-92 securely, the two-figure scene and the cow vignette with a few captions. It has no part of Seti 1-55 except the vignette."
+   },
+   {
+    "siglum": "SETI-L",
+    "role": "filling witness (copy text where the shrine lacks the passage)",
+    "object": "Seti I, KV 17, the cow chamber (Lefébure's columns 1-95 and vignette captions)",
+    "edition": "E. Lefébure, Les hypogées royaux de Thèbes, 1re division: Le tombeau de Séti Ier (Paris: Leroux, 1886; Mémoires … Mission archéologique française au Caire II), 4e partie, pls. XV-XVIII, drawn by Ch. Chédiac",
+    "fetchedFrom": [
+     "https://doi.org/10.11588/diglit.6319",
+     "https://digi.ub.uni-heidelberg.de/diglit/iiif/lefebure1886bd1/manifest.json, canvases Planche_15d-18d (full IIIF resolution)"
+    ],
+    "licence": "Public domain: Lefébure died 1908; published 1886 (PD in the US); line drawings of an ancient inscription; Heidelberg marks the scan Public Domain Mark 1.0. The project publishes its own transliteration, not the plates.",
+    "limits": "Cols. 6, 36, 79 and 80 are lost in the binding gutter of the only available scan, and cols. 5, 35 and 37 are partial; Naville 1876 is the reading witness there."
+   },
+   {
+    "siglum": "SETI-N",
+    "role": "second, independent copy of Seti I; reading witness for cols. 5, 6, 35, 36, 37, 79, 80 and captions V8, V13; collation elsewhere",
+    "edition": "É. Naville, 'La destruction des hommes par les dieux, d'après une inscription mythologique du tombeau de Séti I, à Thèbes', Transactions of the Society of Biblical Archaeology 4 (1876), pp. 1-19, pls. A-E (from his 1869 squeezes; cols. 58-62 from Mills's squeezes)",
+    "fetchedFrom": [
+     "https://archive.org/details/transactions04soci (Getty Research Institute scan with the foldout plates; leaves n29, n31, n33, n35, n9)"
+    ],
+    "licence": "Public domain: Naville died 1926; published 1876 (PD in the US); archive.org marks the scan NOT_IN_COPYRIGHT."
+   },
+   {
+    "siglum": "Budge",
+    "role": "sign-identification aid only; never a reading witness",
+    "edition": "E. A. W. Budge, Legends of the Gods (London 1912), pp. 14-41 (typeset hieroglyphs of Lefébure's text) and The Gods of the Egyptians I (London 1904), pp. 388-400 (interlinear transliteration, destruction episode)",
+    "fetchedFrom": [
+     "https://archive.org/details/egyptianliteratu0001eawa",
+     "https://archive.org/details/godsofegyptianso00budg"
+    ],
+    "licence": "Public domain (Budge died 1934; published 1904/1912).",
+    "use": "Used to identify signs and word division on the Lefébure plates. Every sign was confirmed on the plate; where Budge differs, the plate decides and the difference is recorded in the referee files (aid_disagreements)."
+   }
+  ],
+  "transcriptionConventions": [
+   "egy: Leiden Unified Transliteration (ꜣ ꞽ j ꜥ w b p f m n r h ḥ ḫ ẖ s š q k g t ṯ d ḏ; ꞽ for yod), exactly as the referee settled each column; words separated by spaces, = before suffix pronouns, . before endings. The scribe's spelling is kept; nothing is normalised or restored.",
+   "[...] lost stretch; [x] one lost sign; ⸢ ⸣ damaged but readable; ‹?› signs visible but not read as a word; ? or (?) after a word = doubtful reading; … stretch the referee did not read as words; [A40], [ibis] etc. = a sign written as a determinative or logogram without a secured reading; <…> cartouche.",
+   "⟦F1⟧, ⟦F2⟧ … in egy mark the place of fills[0], fills[1] …: the primary witness shows nothing there (a column in the binding gutter of the Lefébure scan), and the labelled fill supplies the other copy's reading. Shrine lacunae are not filled word by word: they stay gaps, and the Seti text of the same span is given in parallel.",
+   "signs: Gardiner codes in reading order, quadrats in parentheses, each column prefixed [col]; ‖ separates columns. On the shrine's S panel the signs face right and the right-hand sign of a row is read first. signsScope 'whole-columns': the unit uses only part of a column, and since the referees did not align signs to words, the column's full sign string is given (it then also appears in the neighbouring unit). signsScope 'unit': the signs are exactly the unit's.",
+   "setiCol: Lefébure (= Naville) column numbers; an integer for a whole column, {col, span} for the part of a column a unit uses, where the span is that part's settled transliteration. Captions are V1-V19. tutCol: the project's shrine column ids (e.g. 'S-12'), a string for one column, a list for several; {col, span} for part of a column.",
+   "witness_primary: TUT = the shrine; SETI-L = Lefébure 1886; SETI-N = Naville 1876 (the unit's columns are all read from Naville because Lefébure's are in the scan gutter).",
+   "parallel (TUT units only): the Seti text of the same stretch, column by column, so a reader can compare the recensions. variants: TUT units list the referee's recorded shrine-vs-Seti differences; Seti units list Naville-vs-Lefébure (or aid) differences.",
+   "alignment (TUT units only): 'secure' = the referee matched the shrine columns to Seti at column level by text joins; 'positional' = the shrine passage is placed by its position between secure anchors, or has no Seti counterpart. The shrine is primary in both cases.",
+   "confidence: the lowest referee confidence among the columns the unit reads from (primary and fills; parallel columns do not count). uncertain: the referee's sign-level doubts for every column the unit reads from, prefixed with the column; a split column's doubts appear in each unit that uses it.",
+   "framing: royal framing columns on the shrine (Tutankhamun's titulary), recorded in the chapter where they stand; they are not units and not Cow text."
+  ],
+  "method": "Each witness was read column by column from the images, blind: Seti I twice (reader L from Lefébure 1886 with Budge 1912/1904 as sign aids; reader N from Naville 1876 without Lefébure-derived aids), the shrine twice (readers A and B, B in reverse order, from the Burton scans). A referee settled every disagreement on the image (S1 for cols. 1-21, S1b for 22-50, S2b for 51-95 and the captions, T for the shrine, with the direction of writing and the alignment to Seti). The TLA, Piankoff, Hornung, Maystre, Lichtheim and any e-text of the Cow were not used. Units are the project's sense units (sentence or clause, in reading order) built on the referees' unit tables; where the shrine has the passage the unit is TUT-primary with the Seti span in parallel, otherwise it is Seti-primary. Unit decisions are explained in work/build-note.md.",
+  "unitScheme": "Project sense units in reading order, refId BHC-WOH-{chapter}:{n}, n continuous within each chapter; vignette captions BHC-WOH-2:V1-V19. Each unit carries tutCol and setiCol concordances. Hornung's verse numbers are not used.",
+  "chapter": {
+   "n": 4,
+   "title": "Rubrics, the ba litany, Heka, invocation and closing",
+   "bounds": "Seti cols. 84-95"
+  },
+  "license": "The ancient text is in the public domain; Lefébure 1886, Naville 1876 and Budge 1904/1912 are public domain; the Burton scans are used as reading witnesses only and not reproduced. The transliteration and apparatus are the project's own (CC0-1.0).",
+  "verificationStatus": "Two blind readings per witness + referee (2026-12-05). Chapter 4: 8 units; primary witness {\"TUT\": 5, \"SETI-L\": 3}; unit confidence {\"low\": 8}; shrine alignment {\"positional\": 2, \"secure\": 3}. Whole book: 102 units, confidence {\"high\": 10, \"medium\": 52, \"low\": 40}. Honest profile: Seti cols. 1-29 are mostly high/medium; cols. 30-50 and 67-95 are mostly low, with many words left unread (‹?›, …) and the Seti text of 74-95 only fragmentarily read. The shrine is badly cracked and stained: of its 66 recorded columns (57 Cow text, 1 illegible, 8 framing) the referee rated 4 high, 25 medium and 37 low, and its S-right block (S-25-S-37) is aligned to Seti c. 67/68-90 by position only, split here by low-confidence anchors. Not yet done: sign-to-word alignment of the sign strings; a word-by-word check of S-25-S-37 against a fresh reading of Seti 67-90; Ramesses III (Naville 1885) for Seti lacunae; independent review. Status: refereed draft, not signed off.",
+  "confidenceProfile": {
+   "chapter": {
+    "units": 8,
+    "witness_primary": {
+     "TUT": 5,
+     "SETI-L": 3
+    },
+    "confidence": {
+     "low": 8
+    },
+    "tutAlignment": {
+     "positional": 2,
+     "secure": 3
+    }
+   },
+   "book": {
+    "units": 102,
+    "witness_primary": {
+     "SETI-L": 72,
+     "SETI-N": 6,
+     "TUT": 24
+    },
+    "confidence": {
+     "high": 10,
+     "medium": 52,
+     "low": 40
+    },
+    "tutAlignment": {
+     "positional": 10,
+     "secure": 14
+    }
+   }
+  },
+  "openChecks": [
+   "Read S-25-S-37 sign by sign against a fresh, fuller reading of Seti 67-90; the block's split into units follows low-confidence anchors.",
+   "Read the foot of S-13 for the 'ḏd.ꞽn' that opens Seti 62's Thoth sentence.",
+   "Whether Seti 93-95 stand anywhere on the shrine (east/entrance side not photographed here).",
+   "Pairing of the shrine's ḥḥ captions (W-vig-2/3) with Seti V2/V4.",
+   "Unidentified tall hooked staff with knob and cross-bar in S-27, S-28, S-30, S-33.",
+   "A better exposure of W-right (TAA i.3.24.30 underexposed).",
+   "Another scan of Lefébure 1886 for the gutter columns 5, 6, 35-37, 79-80.",
+   "Naville 1885 (Ramesses III, TSBA 8) as lacuna witness; its lines 1-66 need a concordance to Seti columns.",
+   "Sign-to-word alignment of the sign strings for split columns."
+  ],
+  "fetchedAt": "2026-12-05"
+ },
+ "coverage": "Shrine-primary: Seti 84-90 by position (S-33-S-37), Seti 91-92 securely (S-14-S-24). Seti 93-95 are Seti I only.",
+ "framing": [
+  {
+   "tutCol": {
+    "col": "S-37",
+    "span": "nswt? <Nb-ḫprw-Rꜥ>"
+   },
+   "egy": "nswt? <Nb-ḫprw-Rꜥ>",
+   "signs": "([bird] M23) <N5 L1 Z2 V30>",
+   "confidence": "medium",
+   "uncertain": [
+    "foot: the \"banded signs\" of A and B's \"stacked bars\" are the cartouche ring and its contents N5 L1 Z2 V30 (incised with multiple outlines); before it a bird + M23 (nswt?) - crop referee/T/crops/S-37-foot.jpg"
+   ],
+   "notes": "Royal framing of Tutankhamun on the shrine, not Cow text. Foot of S-37: nswt? <Nb-ḫprw-Rꜥ>, closing the S-right block just before the Thoth invocation (Seti 91); the rest of S-37 is Cow text (BHC-WOH-4:2)."
+  }
+ ],
+ "units": [
+  {
+   "n": 1,
+   "refId": "BHC-WOH-4:1",
+   "egy": "t? ẖr [...] n n n n n r [...] f ḏ n f [...] b t n [...] nw f m [...] nw [...] [...] b b [...] n [...] t nw [...] f r [...] t [...] Rꜥ? [...] n [...] r Rꜥ [...]",
+   "signs": "[S-33] X1? T28 G5? [tall hooked staff with knob] N35 N35 N35 N35 N35 D21 [x dark] I9 I10? N35 I9? [oval body on two legs] (D58 X1) N35 (G1? [dome on stem]) (Z1 W24?) I9 G17 [...] (G? W24) [long rounded bar] [long rounded bar] (Z4? [arch]) (G1? [bird head] T3?) [two bars] D58? [x] ‖ [S-34] I14? [x] (Z1 [flat sign]) D58 D58 ([two slanting strokes] G?) [...] N35 [jar on a stand] [jar on a stand] (X1 W24) Z3 [bird, long bill] ([triangle] [triangle]) I9 D21 [x] X1 G26A? [x] (G43? N5) ([figure seated on a chair] [small wavy snake]) Z3 N35 [loop sign] Z1 D21 N5 [flat bar with small sign] [crossed sticks over a bar] Z3",
+   "signsScope": "unit",
+   "witness_primary": "TUT",
+   "tutCol": [
+    "S-33",
+    "S-34"
+   ],
+   "setiCol": [
+    84,
+    85,
+    86,
+    87
+   ],
+   "fills": [],
+   "variants": [],
+   "parallel": [
+    {
+     "witness": "SETI-L",
+     "setiCol": 84,
+     "text": "ṯ(?) … mꜣꜥ ḥḥ n zp [...] … Nw … n … ḏz=f ḏd=f n nṯr.w pr.yw m ꞽꜣb.t(?) p.t … ꞽꜣw … n nṯr ꞽꜣw … ḫpr.n",
+     "confidence": "low"
+    },
+    {
+     "witness": "SETI-L",
+     "setiCol": 85,
+     "text": "=ꞽ ꞽm=f nk(?) ꞽr p.t ꞽmn(?) [...] ꞽw(?) ḥ n … z n ḥḥ … šps(?) n ḥqꜣ(?) [x] ḥ [x] pw bꜣ=ꞽ(?) wr(?) r … r bꜣ(?) ꞽ(?) pw n Šw m(?) bꜣ pw",
+     "confidence": "low"
+    },
+    {
+     "witness": "SETI-L",
+     "setiCol": 86,
+     "text": "bꜣ pw n Ḥḥ … bꜣ [x] Kk rḥ bꜣ pw n Nw Rꜥ bꜣ pw n Wsꞽr Bꜣ Ḏd.t bꜣ.w pw n Sbk.w msḥ.w ꞽw(?) bꜣ",
+     "confidence": "medium"
+    },
+    {
+     "witness": "SETI-L",
+     "setiCol": 87,
+     "text": "n nṯr nb m ḥfꜣ.w … ꞽw(?) ⸢bꜣ⸣ [...] m Bꜣ… … ꞽw(?) bꜣ n … tꜣ(?) r-ḏr … [x] z ꞽr r=f m … =f m ḥkꜣ.w ꞽnk(?) ḥkꜣ.w pw",
+     "confidence": "low"
+    }
+   ],
+   "confidence": "low",
+   "uncertain": [
+    "[S-33] B's \"bell-shaped sign\" at the top is T28 - re-crop referee/T/crops/S-33-recrop.jpg",
+    "[S-33] five N35 in a row (both)",
+    "[S-33] fourth sign: the same tall hooked staff as S-27/28/30",
+    "[S-34] two tall vessels on stands (B jar-on-stand; A pointed ovals): possibly W10A (the bꜣ-jar Seti writes in (W10A G29)) - re-crop referee/T/crops/S-34-recrop.jpg",
+    "[S-34] the bird after them has a long bill: G29 jabiru not excluded",
+    "[S-34] seated figure on a chair: A51? (A), A40? (B)"
+   ],
+   "alignment": "positional",
+   "notes": "S-right block, positional. Anchor: S-34 two jars on stands + long-billed bird (bꜣ?) ~ the ba litany, Seti 85-87 (low). The rubric end and ba litany of Seti 84-87 are in parallel."
+  },
+  {
+   "n": 2,
+   "refId": "BHC-WOH-4:2",
+   "egy": "[...] t t [...] ẖr? [...] n [...] b [...] nb ꞽr n=f tp [...] ẖr.t š? r [...] b? r [...] [...] ẖr? n [...] r [...] n [...] r f? ẖr [...] b [...] t n [...] n [...] nb [šps?] nb n t ꞽr r [...] r ḥtp? n ḥtp.tꞽ? [...] t [...] =f ẖr? k [...] n t [...] ꞽr [...] n [...]",
+   "signs": "[S-35] A2? ([flat bar] [small sign]) [flat bar] [flat bar] (D58 [recumbent sign]) (X1 X1) ([cord with a loop and long tail] Z1) [bar with two shoots] T28? [x] [...] N35 ([bird] M44?) D58 [looped cord, V6?/V13?] [bird, lower part] [...] [bark with superstructure] V30 D4 N35 I9 (Z1 D1) [long stick sign] ([flat bar] Z1) T28 X1 N37? D21 ([small bird G37?] M17) [box] D58? D21 [x] ‖ [S-36] (Z3? M17? [tall sign]) [flat bar] ([small sign] T28?) N35 [lugged jar on a foot] D21 ([L-sign] [tall hooked staff]) N35 [x] ([bird] [bird head]) (G5 M17?) [...] [bird in stain] D21 I9? (T28 M17?) [...] [box] (D58 M44?) X1? N35 Z3 N35 [standing man with a staff, A21?] V30 [figure seated on a chair, A51?] V30 N35 X1 ‖ [S-37] D4 D21 (N5 [tall loop with a long right leg]) D21 [flat bar with a small sign on top, R4?] Z3 N35 R4 (Z4 X1) G37 (T3? X1) [long rounded bar] Z3 I9 T28? V31 [...] [x x in stain] [box with small figure] [flat sign] N35 X1 [dome on a stem] [...] [three small signs] [legs, D54?] ([bird] [strokes]) D4 [flat bar with a small object] N35 Z3",
+   "signsScope": "unit",
+   "witness_primary": "TUT",
+   "tutCol": [
+    "S-35",
+    "S-36",
+    {
+     "col": "S-37",
+     "span": "ꞽr r [...] r ḥtp? n ḥtp.tꞽ? [...] t [...] =f ẖr? k [...] n t [...] ꞽr [...] n [...]"
+    }
+   ],
+   "setiCol": [
+    88,
+    89,
+    90
+   ],
+   "fills": [],
+   "variants": [
+    {
+     "tutCol": "S-37",
+     "witness": "SETI-L",
+     "note": "The column closes with the king's prenomen where the Seti text has no royal name: the shrine adapts the end of the invocation to Tutankhamun"
+    }
+   ],
+   "parallel": [
+    {
+     "witness": "SETI-L",
+     "setiCol": 88,
+     "text": "ꞽꞽ(?) wꜥb … m r=ꞽ ẖ.t=ꞽ Rꜥ nṯr.w ḥr r … ꜣ n r … nk(?) … Rꜥ ꜣḫ.w(?) … rw … ḥr ḥr r … sḫr(?) … Rꜥ",
+     "confidence": "low"
+    },
+    {
+     "witness": "SETI-L",
+     "setiCol": 89,
+     "text": "ꞽnk(?) bꜣ=f ḥkꜣ.w ꞽ nb ḥḥ … ḏ.t(?) … nb.t(?) nṯr.w … Rꜥ ꞽm=f(?) nb nṯr=f ḥqꜣ ꞽr ꞽr sw mrr.w(?) ꞽt.w nṯr.w",
+     "confidence": "medium"
+    },
+    {
+     "witness": "SETI-L",
+     "setiCol": 90,
+     "text": "ḥkꜣ.w wꜥb ḥr ḏꜣḏꜣ=f ꞽr rpy.t ꜥḥꜥ.t(?) ḥr … =k rsy … ḥr=s ḥr … ḥfꜣw ꜥḥꜥ ḥr … sd=f ꞽr.t(?) … ḥr ẖ.t=f … sd=f ḥr tꜣ",
+     "confidence": "low"
+    }
+   ],
+   "confidence": "low",
+   "uncertain": [
+    "[S-35] A's \"trapezoid with inner triangle\" and B's \"ARCH\" are T28 - re-crop referee/T/crops/S-35-recrop.jpg",
+    "[S-35] bark with superstructure (A): B \"V??\" - visible as a boat over V30",
+    "[S-35] D4 N35 I9 (Z1 D1): ꞽr n=f tp (both)",
+    "[S-36] standing man over a basket and a noble seated on a chair over a basket (A21?, A51?) - B \"A?? V30 A?? V30\" - re-crop referee/T/crops/S-36-recrop.jpg",
+    "[S-36] large dark stain mid-column",
+    "[S-37] top sign: eye with pupil D4 (neither reader: A D21, B D21) - crop referee/T/crops/S-37-recrop.jpg",
+    "[S-37] foot: the \"banded signs\" of A and B's \"stacked bars\" are the cartouche ring and its contents N5 L1 Z2 V30 (incised with multiple outlines); before it a bird + M23 (nswt?) - crop referee/T/crops/S-37-foot.jpg",
+    "[S-37] R4 (ḥtp) with (Z4 X1): ḥtp.tꞽ? (A ḥtp, B ARCH)"
+   ],
+   "alignment": "positional",
+   "notes": "End of the S-right block, positional (Heka, the invocation). S-37 closes with nswt? <Nb-ḫprw-Rꜥ>, recorded as royal framing, just before the Thoth invocation of Seti 91: the king stands where Seti 88-90 address the lord of eternity."
+  },
+  {
+   "n": 3,
+   "refId": "BHC-WOH-4:3",
+   "egy": "[...] ⸢dꞽ?⸣ ⸢w?⸣ n=f Ḏḥwtꞽ ⸢ꞽꜣw?⸣ [x] pt? ꜥnḫ [x] pt",
+   "signs": "[S-14] [...] [x tall faint sign] [...] ‖ [S-15] (M44?/X8? G43?) N35 I9 (G26 R12) (Z4 X1) ‖ [S-16] (A30? [tall staff] [x stained]) N1 (S34 [horseshoe-shaped loop]) (Q3 [X1 crossed by a slanting stick]) N1",
+   "signsScope": "unit",
+   "witness_primary": "TUT",
+   "tutCol": [
+    "S-14",
+    "S-15",
+    "S-16"
+   ],
+   "setiCol": [
+    {
+     "col": 91,
+     "span": "dd n=f Ḏḥwtꞽ ꞽꜣw … ꜥnḫ(?) ḥ(?) p.t"
+    }
+   ],
+   "fills": [],
+   "variants": [
+    {
+     "tutCol": "S-15",
+     "witness": "SETI-L",
+     "note": "dd.w written with one tall cone (X8?/M44?) + bird (G43?) where Seti 91 has D37 D37 G43"
+    },
+    {
+     "tutCol": "S-15",
+     "witness": "SETI-L",
+     "note": "Ḏḥwtꞽ written (G26 R12)(Z4 X1): Seti 91 (G26 Z3?)"
+    },
+    {
+     "tutCol": "S-16",
+     "witness": "SETI-L",
+     "note": "ꞽꜣw written A30 + tall staff with no M17 G1 G43 X1 phonetic group (Seti (M17 G1)(G43 X1)(A30 notched-stick Z3))"
+    },
+    {
+     "tutCol": "S-16",
+     "witness": "SETI-L",
+     "note": "an extra N1 before (S34 …): Seti has (V28 S34) (Q3 X1) N1 only"
+    },
+    {
+     "tutCol": "S-16",
+     "witness": "SETI-L",
+     "note": "horseshoe loop beside S34 where Seti has V28: identified with Seti col. 91 as the same slot, sign not V28-shaped"
+    }
+   ],
+   "parallel": [
+    {
+     "witness": "SETI-L",
+     "setiCol": {
+      "col": 91,
+      "span": "dd n=f Ḏḥwtꞽ ꞽꜣw … ꜥnḫ(?) ḥ(?) p.t"
+     },
+     "text": "dd n=f Ḏḥwtꞽ ꞽꜣw … ꜥnḫ(?) ḥ(?) p.t",
+     "confidence": "low"
+    }
+   ],
+   "confidence": "low",
+   "uncertain": [
+    "[S-14] abraded almost blank; a faint tall sign mid-column only (A: M13?/M17?, B: S40?); not identifiable (crop referee/T/crops/S-15-16.jpg shows the S-14/S-15 divider; S-14 is the column at photo 035 x 673-931)",
+    "[S-15] top quadrat: tall cone with an inner line at right (read first in this right-facing text) beside a round-bodied bird; A M44?, B M44; it may be X8 (dꞽ) - crop referee/T/crops/S-15-16.jpg",
+    "[S-15] the ibis stands on the R12 standard (B) - A left the pole undetermined",
+    "[S-15] bottom: two short strokes and X1 beside the foot of the standard; read as the Z4 X1 of Ḏḥwtꞽ",
+    "[S-16] top: a standing man with arm raised (A30?) and a tall staff, partly under stain; B \"A?? S38?\", A \"standing figure holding an object\" - crop referee/T/crops/S-15-16.jpg",
+    "[S-16] B reads two ꜥnḫ: the left sign is only a horseshoe loop with a short bar, no shaft visible; recorded as unidentified, not as a second S34",
+    "[S-16] the sign under it: a small dome/X1 crossed by a slanting stick, unidentified"
+   ],
+   "alignment": "secure",
+   "notes": "S-14 is abraded and illegible; it stands before the Seti 91 opening and may hold the end of Seti 90. S-15 | S-16 join 'dd.w n=f Ḏḥwtꞽ | ꞽꜣw … pt' = Seti 91. The S-top strip is read after the S-right block."
+  },
+  {
+   "n": 4,
+   "refId": "BHC-WOH-4:4",
+   "egy": "[...] r [...] dꞽ? [...] w? n [...] nṯr? [x] ⸢Šw? / Ḏḥwtꞽ?⸣ [x] n k? [...] k [x] w? dꞽ? [...] wr r [...] w [...] [...] nfr ḥr t? pt nṯr nṯr? [...] pt nṯr nṯr? [...] r [...] w",
+   "signs": "[S-17] [round jar on a ring stand, W?/or D2?] D21 [long bar] D37? [long bar] Z7? N35 [x] ‖ [S-18] (R8 [crook with a spiral top, S39?] C3) D41?/D58? [x] N35 V31? D41?/D58? ‖ [S-19] V31 (Z1 Z7) D37? ([bird] R8?) [hatched sign] [x] ([tall rectangle] Z1?) [tall dark sign] [...] ‖ [S-20] G36 D21 (Z1 Z1 Z7) [long bar with a knob] (Z7 [crescent/bowl]) ([kneeling man, arms forward] [flat sign]) [long bar with a knotted end] ‖ [S-21] ([x] F35) D2 (X1 N1) (R8 R8 [falcon head on a curved post]) [x x stain] (Z1 Z1 Z1) N1 ‖ [S-22] (R8 R8 A40?) Z1 [x stain] D21 [long bar, curved end] [x] (Z1 Z1 Z1 [loop crossed by a slanting stroke] Z7)",
+   "signsScope": "unit",
+   "witness_primary": "TUT",
+   "tutCol": [
+    "S-17",
+    "S-18",
+    "S-19",
+    "S-20",
+    "S-21",
+    "S-22"
+   ],
+   "setiCol": [
+    {
+     "col": 91,
+     "span": "ḥr=f … n=f Šw ꜥ.wy=fy(?) r=f n… =k wꞽ m-ꜥ nṯr.wy … ꜥꜣ(?) … ꞽꞽ(?) … ḥr ꞽꜣb.t(?) n.t p.t"
+    }
+   ],
+   "fills": [],
+   "variants": [],
+   "parallel": [
+    {
+     "witness": "SETI-L",
+     "setiCol": {
+      "col": 91,
+      "span": "ḥr=f … n=f Šw ꜥ.wy=fy(?) r=f n… =k wꞽ m-ꜥ nṯr.wy … ꜥꜣ(?) … ꞽꞽ(?) … ḥr ꞽꜣb.t(?) n.t p.t"
+     },
+     "text": "ḥr=f … n=f Šw ꜥ.wy=fy(?) r=f n… =k wꞽ m-ꜥ nṯr.wy … ꜥꜣ(?) … ꞽꞽ(?) … ḥr ꞽꜣb.t(?) n.t p.t",
+     "confidence": "low"
+    }
+   ],
+   "confidence": "low",
+   "uncertain": [
+    "[S-17] top sign: a round-bodied vessel on a ring foot (A: vessel on stand; B: W??); a frontal face D2 is not excluded - crop referee/T/crops/S-17-18.jpg",
+    "[S-17] L-shaped bar with a small cone at its right end: read D37 (forearm giving a loaf), as in S-19; A read D58 + M44, B D41? + M44?",
+    "[S-17] the coil: Z7 (A) rather than V1 (B)",
+    "[S-17] top sign identified with Seti col. 91 (D2 D21 I9 \"ḥr=f\" follows pt there) as possibly D2; the shrine shows a round vessel-like outline",
+    "[S-18] top: the seated figure has a long down-curving ibis bill (C3, as B suggests \"Ḏḥwtj?\"); A took it for a stick with a spiral top beside A40 - crop referee/T/crops/S-17-18.jpg",
+    "[S-18] U-shaped container with an inner dot: V31? (B) - A \"U-shaped container\"",
+    "[S-18] the curved element on the seated god's head may be Shu's feather H6 (Seti 91 has (H6 G43) A40 at this point) rather than an ibis bill (C3); identified with Seti col. 91, low",
+    "[S-19] coil after Z1: Z7 (A Z7?/V1?, B V1) - crop referee/T/crops/S-19-20.jpg",
+    "[S-19] L-bar with cone: D37 (A: D58 M44?, B: D41? M44?)",
+    "[S-19] lower third stained; B saw a hatched sign and a tall rectangle, confirmed",
+    "[S-20] coils read Z7 (A) not V1 (B) - crop referee/T/crops/S-19-20.jpg",
+    "[S-20] G36 swallow (both)",
+    "[S-21] top left: a small dome-shaped sign over F35 (A: F35 under a small dome; B: fan-like sign + F35?) - crop referee/T/crops/S-21-22.jpg",
+    "[S-21] third sign of the middle group is a falcon head on a curved post, not A40 (B) nor M17 (A)",
+    "[S-21] stain across the middle (2-3 signs lost)",
+    "[S-22] top: two flags R8 R8 (B), not two reeds M17 M17 (A) - crop referee/T/crops/S-21-22.jpg",
+    "[S-22] loop sign at the foot unidentified (A loop with diagonal stroke, B loop sign)"
+   ],
+   "alignment": "secure",
+   "notes": "Shu stretches his arms; 'save me from the two great gods … in the east of the sky'. Correspondence of the strip to Seti 91 is secure; column spans inside it are block-level only."
+  },
+  {
+   "n": 5,
+   "refId": "BHC-WOH-4:5",
+   "egy": "[...] t ḏd ⸢Rꜥ?⸣ r s n [...] w [...] w [...] r [...] ꞽr [...] nw nw nw [...]",
+   "signs": "[S-23] [long rectangle, N37?/O39?] (Z3 [small jar] X1) (I10 D46) N5 D21 O34 N35 Z3 ‖ [S-24] (Z7 [plant with curled top and two leaves] Z7) ([inverted-U, V20?] Z1 Z1) D21 [long horizontal sign with forked end] D4 [lens-shaped eye with a hooked stroke] W24 W24 W24 [long bar, curved end]",
+   "signsScope": "unit",
+   "witness_primary": "TUT",
+   "tutCol": [
+    "S-23",
+    "S-24"
+   ],
+   "setiCol": [
+    92
+   ],
+   "fills": [],
+   "variants": [],
+   "parallel": [
+    {
+     "witness": "SETI-L",
+     "setiCol": 92,
+     "text": "… ꜣꜣ(?) … … … ḏ.t … … ḫ.t(?) … ḏ … wꜥb … sbꜣ [x] … Rꜥ",
+     "confidence": "low"
+    }
+   ],
+   "confidence": "low",
+   "uncertain": [
+    "[S-23] the cobra lies over a horizontal hand: (I10 D46) ḏd (B \"I10 D36?\"); A read I10 alone - crop referee/T/crops/S-23-24.jpg",
+    "[S-23] N5: sun disc (Rꜥ or rꜥ \"day\")",
+    "[S-23] bar with central knot = O34 (B)",
+    "[S-23] cobra + N5 + D21 recalls Seti 92 (I10 D21 N5?) D21; the shrine has D46 under the cobra",
+    "[S-24] top coils: Z7 (A) - B read them as numerals V1 (100) round a lotus M12 (1000) and V20 Z1 Z1 (12), giving a number; the image cannot exclude a numeral group, so both readings stay open - crop referee/T/crops/S-23-24.jpg",
+    "[S-24] the plant is not clearly M12: stem with a curled top and two basal leaves",
+    "[S-24] D4 eye with pupil (B D4?) vs A \"eye-like sign\"; next sign a lens with a hooked tail at left, unidentified"
+   ],
+   "alignment": "secure",
+   "notes": "Cobra + N5 + D21, as in Seti 92; the strip ends at S-24. Column spans block-level."
+  },
+  {
+   "n": 6,
+   "refId": "BHC-WOH-4:6",
+   "egy": "… r ꞽ … n ḥr … n … ꜥnḫ … [x] … ꞽn … r n ḫ … ḥ … ꞽn",
+   "signs": "[93] ?loop-on-ring D21? M17 D21? B1 O1? N35 D1 ?hooked-bowl N35 N35 I9 ?flat-bar D21 O1? (N35 N35 S34) N5? ?flat-bar ?small-figure G43? D21 (?flat-bar I9) (D21 I9) D21 D1 (G43 Z1 Z1) ?flat-bar [x] Z7 ?flat-bar M17? ?flat-bar (N35 M17) (X1 Z1) (G43 O1?) ?long D21 N35 Aa1? A2 (V31? V28) ?small D21? N35 V28 V28 (?flat-bar I9) X1 D21? (?flat-bar I9) ?flat-bar Aa1? D21 (N35 M17) Z1 Z1 Z1",
+   "signsScope": "unit",
+   "witness_primary": "SETI-L",
+   "tutCol": null,
+   "setiCol": [
+    93
+   ],
+   "fills": [],
+   "variants": [],
+   "parallel": [],
+   "confidence": "low",
+   "uncertain": [
+    "[Seti 93] ?loop-on-ring: tall loop on a crossbarred ring, not identified",
+    "[Seti 93] ?hooked-bowl: large bowl with hooked rim",
+    "[Seti 93] ?small-figure: small crouched figure on a bar",
+    "[Seti 93] ?flat-bar: at least eight long flat signs, several with a hook at one end (I9?), not separated",
+    "[Seti 93] (V31? V28): bowl and wick",
+    "[Seti 93] Aa1?: open ring (twice)"
+   ],
+   "alignment": null,
+   "notes": "Closing rubric on the entrance wall (left). Whether Seti 93-95 stand on the shrine is not established (not in the photographed panels)."
+  },
+  {
+   "n": 7,
+   "refId": "BHC-WOH-4:7",
+   "egy": "… r n … ꞽ … ḥr … nꞽ … mḫꜣ.t … mḫꜣ.t … ꞽ r … =k(?) [x] n nṯr ꞽ ꞽꞽ [x] … ḥr r … ḥr … ꞽ … =k … [x] …",
+   "signs": "[94] (D21 I10 I9?) N5 D21 ?notched-bar (N35 Z1 Z1 Z1) (G43 M17) (I10 D21) D54? (N35 I9) (N35 Z1 Z1 Z1) D21 ?hooked-flat G1 U38 ?long-bar (X1 G1) (U38 Z1) (X1 O1?) (G43 M17) D21 D21 Aa1? ?bar-with-object V31 (A2 G43) [x] N35 (R8 B1) (G43 O1?) (M17 M17) [x] (N35 N35) D2 D21 I9 D2 D21 O1? I9 (B1 G43) Aa1? V31 A2 ?double-knot-bar Z7 I9? D54? I10? (N35 I9) [x] ⸢G43⸣ ⸢M17?⸣ ⸢G1?⸣ Z1 Z1",
+   "signsScope": "unit",
+   "witness_primary": "SETI-L",
+   "tutCol": null,
+   "setiCol": [
+    94
+   ],
+   "fills": [],
+   "variants": [],
+   "parallel": [],
+   "confidence": "low",
+   "uncertain": [
+    "[Seti 94] ?notched-bar: long bar with small cross notch",
+    "[Seti 94] D54?: arch with feet",
+    "[Seti 94] ?hooked-flat: long flat with hooked right end",
+    "[Seti 94] ?long-bar: long bar slanted at right end (N37?)",
+    "[Seti 94] Aa1?: ring (Budge: hatched circle) — twice",
+    "[Seti 94] ?bar-with-object: recurring",
+    "[Seti 94] ?double-knot-bar: long bar with knots at both ends (Budge: same)",
+    "[Seti 94] R8: flag on a pole, read as R8 on Budge's ⅂ form"
+   ],
+   "alignment": null,
+   "notes": "The balance (mḫꜣ.t) twice."
+  },
+  {
+   "n": 8,
+   "refId": "BHC-WOH-4:8",
+   "egy": "… nṯr … ꞽꞽ … n … =f(?) … [...] n w … ꞽ w ꞽ … [...]",
+   "signs": "[95] ?long-bar (R8 ?heart-shaped) (Z1 Z1 Z1 X1) (M17 M17) ?loop N35 (Z1 Z1 Z1 A?standing-with-staff) (I9 B1) (Z1 Z1 Z1 I9) ?long-bar (R8? R8?) ?ring O1? (V28 G1) [x] [x] [x] [x] [x] [x] [x] [x] ⸢N35⸣ ⸢Z7⸣ ⸢I9⸣ ⸢M17⸣ ⸢Z7⸣ ⸢M17⸣ ⸢Z1 Z1⸣ ⸢?sign⸣ [x] [x] [x] [x]",
+   "signsScope": "unit",
+   "witness_primary": "SETI-L",
+   "tutCol": null,
+   "setiCol": [
+    95
+   ],
+   "fills": [],
+   "variants": [],
+   "parallel": [],
+   "confidence": "low",
+   "uncertain": [
+    "[Seti 95] ?heart-shaped: rounded sign like a basket or F34 beside the flag",
+    "[Seti 95] ?loop: inverted loop (V13-like) over N35",
+    "[Seti 95] A?standing-with-staff: standing man holding a staff with a lily top",
+    "[Seti 95] (R8? R8?) ?ring: two posts and a ring at the foot of the first fifth",
+    "[Seti 95] O1?: open box at the top of strip 2",
+    "[Seti 95] lower traces: sense not recovered; one sign near the end (like a seated figure with marks) unidentified",
+    "[Seti 95] length of the lacunae estimated from the column height only"
+   ],
+   "alignment": null,
+   "notes": "Last column; the lower three fifths are lost."
+  }
+ ]
+}

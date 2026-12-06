@@ -1,0 +1,161 @@
+{
+  "for": "data-content/i18n/translation-glossary.json (6.5.0)",
+  "from": "book-of-the-heavenly-cow-woh editor pass, 2026-12-05 (claude-opus-5-5 as woh-editor)",
+  "note": "Proposals only; the central glossary was not edited. The central glossary has no Egyptian entries (sourceLanguages lacks egy); these conventions will recur in memphite-theology-woh, pyramid-texts-woh and any later Egyptian book. Suggested version 6.5.0 → 6.6.0 (additions only), with 'egy' added to sourceLanguages. Until promotion, the overlay entries of the same content govern this book.",
+  "proposals": [
+    {
+      "action": "add",
+      "semver": "minor",
+      "reason": "Every Egyptian witness-filtered book needs the same marks; extend the central lacuna convention to egy with the … mark for visible-but-unread signs.",
+      "overlaySource": "bracket-convention-heavenly-cow",
+      "entry": {
+        "id": "lacuna-bracket-convention-egyptian-addendum",
+        "source": "[…] / [word] / … / (?) / ( ) in the English of a witness-filtered Egyptian text",
+        "translit": "(editorial convention)",
+        "strongs": "central `lacuna-bracket-convention-sumerian-mesopotamian-project-standard` (adapted, not applied); TLA/Leiden bracket set for the transliteration (source-egy-*.json transcriptionConventions)",
+        "lemma": "—",
+        "partOfSpeech": "editorial-apparatus convention",
+        "literal": "marks that tell the reader which English stands on read signs, which on a labelled fill, and which on nothing",
+        "standardEnglish": "Budge 1912 prints a continuous composite English with restorations unmarked; modern editions (Hornung 1982) mark restorations from parallel copies with [ ]",
+        "wohChoice": "[…] marks lost text (one mark for a run of lost stretches with stray signs between them that cannot be construed). [word] marks English of a labelled fill from Naville 1876 where Lefébure's column is lost in the scan gutter (2 units in ch. 1–2: 1:7, 2:13, and the head of 2:10); gaps inside a fill stay […] inside the brackets. … marks signs that are visible but not read as words (the transliteration's ‹?› and …); the Translator's ‹…› in chapters 1–2 is replaced by … so that one mark has one meaning across the book. (?) follows a word whose sign or sense is doubtful. ( ) encloses English supplied for idiom ('(one)', '(he)'), a descriptive name for a sign with no secured reading ('(ibis sign)'), or a transliteration kept visible for a pun or an untranslated word ('(ddꞽt)', '(sḫt ḥtp)'). Damaged-but-readable signs (⸢ ⸣) are translated as ordinary text. No word is restored from another recension (the Seti I parallel to the shrine), from a referee's restoration, or from a modern translation; those stand in notes, labelled.",
+        "claim_type": "direct",
+        "rationale": "The founder's oldest-witness rule (2026-12-01) requires that gaps stay gaps and that every filled passage carry its witness label, and the 2026-12-05 Provisional ruling adds that the English must not pretend to more than the signs show, which matters most on the half-illegible shrine of chapters 3–4. The Translators of chapters 1–2 and 3–4 drafted two different marks for the same thing (‹…› and …) for signs that are visible but unread; a reader moving between chapters would have taken them for two categories, so the Editor unifies them on …, the mark the transliteration itself uses for stretches the referee did not read as words. Square brackets keep the meaning they have across the project's witness-filtered books (enuma-elish-woh): [word] for English that a labelled witness supplies and […] for a gap no listed witness fills. The central lacuna convention is scoped to Sumerian and Akkadian and is not cited as governing; this overlay entry adapts it, and its promotion to an Egyptian addendum is proposed in work/central-glossary-proposals.json. The referee's own restoration at the head of col. 35 ([rmṯ]) is plural strokes completing a word already translated, so it is not carried into the English (2:10).",
+        "appliesTo": [
+          "BHC-WOH (all units governed by overlay `bracket-convention-heavenly-cow`)"
+        ]
+      }
+    },
+    {
+      "action": "add",
+      "semver": "minor",
+      "reason": "Proposed as one convention entry covering Ra (not Re), Nun (for Nnw/Nw), Geb, Thoth, Nut, Shu, Tefnut, Hathor, Sakhmet, Osiris, Heh; the overlay's separate name entries are its book-level application.",
+      "overlaySource": "ra-heavenly-cow",
+      "entry": {
+        "id": "egyptian-divine-name-forms-project-standard",
+        "source": "Rꜥ (N5 sun disk, often with Z1; in a cartouche after nswt-bꞽty at 1:19, 1:21)",
+        "translit": "Rꜥ",
+        "strongs": "TLA lemma (s.v.; lemma number not checked); Wb s.v.; Leitz, LGG s.v.",
+        "lemma": "Rꜥ",
+        "partOfSpeech": "Egyptian divine name",
+        "literal": "'sun', the sun god",
+        "standardEnglish": "Ra (Budge 1912, popular English); Re (Lichtheim, Wente, Hornung's German 'Re')",
+        "wohChoice": "Ra. Where the sign may also be rꜥ 'day' (4:5) the English marks Ra (?).",
+        "claim_type": "direct",
+        "rationale": "Rꜥ is the ordinary word for 'sun' used as the name of the sun god, and the book is his story: his old age, his council, his withdrawal to the sky. Both Ra and Re are scholarly conventions for a name whose vowels are not written; the project's other books and the site already use Ra, and the founder's brief names Ra, so the English uses Ra throughout. The choice is a convention only and carries no claim about pronunciation; the transliteration keeps Rꜥ.",
+        "appliesTo": [
+          "BHC-WOH (all units governed by overlay `ra-heavenly-cow`)"
+        ]
+      }
+    },
+    {
+      "action": "add",
+      "semver": "minor",
+      "reason": "The formula recurs throughout Egyptian royal and narrative texts.",
+      "overlaySource": "ankh-wedja-seneb-heavenly-cow",
+      "entry": {
+        "id": "ankh-wedja-seneb-life-prosperity-health",
+        "source": "ꜥnḫ wḏꜣ snb (S34 U28 S29) after ḥm=f / ḥm n",
+        "translit": "ꜥnḫ wḏꜣ snb",
+        "strongs": "TLA lemmata s.v. ꜥnḫ, wḏꜣ, snb (numbers not checked); Gardiner, Egyptian Grammar §55",
+        "lemma": "ꜥnḫ; wḏꜣ; snb",
+        "partOfSpeech": "optative formula",
+        "literal": "'(may he) live, be sound, be healthy'",
+        "standardEnglish": "Budge 1912 'life, strength, health'; Gardiner and most modern translations 'life, prosperity, health' (l.p.h.)",
+        "wohChoice": "'(life, prosperity, health!)' after his Majesty; 'life, prosperity, health' in captions (2:27, V12). The draft's 'strength' is replaced.",
+        "claim_type": "direct",
+        "rationale": "The formula follows the king's (here the god's) title and wishes him life, soundness and health. wḏꜣ means 'be whole, sound, intact'; 'prosperity' is the established English convention since Gardiner, and 'strength' (Budge) renders a different idea. A consistent convention lets readers recognise the courtly formula across the corpus, so the rendering is also proposed for the central glossary.",
+        "appliesTo": [
+          "BHC-WOH (all units governed by overlay `ankh-wedja-seneb-heavenly-cow`)"
+        ]
+      }
+    },
+    {
+      "action": "add",
+      "semver": "minor",
+      "reason": "Royal title recurring in every Egyptian corpus.",
+      "overlaySource": "nswt-bity-heavenly-cow",
+      "entry": {
+        "id": "nswt-bity-king-of-the-south-and-north",
+        "source": "nswt-bꞽty (M23 + L2 with X1 X1) before Ra's cartouche (1:19, 1:21)",
+        "translit": "nswt-bꞽty",
+        "strongs": "TLA lemma s.v. nswt-bjtj (number not checked); Wb s.v. nswt-bjtj",
+        "lemma": "nswt-bꞽty",
+        "partOfSpeech": "royal title",
+        "literal": "'he of the sedge and the bee', king of Upper and Lower Egypt",
+        "standardEnglish": "Budge 1912 'King of the South and North'; modern 'King of Upper and Lower Egypt', 'Dual King'",
+        "wohChoice": "'the King of the South and North' (kept from the draft).",
+        "claim_type": "direct",
+        "rationale": "nswt-bꞽty is the royal title naming the two halves of the land through their emblems, here given to Ra in a cartouche because the story treats him as the first king. 'South and North' is a literal and accurate rendering, and it avoids the anachronistic flavour of 'Upper and Lower Egypt' for a mythical age; 'Dual King' is a modern coinage. The Translator's rendering is therefore kept.",
+        "appliesTo": [
+          "BHC-WOH (all units governed by overlay `nswt-bity-heavenly-cow`)"
+        ]
+      }
+    },
+    {
+      "action": "add",
+      "semver": "minor",
+      "reason": "Core term in Pyramid Texts, Coffin Texts, Book of the Dead and theological texts.",
+      "overlaySource": "ba-and-baw-heavenly-cow",
+      "entry": {
+        "id": "ba-and-baw-egyptian",
+        "source": "bꜣ (G29 jabiru, or W10A jars on stands in Seti 85–87); bꜣw (plural, 1:22)",
+        "translit": "bꜣ; bꜣw",
+        "strongs": "TLA lemma s.v. bꜣ, bꜣ.w (numbers not checked); Wb s.v. bꜣ, bꜣ.w; Žabkar, A Study of the Ba Concept (1968); Borghouts, 'Divine intervention in ancient Egypt and its manifestation (bꜣw)' (1982)",
+        "lemma": "bꜣ; bꜣw",
+        "partOfSpeech": "noun",
+        "literal": "the manifest form or effective power of a being; plural bꜣw 'might, impressiveness'",
+        "standardEnglish": "Budge 1912 'Soul' / 'Souls'; modern 'ba' (untranslated) and, for bꜣw, 'might, power'",
+        "wohChoice": "'ba', untranslated, for the litany (Seti 85–87, in the notes to 4:1–4:2 only, since bꜣ is not read on the shrine); 'might (bꜣw)' at 1:22 ('by the might (bꜣw) of the Majesty of this god'), replacing the draft's 'Souls'.",
+        "claim_type": "direct",
+        "rationale": "The bꜣ is not the Christian soul: it is a being's capacity to appear and act, and modern Egyptology keeps the word untranslated (Žabkar 1968). The plural bꜣw in a phrase like m bꜣw ḥm n nṯr pn means the god's manifest might, the force by which he intervenes (Borghouts 1982), so Budge's 'Souls' gives the English reader a wrong picture of the flooding of the fields at 1:22. The litany of chapter 4 survives legibly only in Seti I, so 'ba' appears only in the comparison notes; the shrine shows the jars-and-bird spelling in the sign record but no read word.",
+        "appliesTo": [
+          "BHC-WOH (all units governed by overlay `ba-and-baw-heavenly-cow`)"
+        ]
+      }
+    },
+    {
+      "action": "add",
+      "semver": "minor",
+      "reason": "Recurs in Memphite Theology and the funerary corpora.",
+      "overlaySource": "heka-magic-heavenly-cow",
+      "entry": {
+        "id": "heka-magic-egyptian",
+        "source": "ḥkꜣ.w (V28 D28 + Y1/A2; Seti 59–62, 87–90); possible ḥqꜣ (S38) on the shrine at 3:6",
+        "translit": "ḥkꜣ, ḥkꜣ.w",
+        "strongs": "TLA lemma s.v. ḥkꜣ.w (number not checked); Wb s.v. ḥkꜣ.w; Ritner, The Mechanics of Ancient Egyptian Magical Practice (1993)",
+        "lemma": "ḥkꜣ",
+        "partOfSpeech": "noun; divine name",
+        "literal": "magic, the power of effective speech; Heka personified",
+        "standardEnglish": "Budge 1912 'words of power'; modern 'magic' / 'Heka'",
+        "wohChoice": "'Heka' where personified ('I am Heka', ꞽnk ḥkꜣ.w pw, Seti 87), 'magic' otherwise. Not used in the English of this book, because no ḥkꜣ is read on the shrine; the rule governs the comparison notes to 3:6, 3:7, 4:1 and 4:2. The doubtful ḥqꜣ/ḥkꜣ sign at 3:6 is not translated.",
+        "claim_type": "direct",
+        "rationale": "ḥkꜣ is the Egyptian word for the creative and protective power of effective speech and ritual, and also the god who embodies it (Ritner 1993); Budge's 'words of power' is a paraphrase of one aspect. Seti I uses both senses in this book: the spirits and serpents act 'with their magic in their bodies' (62), and the speaker of the closing invocation says 'I am Heka' (87). The shrine shows a seated figure with a hooked staff at 3:6 that could be ḥqꜣ 'ruler' or a writing of ḥkꜣ; since neither is secure, the English gives neither, and the entry records the choice that would apply.",
+        "appliesTo": [
+          "BHC-WOH (all units governed by overlay `heka-magic-heavenly-cow`)"
+        ]
+      }
+    },
+    {
+      "action": "add",
+      "semver": "minor",
+      "reason": "The word for humankind recurs across Egyptian creation texts; the central entry should fix one rendering (founder preference between 'men and women' and 'humankind' flagged in the editor report).",
+      "overlaySource": "rmt-men-and-women-heavenly-cow",
+      "entry": {
+        "id": "rmt-humankind-egyptian",
+        "source": "rmṯ (D21 V13, with the seated man A1 and seated woman B1 and plural strokes)",
+        "translit": "rmṯ",
+        "strongs": "TLA lemma s.v. rmṯ (number not checked); Wb s.v. rmṯ; Faulkner, CDME s.v. rmṯ",
+        "lemma": "rmṯ",
+        "partOfSpeech": "noun (collective)",
+        "literal": "people, humankind (written with a man and a woman as determinatives)",
+        "standardEnglish": "Budge 1912 'men and women'; Lichtheim, Wente 'mankind' / 'people'; Hornung 'Menschen'",
+        "wohChoice": "'men and women' throughout; 'these men and women' for nn n rmṯ; 'the maker of men and women' for ꞽrꞽ rmṯ (1:7).",
+        "claim_type": "direct",
+        "rationale": "rmṯ is the collective noun for human beings, and in this text it is written with both the man and the woman determinatives, so 'men and women' renders both the word and its written form without a gendered collective. The draft's rendering follows Budge 1912 and is kept under the rule that the Editor does not retranslate where the Translator is correct; 'humankind' (the usual title-level word, 'the destruction of humankind') would be equally accurate and is used in titles and notes. One rendering throughout keeps the aetiology of 1:9 visible: the people 'came into being from my Eye' (ḫpr m ꞽrt=ꞽ), which Egyptologists connect with the pun rmṯ 'people' / rmyt 'tears'. No WoH reading is attached to the word.",
+        "appliesTo": [
+          "BHC-WOH (all units governed by overlay `rmt-men-and-women-heavenly-cow`)"
+        ]
+      }
+    }
+  ]
+}
