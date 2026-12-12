@@ -99,13 +99,15 @@ def process_chapter(book: str, chap: int, lang: str, review: bool = False) -> di
                 diffs.append((pn, source, '[skipped — orphan citation/punct only]'))
             continue
         entry = {'text': normalized}
-        # Paragraphs inside one address: when a part's speaker differs from
-        # the unit's, give the normalised text of each part so the generator
-        # voices each in its own speaker's voice. A reviewed text override
-        # replaces the whole unit and wins over its parts.
+        # Paragraphs inside one address: give the normalised text of each
+        # part, so the generator voices each as its own paragraph (with the
+        # paragraph pause between them) and in its own speaker's voice. The
+        # founder's split ruling (2026-12-12) reads every split unit aloud as
+        # its parts, not only those where the speaker changes. A reviewed
+        # text override replaces the whole unit and wins over its parts.
         parts = p.get('parts') or []
         unit_speaker = p.get('speaker', 'Narrator')
-        if parts and 'text' not in override and any(pt.get('speaker', unit_speaker) != unit_speaker for pt in parts):
+        if parts and 'text' not in override:
             part_texts = [get_source_text(pt, lang) for pt in parts]
             if all(part_texts):
                 entry['parts'] = [{'speaker': pt.get('speaker', unit_speaker), 'text': normalize(t, lang)}
