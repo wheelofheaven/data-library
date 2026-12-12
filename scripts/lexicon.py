@@ -62,9 +62,11 @@ def _build_regex(entries: dict) -> re.Pattern:
     names = sorted(entries.keys(), key=len, reverse=True)
     if not names:
         return re.compile(r'(?!)')  # never-match
-    # Word boundaries are tricky with non-ASCII; use lookarounds for safety
+    # Entries are Latin-script names, so a boundary is any non-Latin-letter:
+    # in ja/zh a name sits directly against kana or hanzi ("MADECHの"), which
+    # `\w` would count as part of the word.
     pattern = '|'.join(re.escape(n) for n in names)
-    return re.compile(r'(?<![\wÀ-ſ])(' + pattern + r')(?![\wÀ-ſ])')
+    return re.compile(r'(?<![0-9A-Za-z_À-ɏ])(' + pattern + r')(?![0-9A-Za-z_À-ɏ])')
 
 
 def apply_ssml(text: str, lang: str) -> str:
