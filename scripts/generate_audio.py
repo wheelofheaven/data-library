@@ -188,22 +188,22 @@ def cache_key(text: str, voice_id: str, settings: dict, model: str) -> str:
     return h.hexdigest()[:16]
 
 
-def paragraph_audio_path(slug: str, lang: str, chap: int, pn: int) -> Path:
-    return WORK / slug / lang / f'c{chap}' / f'p{pn}.mp3'
+def paragraph_audio_path(slug: str, lang: str, chap: int, pn: int, suffix: str = '') -> Path:
+    return WORK / slug / lang / f'c{chap}' / f'p{pn}{suffix}.mp3'
 
 
-def paragraph_meta_path(slug: str, lang: str, chap: int, pn: int) -> Path:
-    return WORK / slug / lang / f'c{chap}' / f'p{pn}.meta.json'
+def paragraph_meta_path(slug: str, lang: str, chap: int, pn: int, suffix: str = '') -> Path:
+    return WORK / slug / lang / f'c{chap}' / f'p{pn}{suffix}.meta.json'
 
 
-def paragraph_alignment_path(slug: str, lang: str, chap: int, pn: int) -> Path:
+def paragraph_alignment_path(slug: str, lang: str, chap: int, pn: int, suffix: str = '') -> Path:
     """Raw char-level alignment from ElevenLabs, before word grouping."""
-    return WORK / slug / lang / f'c{chap}' / f'p{pn}.alignment.json'
+    return WORK / slug / lang / f'c{chap}' / f'p{pn}{suffix}.alignment.json'
 
 
-def paragraph_treated_path(slug: str, lang: str, chap: int, pn: int) -> Path:
+def paragraph_treated_path(slug: str, lang: str, chap: int, pn: int, suffix: str = '') -> Path:
     """v3: per-speaker treatment output (ffmpeg-filtered cache copy)."""
-    return WORK / slug / lang / f'c{chap}' / f'p{pn}.treated.mp3'
+    return WORK / slug / lang / f'c{chap}' / f'p{pn}{suffix}.treated.mp3'
 
 
 def treatment_cache_key(filter_str: str) -> str:
@@ -647,154 +647,168 @@ def generate_chapter(
             skipped_paragraphs += 1
             continue
         pn = int(pn_str)
-        speaker = para_speakers.get(pn_str, 'Narrator')
-
-        try:
-            voice_id, settings = resolve_voice(voices_cfg, speaker, lang)
-        except ValueError as e:
-            if dry_run:
-                # Allow cost estimation without voices set — use placeholders
-                voice_id = '<unset>'
-                settings = {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.0,
-                            'use_speaker_boost': True}
-            else:
-                print(f'  ERROR ch{chap} p{pn}: {e}', file=sys.stderr)
-                return {'chars': chars_total, 'paragraphs': 0, 'skipped_paragraphs': skipped_paragraphs,
-                        'cached_paragraphs': cached_paragraphs, 'new_paragraphs': new_paragraphs,
-                        'duration_seconds': 0.0, 'estimated_cost': 0.0,
-                        'error': str(e)}
-
-        # Apply lexicon pronunciation. SSML <phoneme> only works on ElevenLabs'
-        # English-only models; the multilingual model silently DROPS phoneme-
-        # tagged words (that's why names like Raël/Yahweh weren't voiced). With
-        # SSML off we substitute the lexicon's fallback respellings, which work
-        # on any model.
-        api_text = apply_ssml(text, lang) if use_ssml else apply_fallback(text, lang)
-        key = cache_key(api_text, voice_id, settings, model)
-
-        para_path = paragraph_audio_path(slug, lang, chap, pn)
-        meta_path = paragraph_meta_path(slug, lang, chap, pn)
-        align_path = paragraph_alignment_path(slug, lang, chap, pn)
-
-        # Cache check: key match + audio present + alignment present (v2).
-        # Paragraphs cached under v1 (no alignment.json) will re-call the
-        # API to pick up word timings.
-        cached = False
-        if meta_path.exists() and para_path.exists() and align_path.exists():
-            try:
-                old_meta = json.loads(meta_path.read_text())
-                if old_meta.get('key') == key and old_meta.get('endpoint') == 'with-timestamps':
-                    cached = True
-            except json.JSONDecodeError:
-                pass
-
-        chars_total += len(api_text)
-
-        if cached:
-            cached_paragraphs += 1
+        unit_speaker = para_speakers.get(pn_str, 'Narrator')
+        # A unit with `parts` (paragraphs inside one address) is voiced part
+        # by part, each in its own speaker's voice; the sidecar carries the
+        # normalised text of each part. One timing entry covers the unit,
+        # with a `parts` list of sub-ranges.
+        if entry.get('parts'):
+            segments = [(pt['text'], pt.get('speaker', unit_speaker), f'.k{k + 1}')
+                        for k, pt in enumerate(entry['parts']) if pt.get('text', '').strip()]
         else:
-            new_paragraphs += 1
-            if dry_run:
-                # Don't call the API; estimate based on character count
-                pass
-            else:
-                if not api_key:
-                    print(f'  ERROR ch{chap} p{pn}: ELEVENLABS_API_KEY not set', file=sys.stderr)
-                    return {'chars': chars_total, 'error': 'API key not set'}
-                print(f'  ch{chap} p{pn} [{speaker}] ({len(api_text)} chars) → API (ts) …')
-                audio_bytes, alignment = call_elevenlabs(api_text, voice_id, settings, model, api_key)
-                para_path.parent.mkdir(parents=True, exist_ok=True)
-                para_path.write_bytes(audio_bytes)
-                align_path.write_text(json.dumps(alignment, ensure_ascii=False))
-                meta_path.write_text(json.dumps({
-                    'key': key, 'speaker': speaker, 'voice_id': voice_id,
-                    'chars': len(api_text), 'model': model,
-                    'endpoint': 'with-timestamps',
-                    'api_text': api_text,
-                }, indent=2))
+            segments = [(text, unit_speaker, '')]
+        unit_entry = None
+        for seg_i, (text, speaker, seg_suffix) in enumerate(segments):
 
-        # For dry-run, skip duration measurement (no audio file).
-        if not dry_run and para_path.exists():
-            # v3: per-speaker treatment (if treatments.yaml provides one).
-            # Treated file is cached at p{n}.treated.mp3 keyed by the
-            # filter-chain hash, so a treatments.yaml edit invalidates only
-            # the affected speaker's treated cache.
-            # Per-speaker EQ/reverb, then global loudness normalization so
-            # every paragraph sits at the same perceived level (fixes the
-            # whisper/shout swings from per-call TTS loudness variation).
-            filter_str = treatment_filter(treatments_cfg, speaker)
-            eff_filter = ','.join(f for f in (filter_str, normalize_filter) if f)
-            treated_path = paragraph_treated_path(slug, lang, chap, pn)
-            treated_meta_path = treated_path.with_suffix('.meta.json')
-            piece_path = para_path  # default: untreated
-            if eff_filter:
-                tk = treatment_cache_key(eff_filter)
-                # The treated cache must be keyed on BOTH the filter chain
-                # AND the source audio's cache key. Keying on the filter
-                # alone caused the Phoenix-recast bug: a voice swap
-                # re-rendered the raw p{n}.mp3 but the stale treated file
-                # (old voice) still matched and got concatenated.
-                treated_cached = False
-                if treated_path.exists() and treated_meta_path.exists():
-                    try:
-                        tmeta = json.loads(treated_meta_path.read_text())
-                        if tmeta.get('treatment_key') == tk and tmeta.get('source_key') == key:
-                            treated_cached = True
-                    except json.JSONDecodeError:
-                        pass
-                if not treated_cached:
-                    print(f'    treating ch{chap} p{pn} [{speaker}]: {eff_filter[:60]}…')
-                    apply_treatment(para_path, treated_path, eff_filter)
-                    treated_meta_path.write_text(json.dumps({
-                        'treatment_key': tk, 'source_key': key, 'speaker': speaker,
-                        'filter': eff_filter,
-                    }, indent=2))
-                piece_path = treated_path
-            piece_path, duration = prepare_concat_piece(piece_path)
-            # Insert silence before this paragraph (except first). Kind
-            # overrides the speaker-aware default:
-            #   - continuation: zero silence (TTS-concat with previous)
-            #   - title:        longer lead-pause (section break)
-            #   - body:         speaker change → pause_speaker_ms,
-            #                   same speaker → pause_default_ms
-            kind = para_kinds.get(pn_str, 'body')
-            if suppress_next_auto_pause:
-                # The intro's post_pause already provided the gap.
-                suppress_next_auto_pause = False
-            elif pieces and kind != 'continuation':
-                if kind == 'title':
-                    pause_ms = pause_title_ms
+            try:
+                voice_id, settings = resolve_voice(voices_cfg, speaker, lang)
+            except ValueError as e:
+                if dry_run:
+                    # Allow cost estimation without voices set — use placeholders
+                    voice_id = '<unset>'
+                    settings = {'stability': 0.5, 'similarity_boost': 0.75, 'style': 0.0,
+                                'use_speaker_boost': True}
                 else:
-                    pause_ms = pause_speaker_ms if speaker != prev_speaker else pause_default_ms
-                silence_path = WORK / 'silence' / f'{pause_ms}ms.mp3'
-                if not silence_path.exists():
-                    ffmpeg_silence(silence_path, pause_ms / 1000.0)
-                silence_piece, silence_duration = prepare_concat_piece(silence_path)
-                pieces.append(silence_piece)
-                running_t += silence_duration
-            pieces.append(piece_path)
-            # Load alignment (if present) and group into words at the
-            # chapter offset. Silence pauses already advanced running_t.
-            words = []
-            if align_path.exists():
+                    print(f'  ERROR ch{chap} p{pn}: {e}', file=sys.stderr)
+                    return {'chars': chars_total, 'paragraphs': 0, 'skipped_paragraphs': skipped_paragraphs,
+                            'cached_paragraphs': cached_paragraphs, 'new_paragraphs': new_paragraphs,
+                            'duration_seconds': 0.0, 'estimated_cost': 0.0,
+                            'error': str(e)}
+
+            # Apply lexicon pronunciation. SSML <phoneme> only works on ElevenLabs'
+            # English-only models; the multilingual model silently DROPS phoneme-
+            # tagged words (that's why names like Raël/Yahweh weren't voiced). With
+            # SSML off we substitute the lexicon's fallback respellings, which work
+            # on any model.
+            api_text = apply_ssml(text, lang) if use_ssml else apply_fallback(text, lang)
+            key = cache_key(api_text, voice_id, settings, model)
+
+            para_path = paragraph_audio_path(slug, lang, chap, pn, seg_suffix)
+            meta_path = paragraph_meta_path(slug, lang, chap, pn, seg_suffix)
+            align_path = paragraph_alignment_path(slug, lang, chap, pn, seg_suffix)
+
+            # Cache check: key match + audio present + alignment present (v2).
+            # Paragraphs cached under v1 (no alignment.json) will re-call the
+            # API to pick up word timings.
+            cached = False
+            if meta_path.exists() and para_path.exists() and align_path.exists():
                 try:
-                    alignment = json.loads(align_path.read_text())
-                    words = group_chars_to_words(alignment, running_t)
-                    words = relabel_to_display(words, lang, text)
-                except (json.JSONDecodeError, KeyError):
+                    old_meta = json.loads(meta_path.read_text())
+                    if old_meta.get('key') == key and old_meta.get('endpoint') == 'with-timestamps':
+                        cached = True
+                except json.JSONDecodeError:
                     pass
-            entry = {
-                'n': pn, 'speaker': speaker,
-                'start': round(running_t, 3),
-                'end': round(running_t + duration, 3),
-            }
-            if kind != 'body':
-                entry['kind'] = kind
-            if words:
-                entry['words'] = words
-            paragraph_timings.append(entry)
-            running_t += duration
-            prev_speaker = speaker
+
+            chars_total += len(api_text)
+
+            if cached:
+                cached_paragraphs += 1
+            else:
+                new_paragraphs += 1
+                if dry_run:
+                    # Don't call the API; estimate based on character count
+                    pass
+                else:
+                    if not api_key:
+                        print(f'  ERROR ch{chap} p{pn}: ELEVENLABS_API_KEY not set', file=sys.stderr)
+                        return {'chars': chars_total, 'error': 'API key not set'}
+                    print(f'  ch{chap} p{pn} [{speaker}] ({len(api_text)} chars) → API (ts) …')
+                    audio_bytes, alignment = call_elevenlabs(api_text, voice_id, settings, model, api_key)
+                    para_path.parent.mkdir(parents=True, exist_ok=True)
+                    para_path.write_bytes(audio_bytes)
+                    align_path.write_text(json.dumps(alignment, ensure_ascii=False))
+                    meta_path.write_text(json.dumps({
+                        'key': key, 'speaker': speaker, 'voice_id': voice_id,
+                        'chars': len(api_text), 'model': model,
+                        'endpoint': 'with-timestamps',
+                        'api_text': api_text,
+                    }, indent=2))
+
+            # For dry-run, skip duration measurement (no audio file).
+            if not dry_run and para_path.exists():
+                # v3: per-speaker treatment (if treatments.yaml provides one).
+                # Treated file is cached at p{n}.treated.mp3 keyed by the
+                # filter-chain hash, so a treatments.yaml edit invalidates only
+                # the affected speaker's treated cache.
+                # Per-speaker EQ/reverb, then global loudness normalization so
+                # every paragraph sits at the same perceived level (fixes the
+                # whisper/shout swings from per-call TTS loudness variation).
+                filter_str = treatment_filter(treatments_cfg, speaker)
+                eff_filter = ','.join(f for f in (filter_str, normalize_filter) if f)
+                treated_path = paragraph_treated_path(slug, lang, chap, pn, seg_suffix)
+                treated_meta_path = treated_path.with_suffix('.meta.json')
+                piece_path = para_path  # default: untreated
+                if eff_filter:
+                    tk = treatment_cache_key(eff_filter)
+                    # The treated cache must be keyed on BOTH the filter chain
+                    # AND the source audio's cache key. Keying on the filter
+                    # alone caused the Phoenix-recast bug: a voice swap
+                    # re-rendered the raw p{n}.mp3 but the stale treated file
+                    # (old voice) still matched and got concatenated.
+                    treated_cached = False
+                    if treated_path.exists() and treated_meta_path.exists():
+                        try:
+                            tmeta = json.loads(treated_meta_path.read_text())
+                            if tmeta.get('treatment_key') == tk and tmeta.get('source_key') == key:
+                                treated_cached = True
+                        except json.JSONDecodeError:
+                            pass
+                    if not treated_cached:
+                        print(f'    treating ch{chap} p{pn} [{speaker}]: {eff_filter[:60]}…')
+                        apply_treatment(para_path, treated_path, eff_filter)
+                        treated_meta_path.write_text(json.dumps({
+                            'treatment_key': tk, 'source_key': key, 'speaker': speaker,
+                            'filter': eff_filter,
+                        }, indent=2))
+                    piece_path = treated_path
+                piece_path, duration = prepare_concat_piece(piece_path)
+                # Insert silence before this paragraph (except first). Kind
+                # overrides the speaker-aware default:
+                #   - continuation: zero silence (TTS-concat with previous)
+                #   - title:        longer lead-pause (section break)
+                #   - body:         speaker change → pause_speaker_ms,
+                #                   same speaker → pause_default_ms
+                kind = para_kinds.get(pn_str, 'body') if seg_i == 0 else 'body'
+                if suppress_next_auto_pause:
+                    # The intro's post_pause already provided the gap.
+                    suppress_next_auto_pause = False
+                elif pieces and kind != 'continuation':
+                    if kind == 'title':
+                        pause_ms = pause_title_ms
+                    else:
+                        pause_ms = pause_speaker_ms if speaker != prev_speaker else pause_default_ms
+                    silence_path = WORK / 'silence' / f'{pause_ms}ms.mp3'
+                    if not silence_path.exists():
+                        ffmpeg_silence(silence_path, pause_ms / 1000.0)
+                    silence_piece, silence_duration = prepare_concat_piece(silence_path)
+                    pieces.append(silence_piece)
+                    running_t += silence_duration
+                pieces.append(piece_path)
+                # Load alignment (if present) and group into words at the
+                # chapter offset. Silence pauses already advanced running_t.
+                words = []
+                if align_path.exists():
+                    try:
+                        alignment = json.loads(align_path.read_text())
+                        words = group_chars_to_words(alignment, running_t)
+                        words = relabel_to_display(words, lang, text)
+                    except (json.JSONDecodeError, KeyError):
+                        pass
+                if unit_entry is None:
+                    unit_entry = {'n': pn, 'speaker': unit_speaker,
+                                  'start': round(running_t, 3)}
+                    if kind != 'body':
+                        unit_entry['kind'] = kind
+                    paragraph_timings.append(unit_entry)
+                unit_entry['end'] = round(running_t + duration, 3)
+                if words:
+                    unit_entry.setdefault('words', []).extend(words)
+                if len(segments) > 1:
+                    unit_entry.setdefault('parts', []).append({
+                        'speaker': speaker, 'start': round(running_t, 3),
+                        'end': round(running_t + duration, 3)})
+                running_t += duration
+                prev_speaker = speaker
 
     cost = (chars_total / 1000.0) * price_per_1k
 

@@ -10,7 +10,7 @@
 #  - style (0-1, eleven_v3+): emotional range; 0 disables
 # Recommended defaults below by speaker; adjust after MVP listening.
 #
-# Cast (decided 2026-06-12):
+# Cast (decided 2026-06-12; Keys + Robot added 2026-12-12):
 #  - Phoenix  (aaHNjm7ksE1iw31dNOq5) — "Smooth, Charming and Rich".
 #    Narrator + Raël: the in-text Narrator IS Raël as author looking back,
 #    so both roles share the voice; prosody differs via per-speaker defaults.
@@ -47,6 +47,14 @@ defaults:
     stability: 0.70           # consistent gravitas across long monologues
     similarity_boost: 0.80
     style: 0.0
+  Yahweh through Rael:
+    stability: 0.75           # the Keys (ETTMTTP 3): Yahweh's words in Raël's voice
+    similarity_boost: 0.75
+    style: 0.0
+  Robot:
+    stability: 0.70           # natural voice, no robotic effect (founder 2026-12-12)
+    similarity_boost: 0.75
+    style: 0.0
   AudioplayNarrator:
     stability: 0.65           # steady, announcer-like; reads metadata/intros
     similarity_boost: 0.75
@@ -62,54 +70,72 @@ voices:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix (different prosody via defaults)
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }   # Jon - Natural Authority
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }   # Jarnathan
 
   fr:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   de:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   es:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   ru:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   ja:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   ko:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   zh:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   zh-Hant:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }
 
   # Hebrew — generated with eleven_v3 (see models: above). Same cast; the
@@ -118,6 +144,8 @@ voices:
     Narrator:          { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix
     Raël:              { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix
     Yahweh:            { voice_id: "sB7vwSCyX0tQmU24cW2C" }   # Jon
+    Yahweh through Rael: { voice_id: "aaHNjm7ksE1iw31dNOq5" }   # Phoenix: Yahweh speaks through Raël (founder 2026-12-12)
+    # Robot: natural voice, to be chosen (ETTMTTP 2:86, 2:93); unset = generation stops with an error
     AudioplayNarrator: { voice_id: "c6SfcYrb2t09NHXiT80T" }   # Jarnathan
 
 # Inter-paragraph pause length in milliseconds. Concatenation inserts a silence

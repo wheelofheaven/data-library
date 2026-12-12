@@ -20,7 +20,16 @@ The TTS-normalized source text lives at
 
 The pronunciation lexicons live at [`data-library/lexicon/{lang}.yaml`](../lexicon/).
 
-## Pipeline overview
+## Paragraphs inside one address (`parts`)
+
+A unit whose `parts` have different speakers (TBWTT 3:2: Raël's line, then
+Yahweh) gets a `parts` list in its sidecar entry, written by
+`dump_tts_text.py`. `generate_audio.py` voices each part in its own
+speaker's voice, caches it as `p{n}.k{i}.mp3`, and joins the parts under the
+unit's address with the usual speaker-change pause. The chapter timing then
+has one entry for the unit, carrying a `parts` list of sub-ranges. Units whose
+parts all share the unit's speaker are read in one call, as before.
+
 
 ```
 data-library/{slug}/tts/chapter-N.{lang}.json    (text)

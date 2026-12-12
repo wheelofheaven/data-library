@@ -38,7 +38,7 @@ def candidates(report_path):
                 if path.is_symlink() or not path.resolve().is_relative_to(work.resolve()):
                     raise ValueError('Refusing symlink/out-of-scope cache entry')
                 # Each disposable file must have its paid regeneration source.
-                raw = directory / (path.name.split('.')[0] + '.mp3')
+                raw = directory / (path.name.split('.treated')[0] + '.mp3')
                 if not raw.exists() or not raw.with_suffix('.alignment.json').exists() or not raw.with_suffix('.meta.json').exists():
                     raise ValueError(f'Missing provider cache for {path.name}')
                 result.append(path)

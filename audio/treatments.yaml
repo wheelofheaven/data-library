@@ -54,6 +54,12 @@ treatments:
     # post-process step so word timings stay locked.
     filter: "aecho=0.8:0.88:60:0.4,equalizer=f=120:t=q:w=1:g=3"
 
+  Yahweh through Rael:
+    filter: "equalizer=f=180:t=q:w=1.5:g=2"   # Raël's treatment: it is his voice
+
+  Robot:
+    filter: ""                                  # natural voice, untreated
+
   AudioplayNarrator:
     # The outside-the-fiction neutral voice (Jarnathan) — intros, book
     # titles, chapter metadata. Deliberately untreated: it should sound
