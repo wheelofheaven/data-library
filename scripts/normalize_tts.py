@@ -234,8 +234,11 @@ def normalize(text: str, lang: str = 'fr') -> str:
     # A fullwidth ellipsis between CJK words sits between ideographic
     # spaces ("草本　（……）　树木"): drop it with its spaces and keep
     # the pause as 、, but none before punctuation or at a clause start.
-    s = CJK_EDITORIAL_ELLIPSIS_RE.sub('、', s)
-    s = re.sub(r'(^|[「『（(，、。！？：；])、+|、+(?=[」』）)，、。！？：；]|$)', r'\1', s)
+    # (\x01 marks the inserted pause, so the book's own 、 is never touched.)
+    s = CJK_EDITORIAL_ELLIPSIS_RE.sub('\x01', s)
+    s = re.sub(r'\x01+', '\x01', s)
+    s = re.sub(r'(^|[「『（(，、。！？：；…])\x01|\x01(?=[」』）)，、。！？：；…]|$)', r'\1', s)
+    s = s.replace('\x01', '、')
     s = EDITORIAL_ELLIPSIS_RE.sub('', s)
     s = ASTERISK_FOOTNOTE_RE.sub(' ', s)
     s = INLINE_ASTERISK_RE.sub(r'\1', s)
