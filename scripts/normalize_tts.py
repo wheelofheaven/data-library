@@ -104,6 +104,7 @@ ORPHAN_CITATION_TAIL_RE = re.compile(r'^\s*[IVXLC]+\s*-\s*\d+\s*[)）]\s*')
 
 # Stand-alone bracketed editorial omissions: (...) or (…)
 EDITORIAL_ELLIPSIS_RE = re.compile(r'[(（]\s*(?:\.\.\.|…+)\s*[)）]')  # ASCII and fullwidth (ja/zh "（…）", "（……）")
+CJK_EDITORIAL_ELLIPSIS_RE = re.compile(r'\u3000*（\s*…+\s*）\u3000*')  # with its ideographic spaces
 
 # Asterisk footnote markers: (*) or (1), (2) when used as footnote anchors
 ASTERISK_FOOTNOTE_RE = re.compile(r'\s*\(\*\)\s*')
@@ -160,6 +161,12 @@ _VERSE_WORD = {'en': 'verses', 'fr': 'versets', 'de': 'Verse', 'es': 'versículo
 # stripping anyway. Conversion runs AFTER citation strips so "(I Kings,
 # VIII-11)" never reaches it.
 ROMAN_TOKEN_RE = re.compile(r'\b[IVXLC]{2,8}\b')
+# A one-letter chapter number is only safe to convert when a verse
+# number follows it ("Samuel, V, 1-5"; "Kings, I-12" is chapter 1, verse 12 → "1, 12"); alone, "I" is the
+# English pronoun. A book ordinal "I Samuel" becomes "1 Samuel", like the
+# "2 Kings" printed beside it.
+ROMAN_CHAPTER_RE = re.compile(r'(?<![\w.])([IVXLC])(?:(?=\s*[,，、]\s*\d)|\s*(-)\s*(?=\d))')
+BOOK_ORDINAL_RE = re.compile(r'\b(I{1,3})\s+(?=Samuel|Kings|Rois|Reyes|Chronicles|Chroniques|Crónicas)')
 _ROMAN_VALUES = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}
 
 
@@ -224,6 +231,11 @@ def normalize(text: str, lang: str = 'fr') -> str:
             s)
 
     # 2. Strip editorial brackets
+    # A fullwidth ellipsis between CJK words sits between ideographic
+    # spaces ("草本　（……）　树木"): drop it with its spaces and keep
+    # the pause as 、, but none before punctuation or at a clause start.
+    s = CJK_EDITORIAL_ELLIPSIS_RE.sub('、', s)
+    s = re.sub(r'(^|[「『（(，、。！？：；])、+|、+(?=[」』）)，、。！？：；]|$)', r'\1', s)
     s = EDITORIAL_ELLIPSIS_RE.sub('', s)
     s = ASTERISK_FOOTNOTE_RE.sub(' ', s)
     s = INLINE_ASTERISK_RE.sub(r'\1', s)
@@ -259,6 +271,8 @@ def normalize(text: str, lang: str = 'fr') -> str:
     # numbers in prose ("第 XIX 章", "в главе XIX"), which TTS spells out
     # letter by letter (Latin-script languages only until 2026-12).
     s = ROMAN_TOKEN_RE.sub(_roman_sub, s)
+    s = ROMAN_CHAPTER_RE.sub(lambda m: str(_roman_to_int(m.group(1))) + (', ' if m.group(2) else ''), s)
+    s = BOOK_ORDINAL_RE.sub(lambda m: str(len(m.group(1))) + ' ', s)
 
     # 10. Collapse whitespace
     s = MULTI_SPACE_RE.sub(' ', s)
