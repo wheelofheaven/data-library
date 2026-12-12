@@ -108,3 +108,11 @@ unit, which gains `through`; every old address still resolves), and citation
 marks are metadata, not prose (239 marks moved from the text of all ten
 languages into `cites`). The reader shows the marks as references; the audio
 reads them only in the listener-chosen citation version. LWTE follows later.
+
+### French corrections (2026-12-12)
+
+`2026-12-12-french-corrections.json`: eight plain typesetting and grammar
+errors our French text shared with the 2005 edition, corrected with each
+printed form recorded (three on the founder's ruling, five of the same kind
+pending confirmation); three forms that may be the author's usage are left
+as printed.
