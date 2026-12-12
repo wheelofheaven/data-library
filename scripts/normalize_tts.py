@@ -59,8 +59,11 @@ CITATION_WORKS = [
 # then anything up to closing paren.
 _CITATION_PREFIX = r"(?:(?:I{1,3}|[123])\s+)?(?:(?:[Tt]he|[Aa]fter|[Ll][ae]|[Ee]l|[Dd]'après|[Ss]elon|[Nn]ach|[Ss]egún|[Dd]er|[Dd]ie|[Dd]as)\s+)?"
 CITATION_RE = re.compile(
-    r'\s*[(（]\s*' + _CITATION_PREFIX +
-    r'(?:' + '|'.join(re.escape(w) for w in CITATION_WORKS) + r')\b[^)）]*[)）]',
+    r'\s*[(（]\s*[《「『]?' + _CITATION_PREFIX +
+    r'(?:' + '|'.join(re.escape(w) for w in CITATION_WORKS) + r')\b'
+    # a citation carries a chapter or verse; "(Pierre)", "(Pierre, Jacques
+    # et Jean)" inside a verse are words of the text, not references
+    r'(?=[^)）]*(?:\d|(?<![A-Za-z])[IVXLC]+(?![A-Za-z])))[^)）]*[)）]',
 )
 
 # Bare-numeral citation: "(X-13)", "(XIV-25)" — chapter-verse with no work
@@ -126,7 +129,7 @@ QUOTE_MARKS_RE = re.compile(
 )
 
 # Leading dialogue dash at paragraph start: "- ", "– ", or "— "
-LEADING_DASH_RE = re.compile(r'^[-–—]\s+')
+LEADING_DASH_RE = re.compile(r'^(?:[-–—]\s+|──|——)', re.M)  # each line of a list (ja ──, zh ——)
 
 # OCR artifact: doubled punctuation
 DOUBLED_DOT_RE = re.compile(r'\.{2,}(?!\.)')  # 2+ dots (but not part of …)
@@ -151,8 +154,9 @@ INLINE_ASTERISK_RE = re.compile(r'(\w)\*')
 
 # Verse-range abbreviation inside surviving prose parens: "(v. 14 to 29)".
 # The parens themselves are silent in TTS but "v." reads as the letter vee.
-VERSE_ABBREV_RE = re.compile(r'\(\s*v\.\s*(\d+)\s*(to|à|-|–|bis)\s*(\d+)\s*\)')
-_VERSE_WORD = {'en': 'verses', 'fr': 'versets', 'de': 'Verse', 'es': 'versículos'}
+VERSE_ABBREV_RE = re.compile(r'\(\s*(?:[Vv]|ст)\.\s*(\d+)\s*(to|à|a|-|–|bis|по)\s*(\d+)\s*\)')
+_VERSE_WORD = {'en': 'verses', 'fr': 'versets', 'de': 'Verse', 'es': 'versículos', 'ru': 'стихи'}
+_VERSE_TO = {'en': 'to', 'fr': 'à', 'de': 'bis', 'es': 'a', 'ru': 'по'}
 
 # Roman numerals in running prose ("In Genesis, XXVIII, there is…",
 # "chapter XIX of Exodus"). TTS engines spell these out as letters, so
@@ -160,12 +164,24 @@ _VERSE_WORD = {'en': 'verses', 'fr': 'versets', 'de': 'Verse', 'es': 'versículo
 # English pronoun, and single-char numerals don't survive citation
 # stripping anyway. Conversion runs AFTER citation strips so "(I Kings,
 # VIII-11)" never reaches it.
-ROMAN_TOKEN_RE = re.compile(r'\b[IVXLC]{2,8}\b')
+# Latin-only boundaries: in ko/ja the numeral sits against Hangul or kana
+# ("창세기 IV에서"), where \b finds no boundary.
+ROMAN_TOKEN_RE = re.compile(r'(?<![A-Za-z])[IVXLC]{2,8}(?![A-Za-z])')
 # A one-letter chapter number is only safe to convert when a verse
 # number follows it ("Samuel, V, 1-5"; "Kings, I-12" is chapter 1, verse 12 → "1, 12"); alone, "I" is the
 # English pronoun. A book ordinal "I Samuel" becomes "1 Samuel", like the
 # "2 Kings" printed beside it.
-ROMAN_CHAPTER_RE = re.compile(r'(?<![\w.])([IVXLC])(?:(?=\s*[,，、]\s*\d)|\s*(-)\s*(?=\d))')
+ROMAN_CHAPTER_RE = re.compile(r'(?<![A-Za-z0-9.])([IVXLC])(?:(?=\s*[,，、]\s*\d)|\s*(-)\s*(?=\d))')
+# A one-letter chapter with no verse after it: "Josué, V", "Zacharie V",
+# "Cantique des Cantiques (V)", "여호수아 V의". Only V and X: "I" is the
+# English pronoun, and L/C stand alone as letters. "Job I" is the one
+# chapter I in prose, in its own rule.
+LONE_CHAPTER_RE = re.compile(r'(?<![A-Za-zÀ-ɏ0-9.\'’-])([VX])(?![A-Za-zÀ-ɏ0-9.\'’-])')
+JOB_ONE_RE = re.compile(r'(Job|Hiob|Иове|ヨブ記|욥기|约伯记|約伯記)\s+I(?![A-Za-z])')
+# "Nombres, 11,7-8": chapter and verse joined by a bare comma read as a
+# decimal; a descending pair "17-6" is chapter 17, verse 6, not a range.
+CHAPTER_COMMA_VERSE_RE = re.compile(r'(?<![\d,.])(\d{1,3}),(\d{1,3}-\d)')
+DESCENDING_PAIR_RE = re.compile(r'(?<![\d,.\-])(\d{1,3})-(\d{1,3})(?![\d\-])')
 BOOK_ORDINAL_RE = re.compile(r'\b(I{1,3})\s+(?=Samuel|Kings|Rois|Reyes|Chronicles|Chroniques|Crónicas)')
 _ROMAN_VALUES = {'I': 1, 'V': 5, 'X': 10, 'L': 50, 'C': 100}
 
@@ -227,7 +243,7 @@ def normalize(text: str, lang: str = 'fr') -> str:
     verse_word = _VERSE_WORD.get(lang)
     if verse_word:
         s = VERSE_ABBREV_RE.sub(
-            lambda m: f'({verse_word} {m.group(1)} {"à" if lang == "fr" else "to" if lang == "en" else "bis" if lang == "de" else "a"} {m.group(3)})',
+            lambda m: f'({verse_word} {m.group(1)} {_VERSE_TO[lang]} {m.group(3)})',
             s)
 
     # 2. Strip editorial brackets
@@ -275,6 +291,11 @@ def normalize(text: str, lang: str = 'fr') -> str:
     # letter by letter (Latin-script languages only until 2026-12).
     s = ROMAN_TOKEN_RE.sub(_roman_sub, s)
     s = ROMAN_CHAPTER_RE.sub(lambda m: str(_roman_to_int(m.group(1))) + (', ' if m.group(2) else ''), s)
+    s = LONE_CHAPTER_RE.sub(lambda m: str(_roman_to_int(m.group(1))), s)
+    s = JOB_ONE_RE.sub(r'\1 1', s)
+    s = CHAPTER_COMMA_VERSE_RE.sub(r'\1, \2', s)
+    s = DESCENDING_PAIR_RE.sub(lambda m: f'{m.group(1)}, {m.group(2)}' if int(m.group(2)) < int(m.group(1)) else m.group(0), s)
+    s = s.replace('Europe N° 1', 'Europe 1')  # the radio station; "N°" is misread
     s = BOOK_ORDINAL_RE.sub(lambda m: str(len(m.group(1))) + ' ', s)
 
     # 10. Collapse whitespace
@@ -292,7 +313,7 @@ def normalize(text: str, lang: str = 'fr') -> str:
 
     # 12. Collapse adjacent sentence terminators (artifact of stripping quotes around
     # exclamations/questions). Source "!»." → after strip → "!.". Keep the first.
-    s = re.sub(r'([!?])[.]+', r'\1', s)
+    s = re.sub(r'([!?！？])[.。]+', r'\1', s)
     s = re.sub(r'[.](?=[!?])', '', s)
     # Also handle ":." → ":" or "."? Stronger one wins, so keep ":" if it ends a clause
     s = re.sub(r':[.]', '.', s)

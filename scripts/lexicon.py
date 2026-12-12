@@ -148,8 +148,16 @@ def relabel_to_display(words: list[dict], lang: str, original_text: str) -> list
             if i + L <= n and tuple(_split_affix(words[i + k]['w'])[1] for k in range(L)) == toks:
                 lead = _split_affix(words[i]['w'])[0]
                 trail = _split_affix(words[i + L - 1]['w'])[2]
-                out.append({'w': lead + surface + trail,
-                            'start': words[i]['start'], 'end': words[i + L - 1]['end']})
+                # One timing word per displayed word ("Le Point" is two
+                # spans on screen), sharing the matched span evenly, so the
+                # reader's word count still matches the paragraph.
+                parts = surface.split()
+                t0, t1 = words[i]['start'], words[i + L - 1]['end']
+                step = (t1 - t0) / len(parts)
+                for k, part in enumerate(parts):
+                    out.append({'w': (lead if k == 0 else '') + part + (trail if k == len(parts) - 1 else ''),
+                                'start': round(t0 + k * step, 3),
+                                'end': t1 if k == len(parts) - 1 else round(t0 + (k + 1) * step, 3)})
                 i += L
                 e += 1
                 continue
