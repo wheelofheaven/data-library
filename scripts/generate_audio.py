@@ -657,8 +657,18 @@ def generate_chapter(
                         for k, pt in enumerate(entry['parts']) if pt.get('text', '').strip()]
         else:
             segments = [(text, unit_speaker, '')]
+        n_text_segments = len(segments)
+        # A restored edition heading (`headingBefore`, founder ruling
+        # 2026-12-12) is read by the Narrator before the unit, after the
+        # long title pause. It belongs to the unit's time range but keeps
+        # its own `heading` span and contributes no words, so the reader's
+        # word highlighting still matches the paragraph on screen.
+        has_heading = bool(entry.get('heading', '').strip())
+        if has_heading:
+            segments.insert(0, (entry['heading'], 'Narrator', '.h'))
         unit_entry = None
         for seg_i, (text, speaker, seg_suffix) in enumerate(segments):
+            is_heading = has_heading and seg_i == 0
 
             try:
                 voice_id, settings = resolve_voice(voices_cfg, speaker, lang)
@@ -768,7 +778,13 @@ def generate_chapter(
                 #   - title:        longer lead-pause (section break)
                 #   - body:         speaker change → pause_speaker_ms,
                 #                   same speaker → pause_default_ms
-                kind = para_kinds.get(pn_str, 'body') if seg_i == 0 else 'body'
+                unit_kind = para_kinds.get(pn_str, 'body')
+                if is_heading:
+                    kind = 'title'
+                elif seg_i == (1 if has_heading else 0):
+                    kind = 'body' if has_heading else unit_kind
+                else:
+                    kind = 'body'
                 if suppress_next_auto_pause:
                     # The intro's post_pause already provided the gap.
                     suppress_next_auto_pause = False
@@ -797,13 +813,19 @@ def generate_chapter(
                 if unit_entry is None:
                     unit_entry = {'n': pn, 'speaker': unit_speaker,
                                   'start': round(running_t, 3)}
-                    if kind != 'body':
-                        unit_entry['kind'] = kind
+                    if unit_kind != 'body':
+                        unit_entry['kind'] = unit_kind
                     paragraph_timings.append(unit_entry)
                 unit_entry['end'] = round(running_t + duration, 3)
+                if is_heading:
+                    unit_entry['heading'] = {'start': round(running_t, 3),
+                                             'end': round(running_t + duration, 3)}
+                    running_t += duration
+                    prev_speaker = speaker
+                    continue
                 if words:
                     unit_entry.setdefault('words', []).extend(words)
-                if len(segments) > 1:
+                if n_text_segments > 1:
                     unit_entry.setdefault('parts', []).append({
                         'speaker': speaker, 'start': round(running_t, 3),
                         'end': round(running_t + duration, 3)})

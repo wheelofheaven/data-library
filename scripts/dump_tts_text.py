@@ -33,7 +33,7 @@ from normalize_tts import normalize, should_skip, skip_reason  # noqa: E402
 
 LIB = Path(__file__).resolve().parent.parent  # data-library/
 
-LANGS = ['fr', 'en', 'de', 'es', 'ru', 'ja', 'ko', 'zh', 'zh-Hant']
+LANGS = ['fr', 'en', 'de', 'es', 'ru', 'ja', 'ko', 'zh', 'zh-Hant', 'he']
 
 
 def get_source_text(p: dict, lang: str) -> str:
@@ -112,6 +112,12 @@ def process_chapter(book: str, chap: int, lang: str, review: bool = False) -> di
             if all(part_texts):
                 entry['parts'] = [{'speaker': pt.get('speaker', unit_speaker), 'text': normalize(t, lang)}
                                   for pt, t in zip(parts, part_texts)]
+        # A restored edition heading printed before this unit is read
+        # aloud before it (founder heading ruling, 2026-12-12).
+        heading = p.get('headingBefore') or {}
+        heading_text = heading.get('text', '') if lang == 'fr' else (heading.get('i18n') or {}).get(lang, '')
+        if heading_text:
+            entry['heading'] = normalize(heading_text, lang)
         out[str(pn)] = entry
         if normalized != source:
             changes += 1
