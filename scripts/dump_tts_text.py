@@ -78,6 +78,12 @@ def process_chapter(book: str, chap: int, lang: str, review: bool = False) -> di
         if not source:
             # Skip empty translations
             continue
+        # Editorial notes (a caption, a footnote: kind "note") are shown
+        # but not read aloud.
+        if p.get('kindByLang', {}).get(lang, p.get('kind')) == 'note':
+            out[str(pn)] = {'text': '', 'skip': True, 'reason': 'editorial-note'}
+            skipped += 1
+            continue
         skip = should_skip(book, chap, pn)
         if skip:
             out[str(pn)] = {'text': '', 'skip': True, 'reason': skip_reason(book, chap, pn)}
