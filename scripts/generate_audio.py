@@ -56,6 +56,10 @@ WORK = LIB / 'audio' / '_work'
 
 ELEVENLABS_API = 'https://api.elevenlabs.io/v1'
 
+# Clips a dry run has already counted as new: both versions of a chapter
+# share their unchanged clips, and a dry run must not count one twice.
+DRY_RUN_COUNTED: set = set()
+
 
 # ===== Config loading =====
 
@@ -248,6 +252,17 @@ def apply_treatment(raw_path: Path, treated_path: Path, filter_str: str) -> Path
         capture_output=True, check=True,
     )
     return treated_path
+
+
+def splits_a_word(before: str, after: str, entry: dict) -> bool:
+    """Do two consecutive text pieces of a unit meet without a space in
+    the unit's own text (the cut fell inside a word)?"""
+    a, b = before.rstrip(), after.lstrip()
+    if not a or not b or a != before or b != after:
+        return False
+    joined = a[-12:] + b[:12]
+    sources = [entry.get('text', '')] + [pt.get('text', '') for pt in entry.get('parts') or []]
+    return any(joined in src for src in sources)
 
 
 def group_chars_to_words(alignment: dict, offset_seconds: float) -> list[dict]:
@@ -468,8 +483,16 @@ def generate_chapter(
     treatments_cfg=None,
     normalize_filter='',
     audioplay_cfg=None,
+    variant='plain',
 ):
     """Generate audio for one chapter. Returns stats dict.
+
+    `variant` is 'plain' (c{N}.mp3: the text as printed, citation marks
+    not read) or 'cites' (c{N}.cites.mp3: the same reading with each
+    citation read where the sidecar's `cited` list places it, in the
+    AudioplayNarrator voice). The listener chooses between them in the
+    player. Pieces whose text is the same in both versions share one
+    cached clip; a chapter without citations has no 'cites' version.
 
     `treatments_cfg` is the per-speaker ffmpeg filter map from
     treatments.yaml (v3). When provided, each paragraph is post-processed
@@ -485,10 +508,10 @@ def generate_chapter(
     can skip or label it; there is no DOM paragraph to highlight.
     """
     sidecar = load_sidecar(slug, chap, lang)
-    if not sidecar:
+    if not sidecar or (variant == 'cites' and not any(e.get('cited') for e in sidecar.values())):
         return {'chars': 0, 'paragraphs': 0, 'skipped_paragraphs': 0,
                 'cached_paragraphs': 0, 'new_paragraphs': 0,
-                'duration_seconds': 0.0, 'estimated_cost': 0.0}
+                'duration_seconds': 0.0, 'estimated_cost': 0.0, 'new_chars': 0}
     ch_source = load_chapter(slug, chap)
     para_speakers = {str(p['n']): p.get('speaker', 'Narrator')
                      for p in ch_source['paragraphs']}
@@ -507,12 +530,15 @@ def generate_chapter(
     pause_default_ms = voices_cfg.get('pause_ms_between_paragraphs', 600)
     pause_speaker_ms = voices_cfg.get('pause_ms_between_speakers', 900)
     pause_title_ms = voices_cfg.get('pause_ms_before_title', 1500)
+    pause_cite_ms = voices_cfg.get('pause_ms_around_citation', 450)
+    cite_speaker = voices_cfg.get('citation_speaker', 'AudioplayNarrator')
     use_ssml = voices_cfg.get('use_ssml_phoneme', True)
 
     # Iterate paragraphs in order
     pieces = []                    # list of (Path, duration_s) for final concat
     paragraph_timings = []         # for the timing sidecar
     chars_total = 0
+    new_chars = 0
     new_paragraphs = 0
     cached_paragraphs = 0
     skipped_paragraphs = 0
@@ -549,6 +575,9 @@ def generate_chapter(
             except json.JSONDecodeError:
                 pass
         chars_total += len(intro_api_text)
+        if dry_run and not intro_cached:
+            intro_cached = (str(intro_path), intro_key) in DRY_RUN_COUNTED
+            DRY_RUN_COUNTED.add((str(intro_path), intro_key))
         if intro_cached:
             cached_paragraphs += 1
         else:
@@ -653,11 +682,30 @@ def generate_chapter(
         # normalised text of each part. One timing entry covers the unit,
         # with a `parts` list of sub-ranges.
         if entry.get('parts'):
-            segments = [(pt['text'], pt.get('speaker', unit_speaker), f'.k{k + 1}')
+            segments = [(pt['text'], pt.get('speaker', unit_speaker), f'.k{k + 1}', k, False)
                         for k, pt in enumerate(entry['parts']) if pt.get('text', '').strip()]
         else:
-            segments = [(text, unit_speaker, '')]
+            segments = [(text, unit_speaker, '', None, False)]
         n_text_segments = len(segments)
+        if variant == 'cites' and entry.get('cited'):
+            # The citation version: text pieces in the plain version's
+            # clips where the text is the same, split pieces as .c{i},
+            # citation clips as .q{i}.
+            plain = segments
+            segments, used, ci, qi = [], set(), 0, 0
+            for piece in entry['cited']:
+                if 'cite' in piece:
+                    qi += 1
+                    segments.append((piece['cite'], cite_speaker, f'.q{qi}', None, True))
+                    continue
+                suffix = next((sfx for t, spk, sfx, _, _ in plain
+                               if t == piece['text'] and spk == piece['speaker'] and sfx not in used), None)
+                if suffix is None:
+                    ci += 1
+                    suffix = f'.c{ci}'
+                used.add(suffix)
+                part = piece.get('part') if n_text_segments > 1 else None
+                segments.append((piece['text'], piece['speaker'], suffix, part, False))
         # A restored edition heading (`headingBefore`, founder ruling
         # 2026-12-12) is read by the Narrator before the unit, after the
         # long title pause. It belongs to the unit's time range but keeps
@@ -665,9 +713,11 @@ def generate_chapter(
         # word highlighting still matches the paragraph on screen.
         has_heading = bool(entry.get('heading', '').strip())
         if has_heading:
-            segments.insert(0, (entry['heading'], 'Narrator', '.h'))
+            segments.insert(0, (entry['heading'], 'Narrator', '.h', None, False))
         unit_entry = None
-        for seg_i, (text, speaker, seg_suffix) in enumerate(segments):
+        prev_is_cite = False
+        prev_text_seg = None   # (text, part_idx) of the last text piece read
+        for seg_i, (text, speaker, seg_suffix, part_idx, is_cite) in enumerate(segments):
             is_heading = has_heading and seg_i == 0
 
             try:
@@ -710,11 +760,15 @@ def generate_chapter(
                     pass
 
             chars_total += len(api_text)
+            if dry_run and not cached:
+                cached = (str(para_path), key) in DRY_RUN_COUNTED
+                DRY_RUN_COUNTED.add((str(para_path), key))
 
             if cached:
                 cached_paragraphs += 1
             else:
                 new_paragraphs += 1
+                new_chars += len(api_text)
                 if dry_run:
                     # Don't call the API; estimate based on character count
                     pass
@@ -791,6 +845,8 @@ def generate_chapter(
                 elif pieces and kind != 'continuation':
                     if kind == 'title':
                         pause_ms = pause_title_ms
+                    elif is_cite or prev_is_cite:
+                        pause_ms = pause_cite_ms
                     else:
                         pause_ms = pause_speaker_ms if speaker != prev_speaker else pause_default_ms
                     silence_path = WORK / 'silence' / f'{pause_ms}ms.mp3'
@@ -803,7 +859,7 @@ def generate_chapter(
                 # Load alignment (if present) and group into words at the
                 # chapter offset. Silence pauses already advanced running_t.
                 words = []
-                if align_path.exists():
+                if align_path.exists() and not is_cite:
                     try:
                         alignment = json.loads(align_path.read_text())
                         words = group_chars_to_words(alignment, running_t)
@@ -823,19 +879,51 @@ def generate_chapter(
                     running_t += duration
                     prev_speaker = speaker
                     continue
+                if is_cite:
+                    # a citation: its own span, no words (the reader shows
+                    # the mark as a reference, outside the word spans)
+                    unit_entry.setdefault('cites', []).append({
+                        'start': round(running_t, 3), 'end': round(running_t + duration, 3)})
+                    running_t += duration
+                    prev_speaker = speaker
+                    prev_is_cite = True
+                    continue
+                prev_is_cite = False
                 if words:
-                    unit_entry.setdefault('words', []).extend(words)
-                if n_text_segments > 1:
-                    unit_entry.setdefault('parts', []).append({
-                        'speaker': speaker, 'start': round(running_t, 3),
-                        'end': round(running_t + duration, 3)})
+                    unit_words = unit_entry.setdefault('words', [])
+                    # A citation that splits the text mid-word (CJK, where a
+                    # "word" is a run without spaces) would leave the two
+                    # halves as two words, and the reader would lose word
+                    # highlighting; rejoin them so both versions carry the
+                    # same words as the plain one.
+                    if (variant == 'cites' and unit_words and prev_text_seg
+                            and prev_text_seg[1] == part_idx
+                            and splits_a_word(prev_text_seg[0], text, entry)):
+                        first = words.pop(0)
+                        unit_words[-1] = {**unit_words[-1], 'w': unit_words[-1]['w'] + first['w'],
+                                          'end': first['end']}
+                    unit_words.extend(words)
+                prev_text_seg = (text, part_idx)
+                if part_idx is not None:
+                    parts_t = unit_entry.setdefault('parts', [])
+                    if parts_t and parts_t[-1].get('_k') == part_idx:
+                        parts_t[-1]['end'] = round(running_t + duration, 3)
+                    else:
+                        parts_t.append({'_k': part_idx, 'speaker': speaker,
+                                        'start': round(running_t, 3),
+                                        'end': round(running_t + duration, 3)})
                 running_t += duration
                 prev_speaker = speaker
 
     cost = (chars_total / 1000.0) * price_per_1k
 
+    for paragraph in paragraph_timings:
+        for part in paragraph.get('parts', []):
+            part.pop('_k', None)
+
     if dry_run or not pieces:
         return {
+            'new_chars': new_chars,
             'chars': chars_total, 'paragraphs': len(para_keys) - skipped_paragraphs,
             'skipped_paragraphs': skipped_paragraphs,
             'cached_paragraphs': cached_paragraphs, 'new_paragraphs': new_paragraphs,
@@ -844,19 +932,22 @@ def generate_chapter(
 
     # Every piece is now decoded PCM at 44.1 kHz mono. Encode the complete
     # chapter once; timeline offsets use these exact same playable samples.
-    chapter_mp3 = ASSETS_AUDIO / lang / slug / f'c{chap}.mp3'
-    chapter_timing = ASSETS_AUDIO / lang / slug / f'c{chap}.timing.json'
+    stem = f'c{chap}' + ('.cites' if variant == 'cites' else '')
+    chapter_mp3 = ASSETS_AUDIO / lang / slug / f'{stem}.mp3'
+    chapter_timing = ASSETS_AUDIO / lang / slug / f'{stem}.timing.json'
     for paragraph in paragraph_timings:
         bound_word_timings(paragraph)
     ffmpeg_concat(pieces, chapter_mp3, reencode=True)
     chapter_timing.parent.mkdir(parents=True, exist_ok=True)
     chapter_timing.write_text(json.dumps({
         'book': slug, 'lang': lang, 'chapter': chap,
+        **({'variant': 'cites'} if variant == 'cites' else {}),
         'duration_seconds': round(running_t, 3),
         'paragraphs': paragraph_timings,
     }, ensure_ascii=False, indent=2) + '\n')
 
     return {
+        'new_chars': new_chars,
         'chars': chars_total, 'paragraphs': len(paragraph_timings),
         'skipped_paragraphs': skipped_paragraphs,
         'cached_paragraphs': cached_paragraphs, 'new_paragraphs': new_paragraphs,
@@ -932,13 +1023,12 @@ def update_book_manifest(slug: str, lang: str, voices_cfg: dict):
         except (ValueError, json.JSONDecodeError):
             continue
 
-    chapters = []
-    for timing_path in sorted(book_dir.glob('c*.timing.json'),
-                              key=lambda p: int(p.stem.split('c')[1].split('.')[0])):
-        timing = json.loads(timing_path.read_text())
-        chap_n = timing['chapter']
-        mp3_name = f'c{chap_n}.mp3'
-        opus_name = f'c{chap_n}.opus'
+    def version_entry(stem: str) -> dict | None:
+        """Media entry for one recorded version of a chapter (c{N} or
+        c{N}.cites), or None when it is not ready to ship."""
+        timing = json.loads((book_dir / f'{stem}.timing.json').read_text())
+        mp3_name = f'{stem}.mp3'
+        opus_name = f'{stem}.opus'
         mp3_path = book_dir / mp3_name
         opus_path = book_dir / opus_name
         # Long MP3 masters can remain in local storage without being shipped.
@@ -957,30 +1047,44 @@ def update_book_manifest(slug: str, lang: str, voices_cfg: dict):
             })
         if not formats:
             # The Opus transcode may still be pending for a long MP3 master.
-            continue
+            return None
         # audio_url is the legacy single-URL fallback for players that
         # don't read formats[]. Prefer MP3 (universal compat) when it
         # exists; fall back to Opus if it doesn't (e.g. when MP3 was
         # dropped because it exceeded Cloudflare Pages' 25 MiB per-file
         # cap — happens on very long chapters at 128k mono).
         legacy_url = media_url(mp3_name if mp3_available else opus_name)
-        # v4 — ambient track produced by generate_ambient.py from scenes.yaml
-        # + paragraph scene tags. Sibling file if present; omitted from
-        # manifest otherwise.
-        ambient_name = f'c{chap_n}.ambient.opus'
-        ambient_path = book_dir / ambient_name
-        chap_entry = {
-            'n': chap_n,
+        entry = {
             'audio_url': legacy_url,
-            'timing_url': f'audio/{lang}/{slug}/c{chap_n}.timing.json',
+            'timing_url': f'audio/{lang}/{slug}/{stem}.timing.json',
             'duration_seconds': timing['duration_seconds'],
             'paragraph_count': len(timing['paragraphs']),
             'formats': formats,
         }
+        # v4 — ambient track produced by generate_ambient.py from scenes.yaml
+        # + paragraph scene tags. Sibling file if present; omitted from
+        # manifest otherwise.
+        ambient_name = f'{stem}.ambient.opus'
+        if (book_dir / ambient_name).exists():
+            entry['ambient_url'] = media_url(ambient_name)
+        return entry
+
+    chapters = []
+    plain_timings = [p for p in book_dir.glob('c*.timing.json') if '.cites.' not in p.name]
+    for timing_path in sorted(plain_timings, key=lambda p: int(p.name.split('.')[0][1:])):
+        chap_n = int(timing_path.name.split('.')[0][1:])
+        entry = version_entry(f'c{chap_n}')
+        if entry is None:
+            continue
+        chap_entry = {'n': chap_n, **entry}
         if chap_n in chapter_titles:
             chap_entry['title'] = chapter_titles[chap_n]
-        if ambient_path.exists():
-            chap_entry['ambient_url'] = media_url(ambient_name)
+        # The citation version (citations read aloud), when the chapter
+        # has citations; the player offers it as a listener setting.
+        if (book_dir / f'c{chap_n}.cites.timing.json').exists():
+            cites_entry = version_entry(f'c{chap_n}.cites')
+            if cites_entry:
+                chap_entry['cites'] = cites_entry
         chapters.append(chap_entry)
     manifest = {
         'book': slug, 'lang': lang,
@@ -1003,6 +1107,9 @@ def main():
     ap.add_argument('--dry-run', action='store_true', help='Report cost without API calls')
     ap.add_argument('--cached-only', action='store_true',
                     help='Rebuild from paid narration cache; abort instead of synthesizing missing clips')
+    ap.add_argument('--variant', choices=['both', 'plain', 'cites'], default='both',
+                    help='Chapter versions to build: plain (citations not read), cites '
+                         '(citations read aloud), or both (default)')
     ap.add_argument('--price-per-1k', type=float, default=0.30,
                     help='ElevenLabs price per 1k characters (default 0.30 for creator tier)')
     args = ap.parse_args()
@@ -1032,19 +1139,26 @@ def main():
     grand_cost = 0.0
     grand_new = 0
     grand_cached = 0
+    grand_new_chars = 0
+    variants = ['plain', 'cites'] if args.variant == 'both' else [args.variant]
 
     audioplay_cfg = load_audioplay_manifest(args.slug)
     if audioplay_cfg.get('intro'):
         langs_with_intro = sorted((audioplay_cfg['intro'].get('text') or {}).keys())
         print(f'audioplay manifest: intro present (langs: {", ".join(langs_with_intro)})')
 
-    for chap in chapters:
-        print(f'=== Chapter {chap} ===')
+    for chap, variant in [(c, v) for c in chapters for v in variants]:
+        print(f'=== Chapter {chap}{" (citations read)" if variant == "cites" else ""} ===')
         stats = generate_chapter(args.slug, chap, args.lang, voices_cfg, api_key,
                                  dry_run=args.dry_run, price_per_1k=args.price_per_1k,
                                  treatments_cfg=treatments_cfg,
                                  normalize_filter=normalize_filter,
-                                 audioplay_cfg=audioplay_cfg)
+                                 audioplay_cfg=audioplay_cfg,
+                                 variant=variant)
+        if variant == 'cites' and not stats['chars']:
+            print('  no citations in this chapter')
+            print()
+            continue
         if 'error' in stats:
             print(f'  ABORTED: {stats["error"]}')
             sys.exit(1)
@@ -1060,6 +1174,7 @@ def main():
         grand_cost += stats['estimated_cost']
         grand_new += stats['new_paragraphs']
         grand_cached += stats['cached_paragraphs']
+        grand_new_chars += stats.get('new_chars', 0)
         print()
 
     # Cached narration can still produce a different chapter: continuation
@@ -1070,7 +1185,8 @@ def main():
     print('=' * 60)
     print(f'TOTAL: {grand_chars:,} chars  •  est cost: ${grand_cost:.2f}  '
           f'•  duration: {grand_duration/60:.1f} min')
-    print(f'       {grand_new} new paragraphs, {grand_cached} from cache')
+    print(f'       {grand_new} new paragraphs ({grand_new_chars:,} chars to synthesize), '
+          f'{grand_cached} from cache')
 
 
 if __name__ == '__main__':

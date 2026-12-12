@@ -2,10 +2,14 @@
 import copy
 import json
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 
 from repair_paragraph_boundaries import ROOT, apply_manifest, compact
+
+# The commit that applied curation/2026-10-18-paragraph-boundaries.json.
+REPAIR_COMMIT = '9ef8b14'
 
 
 class BoundaryRepairs(unittest.TestCase):
@@ -15,7 +19,12 @@ class BoundaryRepairs(unittest.TestCase):
         self.addCleanup(self.temp.cleanup)
         self.root = Path(self.temp.name)
         paths = {o['path'] for o in self.manifest['textMoves'] + self.manifest['continuations']}
-        self.current = {p: json.loads((ROOT / p).read_text()) for p in paths}
+        # Replay the repair on the corpus as it stood when it was made:
+        # later rulings (the 2026-12 proofread, merged quotations) change
+        # these files again, and the manifest records only this step.
+        self.current = {p: json.loads(subprocess.run(
+            ['git', 'show', f'{REPAIR_COMMIT}:{p}'], cwd=ROOT, check=True,
+            capture_output=True, text=True).stdout) for p in paths}
         self.before = copy.deepcopy(self.current)
         # Reconstruct the reviewed pre-repair corpus, including overlapping moves.
         for op in reversed(self.manifest['textMoves']):
@@ -73,7 +82,14 @@ class BoundaryRepairs(unittest.TestCase):
                 data = json.loads((ROOT / slug / chapter['file']).read_text())
                 ps = data['paragraphs']
                 self.assertEqual(len(ps), chapter['paragraphs'])
-                self.assertEqual([p['n'] for p in ps], list(range(1, len(ps) + 1)))
+                # Addresses run 1..N without a gap; a merged quotation
+                # (`through`, 2026-12-12) holds a range of them.
+                expected = 1
+                for p in ps:
+                    self.assertEqual(p['n'], expected, p['refId'])
+                    if 'through' in p:
+                        self.assertGreater(p['through'], p['n'], p['refId'])
+                    expected = p.get('through', p['n']) + 1
                 self.assertEqual(len({p['refId'] for p in ps}), len(ps))
                 self.assertNotEqual(ps[0].get('kind'), 'continuation')
                 if bundle:

@@ -1,11 +1,15 @@
 """Print-layout repairs must preserve reference wording and published audio."""
 import json
 import re
+import subprocess
 import unittest
 
 from dump_tts_text import LIB, process_chapter
 
 SLUG = "extraterrestrials-took-me-to-their-planet"
+# The commit that applied curation/2026-10-20-ett-print-layout.json; later
+# rulings (the Keys speaker, 2026-12-12) change these units again.
+LAYOUT_COMMIT = "485ea98"
 LANGS = ["fr", "en", "de", "es", "ru", "ja", "ko", "zh", "zh-Hant", "he"]
 
 
@@ -13,7 +17,9 @@ class PrintLayoutTests(unittest.TestCase):
     def test_reviewed_lines_preserve_words_and_reference_ids(self):
         audit = json.loads((LIB / "curation/2026-10-20-ett-print-layout.json").read_text())
         for change in audit["textChanges"]:
-            chapter = json.loads((LIB / SLUG / f"chapter-{change['chapter']}.json").read_text())
+            chapter = json.loads(subprocess.run(
+                ["git", "show", f"{LAYOUT_COMMIT}:{SLUG}/chapter-{change['chapter']}.json"],
+                cwd=LIB, check=True, capture_output=True, text=True).stdout)
             current = next(p for p in chapter["paragraphs"] if p["n"] == change["paragraph"])
             self.assertEqual(current, change["after"])
             before = change["before"]

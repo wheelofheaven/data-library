@@ -156,6 +156,10 @@ voices:
 pause_ms_between_paragraphs: 600
 pause_ms_between_speakers: 900    # longer pause when speaker changes
 pause_ms_before_title: 1500       # section-break pause before kind=title paragraphs
+pause_ms_around_citation: 450     # before and after a citation read aloud (c{N}.cites)
+# Citations are metadata, read only in the citation version of a chapter
+# (listener setting), in the voice that reads the site's own apparatus.
+citation_speaker: AudioplayNarrator
 
 # Whether to use SSML phoneme tags from data-library/lexicon/{lang}.yaml.
 # When true, lexicon entries are wrapped with <phoneme alphabet="ipa" ph="…">.

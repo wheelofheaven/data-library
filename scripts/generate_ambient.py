@@ -309,6 +309,9 @@ def main():
     ap.add_argument('--slug', required=True)
     ap.add_argument('--lang', required=True)
     ap.add_argument('--chapter', type=int)
+    ap.add_argument('--variant', choices=['both', 'plain', 'cites'], default='both',
+                    help='Chapter versions: plain (c{N}), cites (c{N}.cites, citations '
+                         'read aloud), or both (default). Beds are cached; no new sound.')
     ap.add_argument('--dry-run', action='store_true',
                     help='Walk scene tags + estimate sfx-generation cost, no API calls or audio output')
     args = ap.parse_args()
@@ -332,11 +335,14 @@ def main():
     grand_scenes = set()
     grand_wrote = 0
     grand_skipped = 0
-    for chap in chapters:
-        print(f'=== Chapter {chap} ===')
+    variants = ['', '.cites'] if args.variant == 'both' else ['' if args.variant == 'plain' else '.cites']
+    for chap, sfx in [(c, v) for c in chapters for v in variants]:
+        print(f'=== Chapter {chap}{" (citations read)" if sfx else ""} ===')
         ch_source = json.loads((LIB / args.slug / f'chapter-{chap}.json').read_text())
-        timing_path = ASSETS_AUDIO / args.lang / args.slug / f'c{chap}.timing.json'
+        timing_path = ASSETS_AUDIO / args.lang / args.slug / f'c{chap}{sfx}.timing.json'
         if not timing_path.exists():
+            if sfx:
+                continue  # no citations in this chapter
             print(f'  no timing sidecar — skip (generate voice first)')
             grand_skipped += 1
             continue
@@ -352,7 +358,7 @@ def main():
                   f"({s['end']-s['start']:.1f}s)")
         if args.dry_run:
             continue
-        out_path = ASSETS_AUDIO / args.lang / args.slug / f'c{chap}.ambient.opus'
+        out_path = ASSETS_AUDIO / args.lang / args.slug / f'c{chap}{sfx}.ambient.opus'
         stats = build_chapter_ambient(spans, scenes_cfg, timing['duration_seconds'],
                                       api_key, out_path)
         if stats.get('wrote'):

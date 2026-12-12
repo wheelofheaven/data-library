@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-12",
+  "books": [
+    "the-book-which-tells-the-truth",
+    "extraterrestrials-took-me-to-their-planet"
+  ],
+  "rulings": [
+    "A scripture or book quotation is one unit and is never cut, unless a commentary stands between its pieces. A quotation the 2005 edition's breaks cut across units is merged into the first unit, which keeps its address and gains `through`; the reader shows the range (5–6) and every absorbed address still resolves. No renumbering.",
+    "A citation mark (book and verse) is metadata, not prose. It leaves the text of all ten languages and is kept as `cites` on the unit (structured reference, printed label per language, position). The reader shows it inline, styled as a reference and linked to the cited verse; the audio reads it only when the listener turns on 'Read citations aloud' (off by default), from a separately assembled chapter version.",
+    "LWTE follows later."
+  ],
+  "decisions": [
+    {
+      "ref": "TBWTT-4:79",
+      "note": "'(v. 14 à 29)' stays prose: Raël's own pointer within his commentary, not a citation mark after a quotation. Confirmed by the founder, 2026-12-12."
+    },
+    {
+      "ref": "ETTMTTP-2:72",
+      "note": "The mark's chapter is printed 27; the cited passage is chapter 37 (CHAPTER_FIXES)."
+    },
+    {
+      "ref": "ETTMTTP-2:108",
+      "note": "Hebrew part 2 lacked its opening quotation mark; restored in the merge."
+    }
+  ],
+  "script": "scripts/migrate_quotations_citations.py (one-time; refuses to run twice)",
+  "tests": "scripts/test_citations.py",
+  "counts": {
+    "merged_units": 23,
+    "cites": 239,
+    "cites_inside_text": 17
+  },
+  "merged": [
+    {
+      "refId": "TBWTT-2:69",
+      "through": 70
+    },
+    {
+      "refId": "TBWTT-2:81",
+      "through": 82
+    },
+    {
+      "refId": "TBWTT-3:5",
+      "through": 6
+    },
+    {
+      "refId": "TBWTT-3:16",
+      "through": 17
+    },
+    {
+      "refId": "TBWTT-3:20",
+      "through": 21
+    },
+    {
+      "refId": "TBWTT-3:79",
+      "through": 81
+    },
+    {
+      "refId": "TBWTT-3:82",
+      "through": 83
+    },
+    {
+      "refId": "TBWTT-3:130",
+      "through": 131
+    },
+    {
+      "refId": "TBWTT-3:150",
+      "through": 151
+    },
+    {
+      "refId": "TBWTT-3:175",
+      "through": 176
+    },
+    {
+      "refId": "TBWTT-3:231",
+      "through": 232
+    },
+    {
+      "refId": "TBWTT-3:234",
+      "through": 235
+    },
+    {
+      "refId": "TBWTT-3:243",
+      "through": 244
+    },
+    {
+      "refId": "TBWTT-3:255",
+      "through": 256
+    },
+    {
+      "refId": "TBWTT-3:280",
+      "through": 281
+    },
+    {
+      "refId": "TBWTT-4:12",
+      "through": 14
+    },
+    {
+      "refId": "TBWTT-4:111",
+      "through": 112
+    },
+    {
+      "refId": "TBWTT-5:5",
+      "through": 6
+    },
+    {
+      "refId": "TBWTT-5:10",
+      "through": 11
+    },
+    {
+      "refId": "TBWTT-5:13",
+      "through": 15
+    },
+    {
+      "refId": "TBWTT-5:22",
+      "through": 23
+    },
+    {
+      "refId": "TBWTT-6:11",
+      "through": 13
+    },
+    {
+      "refId": "ETTMTTP-2:108",
+      "through": 109
+    }
+  ],
+  "audio": {
+    "citation_voice": "AudioplayNarrator (voices.yaml citation_speaker), 450 ms either side (pause_ms_around_citation)",
+    "placement": "a mark standing mid-sentence is read at the end of its sentence",
+    "dry_run_characters": {
+      "plain": 1644300,
+      "citation_version_extra": 85757,
+      "total": 1730057
+    }
+  }
+}

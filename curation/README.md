@@ -99,3 +99,12 @@ by French/English paragraph counts. This cannot establish semantic alignment.
 The English EPUB and French PDF also differ in headings, lists, and edition
 content, especially chapter 4. A chapter-by-chapter collation and citation
 migration are needed; applying a fixed numeric offset would be incorrect.
+
+### Whole quotations and citation marks (2026-12-12)
+
+`2026-12-12-quotations-citations.json` records two founder rulings for TBWTT
+and ETTMTTP: a quotation is never cut across units (23 merged into their first
+unit, which gains `through`; every old address still resolves), and citation
+marks are metadata, not prose (239 marks moved from the text of all ten
+languages into `cites`). The reader shows the marks as references; the audio
+reads them only in the listener-chosen citation version. LWTE follows later.

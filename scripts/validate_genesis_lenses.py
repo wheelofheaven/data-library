@@ -114,6 +114,12 @@ def canon_speakers(root):
         for path in sorted((Path(root) / slug).glob('chapter-*.json')):
             for p in load_json(path).get('paragraphs', []):
                 speakers[p['refId']] = p.get('speaker')
+                # A merged quotation (`through`) still answers to every
+                # address it holds: TBWTT-5:6 is the unit 5–6.
+                if 'through' in p:
+                    head, _, n = p['refId'].rpartition(':')
+                    for k in range(int(n) + 1, p['through'] + 1):
+                        speakers[f'{head}:{k}'] = p.get('speaker')
     return speakers
 
 

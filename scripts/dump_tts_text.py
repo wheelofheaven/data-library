@@ -15,6 +15,17 @@ Sidecar format:
 
 Empty translations produce empty sidecars (just `{}`) and are not written.
 
+A unit with citation marks (`cites`, see citations.py) also gets `cited`:
+the same unit as the citation version of the chapter reads it, a list of
+text pieces and citation clips in reading order,
+
+  "cited": [{"text": "...", "speaker": "Yahweh", "part": 0},
+            {"cite": "Sophonie, chapitre 1, verset 10"}]
+
+A piece is the unit (or one of its parts) as in the plain version unless a
+citation stands inside it; then it is split at the end of the sentence
+that holds the citation, and the citation is read there.
+
 Usage:
     python3 data-library/scripts/dump_tts_text.py                    # all books, all langs
     python3 data-library/scripts/dump_tts_text.py --slug the-book-which-tells-the-truth
@@ -25,11 +36,13 @@ Usage:
 
 import argparse
 import json
+import re
 import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from normalize_tts import normalize, should_skip, skip_reason  # noqa: E402
+from citations import speak, position  # noqa: E402
 
 LIB = Path(__file__).resolve().parent.parent  # data-library/
 
@@ -41,6 +54,74 @@ def get_source_text(p: dict, lang: str) -> str:
     if lang == 'fr':
         return p.get('text', '')
     return p.get('i18n', {}).get(lang, '')
+
+
+# A full stop (with its closing quotes) that ends the sentence: not one
+# inside a quotation the sentence carries on after ("l’Autel»., ce qui").
+SENTENCE_END = re.compile(r'[.!?…。！？][»」』”“"’]*(?![.!?…,;:，、；：»」』”“"’])')
+
+
+def sentence_end(text: str, at: int, limit: int) -> int:
+    """The audio reads a citation where its sentence ends: the first
+    sentence end at or after `at` (a mark printed after a closing quote
+    or full stop is already there), else the end of the piece."""
+    k = at
+    while k > 0 and text[k - 1] in ' »」』”“"’':
+        k -= 1
+    if k > 0 and text[k - 1] in '.!?…。！？' and not re.match(r'\s*[,;:，、；：]', text[at:]):
+        return at
+    m = SENTENCE_END.search(text, at, limit)
+    return m.end() if m else limit
+
+
+PUNCT_ONLY = set('.,;:!?…«»"\'-–— 。、，．：；！？（）「」『』“”')
+
+
+def cited_pieces(p: dict, lang: str, source: str, unit_speaker: str, use_parts: bool) -> list:
+    """Reading order for the citation version: text pieces and citation
+    clips. Offsets in `cites[].at` are in the unit's text; parts are
+    located in it in order."""
+    if use_parts:
+        pieces, pos = [], 0
+        for k, pt in enumerate(p['parts']):
+            t = get_source_text(pt, lang)
+            i = source.find(t, pos)
+            if i < 0:
+                raise ValueError(f"{p['refId']} {lang}: part {k} not found in the unit text")
+            pieces.append([i, i + len(t), pt.get('speaker', unit_speaker), k])
+            pos = i + len(t)
+    else:
+        pieces = [[0, len(source), unit_speaker, None]]
+    marks = sorted(((position(c, lang, source), j) for j, c in enumerate(p['cites'])))
+    out, mk = [], 0
+    for start, end, spk, k in pieces:
+        cur = start
+        while mk < len(marks) and (marks[mk][0] <= end or not source[end:marks[mk][0]].strip()):
+            at = sentence_end(source, min(max(marks[mk][0], cur), end), end)
+            # a mark followed only by punctuation in this piece reads after it
+            if all(ch in PUNCT_ONLY or ch.isspace() for ch in source[at:end]):
+                at = end
+            if at > cur:
+                out.append({'text': source[cur:at], 'speaker': spk, 'part': k})
+                cur = at
+            out.append({'cite': speak(p['cites'][marks[mk][1]], lang)})
+            mk += 1
+        if cur < end:
+            out.append({'text': source[cur:end], 'speaker': spk, 'part': k})
+    while mk < len(marks):
+        out.append({'cite': speak(p['cites'][marks[mk][1]], lang)})
+        mk += 1
+    result = []
+    for piece in out:
+        if 'text' in piece:
+            norm = normalize(piece['text'], lang)
+            if not norm or all(ch in PUNCT_ONLY or ch.isspace() for ch in norm):
+                continue
+            piece = {**piece, 'text': norm}
+            if piece['part'] is None:
+                del piece['part']
+        result.append(piece)
+    return result
 
 
 def process_chapter(book: str, chap: int, lang: str, review: bool = False) -> dict:
@@ -114,6 +195,8 @@ def process_chapter(book: str, chap: int, lang: str, review: bool = False) -> di
                                   for pt, t in zip(parts, part_texts)]
         # A restored edition heading printed before this unit is read
         # aloud before it (founder heading ruling, 2026-12-12).
+        if p.get('cites') and 'text' not in override:
+            entry['cited'] = cited_pieces(p, lang, source, unit_speaker, 'parts' in entry)
         heading = p.get('headingBefore') or {}
         heading_text = heading.get('text', '') if lang == 'fr' else (heading.get('i18n') or {}).get(lang, '')
         if heading_text:
