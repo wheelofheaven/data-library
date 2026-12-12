@@ -24,29 +24,34 @@
   ]
  },
  "scripture_policy": {
-  "decision": "Quoted Bible passages use each language's recognized public-domain scripture text and cadence. Vorilhon's commentary is translated normally (faithful to the book).",
-  "base_editions": {
-   "en": "King James Version (1611/1769), public domain",
-   "de": "Lutherbibel 1912, public domain",
-   "es": "Reina-Valera 1909, public domain",
-   "ru": "Russian Synodal (1876), public domain",
-   "zh": "Chinese Union Version (和合本, 1919), public domain",
-   "zh-Hant": "OpenCC s2t of the zh CUV rendering (orthographic only)",
-   "ja": "public-domain literary scriptural register (文語/口語 tradition); NOT a copyrighted modern edition",
-   "ko": "public-domain scriptural register (개역 tradition); NOT a copyrighted modern edition",
-   "he": "OT: Masoretic Text (Biblia Hebraica / Leningrad tradition), public domain. NT (Gospels etc., mainly ch4): Franz Delitzsch Hebrew New Testament (1877), public domain. Deuterocanon (Tobit, Wisdom of Solomon): faithful Hebrew rendering (no single PD Hebrew standard). Prose commentary in standard unvocalized (ktiv male) Hebrew."
-  },
+  "decision": "Quoted Bible passages are translated from the French as Raël quotes them, which is Édouard Dhorme's French translation (founder ruling, 2026-12-12, Atlas session 2026-12-12-messages-proofread). They are no longer taken from a standard Bible of each language: the reader must read exactly what Raël's French says, because Yahweh's commentary depends on that wording. Vorilhon's commentary is translated normally (faithful to the book).",
   "carve_outs": {
-   "rule": "Apply ONLY where the adjacent commentary depends on the wording; elsewhere follow the base edition verbatim.",
-   "elohim": "Where the French verse has 'Elohim', keep 'Elohim' (NOT God/Gott/Dios/Бог/神/하나님). The book's thesis is that 'Elohim' was mistranslated as God.",
+   "rule": "Names inside verses follow these rows; everything else follows the French verse.",
+   "elohim": "Where the French verse has 'Elohim', keep 'Elohim' (never God/Gott/Dios/Бог/神/하나님). The book's thesis is that 'Elohim' was mistranslated as God.",
    "divine_name": "Where the French verse uses the name 'Iahvé' (or 'Yahweh'), keep it as the NAME per the divine_name glossary row — NOT 'the LORD / l'Éternel / Господь / 主'. Needed because commentary treats 'Iahvé Elohim' as a visible compound.",
-   "no_book_interpolation": "Do NOT import the book's non-canonical interpolations into the verse body (e.g. Gen III-22 'grâce à la science'); use canonical wording. Preserve an interpolation only if the commentary explicitly quotes it back.",
-   "elohim_he": "In Hebrew the verse literally reads אלוהים, so the book's thesis (Elohim mistranslated as 'God') is transparent; never substitute a euphemism."
+   "elohim_he": "In Hebrew the verse literally reads אלוהים, so the book's thesis (Elohim mistranslated as 'God') is transparent; never substitute a euphemism.",
+   "keep_interpolations": "Keep Raël's own words inside quotations exactly as he gives them: bracketed glosses such as (les ossements), (9 mètres), (tout seul), joining insertions (et), (il), (qui), and unbracketed insertions such as 'grâce à la science' (Gen III-22). Keep his omission marks (...) as (…)."
   },
   "speaker_tag": "The paragraph field speaker:'Yahweh' is a STRUCTURAL identifier, never translated or altered, distinct from the divine NAME inside verse text.",
   "citation_form": "Preserve the book's own citation format and parenthetical placement, e.g. «…». (Genèse, I-1) → localized book name + same numerals. Truncated/odd citations in the source (split across paragraphs) are preserved as-is structurally.",
   "mixed_paragraphs": "When a paragraph is commentary + an embedded quoted span, translate the commentary frame normally and render only the quoted span per the base edition + carve-outs.",
-  "he_notes": "Prose is standard unvocalized (ktiv male) Hebrew. Divine NAME rendered יהוה. Register: formal literary Hebrew; dialogue deferential."
+  "he_notes": "Prose is standard unvocalized (ktiv male) Hebrew. Divine NAME rendered יהוה. Register: formal literary Hebrew; dialogue deferential. Verses are rendered from Raël's French like every other language, not quoted from the Masoretic Text or Delitzsch.",
+  "base_text": "fr: the quotation as printed in the book (Dhorme's translation as quoted by Raël). Every language renders that French, faithfully, in dignified plain modern register (no archaisms such as thee/thou/hath).",
+  "superseded_base_editions": {
+   "until": "2026-12-12",
+   "editions": {
+    "en": "King James Version (1611/1769), public domain",
+    "de": "Lutherbibel 1912, public domain",
+    "es": "Reina-Valera 1909, public domain",
+    "ru": "Russian Synodal (1876), public domain",
+    "zh": "Chinese Union Version (和合本, 1919), public domain",
+    "zh-Hant": "OpenCC s2t of the zh CUV rendering (orthographic only)",
+    "ja": "public-domain literary scriptural register (文語/口語 tradition); NOT a copyrighted modern edition",
+    "ko": "public-domain scriptural register (개역 tradition); NOT a copyrighted modern edition",
+    "he": "OT: Masoretic Text (Biblia Hebraica / Leningrad tradition), public domain. NT (Gospels etc., mainly ch4): Franz Delitzsch Hebrew New Testament (1877), public domain. Deuterocanon (Tobit, Wisdom of Solomon): faithful Hebrew rendering (no single PD Hebrew standard). Prose commentary in standard unvocalized (ktiv male) Hebrew."
+   },
+   "note": "Previous policy: each language used a public-domain Bible (KJV, Luther 1912, Reina-Valera 1909, Synodal, CUV, MT/Delitzsch). Replaced by the base_text rule."
+  }
  },
  "book_names": {
   "_note": "Use the recognized book name in each language's base edition. zh-Hant = OpenCC s2t of zh.",
