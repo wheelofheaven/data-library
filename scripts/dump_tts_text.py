@@ -92,7 +92,7 @@ def process_chapter(book: str, chap: int, lang: str, review: bool = False) -> di
         normalized = normalize(source, lang)
         # Auto-skip paragraphs that became empty (or just punctuation) after normalization
         # — typically orphaned citations from OCR
-        if not normalized or all(c in '.,;:!?…«»"\'-–— ' for c in normalized):
+        if not normalized or all(c in '.,;:!?…«»"\'-–— 。、，．：；！？（）「」『』' for c in normalized):
             out[str(pn)] = {'text': '', 'skip': True, 'reason': 'empty-after-normalization'}
             skipped += 1
             if review:

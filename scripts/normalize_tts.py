@@ -47,16 +47,20 @@ CITATION_WORKS = [
     # Other
     'Coran', 'Quran', 'Koran', 'Corán', 'Коран', 'sourate', 'sura', 'сура',
     'verset', 'versets', 'Sourate',
+    # Quran in the other site languages ("(Der Koran, Sure 21, …)",
+    # "(הקוראן, סורה 54, …)", "（コーラン、第54章第1節）", "(코란, 제54장 …)",
+    # "（古兰经，第54章第1节）"); they leaked into the audio until 2026-12.
+    'Sure', 'הקוראן', 'קוראן', 'コーラン', '古兰经', '古蘭經', '코란',
     'Bhagavad', 'Veda', 'Vedas', 'Upanishad', 'Talmud', 'Mishnah',
 ]
 # Pattern: opening paren, then optionally a book-number prefix ("I Kings",
 # "II Samuel", "1 Corinthians") and/or an article/qualifier ("The Wisdom of
 # Solomon", "after Matthew", "d'après Luc"), then one of the work names,
 # then anything up to closing paren.
-_CITATION_PREFIX = r"(?:(?:I{1,3}|[123])\s+)?(?:(?:[Tt]he|[Aa]fter|[Ll][ae]|[Ee]l|[Dd]'après|[Ss]elon|[Nn]ach|[Ss]egún)\s+)?"
+_CITATION_PREFIX = r"(?:(?:I{1,3}|[123])\s+)?(?:(?:[Tt]he|[Aa]fter|[Ll][ae]|[Ee]l|[Dd]'après|[Ss]elon|[Nn]ach|[Ss]egún|[Dd]er|[Dd]ie|[Dd]as)\s+)?"
 CITATION_RE = re.compile(
-    r'\s*\(\s*' + _CITATION_PREFIX +
-    r'(?:' + '|'.join(re.escape(w) for w in CITATION_WORKS) + r')\b[^)]*\)',
+    r'\s*[(（]\s*' + _CITATION_PREFIX +
+    r'(?:' + '|'.join(re.escape(w) for w in CITATION_WORKS) + r')\b[^)）]*[)）]',
 )
 
 # Bare-numeral citation: "(X-13)", "(XIV-25)" — chapter-verse with no work
@@ -68,9 +72,11 @@ BARE_NUMERAL_CITATION_RE = re.compile(r'\s*\(\s*[IVXLC]+\s*-\s*\d+[^)]*\)')
 # names ("(Génesis, I-5)", "(Бытие, I-7)", "（創世記 I-7）", "(창세기 I-7)").
 # In this corpus a parenthetical containing a Roman-numeral chapter-verse
 # pair is always a scripture citation, so strip on that signature alone.
-# Handles both ASCII and fullwidth parens.
+# Handles both ASCII and fullwidth parens. The chapter and verse may be
+# joined by a hyphen ("I-7") or a comma ("II, 16-17", "（創世記 II, 16-17）"):
+# the comma form leaked ru/ja/ko/zh citations into the audio until 2026-12.
 GENERIC_CITATION_RE = re.compile(
-    r'\s*[(（][^()（）]*\b[IVXLC]+\s*-\s*\d+[^()（）]*[)）]'
+    r'\s*[(（][^()（）]*\b[IVXLC]+\s*[-,，、]\s*\d+[^()（）]*[)）]'
 )
 
 # Hebrew-script chapter-verse citation: "(תהילים, י״ט-5)", "(איוב, ב׳-6)".
@@ -97,7 +103,7 @@ TRUNCATED_CITATION_RE = re.compile(
 ORPHAN_CITATION_TAIL_RE = re.compile(r'^\s*[IVXLC]+\s*-\s*\d+\s*[)）]\s*')
 
 # Stand-alone bracketed editorial omissions: (...) or (…)
-EDITORIAL_ELLIPSIS_RE = re.compile(r'\(\s*(?:\.\.\.|…)\s*\)')
+EDITORIAL_ELLIPSIS_RE = re.compile(r'[(（]\s*(?:\.\.\.|…+)\s*[)）]')  # ASCII and fullwidth (ja/zh "（…）", "（……）")
 
 # Asterisk footnote markers: (*) or (1), (2) when used as footnote anchors
 ASTERISK_FOOTNOTE_RE = re.compile(r'\s*\(\*\)\s*')
@@ -197,13 +203,18 @@ def normalize(text: str, lang: str = 'fr') -> str:
 
     s = text
 
-    # 1. Strip citations BEFORE stripping other parens
-    s = CITATION_RE.sub('', s)
-    s = BARE_NUMERAL_CITATION_RE.sub('', s)
-    s = GENERIC_CITATION_RE.sub('', s)
-    s = HEBREW_CITATION_RE.sub('', s)
-    s = TRUNCATED_CITATION_RE.sub('', s)
+    # 1. Strip citations BEFORE stripping other parens. Each removed
+    # citation leaves a marker so a full stop that followed it can go with
+    # it: "wurden. (Der Koran, Sure 21).", stripped plainly, became
+    # "wurden.." and then a spoken ellipsis.
+    s = CITATION_RE.sub('\x00', s)
+    s = BARE_NUMERAL_CITATION_RE.sub('\x00', s)
+    s = GENERIC_CITATION_RE.sub('\x00', s)
+    s = HEBREW_CITATION_RE.sub('\x00', s)
+    s = TRUNCATED_CITATION_RE.sub('\x00', s)
     s = ORPHAN_CITATION_TAIL_RE.sub('', s)
+    s = re.sub('([.!?…。！？][»」』”“"]?)\x00+[.。]', r'\1', s)
+    s = s.replace('\x00', '')
 
     # 1b. Verbalize verse-range abbreviations that survive in prose parens
     verse_word = _VERSE_WORD.get(lang)
@@ -243,11 +254,11 @@ def normalize(text: str, lang: str = 'fr') -> str:
     s = DOUBLED_DOT_RE.sub('…', s)
     s = DOUBLED_COMMA_RE.sub(',', s)
 
-    # 9b. Roman numerals in surviving prose → Arabic digits (only for
-    # Latin-script languages; CJK translations use Arabic digits already
-    # except inside citations, which are stripped above).
-    if lang in ('fr', 'en', 'de', 'es'):
-        s = ROMAN_TOKEN_RE.sub(_roman_sub, s)
+    # 9b. Roman numerals in surviving prose → Arabic digits, in every
+    # language: ru/ja/ko/zh translations keep the book's Roman chapter
+    # numbers in prose ("第 XIX 章", "в главе XIX"), which TTS spells out
+    # letter by letter (Latin-script languages only until 2026-12).
+    s = ROMAN_TOKEN_RE.sub(_roman_sub, s)
 
     # 10. Collapse whitespace
     s = MULTI_SPACE_RE.sub(' ', s)
