@@ -1,0 +1,70 @@
+# Weekly check that the Hugging Face datasets match the repositories
+# (strategy Decision 16: a library book is not published until its dataset
+# is). Builds every dataset family from main and compares it file by file with
+# huggingface.co/wheelofheaven. A red run means a mirror needs uploading; the
+# run summary lists which. No secrets: the datasets are public.
+name: Mirror check
+
+on:
+  schedule:
+    - cron: "17 5 * * 1"   # Mondays 05:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out data-library
+        uses: actions/checkout@v4
+        with:
+          path: dl
+
+      - name: Check out the API (comparative datasets)
+        uses: actions/checkout@v4
+        with:
+          repository: wheelofheaven/api.wheelofheaven.world
+          path: api
+
+      - name: Check out the site's graph files (knowledge graph)
+        uses: actions/checkout@v4
+        with:
+          repository: wheelofheaven/www.wheelofheaven.world
+          path: www
+          sparse-checkout: |
+            scripts
+            static/graph
+            data/graph
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Build the translation datasets and the parallel corpus
+        working-directory: dl
+        run: python scripts/build_translation_datasets.py
+
+      - name: Build the comparative datasets
+        working-directory: api
+        # The content graph is generated at deploy time, so take the live copy.
+        run: |
+          mkdir -p static/v1/graph
+          for ext in json graphml; do
+            curl -sSf -o static/v1/graph/content-graph.$ext \
+              https://api.wheelofheaven.world/v1/graph/content-graph.$ext
+          done
+          python scripts/build_distribution.py --kaggle-user zarazinsfuss
+
+      - name: Build the knowledge graph
+        working-directory: www
+        run: |
+          python scripts/package_graph_dataset.py
+          mkdir -p ../kg && cp -r dist/knowledge-graph/hf ../kg/knowledge-graph
+
+      - name: Compare with Hugging Face
+        run: |
+          python dl/scripts/check_mirrors.py \
+            dl/scripts/dist-hf api/scripts/dist/huggingface kg
