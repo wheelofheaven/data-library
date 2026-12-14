@@ -1,0 +1,120 @@
+"""Build source-hit-1.json from the parsed TLHdig column I lines.
+
+Usage: python3 -I build_source.py <col1-lines.json> <out source-hit-1.json>
+"""
+import json
+import sys
+
+lines = json.load(open(sys.argv[1], encoding="utf-8"))
+assert len(lines) == 46, len(lines)
+
+# Segments = the edition's paragraphs (§1-§8), which coincide with the single
+# paragraph rulings (parsep) TLHdig records after i 4, 11, 17, 24, 29, 36, 41.
+# Labels are provisional sense labels for the Translator, not translation.
+SEGMENTS = [
+    ("i-proem", "§ 1", "Proem: the former gods are called to listen", 1, 4),
+    ("i-alalu", "§ 2", "The call continues; Alalu king in heaven, Anu serving him", 5, 11),
+    ("i-anu", "§ 3", "Nine years of Alalu; Anu fights him and takes the throne; Kumarbi serves Anu", 12, 17),
+    ("i-kumarbi-revolt", "§ 4", "Nine years of Anu; Kumarbi fights him; Anu flees toward the sky and is pulled down", 18, 24),
+    ("i-the-bite", "§ 5", "Kumarbi bites off Anu's manhood and swallows it; Anu turns to speak", 25, 29),
+    ("i-gods-inside", "§ 6", "Anu's speech: the gods now inside Kumarbi", 30, 36),
+    ("i-the-spitting", "§ 7", "Anu goes up to the sky; Kumarbi spits", 37, 41),
+    ("i-nippur", "§ 8", "Kumarbi goes to Nippur; the months counted (column breaks off)", 42, 46),
+]
+
+rulings = [int(L["line"]) for L in lines if L["ruling_after"]]
+assert rulings == [4, 11, 17, 24, 29, 36, 41], rulings
+
+WITNESS = "KUB 33.120"
+segs = []
+for sid, para, label, a, b in SEGMENTS:
+    seg = {"id": sid, "editionParagraph": para, "label": label,
+           "preceding_lacuna": None, "lines": []}
+    for L in lines[a - 1:b]:
+        n = int(L["line"])
+        assert L["frag"] == "€1"  # every column I line is on KUB 33.120 (Bo 2388)
+        clauses = ([L["continues_clause"]] if L["continues_clause"] else []) + L["clauses"]
+        row = {
+            "n": n,
+            "refId": f"EMRG-WOH-I:{n}",
+            "translit": L["translit"],
+            "cuneiform": L["cu"],
+            "witness_primary": f"{WITNESS} i {n}",
+            "tlhdigLabel": L["lnr"],
+            "attestation_line": "primary",
+            "duplicates": [],
+            "restored": bool(L["restorations"]),
+            "broken": L["has_break"],
+            "damaged": L["has_damage"],
+            "editionLines": clauses,
+        }
+        if L["restorations"]:
+            row["restorations"] = L["restorations"]
+        if L["logograms"]:
+            row["logograms"] = L["logograms"]
+        if L["notes"]:
+            row["tlhdigNotes"] = [
+                {"n": nt.get("n"), "afterText": nt["after"], "text_de": nt["text"]}
+                for nt in L["notes"]
+            ]
+        flags = []
+        if L["ruling_after"]:
+            row["ruling_after"] = L["ruling_after"]
+        if L["gap_after"]:
+            flags.append("TLHdig: '" + L["gap_after"]["c"] + "' (column I breaks off after this line); "
+                         "edition clause " + ",".join(map(str, L["trailing_clause_break"])) +
+                         " begins after the break.")
+        if L["translit"].count("⸢") != L["translit"].count("⸣"):
+            flags.append("TLHdig damage markup is unbalanced on this line (a ⸢ opens without a matching ⸣); "
+                         "kept exactly as TLHdig has it; for the Hittitologist and photo check.")
+        if "<<" in L["translit"]:
+            flags.append("<<x>> = TLHdig 〈〈x〉〉, a superfluous or erased sign (TLHdig note: probably DIŠ over an erasure).")
+        if "˽" in L["translit"]:
+            flags.append("˽ = TLHdig's joining mark between two Akkadograms written as one unit (A-NA˽PA-NI); kept as given.")
+        if "(_)" in L["translit"]:
+            flags.append("(_) = TLHdig placeholder for a possible further lost word; kept as given.")
+        if flags:
+            row["flags"] = flags
+        seg["lines"].append(row)
+    segs.append(seg)
+
+source = {
+    "schemaVersion": 1,
+    "bookSlug": "song-of-emergence-woh",
+    "chapter": 1,
+    "composition": "CTH 344, tablet A, column I",
+    "source": {
+        "type": "hittite-oldest-witness-edition-dependent",
+        "composition": "Song of Emergence (Kingship in Heaven; Song of Kumarbi), CTH 344: tablet A, obverse column I",
+        "copyTextRule": "Founder rule 2026-12-01 (oldest witness): tablet A (KBo 52.10+ = KUB 33.120+), a New Hittite copy, is the oldest and fullest witness; no Middle Hittite manuscript exists. Tablet B (KUB 36.1) duplicates only A iii 27'-39' (edition ll. 216-234) and has no counterpart for column I, so every column I line is primary. Gaps stay gaps; nothing is filled from a translation or from memory.",
+        "method": "Edition-dependent, photo-checked, labelled (founder ruling 2026-12-14, option A). Transliteration of tablet A (KBo 52.10+ = KUB 33.120+) as published in TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, CC BY 4.0), which derives from the Mythen der Hethiter edition (Rieken et al.). Sign values, break marks, damage marks and restorations follow that edition and are not an independent reading. Only the markup was converted to house notation, mechanically (scripts/parse_col.py in the build folder). Line structure and paragraph division are to be checked against the Mainz Fotoarchiv photographs (BoFN02279 and others), which are not reproduced. Photo check PENDING.",
+        "witnesses": {
+            "A": "CTH 344 A = KBo 52.10+ (TLHdig docID): KUB 33.120 (Bo 2388, €1, main piece, cols. I-IV) + KUB 33.119 (Bo 3892) + KUB 48.97 (Bo 4301) + KUB 36.31 (Bo 6972) + KBo 52.10 (1194/u) + CHDS 6.157 (Bo 4627). Ḫattuša, Temple I; New Hittite script (Konkordanz: jh.); copied by the scribe Ašḫapala from a worn older tablet (colophon). Every column I line is on KUB 33.120 (TLHdig label {€1} Vs. I n).",
+            "B": "CTH 344 B = KUB 36.1 (Bo 3120), New Hittite: no column I lines (its edition clauses start at 216)."
+        },
+        "copyTextFiles": [
+            "TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 344_XML_MYTH/KBo 52.10+.xml (320,016 bytes; header: created 2005-11-07, joins by TS 2024-04-26, corrected by TS 2024-04-29)",
+            "TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 344_XML_MYTH/KUB 36.1.xml (checked: no column I overlap)"
+        ],
+        "readingAids": [
+            "cuneiform: TLHdig's own Unicode cuneiform rendering per line (the cu attribute of each lb element), CC BY 4.0, copied unchanged. It is a READING AID back-rendered from the transliteration by TLHdig, not a facsimile of the tablet: ▒ marks a sign lost and not restored; restored signs are rendered like preserved signs; damage marks are not shown.",
+            "E. Rieken et al. (ed.), hethiter.net/: CTH 344 (TX 2012-06-08, TRde 2009-08-31): consulted for paragraph numbers only; its text and German translation are not copied.",
+            "TLHdig mrp fields (lemma, German gloss, morphology; CC BY 4.0) are available in the copy-text file as a lexical aid; not copied into this file."
+        ],
+        "numbering": "refId EMRG-WOH-I:n = physical line n of column I (obverse) of KUB 33.120, as numbered in TLHdig Beta 0.4 ({€1} Vs. I n); numbering frozen to that version. editionLines gives the Rieken edition clause-lines (1-63) the physical line carries, a clause running in from the previous line first. editionParagraph per segment = the edition's §; the seven single paragraph rulings TLHdig records (after i 4, 11, 17, 24, 29, 36, 41) coincide with those §§.",
+        "notation": "TLHdig transliteration with its markup converted: [ ] lost (del_in/del_fin); ⸢ ⸣ damaged (laes_in/laes_fin); [...] lost stretch of unstated length (an empty TLHdig break); … TLHdig's placeholder for one lost word (kept); (_) TLHdig placeholder for a possible further lost word (kept); text inside [ ] = the edition's modern restoration; ! corrected sign (corr c=\"!\"); (?) uncertain (corr c=\"?\"); <x> omitted, <<x>> superfluous or erased (TLHdig 〈 〉, 〈〈 〉〉); determinatives in {} ({d} divine, {GIŠ}, {URU}, {ÍD}, {NA₄}, {ḪUR.SAG}, {MEŠ}, {ḪI.A}, {KAM}), with any break mark inside the braces kept where TLHdig puts it; Sumerograms and Akkadograms in capitals as TLHdig gives them, told apart in each line's logograms list (italic Akkadograms cannot be shown in plain text); ˽ TLHdig's joining mark, kept; subscript indices as TLHdig (kit₉, NA₄). Hittite i̯a is written -ia- as in TLHdig (the online edition prints -ya-). No sign was added, removed or changed.",
+        "license": "Transliteration and cuneiform reading aid: TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), Thesaurus Linguarum Hethaeorum digitalis (TLHdig) Beta Version 0.4, Zenodo, doi:10.5281/zenodo.24373727, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); text from E. Rieken et al., Mythen der Hethiter, hethiter.net/: CTH 344. Changes made: markup converted to house notation; lines grouped into segments; restoration, damage and logogram fields derived mechanically; TLHdig footnotes reduced to plain text. The tlhdigNotes (German) are TLHdig's, CC BY 4.0. The project's own apparatus (segment labels, flags, field structure, and all English translation, notes and glossary built on this file) is CC0 1.0. The ancient text is in the public domain.",
+        "verificationStatus": "edition-dependent, photo-check pending; Hittitologist review required",
+        "fetchedAt": "2026-12-14"
+    },
+    "segments": segs,
+}
+json.dump(source, open(sys.argv[2], "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+
+allL = [r for s in segs for r in s["lines"]]
+print("lines", len(allL), "segments", len(segs))
+print("restored", [r["n"] for r in allL if r["restored"]])
+print("broken", [r["n"] for r in allL if r["broken"]])
+print("broken-not-restored", [r["n"] for r in allL if r["broken"] and not r["restored"]])
+print("damaged", sum(r["damaged"] for r in allL), "clean", [r["n"] for r in allL if not (r["broken"] or r["damaged"])])
+print("flags", [(r["n"], len(r["flags"])) for r in allL if r.get("flags")])

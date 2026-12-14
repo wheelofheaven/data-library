@@ -1,0 +1,143 @@
+"""Parse one column of a TLHdig AOxml manuscript file into house-notation lines.
+
+Usage: python3 -I parse_col.py <AOxml file> <column label e.g. "Vs. I"> <out.json>
+
+Mechanical conversion only. TLHdig markup -> house notation:
+  del_in / del_fin   -> [ ]      (lost)
+  laes_in / laes_fin -> ⸢ ⸣      (damaged)
+  corr c="!"         -> !        (corrected sign)
+  corr c="?"         -> (?)      (uncertain)
+  <d>D</d>           -> {d}; other determinatives {X} (incl. {MEŠ}, {ḪI.A}, {KAM})
+  <sGr>, <aGr>       -> upper case as given; recorded per line in `logograms`
+  … (TLHdig lost-word placeholder) kept as …
+  an empty break region (nothing between [ and ]) -> [...]
+"""
+import html
+import json
+import re
+import sys
+import xml.etree.ElementTree as ET
+
+src, col, out = sys.argv[1], sys.argv[2], sys.argv[3]
+raw = open(src, encoding="utf-8").read()
+body = raw[raw.index("<AO:Manuscripts>"):raw.rindex("</text>")]
+# namespace prefixes are not declared in the fragment; neutralise them
+body = body.replace("AO:", "AO_")
+root = ET.fromstring("<root>" + body + "</root>")
+
+MARK = {"del_in": "[", "del_fin": "]", "laes_in": "⸢", "laes_fin": "⸣"}
+
+
+def strip_note(c):
+    c = html.unescape(c)
+    c = c.replace("<del_in/>", "[").replace("<del_fin/>", "]")
+    c = re.sub(r"[\u2329\u3008][^\u232a\u3009]*[\u232a\u3009]", "", c)
+    c = re.sub(r"<[^>]*>", "", c)
+    return re.sub(r"\s+", " ", c).strip()
+
+
+def render_inner(el, logos, notes, s=""):
+    """Render children of el (recursively) into s."""
+    for ch in el:
+        t = ch.tag
+        if t in MARK:
+            s += MARK[t]
+        elif t == "d":
+            inner = render_inner(ch, logos, notes, ch.text or "")
+            s += "{d}" if inner == "D" else "{" + inner + "}"
+        elif t in ("sGr", "aGr"):
+            start = len(s)
+            s = render_inner(ch, logos, notes, s + (ch.text or ""))
+            logos.append({"form": s[start:].strip("-"), "type": "sumerogram" if t == "sGr" else "akkadogram"})
+        elif t == "num":
+            s = render_inner(ch, logos, notes, s + (ch.text or ""))
+        elif t == "corr":
+            c = ch.get("c")
+            s += "!" if c == "!" else "(?)" if c == "?" else "(" + c + ")"
+        elif t == "note":
+            notes.append({"after": s, "n": ch.get("n"), "text": strip_note(ch.get("c", ""))})
+        else:
+            raise SystemExit("unhandled tag in w: " + t)
+        s += ch.tail or ""
+    return s
+
+
+def render_w(w, logos, notes, wordpos):
+    k = len(notes)
+    s = render_inner(w, logos, notes, w.text or "")
+    for nt in notes[k:]:
+        nt["word_index"] = wordpos
+    return s
+
+
+lines = []
+cur = None
+in_col = False
+last_clause = None
+events = list(root)
+for el in events:
+    t = el.tag
+    if t == "lb":
+        lnr = el.get("lnr").strip()
+        m = re.match(r"\{€(\d+)\}\s+(Vs\.|Rs\.)\s+([IV]+)\s+(\d+)$", lnr)
+        if not m:  # joined/primed labels (cols. III-IV) are out of scope here
+            in_col, cur = False, None
+            continue
+        frag, colname, ln = m.group(1), m.group(2) + " " + m.group(3), m.group(4)
+        in_col = colname == col
+        if in_col:
+            cur = {"lnr": lnr, "frag": "€" + frag, "line": ln, "cu": el.get("cu"),
+                   "words": [], "logograms": [], "notes": [], "clauses": [],
+                   "continues_clause": last_clause, "ruling_after": None, "gap_after": None}
+            lines.append(cur)
+        else:
+            cur = None
+    elif not in_col or cur is None:
+        continue
+    elif t == "clb":
+        cur["clauses"].append([int(el.get("nr")), len(cur["words"])])
+        last_clause = int(el.get("nr"))
+        if not cur["words"]:
+            cur["continues_clause"] = None
+    elif t == "w":
+        cur["words"].append(render_w(el, cur["logograms"], cur["notes"], len(cur["words"])))
+    elif t in ("parsep", "parsep_dbl"):
+        cur["ruling_after"] = "double" if t == "parsep_dbl" else "single"
+    elif t == "gap":
+        cur["gap_after"] = {"t": el.get("t"), "c": el.get("c")}
+    elif t == "note":
+        cur["notes"].append({"after": " ".join(cur["words"]), "n": el.get("n"), "text": strip_note(el.get("c", ""))})
+    elif t in ("space",):
+        cur["words"].append("(space)")
+    else:
+        raise SystemExit("unhandled top-level tag: " + t)
+
+for L in lines:
+    # a clause break with no word after it on this line opens a clause on the next line
+    L["trailing_clause_break"] = [c for c, k in L["clauses"] if k >= len(L["words"])]
+    L["clauses"] = [c for c, k in L["clauses"] if k < len(L["words"])]
+    s = " ".join(w for w in L["words"])
+    # TLHdig angle brackets -> house ASCII: 〈〈x〉〉 superfluous/erased, 〈x〉 omitted
+    s = re.sub("[\u2329\u3008]{2}", "<<", s)
+    s = re.sub("[\u232a\u3009]{2}", ">>", s)
+    s = re.sub("[\u2329\u3008]", "<", s)
+    s = re.sub("[\u232a\u3009]", ">", s)
+    # an empty break region -> [...]; tidy spaces inside brackets
+    s = re.sub(r"\[\s*\]", "[...]", s)
+    s = re.sub(r"\[\s+", "[", s)
+    s = re.sub(r"\s+\]", "]", s)
+    s = re.sub(r"\s+", " ", s).strip()
+    L["translit"] = s
+    # restorations: text inside [ ] other than ..., …, x, spaces, damage marks
+    rest = []
+    for seg in re.findall(r"\[([^\[\]]*)\]?", s):
+        core = re.sub(r"[\s.…x⸢⸣\-{}!?()_]", "", seg)
+        if core:
+            rest.append(seg)
+    L["restorations"] = rest
+    L["has_break"] = "[" in s or "]" in s
+    L["has_damage"] = "⸢" in s or "⸣" in s
+
+json.dump(lines, open(out, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
+for L in lines:
+    print(L["line"], L["clauses"], L["continues_clause"], L["ruling_after"] or "", "|", L["translit"], "| R:", L["restorations"])

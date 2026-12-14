@@ -48,12 +48,16 @@ HELD = {"hidden-words-woh", "oomoto-shinyu-woh"}
 # references. Add a slug here to hold a book again.
 RIGHTS_REVIEW = set()
 
+# Books in the repository but not yet released: the founder requires a
+# specialist review before they go stable and ship a dataset.
+PENDING_REVIEW = {"song-of-emergence-woh"}  # Hittitologist review (ruling 2026-12-14)
+
 
 def discover_books():
     """Every *-woh book with versionLicense == CC0-1.0, minus HELD, sorted."""
     out = []
     for d in sorted(ROOT.glob("*-woh")):
-        if not d.is_dir() or d.name in HELD or d.name in RIGHTS_REVIEW:
+        if not d.is_dir() or d.name in HELD or d.name in RIGHTS_REVIEW or d.name in PENDING_REVIEW:
             continue
         m = d / "_meta.json"
         try:

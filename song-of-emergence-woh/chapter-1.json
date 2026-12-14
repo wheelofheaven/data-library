@@ -1,0 +1,2844 @@
+{
+  "schemaVersion": 2,
+  "bookCode": "EMRG-WOH",
+  "bookSlug": "song-of-emergence-woh",
+  "n": 1,
+  "title": "Song of Emergence, Column I — the former gods, the kings in heaven, and Kumarbi's bite",
+  "translation": {
+    "track": "translation",
+    "version": "1.0.0-rc1",
+    "status": "awaiting-human",
+    "sourceText": "Song of Emergence (Kingship in Heaven), CTH 344, tablet A (KBo 52.10+ = KUB 33.120+), obverse column I, 46 lines, all on KUB 33.120 (Bo 2388); TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent); see source-hit-1.json",
+    "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 344); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
+    "sourceUrl": "https://doi.org/10.5281/zenodo.24373727",
+    "sourceAccessedVia": "TLHdig Beta 0.4 Zenodo deposit, file CTH 344_XML_MYTH/KBo 52.10+.xml, converted by work/scripts/parse_col.py into source-hit-1.json (2026-12-14)",
+    "verificationStatus": "edition-dependent (sign values, breaks and restorations are TLHdig's); photo check pending; Hittitologist review required before sign-off (founder ruling 2026-12-14)",
+    "glossaryVersion": "6.5.0",
+    "overlayGlossaryVersion": "1.0.1",
+    "overlaysConsulted": [
+      "theogony-woh/_translation-glossary.json (no entry applies)",
+      "enuma-elish-woh/_translation-glossary.json 1.1.2 (no entry applies; read from data-library commit 1ee9a5e, the folder is absent from the current data-library checkout)"
+    ],
+    "modelDrafts": [
+      "claude-opus-5-5",
+      "claude-opus-5-5 (editor)"
+    ],
+    "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+    "reviewedAt": "2026-12-14T14:43:35Z",
+    "bracketConvention": "[word] = English standing on signs the edition (TLHdig Beta 0.4 / Rieken et al.) restores inside a break; column I has one witness, so no bracket claims a second manuscript, and each line's note names what is restored and on what basis. Bracketed only where the English depends on the restored signs; in names the bracket sits where the edition's does (Na[ra], Ish[h]ara, [K]um[arbi]). < > and ⟨ ⟩ are not used in the English (in Hittitology they mark scribal omissions). […] = lost and not restored; … = a lost or unread sign or word (TLHdig x, …); (…) = TLHdig's (_), a possible further lost word. Damaged-but-read signs (⸢ ⸣) are translated as ordinary text; corrected signs (!) as corrected; << >> not rendered. ( ) = English supplied for idiom; (?) = sense or reading not secured. Overlay entry `restoration-notation-single-witness-song-of-emergence` (escalated as a founder item; it departs from the letter of the central `lacuna-bracket-convention-sumerian-mesopotamian-project-standard`).",
+    "translatorNote": "Translator draft 2026-12-14, the program's first Hittite text. 46 lines in 8 segments (edition §§ 1–8). Line by line (ruling D4): where a clause runs over a line break, small words move to the line where English needs them (Q08). Hittite tenses are kept (Q06). Divine names are given in the Hittite/Hurrian citation form with š and ḫ (Q03); logograms are translated by sense and listed with their Hittite readings in textual_note. notes.official and commentary are empty for the Editor. 'text' repeats 'translit' because the library reader reads 'text' for the original script; all source fields (witness_primary, tlhdigLabel, attestation_line, duplicates, restored, broken, damaged, editionLines, restorations, logograms, tlhdigNotes, flags, ruling_after) are carried over unchanged. No reference English was used (ruling D6). Lexical aid: TLHdig mrp lemma glosses (CC BY 4.0), which are automatic candidate analyses and partly unreliable (e.g. Anu as 'an(u)- (Kraut)'); no Hittite dictionary was consulted directly (Q60).",
+    "glossaryNote": "Central glossary 6.5.0 (pinned; read-only for this round). New overlay _translation-glossary.json 1.0.0 (16 entries): 12 book entries (11 direct, 1 inferred, 0 speculative) and 4 extensions attaching EMRG-WOH refIds to central entries without modifying the central file (lacuna-bracket-convention-sumerian-mesopotamian-project-standard, dingir-prefix-prose-drop-convention, digir-sumerian-divine-lexeme-cross-corpus, nibru-nippur-cuneiform-cross-corpus; each with an `extends` pointer). theogony-woh and enuma-elish-woh overlays consulted as precedent (names: Aššur → Ashur; cruxes kept visible; [ ] over ⟨ ⟩), not extended.",
+    "editor": "claude-opus-5-5 (editor), 2026-12-14",
+    "editorNote": "60/60 editorial questions resolved into overlay entries or escalated (chapter-1-editor-report.md). notes.official written on all 46 lines (the legacy commentary field stays empty, as in the other cuneiform books; the reader renders notes.official); every note on a restored line has a *Tablet.* paragraph, and every sense or identification that rests on the Translator's or Editor's knowledge rather than a checked lexicon is named in a closing *For the Hittitologist.* paragraph. English changed on 5 lines: i 5, 32, 33, 35 (names written with sh/h: Ish[h]ara, Aran[z]ah, Tashmishu, Mount Tasha; entry hittite-and-hurrian-names-romanisation-song-of-emergence) and i 41 ('[…] [Mount] Kanzura [took] the fearsome(?) god': a '[…]' with no break on the tablet removed, the restored determinative bracketed, naḫšarant- marked (?); entries restoration-notation-single-witness-song-of-emergence and prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence). Founder items: the bracket notation (Q01) and the Storm-god logogram at i 31 (Q40). Status cannot pass editor-review before the Hittitologist review (founder ruling 2026-12-14). Revisions after review (Editor, 2026-12-14; overlay 1.0.1): i 15 textual_note pait=aš=kan; i 21 form manzazzi (ma-an-za-az-zi) and English 'Anu no longer withstands' (no supplied 'can'); i 34–37 notes lead with zinna- + infinitive and the uwa- 'go on to' idiom (reviewer's identification), i 36 English 'you will finish (it)(?)'; i 43 English '[… …] … went. Lordly(?) i[š…]' (stray ellipses removed); nakkit 'ungestüm' added (i 31, 33 notes; bite-and-burdens entry); textual_note at i 5, 32 gives the English name form in parentheses.",
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+      "reviewedAt": "2026-12-14T14:43:35Z",
+      "overallVerdict": "awaiting-human",
+      "summary": "Independent re-parse of all 46 lines of KUB 33.120 i against the TLHdig Beta 0.4 transliteration and its mrp lemma fields in KBo 52.10+.xml, done before reading the editor report. VERDICTS: 41 approve, 4 revise (i 15 textual_note normalisation; i 21 note misquotes ma-an-za-az-zi as 'mazzazi'; i 36 note should give the i 37 zinna-+infinitive parallel and the phraseological uwa- construal; i 43 English uses '…' for signs that are present), 1 flag-for-human (i 31, founder item F2 only, with option A recommended). GLOSSARY: 13 approve, 1 revise (prophecy-spitting entry, to match i 36), 2 flag-for-human (F1, F2 entries). BRACKETS AND GAPS: every meaning-bearing restoration is bracketed. No gap is filled from memory or a published translation. Logograms are rendered by sense. TLHdig's corrections are followed and recorded. The partial-restoration rule is applied strictly in places (i 13, i 45), which is acceptable. LENS LEAKAGE: none. The English carries no Wheel of Heaven vocabulary, and at i 22 the edition removes rather than adds a lens-friendly image ('as a bird'). FOUNDER ITEMS: F1, recommend approve; the central <word> mark means scribal omission, so [word] for an edition restoration in a break fills a gap in the central convention rather than breaking it. F2, recommend 'the Storm-god'. Name spelling (š to sh, ḫ to h, doubled š once, citation forms, conventional Kumarbi), approve: it applies the central convention unchanged. LIMITS: no Hittite dictionary (CHD, HW², HEG, HED) was reachable, so lexical senses were checked only against TLHdig. The Hittitologist review the founder required is still a condition of sign-off. HOUSEKEEPING (non-rendered fields): the textual_note of i 5 and i 32 still prints Iš[ḫ]ara / Aran[z]aḫ, while the English has Ish[h]ara / Aran[z]ah. ESCALATION REPORT (read after the verdicts): no new information changed any verdict. It agrees with the Reviewer on F1, F2, i 22 and i 33. Its Hittitologist list already covers i 14, 22, 25–26, 31, 34–36, 41–43; the Reviewer adds i 21 (spelling) and i 43 (notation).",
+      "verdicts": [
+        {
+          "refId": "EMRG-WOH-I:1",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 1: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "Re-parsed [k]a-[ru]-ú-i-li-ia-aš-kán DINGIR.MEŠ-iš! ku-i-e-eš: 'the gods [of former times], who' renders the preserved words, brackets the stem that rests on restored k and ru, and leaves the relative open because its verb is lost. TLHdig lemma karuil=i- 'früherer' confirmed. Minor: the textual_note calls karuiliyaš a genitive; the form can also be dative-locative plural (as at i 8); the English covers both."
+        },
+        {
+          "refId": "EMRG-WOH-I:2",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 2: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "ištamaškandu 3pl. imperative 'let them listen'; daššaweš 'mighty' (TLHdig daššu-); [karuil]iš restored, so '[former]' is bracketed; Na[ra] follows the edition's bracket. Faithful; no lens."
+        },
+        {
+          "refId": "EMRG-WOH-I:3",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 3: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "ištamaškeddu is 3sg. imperative, and the English keeps 'let him listen' against the plurals, which is right. [Mink]i follows the edition's restoration; leaving Ammezzadu unbracketed, where only a geminate half and the ending are restored, follows the overlay rule."
+        },
+        {
+          "refId": "EMRG-WOH-I:4",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 4: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "[...]x-aš attaš annaš ištamaškandu: 'father (and) mother, let them listen!' with the possible genitive of the lost word kept open in the note rather than supplied. That is the cautious reading; the asymmetry with i 5 is explained in the note."
+        },
+        {
+          "refId": "EMRG-WOH-I:5",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 5: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "Ish[h]ara's father (and) mother: Išḫaraš as a genitive with nominative attaš annaš is the natural construal, and the note names the nominative alternative. Enlil for {d}EN.LÍL-aš is a logogram rendered by its name. Housekeeping: the textual_note still says 'printed Iš[ḫ]ara', not the English Ish[h]ara."
+        },
+        {
+          "refId": "EMRG-WOH-I:6",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 6: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "'[Ninlil] [… …] and [above], who (are) the mighty, eternal(?) gods': each restoration that carries meaning is bracketed, and wakturi- has TLHdig's lemma 'ewig' (checked) with (?). šarā + -ya is a fair construal and the note keeps it open."
+        },
+        {
+          "refId": "EMRG-WOH-I:7",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 7: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "kulkulimma- has TLHdig's lemma 'heller Glanz' (checked). Leaving it untranslated with (?), since it may be a name or a group, is source-honest. karū=ššan 'Formerly' is correct and opens the narrative."
+        },
+        {
+          "refId": "EMRG-WOH-I:8",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 8: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'in former years, Alalu was king in heaven': AN-ši = nepiši, LUGAL-uš ešta, MU.ḪI.A-aš dative-locative plural. The stem of karuili- survives, so leaving 'former' unbracketed is consistent with the rule."
+        },
+        {
+          "refId": "EMRG-WOH-I:9",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 9: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "{GIŠ}ŠÚ.A-ki ešzi 'sits on the throne' keeps the historical present. ḫantezziyaš + enclitic is rendered 'the foremost of the gods'. The note's suggestion that the enclitic is possessive -šmiš is reasonable and is flagged for the Hittitologist."
+        },
+        {
+          "refId": "EMRG-WOH-I:10",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 10: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "arta / GÌR.MEŠ-aš … GAM-an ḫinkiškitta / NAG-na … GAL.ḪI.A-uš: 'stands; … at (his) feet he keeps bowing, and to drink, the cups' is faithful. No 'cupbearer' is added, which is the right restraint."
+        },
+        {
+          "refId": "EMRG-WOH-I:11",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 11: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "ŠU-i=šši zikkezzi 'he keeps placing in his hand': the imperfective of dai- is rendered by the 'keeps …-ing' rule."
+        },
+        {
+          "refId": "EMRG-WOH-I:12",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 12: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "9 MU.ḪI.A-aš kappuwantaš 'for nine counted years' (TLHdig kappu- 'abzählen' family). 9-ti-ma! MU-ti follows the edition's correction (note 4, text 'du'), which is recorded."
+        },
+        {
+          "refId": "EMRG-WOH-I:13",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 13: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "zaḫḫain [p]aiš 'gave battle' and taruḫta=an … Alalun 'He defeated Alalu' are faithful. '[gave]' is bracketed because p is restored. That is stricter than leaving 'battle' unbracketed for the restored n, but the note explains it, and it falls on the cautious side."
+        },
+        {
+          "refId": "EMRG-WOH-I:14",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 14: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'and he fled away before him; and he went down to the dark earth' is faithful. n=an with intransitive pait is a real oddity: the note names it and puts it to the Hittitologist rather than smoothing it in silence. 'dark earth' stays literal."
+        },
+        {
+          "refId": "EMRG-WOH-I:15",
+          "status": "revise",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 15: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "The English is faithful ('He went down to the dark earth, and Anu sat down on the throne'; ešat is preterite middle). Textual_note error: it normalises pa-i-ta-aš-kán as 'paitta=aš=kan'. The writing is pait=aš=kan (3sg. pret. pait plus enclitic =aš, written with a CV sign), with no geminate tt. Correct the normalisation."
+        },
+        {
+          "refId": "EMRG-WOH-I:16",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 16: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'Anu sits on his throne, and mighty Kumarbi keeps giving him to drink': {GIŠ}ŠÚ.A-i=šši, daššuš=a=šši, NAG-na peškezzi. The other reading of NAG-na (TLHdig note 6) is cited, honestly reported as not seen."
+        },
+        {
+          "refId": "EMRG-WOH-I:17",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 17: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "This line repeats i 10–11 with Kumarbi as servant, and the English matches it word for word."
+        },
+        {
+          "refId": "EMRG-WOH-I:18",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 18: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "Formula of i 12 with Anu; 9-ti-ma! follows the correction (note 8, text 'an'). Faithful."
+        },
+        {
+          "refId": "EMRG-WOH-I:19",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 19: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "{d}Kumarbi menaḫḫanda zaḫḫain paiš; {d}Kumarbiš {d}Alaluwaš NUMUN!-ŠU 'Kumarbi, Alalu's seed': the genitive plus Akkadian possessive is rendered correctly, and the correction of NUMUN is recorded."
+        },
+        {
+          "refId": "EMRG-WOH-I:20",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 20: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'gave battle against Anu. Kumarbi's eyes': {d}Kumarbiyaš is a genitive and IGI.ḪI.A-wa is šakuwa (TLHdig IGI 'Auge', NOM/ACC.PL.N, checked). Moving Ú-UL to i 21, where its clause ends, is permitted by D4 and is noted."
+        },
+        {
+          "refId": "EMRG-WOH-I:21",
+          "status": "revise",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 21: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "The sense is right: TLHdig lemma maz(z)- 'aushalten', 3sg. pres., checked. But the note and the battle entry quote the verb as 'mazzazi', while the tablet has ma-an-za-az-zi (TLHdig trans 'manzazi'). The note should quote the written form and say that the -n- spelling is normalised. Optional: 'can' is English supply for a plain present ('no longer withstands'); mark it '(can)' or keep it and say so in the note."
+        },
+        {
+          "refId": "EMRG-WOH-I:22",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 22: transliteration and mrp lemma field, read by the Reviewer",
+            "TLHdig note 10 (citing HED 3, 330), verified verbatim in source-hit-1.json and in the XML"
+          ],
+          "reasoning": "'he got away(?). He fled, Anu, and he set off for heaven': TLHdig leaves ḫuiellait unanalysed (checked, empty mrp), so the (?) is honest. iyanniš 'set off' matches TLHdig iy=anna- 'gehen'. Not writing 'as a bird' follows TLHdig note 10 (checked in the XML: the note sits on the na of the na-aš after {d}a-nu-uš, as the Editor inferred). This is the reading that removes, not adds, a lens-friendly image."
+        },
+        {
+          "refId": "EMRG-WOH-I:23",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 23: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "šalikaš: TLHdig šalik- 'berühren' (checked). 'reached(?) after him' with EGIR-anda=šši is a defensible literal rendering and the nuance is marked. 'seized him, Anu, by the feet' is faithful."
+        },
+        {
+          "refId": "EMRG-WOH-I:24",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 24: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "n=an=kan nepišaz katta ḫuittiyet 'and he dragged him down from heaven': faithful, and 'heaven' is the same word as AN-ši."
+        },
+        {
+          "refId": "EMRG-WOH-I:25",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 25: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "'He bit his paršina-(?), and his manhood, into Kumarbi's insides, like bronze,'. paršina- has no TLHdig analysis (checked), so keeping it untranslated is source-honest. LÚ-natar = pišnatar 'manhood' is the standard reading of the Sumerogram plus -natar. Moving 'like' to before bronze across the line end is noted."
+        },
+        {
+          "refId": "EMRG-WOH-I:26",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 26: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "ulišta: TLHdig uli=šš- 'einhüllen' (checked), so 'was enveloped(?)' rests on a real gloss and the (?) is right. The two mān ('like' … 'when') are told apart correctly. The 'fused/merged' sense is labelled as reported from memory, which is honest."
+        },
+        {
+          "refId": "EMRG-WOH-I:27",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 27: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "duškitta (present middle) beside ḫaḫḫaršta (preterite) is kept as written, under the tense rule. TLHdig ḫaḫḫarš- 'höhnisch lachen' (checked) is put in the note, not the text. 'Anu turned back to him' for appa-ši=z=kan neyat is faithful."
+        },
+        {
+          "refId": "EMRG-WOH-I:28",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 28: transliteration and mrp lemma field, read by the Reviewer",
+            "TLHdig note 11 and two unnumbered collation notes, verified in source-hit-1.json"
+          ],
+          "reasoning": "'(and) began to speak to Kumarbi: “Over [your] insides': memiškiwan daiš, ANA PANI ŠÀ-[K]A with the restored K giving '[your]', which is correctly bracketed. TLHdig note 11 and the two unnumbered collation notes are reported accurately (checked). Not rendering <<x>> is correct."
+        },
+        {
+          "refId": "EMRG-WOH-I:29",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 29: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'you keep rejoicing, because you swallowed my manhood': duškiškitta, LÚ-natar=mit=wa, causal kuit, pašta. Faithful."
+        },
+        {
+          "refId": "EMRG-WOH-I:30",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 30: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "lē … duškiškitta is a prohibitive. aimpa-: TLHdig aimp=a- 'Last' (checked), so 'a burden' is supported. I-NA ŠÀ-KA=tta=kan anda 'into your insides' is right."
+        },
+        {
+          "refId": "EMRG-WOH-I:31",
+          "status": "flag-for-human",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 31: transliteration and mrp lemma field, read by the Reviewer",
+            "TLHdig Beta 0.4 mrp: ašma 'erstens'; arm=aḫḫ- 'schwängern'; nakk=i- 'wichtig' / nakkit 'ungestüm' (checked)"
+          ],
+          "reasoning": "The English is philologically sound. teḫḫun 'I have placed'; ašma 'First' is supported by TLHdig's lemma 'erstens' (checked); armaḫḫ- 'schwängern' (checked) gives 'impregnated'. Rendering ⸢{d}!IM⸣-nit by sense as 'the Storm-god' renders the logogram and nothing more, and the note gives Tarḫun(t)- and Teššub without choosing between them. It is flagged only because it is founder item F2, which fixes the name of the cycle's central god for later columns. Reviewer recommends option A. Add to the note that TLHdig also offers 'ungestüm' for nakkit, beside 'wichtig'."
+        },
+        {
+          "refId": "EMRG-WOH-I:32",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 32: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "dān=ma=tta 'second' (TLHdig dan 'zum zweiten Mal', checked). ÚL mazzuwaš is the genitive of the verbal noun of mazz(a)- (TLHdig 'aushalten', checked), so 'the irresistible' is well-founded. {ÍD} rendered 'the river', and Aran[z]ah follows the edition's bracket. Housekeeping: the textual_note still prints Aran[z]aḫ."
+        },
+        {
+          "refId": "EMRG-WOH-I:33",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 33: transliteration and mrp lemma field, read by the Reviewer",
+            "TLHdig note 14, verified verbatim in source-hit-1.json"
+          ],
+          "reasoning": "3-anna=tta 'third' (TLHdig '3-an der Dritte', checked). nakkit {d}Tašmit is given under the citation form Tashmishu, and the note discloses that the tablet writes the stem Tašmi- + -it. The numeral 3 follows TLHdig note 14, which is reported accurately with all four dissenting authorities (checked)."
+        },
+        {
+          "refId": "EMRG-WOH-I:34",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 34: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'And three gods, / terrible ones, I have placed in your insides as burdens': ḫatugauš, aimpuš (acc. pl. of aimpa-, TLHdig 'Last'), teḫḫun. Faithful. 'And you will come' renders nu uwaši; see i 36 for the construction."
+        },
+        {
+          "refId": "EMRG-WOH-I:35",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 35: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "ŠA {ḪUR.SAG}Tašša {NA₄}perunuš 'the rocks of Mount Tasha' (TLHdig perun=a- 'Stein', checked); IŠTU SAG.DU-KA 'with your head'; GUL-aḫḫuwanzi is an infinitive 'to strike'. The words are right. The syntax ('come to strike') is taken up at i 36."
+        },
+        {
+          "refId": "EMRG-WOH-I:36",
+          "status": "revise",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 36: transliteration and mrp lemma field, read by the Reviewer",
+            "Hoffner & Melchert, A Grammar of the Hittite Language (2008), treatment of phraseological pai-/uwa- constructions and of zinna- with infinitive (cited from the Reviewer's knowledge; section not page-checked)",
+            "internal parallel: KUB 33.120 i 37 memiyawanzi zinnet"
+          ],
+          "reasoning": "zinniškeši is TLHdig zinn=išk- 'beendigen' (checked). The note does not use the evidence the column itself gives. At i 37 the same verb governs an infinitive (memiyawanzi zinnet 'finished speaking'), so at i 34–36 the infinitive GUL-aḫḫuwanzi most likely depends on zinniškeši ('finish striking'), not on uwaši. uwaši ... zinniškeši, in the same person and tense and introduced by nu, has the shape of the Hittite phraseological uwa- construction ('go on to / end up'). Proposed: (a) add the i 37 parallel and the phraseological-uwa- analysis to the note as the leading construal; (b) consider the English 'you will finish (it)(?).”' or 'you will end by it(?).”' at i 36, with i 35 able to stay as it is, since English 'come to strike' already reads as 'end up striking'. Keep the (?) and the Hittitologist flag."
+        },
+        {
+          "refId": "EMRG-WOH-I:37",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 37: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "mān … memiyawanzi zinnet 'When Anu finished speaking'; šarā AN-ši p[ait] 'he [went] up to heaven', with only p preserved, so the bracket is right."
+        },
+        {
+          "refId": "EMRG-WOH-I:38",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 38: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "munnaittat: TLHdig munn=ae- 'unsichtbar sein; verbergen' (checked); 'hid himself' keeps the middle voice without interpreting it. KAxU-kan parā allapaḫḫaš 'From (his) mouth … spat out'. [K]um[arbi] follows the edition's brackets."
+        },
+        {
+          "refId": "EMRG-WOH-I:39",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 39: transliteration and mrp lemma field, read by the Reviewer",
+            "TLHdig note 15, verified"
+          ],
+          "reasoning": "ḫattanza LUGAL-uš 'the wise king': the Editor rightly overrides TLHdig's automatic lemma ḫatt=a- 'stechen' (checked; it is plainly the participle ḫattant- 'wise'). 'Of the mouth […]' stops where the tablet stops, and Trabazo's restoration (note 15, checked) is kept out of the text."
+        },
+        {
+          "refId": "EMRG-WOH-I:40",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 40: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "anda immiyan 'mixed in'; kuit … šarā al[lapaḫḫaš] 'What Kumarbi [spat] up', with only al- preserved, so '[spat]' is bracketed. The note flags the gender mismatch between kuit and DINGIR-an (i 41), which is a real point."
+        },
+        {
+          "refId": "EMRG-WOH-I:41",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 41: transliteration and mrp lemma field, read by the Reviewer",
+            "TLHdig notes 16–17 (citing CHD L–N 344; Pecchioli Daddi–Polvani 1990, 130 n. 22), verified"
+          ],
+          "reasoning": "'[…] [Mount] Kanzura [took] the fearsome(?) god.' The lost word, the restored ḪUR and the restored verb ending are all bracketed. ga! is the correction of 'ta' (note 16), and the CHD L–N 344 alternative is reported accurately (note 17, checked). Removing the draft's '[…]' between mountain and god was correct: there is no break there in the source line."
+        },
+        {
+          "refId": "EMRG-WOH-I:42",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 42: transliteration and mrp lemma field, read by the Reviewer",
+            "TLHdig notes 18–19 (citing CHD Š 315), verified"
+          ],
+          "reasoning": "'But [Kuma]rbi, …uwaniyawant-(?), to Nipp[ur]': the disputed participle is kept in transliteration with its unread first signs as '…', and the readings of Forrer, Güterbock/Meriggi/Laroche, Rieken and CHD Š 315 are reported accurately (TLHdig notes 18–19, checked). Nippur follows the central entry."
+        },
+        {
+          "refId": "EMRG-WOH-I:43",
+          "status": "revise",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 43: transliteration and mrp lemma field, read by the Reviewer",
+            "CHD / HW² / HEG / HED not consulted by the Reviewer (not reachable); lexical sense checked only against TLHdig mrp"
+          ],
+          "reasoning": "'[… …] … went. … lordly(?) … i[š…]' uses '…' twice where nothing is lost: on the tablet pa-it is followed directly by iš-ḫa-aš-šar-wa-an-ti-ia-an-za-an and then i[š-]. Under the book's own convention '…' means a lost or unread sign or word, so the English shows gaps that do not exist. This is the same fault the Editor fixed at i 41. Proposed: '[… …] … went. Lordly(?) i[š…]', with the note saying that the suffixes -iya-nza-an are unanalysed. TLHdig's lemma candidates išḫaššarw=ā(e)- 'herrschen' / išḫaššarw=ant- 'untertänig' are reported correctly (checked). Note that neither TLHdig candidate is 'lordly' as such, which the (?) already concedes."
+        },
+        {
+          "refId": "EMRG-WOH-I:44",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 44: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'[… … (…)] sat down. Kumarbi [not]': ešat! has its correction recorded, Ú-U[L] is bracketed, and (_) is shown as (…). Faithful."
+        },
+        {
+          "refId": "EMRG-WOH-I:45",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 45: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'[… … (…)] [keeps counting]. The seventh(?) month [arrived]. […]': kappuiškezzi (TLHdig kappu=išk- 'abzählen', checked) with k restored, the doubtful numeral, the corrected KAM, and tiya[t] with its ending restored. Bracketing all of 'keeps counting' for one restored onset sign is stricter than i 3 and i 8, but it is defensible because the verb's identity depends on it. The note's 'months of Kumarbi's pregnancy' is a contextual inference from i 31–34, and it stays in the apparatus."
+        },
+        {
+          "refId": "EMRG-WOH-I:46",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, doi:10.5281/zenodo.24373727), KBo 52.10+.xml, {€1} Vs. I 46: transliteration and mrp lemma field, read by the Reviewer"
+          ],
+          "reasoning": "'[… … …] in his insides … […] … […]': only ŠÀ-ši is legible and it is rendered. The unbalanced TLHdig markup is left as TLHdig has it, pending the photo check, which is correct."
+        }
+      ],
+      "glossaryReview": [
+        {
+          "glossary_id": "restoration-notation-single-witness-song-of-emergence",
+          "status": "flag-for-human",
+          "citations": [
+            "central glossary 6.5.0 `lacuna-bracket-convention-sumerian-mesopotamian-project-standard` wohChoice (queried)",
+            "TLHdig Beta 0.4 notation (del / laes / 〈〈 〉〉) as mapped in source-hit-1.json"
+          ],
+          "reasoning": "Founder item F1. The Reviewer recommends approval. Independent observation: the central entry defines <word> as 'editorial supply of plausibly-omitted text', which is the Hittitological sense of ⟨ ⟩ for a scribal omission. So the central entry never assigned a mark to an editor's restoration of text lost in a break, and option A fills a gap rather than contradicting the central rule. Applied over 46 lines, the partial-restoration test ('bracket where the English depends on the restored signs') is consistent in intent but strict in places (i 13 '[gave]', i 45 '[keeps counting]'). It should be confirmed by the Hittitologist and stated in the reader-facing legend."
+        },
+        {
+          "glossary_id": "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+          "status": "approve",
+          "citations": [
+            "central glossary 6.5.0 entry (queried)",
+            "source-hit-1.json damage/break flags"
+          ],
+          "reasoning": "This extension attaches EMRG-WOH refIds for […], ⸢ ⸣ and << >> without redefining [word]. The appliesTo list correctly leaves out i 23, the one line with no break or damage."
+        },
+        {
+          "glossary_id": "hittite-and-hurrian-names-romanisation-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "central glossary 6.5.0 `sumerian-proper-name-transliteration-convention` (queried)",
+            "TLHdig Beta 0.4 spellings, Vs. I 3, 5, 16, 32, 33, 35, 41"
+          ],
+          "reasoning": "The sh/h rule matches the central `sumerian-proper-name-transliteration-convention` (queried: 'sh for š; h for ḫ') and the Ashur precedent. Citation forms without case endings are universal practice. The Tašmi-it to Tashmishu step is disclosed. 'Kumarbi' for TLHdig ku-mar-pí is the conventional form and is noted. Approve for founder confirmation as a recorded decision."
+        },
+        {
+          "glossary_id": "dingir-prefix-prose-drop-convention",
+          "status": "approve",
+          "citations": [
+            "central glossary 6.5.0 entry (queried)"
+          ],
+          "reasoning": "The Hittite {d} is the same unpronounced classifier, so extending the central ratified convention changes no practice."
+        },
+        {
+          "glossary_id": "digir-sumerian-divine-lexeme-cross-corpus",
+          "status": "approve",
+          "citations": [
+            "central glossary 6.5.0 entry (queried)",
+            "TLHdig Beta 0.4 Vs. I 1, 2, 6, 9, 33, 41"
+          ],
+          "reasoning": "DINGIR = šiu(n)- 'god' is the standard reading of the Sumerogram in Hittite. Deferring a central Hittite sibling entry is reasonable."
+        },
+        {
+          "glossary_id": "nibru-nippur-cuneiform-cross-corpus",
+          "status": "approve",
+          "citations": [
+            "central glossary 6.5.0 entry (queried)"
+          ],
+          "reasoning": "The central entry prescribes Nippur for non-Sumerian sources, and the Hittite spelling ni-ip-pu-ur is Akkadian in form."
+        },
+        {
+          "glossary_id": "storm-god-im-logogram-song-of-emergence",
+          "status": "flag-for-human",
+          "citations": [
+            "TLHdig Beta 0.4 Vs. I 31 (IMnit: no mrp analysis)",
+            "central glossary 6.5.0 `adad-hadad-baal-storm-god-flood-instrument-cross-corpus` (queried; not applicable)"
+          ],
+          "reasoning": "Founder item F2. The Reviewer recommends option A ('the Storm-god' in the English; Tarḫun(t)- and Teshub in the note). It renders exactly what the logogram says and follows the house rule that logograms are rendered by sense. 'Teshub' in the text would assert a Hurrian reading that the -nit complement argues against. 'Adad' would import an Akkadian identification. 'direct' is the right label for a by-sense rendering. The -nit morphology is unverified by the Reviewer and correctly sits on the Hittitologist list."
+        },
+        {
+          "glossary_id": "line-tense-and-aspect-rendering-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 mrp morphology (3SG.PRS / PST, -išk- stems) for Vs. I 9–11, 16–17, 27, 29–30, 36, 45"
+          ],
+          "reasoning": "Keeping the Hittite tenses and rendering -šk- as 'keeps …-ing' is a transparent, defensible convention, and the exemption for imperatives is sensible. The D4 displacements are named in the notes."
+        },
+        {
+          "glossary_id": "former-gods-proem-vocabulary-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 mrp, Vs. I 1, 2, 6, 7, 8 (checked)"
+          ],
+          "reasoning": "karuil=i- 'früherer', waktur=i- 'ewig', kulkulimm=a- 'heller Glanz' were all checked against TLHdig. 'former', 'mighty' and 'eternal(?)' are standard or honestly hedged. Minor: i 1 karuiliyaš may be dative-locative plural rather than genitive."
+        },
+        {
+          "glossary_id": "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 mrp nepi=š- 'Himmel' (Vs. I 22, checked)"
+          ],
+          "reasoning": "A single 'heaven' for AN-ši / nepiš- is lexically right and lets the reader follow the place. 'throne' for ŠÚ.A in a kingship frame and 'seed' for NUMUN are standard. Declining 'cupbearer' is good restraint."
+        },
+        {
+          "glossary_id": "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 mrp, Vs. I 20–23 (checked)"
+          ],
+          "reasoning": "zaḫḫain pai- 'give battle', the dark earth, šakuwa 'eyes', iyanna- 'set out', šalik- 'reach(?)' were checked against TLHdig where it offers a lemma. Correct one detail: the source string quotes the verb of i 21 as mazza- / 'mazzazi', while the tablet writes ma-an-za-az-zi (TLHdig 'manzazi')."
+        },
+        {
+          "glossary_id": "bite-insides-and-burdens-vocabulary-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 mrp, Vs. I 27, 30–34 (checked)"
+          ],
+          "reasoning": "aimp=a- 'Last', ḫaḫḫarš- 'höhnisch lachen', arm=aḫḫ- 'schwängern', ašma 'erstens' were checked against TLHdig. 'insides' as a single rendering of ŠÀ is a defensible consistency choice. For nakki- TLHdig gives 'wichtig' and an alternative 'ungestüm' for the form nakkit; the entry and the i 31 note should mention 'ungestüm' beside 'honoured'."
+        },
+        {
+          "glossary_id": "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+          "status": "revise",
+          "citations": [
+            "TLHdig Beta 0.4 mrp zinn=išk- / zinn=a- 'beendigen' (Vs. I 36, 37, checked)",
+            "Hoffner & Melchert, A Grammar of the Hittite Language (2008), phraseological constructions (Reviewer's knowledge; not page-checked)"
+          ],
+          "reasoning": "'inferred' is the honest label. Revise only the i 34–36 part of wohChoice and rationale. They should name the column-internal parallel i 37 (memiyawanzi zinnet), which shows zinna- governing an infinitive, and the phraseological uwa- reading of uwaši … zinniškeši as the leading construal (see the i 36 verdict). The rest (munnae-, allapaḫḫ-, ḫattant- over TLHdig's 'stechen', Kanzura, '[took]') is approved."
+        },
+        {
+          "glossary_id": "cruxes-kept-visible-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 mrp, Vs. I 6, 7, 22, 23, 25, 26, 43 (checked)"
+          ],
+          "reasoning": "Every crux listed was checked against TLHdig: ḫuiellait and paršinuššuš have no analysis, and wakturi-, kulkulimma-, šalik-, uli(š)-, išḫaššarw- have the glosses the entry reports. Keeping them visible rather than borrowing published senses is what ruling D6 requires."
+        },
+        {
+          "glossary_id": "tlhdig-readings-against-older-editions-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "TLHdig Beta 0.4 footnotes (CC BY 4.0), verified verbatim"
+          ],
+          "reasoning": "All footnotes the entry relies on (3, 4, 6, 8, 10, 11, 14–19 and the unnumbered collation notes) are quoted accurately against source-hit-1.json, and note 10 was also checked in the XML. Following the copy text's collated readings at i 22 and i 33 is required by D1."
+        },
+        {
+          "glossary_id": "lexical-basis-pending-hittitologist-review-song-of-emergence",
+          "status": "approve",
+          "citations": [
+            "chapter-1.json translation.translatorNote / editorNote"
+          ],
+          "reasoning": "This is an accurate and important disclosure. The Reviewer could not reach CHD, HW², HEG or HED either, so this review does not close the gap. The entry must stay until the Hittitologist review."
+        }
+      ],
+      "lens-leakage-flags": [],
+      "factChecks": [
+        {
+          "claim": "All source fields (translit, witness, flags, restorations, logograms, tlhdigNotes, editionLines, ruling_after) are carried unchanged from source-hit-1.json",
+          "status": "verified",
+          "method": "programmatic field-by-field comparison of all 46 lines"
+        },
+        {
+          "claim": "TLHdig footnotes as quoted in notes (nn. 3, 4, 6, 8, 10, 11, 14, 15, 16, 17, 18, 19 and two unnumbered collation notes at i 28)",
+          "status": "verified",
+          "method": "compared with source-hit-1.json tlhdigNotes; note 10 also read in KBo 52.10+.xml"
+        },
+        {
+          "claim": "TLHdig lemma glosses cited in notes: wakturi- 'ewig'; kulkulimma- 'heller Glanz'; šalik- 'berühren'; uli(š)- 'einhüllen'; ḫaḫḫarš- 'höhnisch lachen'; aimpa- 'Last'; munnae- 'unsichtbar sein; verbergen'; išḫaššarw- 'herrschen' / 'untertänig'; ḫatta- 'stechen' (automatic, rejected); Anu 'an(u)- (Kraut)' (automatic, rejected); ḫuiellait and paršinuššuš unanalysed",
+          "status": "verified",
+          "method": "mrp attributes extracted from KBo 52.10+.xml, Vs. I"
+        },
+        {
+          "claim": "ašma 'first', armaḫḫ- 'impregnate', dān 'second', 3-an 'third', zinna- 'finish', kappu(wai)- 'count', maz(z)- 'withstand', peruna- 'rock'",
+          "status": "verified against TLHdig only",
+          "method": "mrp: 'erstens', 'schwängern', 'zum zweiten Mal', 'der Dritte', 'beendigen', 'abzählen', 'aushalten', 'Stein'"
+        },
+        {
+          "claim": "nakkit 'weighty' / 'honoured'",
+          "status": "partly verified",
+          "method": "TLHdig gives nakk=i- 'wichtig' and an alternative nakkit 'ungestüm' that the notes do not mention"
+        },
+        {
+          "claim": "i 21 verb quoted as 'mazzazi'",
+          "status": "inaccurate quotation",
+          "method": "tablet ma-an-za-az-zi, TLHdig trans 'manzazi', lemma maz(z)- 'aushalten'"
+        },
+        {
+          "claim": "i 15 normalisation 'paitta=aš=kan'",
+          "status": "inaccurate",
+          "method": "written pa-i-ta-aš-kán = pait=aš=kan"
+        },
+        {
+          "claim": "Identifications: former-god lists of the treaties; Ishhara as oath goddess; Kumarbi as father of the gods; Aranzah = Tigris; Tashmishu as the Storm-god's brother; dankui- tekan as the realm below; -nit = instrumental of Tarḫun(n)a-; LÚ-natar = pišnatar; ḫattant- 'wise'; naḫšarant- 'fearsome'; išḫaššarwant- 'lordly'",
+          "status": "not verified",
+          "method": "consistent with the Reviewer's knowledge, but CHD (ISAC URLs returned 404), HW², HEG and HED were not reachable; eDiAna (403) covers the minor Anatolian languages, not Hittite. These stay on the Hittitologist list"
+        },
+        {
+          "claim": "No modern translation's wording used",
+          "status": "verified as far as checkable",
+          "method": "the English differs from the standard published phrasings where those are known to the Reviewer (e.g. no 'loins', 'merged', 'as a bird', 'two gods'); no modern translation was opened in this review"
+        }
+      ],
+      "adjustmentsAfterEscalationReport": [],
+      "founderItems": {
+        "F1": "recommend approve option A ([word] = edition restoration in a break, basis labelled per line; < > unused in English); propose single-witness clause for the central lacuna entry",
+        "F2": "recommend approve option A ('the Storm-god' in the English; Tarḫun(t)- / Teshub in the note)",
+        "nameSpelling": "approve (š→sh, ḫ→h, doubled š once, citation forms, conventional Kumarbi)"
+      }
+    },
+    "founderRulings": [
+      "2026-12-14: TLHdig text accepted as copy text, labelled; Column I pilot; no reference English; Hittitologist review required before stable",
+      "2026-12-14: F1 — [word] for the edition's restorations in this single-witness text, explained in each line's note; < > not used in the English",
+      "2026-12-14: F2 — {d}IM at i 31 rendered 'the Storm-god'",
+      "2026-12-14: names follow the house convention (š→sh, ḫ→h, doubled š once), incl. 'Mount Tasha'"
+    ]
+  },
+  "segments": [
+    {
+      "id": "i-proem",
+      "editionParagraph": "§ 1",
+      "label": "Proem: the former gods are called to listen",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 1,
+          "refId": "EMRG-WOH-I:1",
+          "translit": "[...]x[… …] [k]a-[ru]-⸢ú-i-li-ia⸣-aš-⸢kán DINGIR{MEŠ}-iš!⸣ ku-⸢i-e-eš⸣",
+          "text": "[...]x[… …] [k]a-[ru]-⸢ú-i-li-ia⸣-aš-⸢kán DINGIR{MEŠ}-iš!⸣ ku-⸢i-e-eš⸣",
+          "cuneiform": "▒▒▒▒▒▒▒▒𒅗𒊒𒌑𒄿𒇷𒅀𒀸𒃷𒀭𒈨𒌍𒅖𒂉𒄿𒂊𒌍",
+          "i18n": {
+            "en": "[…] … [… …] the gods [of former times], who"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "digir-sumerian-divine-lexeme-cross-corpus",
+            "restoration-notation-single-witness-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Karuiliyaš … DINGIR.MEŠ-iš* 'the gods [of former times]': the poem opens by naming the generation it calls to listen. Hittite texts call this group the 'former gods' (*karuileš šiuneš*); here the noun is written with the Sumerogram DINGIR.MEŠ, read *šiuneš* (see i 2). The relative *kuiēš* 'who' opens a clause whose verb is lost in the break at the start of i 2, so the English leaves 'who' open.\n\n*Tablet.* The start of the line is lost. The edition restores *k* and *ru* of [k]a-[ru]-ú-i-li-ia-aš, so 'of former times' is bracketed (overlay entry `restoration-notation-single-witness-song-of-emergence`). The last sign of DINGIR.MEŠ-iš! is an edition correction.\n\n*For the Hittitologist.* That *karuileš šiuneš* is the standing Hittite term for this group, and that ritual texts place them below the earth, is the Editor's knowledge, not checked in a lexicon."
+          },
+          "textual_note": "Clause runs on into i 2 (edition clauses 1–2). karuiliyaš (genitive, 'of former (times)') has k and ru restored by the edition, so the English word is bracketed. DINGIR{MEŠ}-iš! carries a corrected sign (TLHdig !). The relative kuiēš 'who' is left open: its predicate is in the break.",
+          "witness_primary": "KUB 33.120 i 1",
+          "tlhdigLabel": "{€1} Vs. I 1",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            1,
+            2
+          ],
+          "restorations": [
+            "k",
+            "ru"
+          ],
+          "logograms": [
+            {
+              "form": "DINGIR",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 2,
+          "refId": "EMRG-WOH-I:2",
+          "translit": "[...] [ka-ru-ú-i-l]i-iš DINGIR{MEŠ}-iš da-aš-ša-u-⸢e-eš⸣ iš-ta-⸢ma-aš-kán!-du⸣ {d}na-[ra-aš]",
+          "text": "[...] [ka-ru-ú-i-l]i-iš DINGIR{MEŠ}-iš da-aš-ša-u-⸢e-eš⸣ iš-ta-⸢ma-aš-kán!-du⸣ {d}na-[ra-aš]",
+          "cuneiform": "▒▒▒𒅗𒊒𒌑𒄿𒇷𒅖𒀭𒈨𒌍𒅖𒁕𒀸𒊭𒌋𒂊𒌍𒅖𒋫𒈠𒀸𒃷𒁺𒀭𒈾𒊏𒀸",
+          "i18n": {
+            "en": "[…] — let the [former] gods, the mighty ones, listen! Na[ra],"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "digir-sumerian-divine-lexeme-cross-corpus",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Ištamaškandu* 'let them listen' is the 3rd plural imperative of *ištamašš-* 'hear' with the imperfective suffix *-šk-*. The call is repeated at i 3, 4, 5 and 7 and frames the proem. *Daššaweš* 'the mighty ones' (*daššu-* 'strong, mighty, heavy') is the epithet used again of Anu (i 9) and Kumarbi (i 16).\n\nNara is the first former god named. In the lists of former gods that close Hittite state treaties he is paired with Napšara (Namšara). Napšara does not appear in the preserved text and is not supplied.\n\n*Tablet.* The line opens in a break. In [karuil]iš the stem is restored by the edition, after i 1 and i 8, so '[former]' is bracketed. In {d}na-[ra-aš] only *Na-* is preserved, so the name is printed Na[ra]. The final sign of the imperative is an edition correction.\n\n*For the Hittitologist.* The treaty god-lists and the Nara–Napšara pair are cited from the Editor's knowledge, not checked."
+          },
+          "textual_note": "[karuil]iš: the lexical stem is restored, so '[former]'. daššaweš 'mighty' (daššu-). ištamaškandu: 3rd plural imperative of the imperfective ištamašš-ške- 'listen'; the final kán carries a corrected sign. {d}na-[ra-aš]: only Na- is preserved, so the name is printed Na[ra].",
+          "witness_primary": "KUB 33.120 i 2",
+          "tlhdigLabel": "{€1} Vs. I 2",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            2,
+            3,
+            4
+          ],
+          "restorations": [
+            "ka-ru-ú-i-l",
+            "ra-aš"
+          ],
+          "logograms": [
+            {
+              "form": "DINGIR",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 3,
+          "refId": "EMRG-WOH-I:3",
+          "translit": "[{d}mi-in-k]i-iš {d}am-mu-un-⸢ki⸣-iš iš-ta-⸢ma⸣-aš-⸢ke-ed-du⸣ {d}am-me-e[z]-za-du-u[š]",
+          "text": "[{d}mi-in-k]i-iš {d}am-mu-un-⸢ki⸣-iš iš-ta-⸢ma⸣-aš-⸢ke-ed-du⸣ {d}am-me-e[z]-za-du-u[š]",
+          "cuneiform": "▒𒀭𒈪𒅔𒆠𒅖𒀭𒄠𒈬𒌦𒆠𒅖𒅖𒋫𒈠𒀸𒆠𒀉𒁺𒀭𒄠𒈨𒄑𒍝𒁺𒍑",
+          "i18n": {
+            "en": "[Mink]i, Ammunki — let him listen! Ammezzadu,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Minki, Ammunki and Ammezzadu continue the list. The same names occur, with Nara, Napšara, Alalu, Anu, Enlil and Ninlil, among the former gods of the Hittite treaty oaths. *Ištamaškeddu* is singular ('let him listen'), against the plurals of i 2, 4, 5 and 7, and the English keeps the singular. Names are given in their citation forms, without the Hittite case ending (overlay entry `hittite-and-hurrian-names-romanisation-song-of-emergence`).\n\n*Tablet.* In [{d}mi-in-k]i-iš all but the last two signs are restored, so 'Minki' rests on the edition and on the god-lists, and is printed [Mink]i. In {d}am-me-e[z]-za-du-u[š] the restored signs are half of a double consonant and the nominative *-š*, so 'Ammezzadu' is not bracketed.\n\n*For the Hittitologist.* The god-list parallel is the Editor's knowledge."
+          },
+          "textual_note": "[{d}mi-in-k]i-iš: the name rests on the edition's restoration, printed [Mink]i. ištamaškeddu is 3rd singular imperative ('let him listen'), against the plurals in i 2, 4, 5, 7. {d}am-me-e[z]-za-du-u[š]: the restored signs are the first z of the geminate and the nominative -š; they change nothing in the English, so 'Ammezzadu' is not bracketed (see the partial-restoration question).",
+          "witness_primary": "KUB 33.120 i 3",
+          "tlhdigLabel": "{€1} Vs. I 3",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            4,
+            5
+          ],
+          "restorations": [
+            "{d}mi-in-k",
+            "z",
+            "š"
+          ]
+        },
+        {
+          "n": 4,
+          "refId": "EMRG-WOH-I:4",
+          "translit": "[...]x-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán-du⸣",
+          "text": "[...]x-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán-du⸣",
+          "cuneiform": "▒▒𒀸𒀜𒋫𒀸𒀭𒈾𒀸𒅖𒋫𒈠𒀸𒃷𒁺",
+          "i18n": {
+            "en": "[…] …, father (and) mother, let them listen!"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Attaš annaš* 'father (and) mother': two nouns side by side, with '(and)' supplied in the English. Only the ending *-aš* of the word before them survives. It may be a genitive ('father and mother of […]'), as Ishhara's name is in i 5, but the English does not supply 'of'.\n\n*Tablet.* The start of the line is lost and not restored; x is an unread sign."
+          },
+          "textual_note": "[...]x-aš before attaš annaš may be a genitive ('father (and) mother of […]'); the draft leaves it open. '(and)' is supplied: the Hittite juxtaposes attaš annaš.",
+          "witness_primary": "KUB 33.120 i 4",
+          "tlhdigLabel": "{€1} Vs. I 4",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            5
+          ],
+          "ruling_after": "single"
+        }
+      ]
+    },
+    {
+      "id": "i-alalu",
+      "editionParagraph": "§ 2",
+      "label": "The call continues; Alalu king in heaven, Anu serving him",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 5,
+          "refId": "EMRG-WOH-I:5",
+          "translit": "[...]-⸢uš⸣ {d}iš-[ḫ]a-ra-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán⸣-du {d}EN.LÍL-aš",
+          "text": "[...]-⸢uš⸣ {d}iš-[ḫ]a-ra-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán⸣-du {d}EN.LÍL-aš",
+          "cuneiform": "▒𒍑𒀭𒅖𒄩𒊏𒀸𒀜𒋫𒀸𒀭𒈾𒀸𒅖𒋫𒈠𒀸𒃷𒁺𒀭𒂗𒆤𒀸",
+          "i18n": {
+            "en": "[…] …, Ish[h]ara's father (and) mother, let them listen! Enlil"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Ishhara (Hittite {d}Išḫara) is a goddess of Syrian and Hurrian origin, known in Hittite texts as a goddess of the oath. *Išḫaraš* is read as a genitive, 'Ishhara's father (and) mother'. A nominative ('Ishhara, father (and) mother') is grammatically possible. Enlil is written with the Sumerogram {d}EN.LÍL and a Hittite ending. Enlil and Ninlil (i 6), Mesopotamian gods, are counted among the former gods in Hittite lists.\n\n*Tablet.* The line opens in a break. In {d}iš-[ḫ]a-ra-aš one sign is restored, so the name is printed Ish[h]ara (š and ḫ written sh and h in the English).\n\n*For the Hittitologist.* The characterisation of Ishhara and the genitive construal are the Editor's."
+          },
+          "textual_note": "{d}iš-[ḫ]a-ra-aš: one sign of the name restored, Iš[ḫ]ara (printed Ish[h]ara in the English). Išḫaraš is read as a genitive with attaš annaš ('Išḫara's father (and) mother'); a nominative reading is grammatically possible. {d}EN.LÍL-aš is the Sumerogram for Enlil with a Hittite ending.",
+          "witness_primary": "KUB 33.120 i 5",
+          "tlhdigLabel": "{€1} Vs. I 5",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            6,
+            7
+          ],
+          "restorations": [
+            "ḫ"
+          ],
+          "logograms": [
+            {
+              "form": "EN.LÍL",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 6,
+          "refId": "EMRG-WOH-I:6",
+          "translit": "[{d}NIN.LÍ]L-[aš … … ša-r]a-a-ia ku-⸢i-e⸣-eš da-aš-ša-u-e-eš wa-ak!-[t]u!-u-ri-iš DINGIR{MEŠ}-iš",
+          "text": "[{d}NIN.LÍ]L-[aš … … ša-r]a-a-ia ku-⸢i-e⸣-eš da-aš-ša-u-e-eš wa-ak!-[t]u!-u-ri-iš DINGIR{MEŠ}-iš",
+          "cuneiform": "𒀭𒊩𒈠𒆤𒀸▒▒▒▒▒▒𒊭𒊏𒀀𒅀𒂉𒄿𒂊𒌍𒁕𒀸𒊭𒌋𒂊𒌍𒉿𒀝𒌅𒌋𒊑𒅖𒀭𒈨𒌍𒅖",
+          "i18n": {
+            "en": "[Ninlil] [… …] and [above], who (are) the mighty, eternal(?) gods,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "digir-sumerian-divine-lexeme-cross-corpus",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Wakturiš* is rendered 'eternal(?)' after TLHdig's lemma gloss *ewig*. The word is rare, the edition corrects two of its signs and restores a third, so the sense is marked (?) (overlay entry `cruxes-kept-visible-song-of-emergence`). *Šarāya* is read as *šarā* 'up, above' with *-ya* 'and': after two lost words, 'and [above]' may mean 'and (those) above'. The construal is open.\n\n*Tablet.* In [{d}NIN.LÍ]L only the end of the sign LÍL survives. 'Ninlil' rests on the edition's restoration and on the pairing with Enlil in i 5, so the whole name is bracketed. [… … ša-r]a-a-ia: two words are lost and *šar-* is restored, so '[above]'.\n\n*For the Hittitologist.* The sense of *wakturi-* and the construal of *šarāya*."
+          },
+          "textual_note": "[{d}NIN.LÍ]L-[aš: only the last sign of the name is preserved; '[Ninlil]' rests on the edition. [… … ša-r]a-a-ia: šarāya read as šarā 'up, above' + -ya 'and', with šar- restored, so '[above]'. wa-ak!-[t]u!-u-ri-iš: two corrected signs and one restored sign; wakturi- given TLHdig's gloss 'ewig' ('eternal'), marked (?).",
+          "witness_primary": "KUB 33.120 i 6",
+          "tlhdigLabel": "{€1} Vs. I 6",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            7
+          ],
+          "restorations": [
+            "{d}NIN.LÍ",
+            "aš … … ša-r",
+            "t"
+          ],
+          "logograms": [
+            {
+              "form": "NIN.LÍ]L",
+              "type": "sumerogram"
+            },
+            {
+              "form": "DINGIR",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 7,
+          "refId": "EMRG-WOH-I:7",
+          "translit": "[…]x x[k]u-ul-ku-li-im-ma-aš-ša ⸢iš⸣-ta-ma-aš-⸢kán⸣-du ka-⸢ru⸣-ú-uš-ša-an",
+          "text": "[…]x x[k]u-ul-ku-li-im-ma-aš-ša ⸢iš⸣-ta-ma-aš-⸢kán⸣-du ka-⸢ru⸣-ú-uš-ša-an",
+          "cuneiform": "▒▒▒▒▒𒂉𒌌𒂉𒇷𒅎𒈠𒀸𒊭𒅖𒋫𒈠𒀸𒃷𒁺𒅗𒊒𒌑𒍑𒊭𒀭",
+          "i18n": {
+            "en": "[…] … and [k]ulkulimma(?) — let them listen! Formerly,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Kulkulimma-* (with *-ya* 'and') is kept untranslated. It has no determinative and its sense is not settled. TLHdig glosses it *heller Glanz* 'bright radiance'. It could also be a name, or the name of a group of beings in the list. *Karū=ššan* 'formerly' opens the narrative, which runs into i 8. 'Formerly' is kept so that the English echoes *karuili-* 'former' (i 1, 2, 8).\n\n*Tablet.* The start of the line is lost. The first sign of *kulkulimma* is restored by the edition.\n\n*For the Hittitologist.* *Kulkulimma-*: word, name or group."
+          },
+          "textual_note": "kulkulimma- (with -ya 'and') kept untranslated: no determinative, sense uncertain (TLHdig glosses 'heller Glanz'); its first sign k is restored. ka-ru-ú-uš-ša-an = karū=ššan 'formerly', opening the clause that runs into i 8.",
+          "witness_primary": "KUB 33.120 i 7",
+          "tlhdigLabel": "{€1} Vs. I 7",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            8,
+            9
+          ],
+          "restorations": [
+            "k"
+          ]
+        },
+        {
+          "n": 8,
+          "refId": "EMRG-WOH-I:8",
+          "translit": "⸢ka-ru-ú-i⸣-l[i-ia]-aš MU{ḪI.A}-aš {d}a-la-lu-uš AN-ši ⸢LUGAL⸣-uš ⸢e-eš⸣-ta {d}a-la-lu-uš-ša!-an",
+          "text": "⸢ka-ru-ú-i⸣-l[i-ia]-aš MU{ḪI.A}-aš {d}a-la-lu-uš AN-ši ⸢LUGAL⸣-uš ⸢e-eš⸣-ta {d}a-la-lu-uš-ša!-an",
+          "cuneiform": "𒅗𒊒𒌑𒄿𒇷𒅀𒀸𒈬𒄭𒀀𒀸𒀭𒀀𒆷𒇻𒍑𒀭𒅆𒈗𒍑𒂊𒌍𒋫𒀭𒀀𒆷𒇻𒍑𒊭𒀭",
+          "i18n": {
+            "en": "in former years, Alalu was king in heaven. Alalu"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Alalu is the first king in heaven. The formula *X AN-ši LUGAL-uš ešta* 'X was king in heaven' recurs for Alalu (i 12) and Anu (i 18) and marks each step of the succession. AN-ši is the Sumerogram AN with the Hittite ending of *nepiši* 'in heaven'. The same word is spelled syllabically at i 22 and 24, and the English has 'heaven' for both spellings (overlay entry `kingship-in-heaven-and-court-vocabulary-song-of-emergence`). MU.ḪI.A-aš 'years' is the Sumerogram MU with a Hittite plural ending.\n\n*Tablet.* In ka-ru-ú-i-l[i-ia]-aš the stem survives; the restored signs are the stem vowel and the ending, so 'former' is not bracketed. The last name carries an edition correction (ša!)."
+          },
+          "textual_note": "ka-ru-ú-i-l[i-ia]-aš: the restored signs are stem vowel and ending of karuili-, whose stem is preserved, so 'former' is not bracketed. MU{ḪI.A}-aš 'years' (Sumerogram MU, Hittite dative-locative plural). AN-ši 'in heaven': Sumerogram AN with Hittite complement -ši (nepiši). LUGAL-uš 'king'. {d}a-la-lu-uš-ša!-an: corrected sign.",
+          "witness_primary": "KUB 33.120 i 8",
+          "tlhdigLabel": "{€1} Vs. I 8",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            9,
+            10
+          ],
+          "restorations": [
+            "i-ia"
+          ],
+          "logograms": [
+            {
+              "form": "MU",
+              "type": "sumerogram"
+            },
+            {
+              "form": "AN",
+              "type": "sumerogram"
+            },
+            {
+              "form": "LUGAL",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 9,
+          "refId": "EMRG-WOH-I:9",
+          "translit": "⸢{GIŠ}ŠÚ.A-ki⸣ e-eš-⸢zi⸣ da-aš-šu-ša-aš-ši {d}a-⸢nu-uš⸣ DINGIR⸢{MEŠ}⸣-aš ḫa-⸢an⸣-te-ez-zi-ia-aš-me-iš pé-ra-an-še-[et]",
+          "text": "⸢{GIŠ}ŠÚ.A-ki⸣ e-eš-⸢zi⸣ da-aš-šu-ša-aš-ši {d}a-⸢nu-uš⸣ DINGIR⸢{MEŠ}⸣-aš ḫa-⸢an⸣-te-ez-zi-ia-aš-me-iš pé-ra-an-še-[et]",
+          "cuneiform": "𒄑𒋙𒀀𒆠𒂊𒌍𒍣𒁕𒀸𒋗𒊭𒀸𒅆𒀭𒀀𒉡𒍑𒀭𒈨𒌍𒀸𒄩𒀭𒋼𒄑𒍣𒅀𒀸𒈨𒅖𒁉𒊏𒀭𒊺𒀉",
+          "i18n": {
+            "en": "sits on the throne, and mighty Anu, the foremost of the gods, before him"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "digir-sumerian-divine-lexeme-cross-corpus",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Anu, the Mesopotamian sky god, is spelled with his Akkadian name ({d}a-nu-uš), and the English follows the spelling (Anu, not the Sumerian An). Under Alalu he is *DINGIR.MEŠ-aš ḫantezziyaš* 'the foremost of the gods'. The enclitic written *-meš* after it is not rendered. It may be the possessive *-šmiš* 'their' ('their foremost'), which 'of the gods' already covers. *Ešzi* 'sits' and *arta* 'stands' (i 10) are present tense; the scene at Alalu's court is told in the present, and the English keeps it (overlay entry `line-tense-and-aspect-rendering-song-of-emergence`). {GIŠ}ŠÚ.A, the Sumerogram 'chair, seat' with the wood determinative, is rendered 'throne' in the kingship scenes.\n\n*Tablet.* In pé-ra-an-še-[et] only the end of the possessive is restored.\n\n*For the Hittitologist.* The analysis of *-meš*."
+          },
+          "textual_note": "{GIŠ}ŠÚ.A-ki 'on the throne' (Sumerogram ŠÚ.A 'chair, throne' with wood determinative and complement -ki). ešzi is present ('sits'); the draft keeps the Hittite tenses. ḫantezziyaš=meš: 'foremost', the enclitic -meš unexplained in the draft. pé-ra-an-še-[et] 'before him': only the end of the possessive -šet is restored.",
+          "witness_primary": "KUB 33.120 i 9",
+          "tlhdigLabel": "{€1} Vs. I 9",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            10,
+            11
+          ],
+          "restorations": [
+            "et"
+          ],
+          "logograms": [
+            {
+              "form": "ŠÚ.A",
+              "type": "sumerogram"
+            },
+            {
+              "form": "DINGIR",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 10,
+          "refId": "EMRG-WOH-I:10",
+          "translit": "ar-⸢ta⸣ GÌR{MEŠ}-aš-[š]a ⸢GAM-an⸣ ḫi-⸢in-ki-iš⸣-ke-[e]t-ta NAG-na-ša-aš-ši-kán GAL{ḪI.A}-uš",
+          "text": "ar-⸢ta⸣ GÌR{MEŠ}-aš-[š]a ⸢GAM-an⸣ ḫi-⸢in-ki-iš⸣-ke-[e]t-ta NAG-na-ša-aš-ši-kán GAL{ḪI.A}-uš",
+          "cuneiform": "𒅈𒋫𒄊𒈨𒌍𒀸𒊭𒃵𒀭𒄭𒅔𒆠𒅖𒆠𒀉𒋫𒅘𒈾𒊭𒀸𒅆𒃷𒃲𒄭𒀀𒍑",
+          "i18n": {
+            "en": "stands; and down at (his) feet he keeps bowing, and to drink, the cups"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Anu stands before Alalu, bows at his feet and puts the drinking cups in his hand: the service of a cupbearer, though no word for 'cupbearer' is in the text, and the English names only the acts. *Ḫinkiškitta* is the imperfective of *ḫink-* 'bow', rendered 'keeps bowing'; *-šk-* is 'keeps …-ing' throughout. NAG-*na* is read as the infinitive 'to drink' (Hittite *akuwanna*), and GAL.ḪI.A as 'the cups'. TLHdig note 3 compares edition clause 22 for the expression GÌR.MEŠ-aš-ša.\n\n*Tablet.* -[š]a and -[e]t-: single restored signs inside words; the English does not depend on them."
+          },
+          "textual_note": "ar-ta 'stands' (present, middle). GÌR{MEŠ}-aš 'at (the) feet' (Sumerogram GÌR); -[š]a 'and', one sign restored. GAM-an = katta(n) 'down'. ḫinkiškitta: imperfective of ḫink- 'bow', rendered 'keeps bowing'. NAG-na: read as the infinitive 'to drink' (Sumerogram NAG); GAL{ḪI.A}-uš 'the cups' (Sumerogram GAL 'cup'). The clause runs into i 11. TLHdig note 3 compares edition clause 22.",
+          "witness_primary": "KUB 33.120 i 10",
+          "tlhdigLabel": "{€1} Vs. I 10",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            11,
+            12,
+            13
+          ],
+          "restorations": [
+            "š",
+            "e"
+          ],
+          "logograms": [
+            {
+              "form": "GÌR",
+              "type": "sumerogram"
+            },
+            {
+              "form": "GAM",
+              "type": "sumerogram"
+            },
+            {
+              "form": "NAG",
+              "type": "sumerogram"
+            },
+            {
+              "form": "GAL",
+              "type": "sumerogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "3",
+              "afterText": "GÌR{MEŠ}-aš-[š]a",
+              "text_de": "Vgl. einen ähnlichen Ausdruck in Kolon 22."
+            }
+          ]
+        },
+        {
+          "n": 11,
+          "refId": "EMRG-WOH-I:11",
+          "translit": "ŠU-iš-ši ⸢zi-ik⸣-ke-ez-zi",
+          "text": "ŠU-iš-ši ⸢zi-ik⸣-ke-ez-zi",
+          "cuneiform": "𒋗𒅖𒅆𒍣𒅅𒆠𒄑𒍣",
+          "i18n": {
+            "en": "he keeps placing in his hand."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Zikkezzi* is the imperfective of *dai-* 'put': 'he keeps placing'. ŠU-*i=šši* 'in his hand'."
+          },
+          "textual_note": "ŠU-iš-ši 'in his hand' (Sumerogram ŠU). zikkezzi: imperfective of dai- 'put', 'keeps placing'.",
+          "witness_primary": "KUB 33.120 i 11",
+          "tlhdigLabel": "{€1} Vs. I 11",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            13
+          ],
+          "logograms": [
+            {
+              "form": "ŠU",
+              "type": "sumerogram"
+            }
+          ],
+          "ruling_after": "single"
+        }
+      ]
+    },
+    {
+      "id": "i-anu",
+      "editionParagraph": "§ 3",
+      "label": "Nine years of Alalu; Anu fights him and takes the throne; Kumarbi serves Anu",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 12,
+          "refId": "EMRG-WOH-I:12",
+          "translit": "⸢9⸣ MU{ḪI.A}-aš kap-pu-u-wa-an-ta-aš {d}a-⸢la⸣-lu-uš AN-ši ⸢LUGAL⸣-uš e-⸢eš-ta⸣ ⸢9⸣-ti-ma! MU-ti",
+          "text": "⸢9⸣ MU{ḪI.A}-aš kap-pu-u-wa-an-ta-aš {d}a-⸢la⸣-lu-uš AN-ši ⸢LUGAL⸣-uš e-⸢eš-ta⸣ ⸢9⸣-ti-ma! MU-ti",
+          "cuneiform": "𒑆𒈬𒄭𒀀𒀸𒆏𒁍𒌋𒉿𒀭𒋫𒀸𒀭𒀀𒆷𒇻𒍑𒀭𒅆𒈗𒍑𒂊𒌍𒋫𒑆𒋾𒈠𒈬𒋾",
+          "i18n": {
+            "en": "For nine counted years Alalu was king in heaven. But in the ninth year"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Each reign in heaven lasts nine years (i 12, 18). *Kappuwantaš* 'counted', the participle of *kappuwai-* 'count', is kept literal, because the same verb returns at i 45 for the counting of the months of Kumarbi's pregnancy.\n\n*Tablet.* In ⸢9⸣-ti-ma! the edition corrects the last sign; the tablet has *du* (TLHdig note 4). The English follows the correction (overlay entry `tlhdig-readings-against-older-editions-song-of-emergence`)."
+          },
+          "textual_note": "⸢9⸣ MU{ḪI.A}-aš kappuwantaš: 'for nine counted years' (participle of kappuwai- 'count'). ⸢9⸣-ti-ma! MU-ti 'but in the ninth year': the ma is a corrected sign (TLHdig note 4: the tablet has du).",
+          "witness_primary": "KUB 33.120 i 12",
+          "tlhdigLabel": "{€1} Vs. I 12",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            14,
+            15
+          ],
+          "logograms": [
+            {
+              "form": "MU",
+              "type": "sumerogram"
+            },
+            {
+              "form": "AN",
+              "type": "sumerogram"
+            },
+            {
+              "form": "LUGAL",
+              "type": "sumerogram"
+            },
+            {
+              "form": "MU",
+              "type": "sumerogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "4",
+              "afterText": "⸢9⸣-ti-ma!",
+              "text_de": "Text: du."
+            }
+          ]
+        },
+        {
+          "n": 13,
+          "refId": "EMRG-WOH-I:13",
+          "translit": "{d}a-la-lu-u-i {d}a-nu-uš me-na-aḫ-ḫa-an-da za-aḫ-ḫa-i[n p]a-⸢iš⸣ tar-uḫ-ta-an-za-an {d}a-la-lu-un",
+          "text": "{d}a-la-lu-u-i {d}a-nu-uš me-na-aḫ-ḫa-an-da za-aḫ-ḫa-i[n p]a-⸢iš⸣ tar-uḫ-ta-an-za-an {d}a-la-lu-un",
+          "cuneiform": "𒀭𒀀𒆷𒇻𒌋𒄿𒀭𒀀𒉡𒍑𒈨𒈾𒄴𒄩𒀭𒁕𒍝𒄴𒄩𒅔𒉺𒅖𒋻𒄴𒋫𒀭𒍝𒀭𒀭𒀀𒆷𒇻𒌦",
+          "i18n": {
+            "en": "Anu [gave] battle against Alalu. He defeated Alalu,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Zaḫḫain pai-* 'give battle', literally 'give a battle', is kept literal here and at i 19–20 so that the fixed phrase stays recognisable (overlay entry `battle-flight-and-dark-earth-vocabulary-song-of-emergence`). *Taruḫta* 'he defeated' is from *tarḫ-* 'overpower, defeat'.\n\n*Tablet.* In za-aḫ-ḫa-i[n p]a-⸢iš⸣ the first sign of the verb is restored, so '[gave]'. The restoration matches the phrase preserved at i 19 and 20. TLHdig reads tar-uḫ- where the 2012 online edition has tar-aḫ-. Both spell the same verb."
+          },
+          "textual_note": "za-aḫ-ḫa-i[n p]a-⸢iš⸣: zaḫḫain pai- 'give battle'; the first sign of the verb is restored, so '[gave]'; the restored n of zaḫḫain is only the accusative ending. tar-uḫ-ta-an-za-an = taruḫta=an=za=šan 'he defeated him'; the 2012 online edition read tar-aḫ-.",
+          "witness_primary": "KUB 33.120 i 13",
+          "tlhdigLabel": "{€1} Vs. I 13",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            15,
+            16
+          ],
+          "restorations": [
+            "n p"
+          ]
+        },
+        {
+          "n": 14,
+          "refId": "EMRG-WOH-I:14",
+          "translit": "na-aš-ši pé-ra-an ar-ḫa píd-da-a-iš na-an-kán GAM-ta-an-da da-an-ku-wa-i ták-ni-⸢i pa-it⸣",
+          "text": "na-aš-ši pé-ra-an ar-ḫa píd-da-a-iš na-an-kán GAM-ta-an-da da-an-ku-wa-i ták-ni-⸢i pa-it⸣",
+          "cuneiform": "𒈾𒀸𒅆𒁉𒊏𒀭𒅈𒄩𒁁𒁕𒀀𒅖𒈾𒀭𒃷𒃵𒋫𒀭𒁕𒁕𒀭𒂉𒉿𒄿𒁖𒉌𒄿𒉺𒀉",
+          "i18n": {
+            "en": "and he fled away before him; and he went down to the dark earth."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Alalu flees *dankuwai takni* 'to the dark earth', the Hittite expression for the realm below the earth. The English keeps the literal phrase and does not substitute 'the netherworld'. *Na-an-kán … pait* is difficult: *n=an* is the accusative 'him', but *pait* 'went' takes no object. The English reads 'he went', taking *n=an* either as a slip for *n=aš* 'he' or as a construction not understood.\n\n*For the Hittitologist.* *n=an* with intransitive *pait*."
+          },
+          "textual_note": "n=aš=šši peran arḫa piddaiš 'he fled away before him' (Alalu). na-an-kán … pa-it: TLHdig analyses n=an as accusative 'him', which does not fit intransitive pait 'went'; the draft renders 'he went' and flags it. GAM-ta-an-da = kattanda 'down to'. dankuwai takni 'to the dark earth'.",
+          "witness_primary": "KUB 33.120 i 14",
+          "tlhdigLabel": "{€1} Vs. I 14",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            17,
+            18
+          ],
+          "logograms": [
+            {
+              "form": "GAM",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 15,
+          "refId": "EMRG-WOH-I:15",
+          "translit": "pa-i-ta-aš-kán kat-ta-an-da da-an-ku-wa-i ⸢ták⸣-ni-i {GIŠ}⸢ŠÚ.A-ki⸣-ma-aš-ša-an {d}a-nu-uš e-ša-at",
+          "text": "pa-i-ta-aš-kán kat-ta-an-da da-an-ku-wa-i ⸢ták⸣-ni-i {GIŠ}⸢ŠÚ.A-ki⸣-ma-aš-ša-an {d}a-nu-uš e-ša-at",
+          "cuneiform": "𒉺𒄿𒋫𒀸𒃷𒃰𒋫𒀭𒁕𒁕𒀭𒂉𒉿𒄿𒁖𒉌𒄿𒄑𒋙𒀀𒆠𒈠𒀸𒊭𒀭𒀭𒀀𒉡𒍑𒂊𒊭𒀜",
+          "i18n": {
+            "en": "He went down to the dark earth, and Anu sat down on the throne."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "The line repeats 'he went down to the dark earth' and turns to Anu: *ešat* 'sat down' (past middle)."
+          },
+          "textual_note": "pa-i-ta-aš-kán = pait=aš=kan 'he went'. {GIŠ}ŠÚ.A-ki-ma=ššan 'but on the throne'; ešat 'sat down' (past middle).",
+          "witness_primary": "KUB 33.120 i 15",
+          "tlhdigLabel": "{€1} Vs. I 15",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            19,
+            20
+          ],
+          "logograms": [
+            {
+              "form": "ŠÚ.A",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 16,
+          "refId": "EMRG-WOH-I:16",
+          "translit": "{d}a-nu-uš-ša-an {GIŠ}ŠÚ.A-iš-ši e-eš-zi ⸢da⸣-aš-šu-ša-aš-ši {d}ku-mar-pí-iš ⸢NAG⸣-na pé-eš-⸢ke⸣-ez-zi",
+          "text": "{d}a-nu-uš-ša-an {GIŠ}ŠÚ.A-iš-ši e-eš-zi ⸢da⸣-aš-šu-ša-aš-ši {d}ku-mar-pí-iš ⸢NAG⸣-na pé-eš-⸢ke⸣-ez-zi",
+          "cuneiform": "𒀭𒀀𒉡𒍑𒊭𒀭𒄑𒋙𒀀𒅖𒅆𒂊𒌍𒍣𒁕𒀸𒋗𒊭𒀸𒅆𒀭𒂉𒈥𒁉𒅖𒅘𒈾𒁉𒌍𒆠𒄑𒍣",
+          "i18n": {
+            "en": "Anu sits on his throne, and mighty Kumarbi keeps giving him to drink,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "former-gods-proem-vocabulary-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Kumarbi enters. In the Hurrian tradition he is the father of the gods; here he serves Anu as Anu had served Alalu (i 9–11). *NAG-na peškezzi* 'keeps giving (him) to drink', the imperfective of *pai-* 'give'. TLHdig note 6 points to another reading of NAG-na (Pecchioli Daddi – Polvani 1990, 129 n. 9), which the English does not follow. TLHdig writes the name ku-mar-pí where the 2012 online edition had ku-mar-bi; the English has the customary Kumarbi.\n\n*For the Hittitologist.* Kumarbi's place in the Hurrian pantheon is given from the Editor's knowledge; the alternative reading of NAG-na was not seen."
+          },
+          "textual_note": "{GIŠ}ŠÚ.A-iš-ši 'on his throne'. ešzi present. daššuš=a=šši 'and mighty … to him'. NAG-na peškezzi 'keeps giving to drink' (imperfective of pai- 'give'); TLHdig note 6 points to another reading of NAG-na (Pecchioli Daddi–Polvani 1990, 129 n. 9), not adopted here.",
+          "witness_primary": "KUB 33.120 i 16",
+          "tlhdigLabel": "{€1} Vs. I 16",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            21,
+            22
+          ],
+          "logograms": [
+            {
+              "form": "ŠÚ.A",
+              "type": "sumerogram"
+            },
+            {
+              "form": "NAG",
+              "type": "sumerogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "6",
+              "afterText": "⸢NAG⸣-na",
+              "text_de": "Vgl. zu einer anderen Lesung Pecchioli Daddi – Polvani 1990, 129, Anm. 9."
+            }
+          ]
+        },
+        {
+          "n": 17,
+          "refId": "EMRG-WOH-I:17",
+          "translit": "⸢GÌR⸣{MEŠ}-aš-⸢ša⸣-aš GAM-an ḫi-in-ki-iš-ke-et-ta NAG-na-aš-ši-⸢kán GAL{ḪI⸣.A}-⸢uš⸣ ŠU-iš-ši ⸢zi⸣-ik-ke-ez-zi",
+          "text": "⸢GÌR⸣{MEŠ}-aš-⸢ša⸣-aš GAM-an ḫi-in-ki-iš-ke-et-ta NAG-na-aš-ši-⸢kán GAL{ḪI⸣.A}-⸢uš⸣ ŠU-iš-ši ⸢zi⸣-ik-ke-ez-zi",
+          "cuneiform": "𒄊𒈨𒌍𒀸𒊭𒀸𒃵𒀭𒄭𒅔𒆠𒅖𒆠𒀉𒋫𒅘𒈾𒀸𒅆𒃷𒃲𒄭𒀀𒍑𒋗𒅖𒅆𒍣𒅅𒆠𒄑𒍣",
+          "i18n": {
+            "en": "and he keeps bowing down at (his) feet, and to drink he keeps placing the cups in his hand."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "The line repeats i 10–11, now with Kumarbi serving and Anu as king."
+          },
+          "textual_note": "Repeats i 10–11 with Kumarbi as subject: GÌR{MEŠ}-aš=ša=aš GAM-an ḫinkiškitta; NAG-na=šši=kan GAL{ḪI.A}-uš ŠU-i=šši zikkezzi.",
+          "witness_primary": "KUB 33.120 i 17",
+          "tlhdigLabel": "{€1} Vs. I 17",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            23,
+            24
+          ],
+          "logograms": [
+            {
+              "form": "GÌR",
+              "type": "sumerogram"
+            },
+            {
+              "form": "GAM",
+              "type": "sumerogram"
+            },
+            {
+              "form": "NAG",
+              "type": "sumerogram"
+            },
+            {
+              "form": "GAL",
+              "type": "sumerogram"
+            },
+            {
+              "form": "ŠU",
+              "type": "sumerogram"
+            }
+          ],
+          "ruling_after": "single"
+        }
+      ]
+    },
+    {
+      "id": "i-kumarbi-revolt",
+      "editionParagraph": "§ 4",
+      "label": "Nine years of Anu; Kumarbi fights him; Anu flees toward the sky and is pulled down",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 18,
+          "refId": "EMRG-WOH-I:18",
+          "translit": "⸢9⸣ MU{Ḫ[I].A}-aš kap-pu-u-wa-an-ta-aš {d}a-nu-uš AN-ši LUGAL-uš e-eš-ta ⸢9⸣-ti-ma! ⸢MU⸣-ti {d}a-⸢nu⸣-uš",
+          "text": "⸢9⸣ MU{Ḫ[I].A}-aš kap-pu-u-wa-an-ta-aš {d}a-nu-uš AN-ši LUGAL-uš e-eš-ta ⸢9⸣-ti-ma! ⸢MU⸣-ti {d}a-⸢nu⸣-uš",
+          "cuneiform": "𒑆𒈬𒄭𒀀𒀸𒆏𒁍𒌋𒉿𒀭𒋫𒀸𒀭𒀀𒉡𒍑𒀭𒅆𒈗𒍑𒂊𒌍𒋫𒑆𒋾𒈠𒈬𒋾𒀭𒀀𒉡𒍑",
+          "i18n": {
+            "en": "For nine counted years Anu was king in heaven. But in the ninth year Anu"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "The formula of i 12, now for Anu.\n\n*Tablet.* In MU{Ḫ[I].A} part of the plural marker is restored. In ⸢9⸣-ti-ma! the edition corrects the sign; the tablet has *an* (TLHdig note 8)."
+          },
+          "textual_note": "As i 12, with Anu. MU{Ḫ[I].A}: only a sign of the plural marker is restored. ⸢9⸣-ti-ma!: corrected sign (TLHdig note 8: the tablet has an).",
+          "witness_primary": "KUB 33.120 i 18",
+          "tlhdigLabel": "{€1} Vs. I 18",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            25,
+            26
+          ],
+          "restorations": [
+            "I"
+          ],
+          "logograms": [
+            {
+              "form": "MU",
+              "type": "sumerogram"
+            },
+            {
+              "form": "AN",
+              "type": "sumerogram"
+            },
+            {
+              "form": "LUGAL",
+              "type": "sumerogram"
+            },
+            {
+              "form": "MU",
+              "type": "sumerogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "8",
+              "afterText": "⸢9⸣-ti-ma!",
+              "text_de": "Text: an."
+            }
+          ]
+        },
+        {
+          "n": 19,
+          "refId": "EMRG-WOH-I:19",
+          "translit": "{d}ku-mar-pí me-na-aḫ-ḫa-an-ta za-aḫ-ḫa-in pa-iš {d}ku-mar-pí-iš {d}a-la-lu-wa-aš ⸢NUMUN!-ŠU⸣",
+          "text": "{d}ku-mar-pí me-na-aḫ-ḫa-an-ta za-aḫ-ḫa-in pa-iš {d}ku-mar-pí-iš {d}a-la-lu-wa-aš ⸢NUMUN!-ŠU⸣",
+          "cuneiform": "𒀭𒂉𒈥𒁉𒈨𒈾𒄴𒄩𒀭𒋫𒍝𒄴𒄩𒅔𒉺𒅖𒀭𒂉𒈥𒁉𒅖𒀭𒀀𒆷𒇻𒉿𒀸𒆰𒋗",
+          "i18n": {
+            "en": "gave battle against Kumarbi. Kumarbi, Alalu's seed,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Kumarbi is called *Alalu's NUMUN-ŠU*, 'his seed' (Sumerogram NUMUN with the Akkadian possessive -ŠU), in apposition: 'Alalu's seed'. The text makes the challenger a descendant of the king Anu deposed. 'Seed' keeps the literal word.\n\n*Tablet.* NUMUN! is an edition correction. {d}ku-mar-pí stands in the stem form, governed by *menaḫḫanda* 'against'."
+          },
+          "textual_note": "{d}ku-mar-pí: stem form in the dative-locative slot, governed by menaḫḫanda 'against'. ⸢NUMUN!-ŠU⸣ 'his seed': Sumerogram NUMUN (corrected sign) with Akkadian possessive -ŠU, in apposition: 'Alalu's seed'. TLHdig writes ku-mar-pí where the 2012 edition had ku-mar-bi.",
+          "witness_primary": "KUB 33.120 i 19",
+          "tlhdigLabel": "{€1} Vs. I 19",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            26,
+            27
+          ],
+          "logograms": [
+            {
+              "form": "NUMUN",
+              "type": "sumerogram"
+            },
+            {
+              "form": "ŠU",
+              "type": "akkadogram"
+            }
+          ]
+        },
+        {
+          "n": 20,
+          "refId": "EMRG-WOH-I:20",
+          "translit": "{d}a-nu-u-i me-na-aḫ-ḫa-an-ta za-aḫ-⸢ḫa-in⸣ pa-iš {d}ku-mar-pí-⸢ia⸣-aš ⸢IGI{ḪI⸣.A}-wa Ú-⸢UL⸣",
+          "text": "{d}a-nu-u-i me-na-aḫ-ḫa-an-ta za-aḫ-⸢ḫa-in⸣ pa-iš {d}ku-mar-pí-⸢ia⸣-aš ⸢IGI{ḪI⸣.A}-wa Ú-⸢UL⸣",
+          "cuneiform": "𒀭𒀀𒉡𒌋𒄿𒈨𒈾𒄴𒄩𒀭𒋫𒍝𒄴𒄩𒅔𒉺𒅖𒀭𒂉𒈥𒁉𒅀𒀸𒅆𒄭𒀀𒉿𒌑𒌌",
+          "i18n": {
+            "en": "gave battle against Anu. Kumarbi's eyes"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*IGI.ḪI.A-wa* 'eyes' (Hittite *šakuwa*): Anu can no longer withstand Kumarbi's eyes. The English keeps 'eyes', not 'gaze'. The negation Ú-UL stands at the end of this line; the English gives it in i 21 ('no longer'), where the clause ends (line-by-line rule, overlay entry `line-tense-and-aspect-rendering-song-of-emergence`)."
+          },
+          "textual_note": "{d}a-nu-u-i 'against Anu' (dative-locative). {d}ku-mar-pí-⸢ia⸣-aš IGI{ḪI.A}-wa 'Kumarbi's eyes' (Sumerogram IGI with Hittite complement -wa, šakuwa). Ú-UL 'not' (Akkadogram) stands at the end of this line; the English moves it into i 21 ('no longer'), where the clause ends.",
+          "witness_primary": "KUB 33.120 i 20",
+          "tlhdigLabel": "{€1} Vs. I 20",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            27,
+            28
+          ],
+          "logograms": [
+            {
+              "form": "IGI",
+              "type": "sumerogram"
+            },
+            {
+              "form": "Ú-⸢UL",
+              "type": "akkadogram"
+            }
+          ]
+        },
+        {
+          "n": 21,
+          "refId": "EMRG-WOH-I:21",
+          "translit": "nam-ma ma-an-za-az-zi {d}a-nu-uš ⸢{d}⸣ku-mar-pí-ia ki-iš-ša-ra-⸢az⸣-za-ši-ta-aš-⸢ta⸣",
+          "text": "nam-ma ma-an-za-az-zi {d}a-nu-uš ⸢{d}⸣ku-mar-pí-ia ki-iš-ša-ra-⸢az⸣-za-ši-ta-aš-⸢ta⸣",
+          "cuneiform": "𒉆𒈠𒈠𒀭𒍝𒊍𒍣𒀭𒀀𒉡𒍑𒀭𒂉𒈥𒁉𒅀𒆠𒅖𒊭𒊏𒊍𒍝𒅆𒋫𒀸𒋫",
+          "i18n": {
+            "en": "Anu no longer withstands; and from Kumarbi's hands"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Namma … manzazzi* (written ma-an-za-az-zi) 'no longer withstands', present tense of the verb 'withstand' (*mazza-*, here spelled with a nasal before the *z*). The English keeps the plain present, as the book keeps Hittite tenses, rather than adding a 'can' the Hittite does not have. The same verb gives Aranzah's epithet 'irresistible' at i 32 (*Ú-UL mazzuwaš*, spelled without the nasal). The next clause begins here: *kiššaraz=šit=a=šta* 'and from his hands'.\n\n*For the Hittitologist.* The spelling ma-an-za-az-zi beside ma-az-zu-wa-aš and the lemma form of the verb."
+          },
+          "textual_note": "namma … manzazzi (ma-an-za-az-zi) 'any longer … withstands' (present); the tablet writes the nasal before z, against ma-az-zu-wa-aš at i 32. The clause 'and from Kumarbi's hands' begins here: kiššaraz=šit=a=šta, ablative 'from (his) hand(s)'.",
+          "witness_primary": "KUB 33.120 i 21",
+          "tlhdigLabel": "{€1} Vs. I 21",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            28,
+            29
+          ]
+        },
+        {
+          "n": 22,
+          "refId": "EMRG-WOH-I:22",
+          "translit": "ar-ḫa ḫu-i-el-la-a-et na-aš píd-da-a-iš {d}a-nu-uš na-aš ⸢ne⸣-pí-ši ⸢i-ia⸣-an-ni-eš",
+          "text": "ar-ḫa ḫu-i-el-la-a-et na-aš píd-da-a-iš {d}a-nu-uš na-aš ⸢ne⸣-pí-ši ⸢i-ia⸣-an-ni-eš",
+          "cuneiform": "𒅈𒄩𒄷𒄿𒂖𒆷𒀀𒀉𒈾𒀸𒁁𒁕𒀀𒅖𒀭𒀀𒉡𒍑𒈾𒀸𒉈𒁉𒅆𒄿𒅀𒀭𒉌𒌍",
+          "i18n": {
+            "en": "he got away(?). He fled, Anu, and he set off for heaven."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Anu escapes and sets off *nepiši* 'for heaven'. Two points are open.\n\nFirst, *arḫa ḫuiellait*, rendered 'got away(?)', is a verb of uncertain meaning. TLHdig leaves it unanalysed, and the English sense comes from context: *arḫa* 'away' and the ablative 'from Kumarbi's hands' in i 21.\n\nSecond, HED 3, 330 reads *{d}Anuš MUŠEN-aš* 'Anu, as a bird' where TLHdig has *{d}Anuš na-aš* 'Anu, and he'. TLHdig note 10 states that collation of the tablet makes *na-*, written over an erasure, more likely. The English follows the edited text. The picture of Anu flying off 'as a bird', found in some secondary accounts and in this project's planning notes, is not in the text as edited (overlay entry `tlhdig-readings-against-older-editions-song-of-emergence`).\n\n*For the Hittitologist.* The sense of *ḫuiellai-*. TLHdig anchors note 10 on a *na*; the Editor takes it to be the *na-aš* after Anu's name, the only place where HED's *MUŠEN-aš* fits."
+          },
+          "textual_note": "ar-ḫa ḫu-i-el-la-a-et: verb of uncertain meaning (TLHdig leaves it unanalysed), rendered 'got away(?)' from context. na-aš: TLHdig note 10 records that HED 3, 330 reads {d}Anuš MUŠEN-aš 'Anu, as a bird', while collation of the original favours na- written over an erasure; the draft follows TLHdig. nepiši iyanniš 'set off for heaven' (iyanna- 'set out').",
+          "witness_primary": "KUB 33.120 i 22",
+          "tlhdigLabel": "{€1} Vs. I 22",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            29,
+            30,
+            31
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "10",
+              "afterText": "na",
+              "text_de": "HED 3, 330, liest hier DAnuš MUŠEN-aš. Nach Kollation am Original ist ein über Rasur geschriebenes na- aber wahrscheinlicher."
+            }
+          ]
+        },
+        {
+          "n": 23,
+          "refId": "EMRG-WOH-I:23",
+          "translit": "EGIR-an-da-aš-ši ša-li-ga-aš {d}ku-mar-pí-iš na-an GÌR{MEŠ} e-ep-ta {d}a-nu-un",
+          "text": "EGIR-an-da-aš-ši ša-li-ga-aš {d}ku-mar-pí-iš na-an GÌR{MEŠ} e-ep-ta {d}a-nu-un",
+          "cuneiform": "𒂕𒀭𒁕𒀸𒅆𒊭𒇷𒂵𒀸𒀭𒂉𒈥𒁉𒅖𒈾𒀭𒄊𒈨𒌍𒂊𒅁𒋫𒀭𒀀𒉡𒌦",
+          "i18n": {
+            "en": "Kumarbi reached(?) after him, and he seized him, Anu, by the feet,"
+          },
+          "glossaryRefs": [
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Šalikaš* is rendered 'reached(?) after him'. *Šalik-* means 'touch, reach' (TLHdig *berühren*); with EGIR-*anda=šši* 'after him' the clause says Kumarbi went after Anu and reached him, but the nuance is marked (?). Kumarbi then seizes Anu 'by the feet' (GÌR.MEŠ).\n\n*For the Hittitologist.* *Šalik-* with EGIR-*anda*."
+          },
+          "textual_note": "EGIR-an-da-aš-ši 'after him' (Sumerogram EGIR). šalikaš: šalik- 'touch, reach' (TLHdig 'berühren'), rendered 'reached(?) after him'. GÌR{MEŠ} 'by the feet'. epta 'seized'.",
+          "witness_primary": "KUB 33.120 i 23",
+          "tlhdigLabel": "{€1} Vs. I 23",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": false,
+          "editionLines": [
+            32,
+            33
+          ],
+          "logograms": [
+            {
+              "form": "EGIR",
+              "type": "sumerogram"
+            },
+            {
+              "form": "GÌR",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 24,
+          "refId": "EMRG-WOH-I:24",
+          "translit": "na-an-kán ne-pí-ša-⸢az⸣ kat-ta ḫu-it-ti-⸢et⸣",
+          "text": "na-an-kán ne-pí-ša-⸢az⸣ kat-ta ḫu-it-ti-⸢et⸣",
+          "cuneiform": "𒈾𒀭𒃷𒉈𒁉𒊭𒊍𒃰𒋫𒄷𒀉𒋾𒀉",
+          "i18n": {
+            "en": "and he dragged him down from heaven."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "battle-flight-and-dark-earth-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Nepišaz katta ḫuittiyet* 'dragged him down from heaven'. The syllabic *nepiš-* is the word that AN-ši writes at i 8, 12 and 18, and the English keeps 'heaven' for both spellings."
+          },
+          "textual_note": "nepišaz katta ḫuittiyet 'dragged down from heaven'.",
+          "witness_primary": "KUB 33.120 i 24",
+          "tlhdigLabel": "{€1} Vs. I 24",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            34
+          ],
+          "ruling_after": "single"
+        }
+      ]
+    },
+    {
+      "id": "i-the-bite",
+      "editionParagraph": "§ 5",
+      "label": "Kumarbi bites off Anu's manhood and swallows it; Anu turns to speak",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 25,
+          "refId": "EMRG-WOH-I:25",
+          "translit": "pár-ši-nu-uš-šu-⸢uš⸣ wa-ak-ki-iš ⸢LÚ-na⸣-tar-še-et-kán A-NA {d}ku-mar-pí ŠÀ-⸢ŠU⸣ an-⸢da⸣ ZABAR",
+          "text": "pár-ši-nu-uš-šu-⸢uš⸣ wa-ak-ki-iš ⸢LÚ-na⸣-tar-še-et-kán A-NA {d}ku-mar-pí ŠÀ-⸢ŠU⸣ an-⸢da⸣ ZABAR",
+          "cuneiform": "𒁇𒅆𒉡𒍑𒋗𒍑𒉿𒀝𒆠𒅖𒇽𒈾𒋻𒊺𒀉𒃷𒀀𒈾𒀭𒂉𒈥𒁉𒊮𒋗𒀭𒁕𒌓𒅗𒁇",
+          "i18n": {
+            "en": "He bit his paršina-(?), and his manhood, into Kumarbi's insides, like bronze,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Kumarbi bites *paršinušš=uš*, Anu's *paršina-*. The word names a body part whose sense is not settled, so it is kept untranslated and marked (?). Anu's LÚ-*natar* is the Sumerogram LÚ 'man' with the Hittite abstract suffix *-natar* (Hittite *pišnatar*). It denotes the genitals; the English 'manhood' keeps the abstract formation as written (overlay entry `bite-insides-and-burdens-vocabulary-song-of-emergence`). ŠÀ 'interior, heart', here with the Akkadian possessive -ŠU, is rendered 'insides' in every occurrence (i 25, 28, 30, 34, 46). It names the place where the manhood, and then the gods, are.\n\nThe clause runs into i 26: the manhood *ZABAR mān ulišta*, 'like bronze … *ulišta*'. 'Like bronze' is placed in this line, though *mān* 'like' stands in i 26.\n\n*For the Hittitologist.* The sense of *paršina-*."
+          },
+          "textual_note": "paršinušš=uš 'his paršina-' kept untranslated, marked (?): a body part whose sense is not settled in this draft. wakkiš 'he bit'. LÚ-natar=šet 'his manhood' (Sumerogram LÚ 'man' with the Hittite abstract suffix -natar). A-NA … ŠÀ-ŠU 'into his (Kumarbi's) insides' (Akkadogram ANA, Sumerogram ŠÀ, Akkadian -ŠU). ZABAR 'bronze', with mān 'like' in i 26.",
+          "witness_primary": "KUB 33.120 i 25",
+          "tlhdigLabel": "{€1} Vs. I 25",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            35,
+            36
+          ],
+          "logograms": [
+            {
+              "form": "LÚ",
+              "type": "sumerogram"
+            },
+            {
+              "form": "A-NA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "ŠÀ",
+              "type": "sumerogram"
+            },
+            {
+              "form": "⸢ŠU",
+              "type": "akkadogram"
+            },
+            {
+              "form": "ZABAR",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 26,
+          "refId": "EMRG-WOH-I:26",
+          "translit": "ma-a-an ú-li-iš-ta ma-a-an {d}ku-mar-pí-iš ŠA {d}⸢a⸣-nu LÚ-⸢na⸣-tar kat-ta pa-aš-ta",
+          "text": "ma-a-an ú-li-iš-ta ma-a-an {d}ku-mar-pí-iš ŠA {d}⸢a⸣-nu LÚ-⸢na⸣-tar kat-ta pa-aš-ta",
+          "cuneiform": "𒈠𒀀𒀭𒌑𒇷𒅖𒋫𒈠𒀀𒀭𒀭𒂉𒈥𒁉𒅖𒊭𒀭𒀀𒉡𒇽𒈾𒋻𒃰𒋫𒉺𒀸𒋫",
+          "i18n": {
+            "en": "was enveloped(?). When Kumarbi swallowed down Anu's manhood,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Ulišta* is rendered 'was enveloped(?)' after TLHdig's gloss of *uli(š)-* as *einhüllen*. The comparison with bronze, an alloy of copper and tin, has led translators to senses such as 'fused' or 'merged'. Neither sense is secured, so the (?) stays. The second *mān* is the conjunction 'when': Kumarbi *katta pašta* 'swallowed down' *ŠA {d}Anu LÚ-natar* 'Anu's manhood', with the Akkadogram ŠA 'of'.\n\n*For the Hittitologist.* *Ulišta*. The 'fused / merged' sense is reported from the Editor's memory of the secondary literature, not checked."
+          },
+          "textual_note": "mān 'like' (with ZABAR) and then mān 'when'. ulišta: verb of uncertain sense; TLHdig glosses uli(š)- 'einhüllen' ('envelop'); rendered 'was enveloped(?)'. ŠA {d}a-nu LÚ-natar 'Anu's manhood' (Akkadogram ŠA 'of'). katta pašta 'swallowed down'.",
+          "witness_primary": "KUB 33.120 i 26",
+          "tlhdigLabel": "{€1} Vs. I 26",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            36,
+            37
+          ],
+          "logograms": [
+            {
+              "form": "ŠA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "LÚ",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 27,
+          "refId": "EMRG-WOH-I:27",
+          "translit": "na-aš-za du-uš-kit₉-ta na-aš-⸢za⸣ ḫa-aḫ-ḫar-aš-⸢ta⸣ EGIR-ši-[z]a-kán ⸢ne⸣-ia-at {d}a-nu-uš",
+          "text": "na-aš-za du-uš-kit₉-ta na-aš-⸢za⸣ ḫa-aḫ-ḫar-aš-⸢ta⸣ EGIR-ši-[z]a-kán ⸢ne⸣-ia-at {d}a-nu-uš",
+          "cuneiform": "𒈾𒀸𒍝𒁺𒍑𒃰𒋫𒈾𒀸𒍝𒄩𒄴𒄯𒀸𒋫𒂕𒅆𒍝𒃷𒉈𒅀𒀜𒀭𒀀𒉡𒍑",
+          "i18n": {
+            "en": "he rejoices, and he laughed. Anu turned back to him,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Kumarbi *duškitta* 'rejoices' (present) and *ḫaḫḫaršta* 'laughed' (past). The English keeps both tenses as the Hittite has them. TLHdig glosses *ḫaḫḫarš-* as *höhnisch lachen* 'laugh in scorn'; the English has the plain 'laughed'. Anu *EGIR-ši … neyat* 'turned back to him'.\n\n*Tablet.* In EGIR-ši-[z]a-kán the restored sign is the reflexive particle *-za*, which the English does not render."
+          },
+          "textual_note": "duškitta is present middle ('rejoices'), ḫaḫḫaršta past ('laughed'); the draft keeps both tenses. EGIR-ši-[z]a-kán neyat 'turned back to him': the restored z is the reflexive particle -za, not rendered.",
+          "witness_primary": "KUB 33.120 i 27",
+          "tlhdigLabel": "{€1} Vs. I 27",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            38,
+            39,
+            40
+          ],
+          "restorations": [
+            "z"
+          ],
+          "logograms": [
+            {
+              "form": "EGIR",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 28,
+          "refId": "EMRG-WOH-I:28",
+          "translit": "<<x>> ⸢{d}⸣ku-mar-pí me-mi-iš-⸢ke-u⸣-wa-an da-a-iš ⸢A⸣-NA˽PA-NI ŠÀ-[K]A-wa-az",
+          "text": "<<x>> ⸢{d}⸣ku-mar-pí me-mi-iš-⸢ke-u⸣-wa-an da-a-iš ⸢A⸣-NA˽PA-NI ŠÀ-[K]A-wa-az",
+          "cuneiform": "𒀭𒂉𒈥𒁉𒈨𒈪𒅖𒆠𒌋𒉿𒀭𒁕𒀀𒅖𒀀𒈾𒉺𒉌𒊮𒅗𒉿𒊍",
+          "i18n": {
+            "en": "(and) began to speak to Kumarbi: “Over [your] insides"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Memiškewan daiš* 'began to speak'. Anu's speech, marked by the quotative particle *-wa*, runs to i 36. It opens with *ANA PANI ŠÀ-KA*, Akkadian *ana pāni* 'before; on account of', rendered 'over [your] insides'.\n\n*Tablet.* The line opens with a superfluous sign, << >> in the transliteration: TLHdig note 11 says it is probably DIŠ over an erasure and could be read ANA, which the sentence would need, but that spelling is found nowhere else in the text. It is not rendered. The name Kumarbi is written over an erasure. In *memiškewan* collation reads an ordinary *-wa-* where the hand copy shows *-ud-*. In ŠÀ-[K]A the K of -KA 'your' is restored, so '[your]'."
+          },
+          "textual_note": "<<x>>: a superfluous or erased sign, probably DIŠ over an erasure (TLHdig note 11, which also says the sentence should open with ANA); not rendered. ⸢{d}⸣ku-mar-pí: written over an erasure (TLHdig). memiškewan daiš 'began to speak' (supine + dai-). ⸢A⸣-NA˽PA-NI ŠÀ-[K]A 'over your insides': Akkadian ana pāni 'before, on account of'; the K of the suffix -KA 'your' is restored, so '[your]'. -wa marks direct speech; the opening quotation mark is placed here.",
+          "witness_primary": "KUB 33.120 i 28",
+          "tlhdigLabel": "{€1} Vs. I 28",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            41,
+            42
+          ],
+          "restorations": [
+            "K"
+          ],
+          "logograms": [
+            {
+              "form": "⸢A⸣-NA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "PA-NI",
+              "type": "akkadogram"
+            },
+            {
+              "form": "ŠÀ",
+              "type": "sumerogram"
+            },
+            {
+              "form": "[K]A",
+              "type": "akkadogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "11",
+              "afterText": "〈〈x",
+              "text_de": "Der Satz ist so vermutlich nicht ganz grammatisch, er sollte durch ANA eingeleitet werden. Am Anfang steht vermutlich ein DIŠ über Rasur, das ANA gelesen werden könnte, allerdings kommt diese Variante sonst im Text nicht vor. Kollation am Original hilft nicht weiter."
+            },
+            {
+              "n": null,
+              "afterText": "⸢{d}⸣ku-mar",
+              "text_de": "Nach Kollation am Original über Rasur geschrieben."
+            },
+            {
+              "n": null,
+              "afterText": "me-mi-iš-⸢ke-u⸣-wa",
+              "text_de": "Nach Kollation am Original steht hier im Gegensatz zur Autographie ein normales Zeichen -wa- und kein -ud-."
+            }
+          ],
+          "flags": [
+            "<<x>> = TLHdig 〈〈x〉〉, a superfluous or erased sign (TLHdig note: probably DIŠ over an erasure).",
+            "˽ = TLHdig's joining mark between two Akkadograms written as one unit (A-NA˽PA-NI); kept as given."
+          ]
+        },
+        {
+          "n": 29,
+          "refId": "EMRG-WOH-I:29",
+          "translit": "du-uš-ki-iš-ke-et-ta LÚ-na-tar-mi-it-wa ⸢ku⸣-it pa-aš-ta",
+          "text": "du-uš-ki-iš-ke-et-ta LÚ-na-tar-mi-it-wa ⸢ku⸣-it pa-aš-ta",
+          "cuneiform": "𒁺𒍑𒆠𒅖𒆠𒀉𒋫𒇽𒈾𒋻𒈪𒀉𒉿𒂉𒀉𒉺𒀸𒋫",
+          "i18n": {
+            "en": "you keep rejoicing, because you swallowed my manhood."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Duškiškitta* 'you keep rejoicing', the imperfective of *dušk-*. *LÚ-natar=mit=wa* 'my manhood'; *kuit* 'because'."
+          },
+          "textual_note": "duškiškitta 2nd singular present (imperfective) 'you keep rejoicing'. LÚ-natar=mit=wa 'my manhood'. kuit 'because'. pašta 2nd singular past 'you swallowed'.",
+          "witness_primary": "KUB 33.120 i 29",
+          "tlhdigLabel": "{€1} Vs. I 29",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            42,
+            43
+          ],
+          "logograms": [
+            {
+              "form": "LÚ",
+              "type": "sumerogram"
+            }
+          ],
+          "ruling_after": "single"
+        }
+      ]
+    },
+    {
+      "id": "i-gods-inside",
+      "editionParagraph": "§ 6",
+      "label": "Anu's speech: the gods now inside Kumarbi",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 30,
+          "refId": "EMRG-WOH-I:30",
+          "translit": "le-e-wa-az du-uš-ki-iš-⸢ke-et-ta⸣ PA-NI ŠÀ-⸢KA⸣ I-NA ŠÀ-⸢KA-ták⸣-kán an-da a-im-⸢pa⸣-an",
+          "text": "le-e-wa-az du-uš-ki-iš-⸢ke-et-ta⸣ PA-NI ŠÀ-⸢KA⸣ I-NA ŠÀ-⸢KA-ták⸣-kán an-da a-im-⸢pa⸣-an",
+          "cuneiform": "𒇷𒂊𒉿𒊍𒁺𒍑𒆠𒅖𒆠𒀉𒋫𒉺𒉌𒊮𒅗𒄿𒈾𒊮𒅗𒁖𒃷𒀭𒁕𒀀𒅎𒉺𒀭",
+          "i18n": {
+            "en": "Do not keep rejoicing over your insides! Into your insides a burden"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Lē … duškiškitta* 'do not keep rejoicing', the prohibitive. *Aimpa-* is rendered 'burden' after TLHdig's gloss *Last*, and the same English word is kept for *aimpuš* at i 34.\n\n*For the Hittitologist.* The sense of *aimpa-*."
+          },
+          "textual_note": "lē=wa=z duškiškitta: prohibitive 'do not keep rejoicing'. PA-NI ŠÀ-KA 'over your insides'; I-NA ŠÀ-KA=tta=kan anda 'into your insides'. aimpa- 'burden, load' (TLHdig 'Last').",
+          "witness_primary": "KUB 33.120 i 30",
+          "tlhdigLabel": "{€1} Vs. I 30",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            44,
+            45
+          ],
+          "logograms": [
+            {
+              "form": "PA-NI",
+              "type": "akkadogram"
+            },
+            {
+              "form": "ŠÀ",
+              "type": "sumerogram"
+            },
+            {
+              "form": "⸢KA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "I-NA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "ŠÀ",
+              "type": "sumerogram"
+            },
+            {
+              "form": "⸢KA",
+              "type": "akkadogram"
+            }
+          ]
+        },
+        {
+          "n": 31,
+          "refId": "EMRG-WOH-I:31",
+          "translit": "te-eḫ-ḫu-un a-aš-ma-at-ta ar-ma-aḫ-ḫu-un ⸢{d}!IM⸣-ni-it na-⸢ak⸣-ki-⸢it⸣",
+          "text": "te-eḫ-ḫu-un a-aš-ma-at-ta ar-ma-aḫ-ḫu-un ⸢{d}!IM⸣-ni-it na-⸢ak⸣-ki-⸢it⸣",
+          "cuneiform": "𒋼𒄴𒄷𒌦𒀀𒀸𒈠𒀜𒋫𒅈𒈠𒄴𒄷𒌦𒀭𒅎𒉌𒀉𒈾𒀝𒆠𒀉",
+          "i18n": {
+            "en": "I have placed. First, I have impregnated you with the weighty Storm-god;"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "storm-god-im-logogram-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "The first of the gods placed in Kumarbi. ⸢{d}!IM⸣-*ni-it* is the Sumerogram IM, the Storm-god, with the Hittite instrumental ending *-nit*. The complement fits the Hittite name Tarḫun(t)- (instrumental *Tarḫunnit*). The god of this Hurrian cycle is Teššub (English Teshub). The English gives 'the Storm-god', the sense of the logogram (overlay entry `storm-god-im-logogram-song-of-emergence`; founder item). *Armaḫḫun* 'I have impregnated' (*armaḫḫ-* 'make pregnant'). *Ašma* 'first' begins the sequence 'first … second … third' (i 31–33). *Nakkit* 'weighty' is the instrumental of *nakki-* 'heavy, weighty; important'. 'Weighty' keeps the image of the burden (i 30, 34). TLHdig's lemma candidates are *nakki-* 'wichtig' (important, weighty; hence also 'honoured') and an adverb *nakkit* 'ungestüm' (impetuously). Under the adverb reading the clause would run '(with) the Storm-god, impetuously'.\n\n*Tablet.* The divine determinative before IM is an edition correction.\n\n*For the Hittitologist.* The analysis of *-nit* as the Hittite name's ending, and whether *nakkit* (also at i 33) is the instrumental of *nakki-* or the adverb 'impetuously'."
+          },
+          "textual_note": "teḫḫun 'I have placed'. ašma=tta 'firstly … you'. armaḫḫun 'I impregnated' (armaḫḫ- 'make pregnant'). ⸢{d}!IM⸣-ni-it: instrumental of the Storm-god written with the Sumerogram IM (corrected determinative); the Hittite complement -nit points to the Hittite name Tarḫun(t)-; in this Hurrian cycle the god is Teššub. Rendered by sense, 'the Storm-god'. nakkit 'weighty' (instrumental of nakki-).",
+          "witness_primary": "KUB 33.120 i 31",
+          "tlhdigLabel": "{€1} Vs. I 31",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            45,
+            46
+          ],
+          "logograms": [
+            {
+              "form": "IM",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 32,
+          "refId": "EMRG-WOH-I:32",
+          "translit": "da-an-ma-at-ta ar-ma-aḫ-ḫu-un {ÍD}a-ra-an-[z]a-ḫi-it Ú-UL ⸢ma⸣-az-zu-wa-aš",
+          "text": "da-an-ma-at-ta ar-ma-aḫ-ḫu-un {ÍD}a-ra-an-[z]a-ḫi-it Ú-UL ⸢ma⸣-az-zu-wa-aš",
+          "cuneiform": "𒁕𒀭𒈠𒀜𒋫𒅈𒈠𒄴𒄷𒌦𒀀𒇉𒀀𒊏𒀭𒍝𒄭𒀉𒌑𒌌𒈠𒊍𒍪𒉿𒀸",
+          "i18n": {
+            "en": "second, I have impregnated you with the river Aran[z]ah, the irresistible;"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Second: Aranzah (Hittite Aranzaḫ), the Hurrian name of the river Tigris, with the river determinative ÍD rendered 'the river'. *Ú-UL mazzuwaš* 'of not withstanding', the genitive of the verbal noun of *mazza-* (i 21), gives 'the irresistible'.\n\n*Tablet.* In {ÍD}a-ra-an-[z]a-ḫi-it one sign is restored, so the name is printed Aran[z]ah.\n\n*For the Hittitologist.* The identification of Aranzah with the Tigris is the Editor's knowledge."
+          },
+          "textual_note": "dān=ma=tta 'secondly'. {ÍD}a-ra-an-[z]a-ḫi-it: instrumental of Aranzaḫ, with the river determinative ÍD rendered 'the river'; one sign restored, Aran[z]aḫ (printed Aran[z]ah in the English). Ú-UL mazzuwaš 'of not withstanding' = 'irresistible'.",
+          "witness_primary": "KUB 33.120 i 32",
+          "tlhdigLabel": "{€1} Vs. I 32",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            47
+          ],
+          "restorations": [
+            "z"
+          ],
+          "logograms": [
+            {
+              "form": "Ú-UL",
+              "type": "akkadogram"
+            }
+          ]
+        },
+        {
+          "n": 33,
+          "refId": "EMRG-WOH-I:33",
+          "translit": "3-an-na-at-ta ar-ma-aḫ-ḫu-un na-ak-ki-it {d}ta-⸢aš-mi-it⸣ 3 DINGIR{MEŠ}-ia-⸢ták-kán⸣",
+          "text": "3-an-na-at-ta ar-ma-aḫ-ḫu-un na-ak-ki-it {d}ta-⸢aš-mi-it⸣ 3 DINGIR{MEŠ}-ia-⸢ták-kán⸣",
+          "cuneiform": "𒐈𒀭𒈾𒀜𒋫𒅈𒈠𒄴𒄷𒌦𒈾𒀝𒆠𒀉𒀭𒋫𒀸𒈪𒀉𒐈𒀭𒈨𒌍𒅀𒁖𒃷",
+          "i18n": {
+            "en": "third, I have impregnated you with weighty Tashmishu. And three gods,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "digir-sumerian-divine-lexeme-cross-corpus",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Third: 'weighty' Tashmishu (*nakkit*, as at i 31, where the alternative 'impetuously' is noted). Tashmishu (Hittite Tašmišu) is the Storm-god's brother and attendant in the Hurrian myths. The tablet writes the stem *Tašmi-* with the instrumental *-it*; the English gives the god's citation form. Then *3 DINGIR.MEŠ-ya* 'and three gods'. TLHdig note 14 reads the numeral as 3, clearly, on the hand copy and on collation of the tablet, against '2' in Trabazo 2002, Haas 2006, Hoffner 1998 and Pecchioli Daddi – Polvani 1990. The English follows the edited text. The line does not say whether the three 'terrible' gods (i 34) are the three just named or a further group.\n\n*For the Hittitologist.* The stem *Tašmi-* and the citation form *Tašmišu*."
+          },
+          "textual_note": "3-anna=tta 'thirdly'. nakkit {d}ta-aš-mi-it: instrumental of Tašmišu ('weighty Tašmišu'); the citation form is the draft's. 3 DINGIR{MEŠ}-ia 'and three gods': TLHdig note 14 reads the numeral clearly as 3 on the hand copy and on collation, against '2' in Trabazo 2002, Haas 2006, Hoffner 1998 and Pecchioli Daddi–Polvani 1990.",
+          "witness_primary": "KUB 33.120 i 33",
+          "tlhdigLabel": "{€1} Vs. I 33",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            48,
+            49
+          ],
+          "logograms": [
+            {
+              "form": "DINGIR",
+              "type": "sumerogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "14",
+              "afterText": "3",
+              "text_de": "Trabazo 2002, 168: „2“. Ebenso Haas, Literatur 2006, 135, Hoffner, Myths2 1998, 43 und Pecchioli Daddi – Polvani 1990, 130 mit Anm. 16. Nach Autographie und Kollation am Original ist jedoch eindeutig „3“ zu lesen."
+            }
+          ]
+        },
+        {
+          "n": 34,
+          "refId": "EMRG-WOH-I:34",
+          "translit": "ḫa-tu-ga-uš I-NA ŠÀ-KA an-⸢da⸣ a-i-im-⸢pu⸣-uš te-eḫ-ḫu-⸢un⸣ nu ú-wa-ši",
+          "text": "ḫa-tu-ga-uš I-NA ŠÀ-KA an-⸢da⸣ a-i-im-⸢pu⸣-uš te-eḫ-ḫu-⸢un⸣ nu ú-wa-ši",
+          "cuneiform": "𒄩𒌅𒂵𒍑𒄿𒈾𒊮𒅗𒀭𒁕𒀀𒄿𒅎𒁍𒍑𒋼𒄴𒄷𒌦𒉡𒌑𒉿𒅆",
+          "i18n": {
+            "en": "terrible ones, I have placed in your insides as burdens. And you will come"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Ḫatugauš* 'terrible ones', placed *aimpuš* 'as burdens' in Kumarbi's insides. *Nu uwaši* 'and you will come' begins the closing sentence of Anu's speech, which ends with *zinniškeši* 'you will finish' at i 36; the infinitive 'to strike' (i 35) depends on 'finish'. See i 36."
+          },
+          "textual_note": "ḫatugauš 'terrible ones'. I-NA ŠÀ-KA anda 'into your insides'. aimpuš 'as burdens' (accusative plural of aimpa-). nu uwaši 'and you will come', the first part of the uwa- … zinniškeši construction (i 34–36), read as 'you will go on to finish striking'.",
+          "witness_primary": "KUB 33.120 i 34",
+          "tlhdigLabel": "{€1} Vs. I 34",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            49,
+            50
+          ],
+          "logograms": [
+            {
+              "form": "I-NA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "ŠÀ",
+              "type": "sumerogram"
+            },
+            {
+              "form": "KA",
+              "type": "akkadogram"
+            }
+          ]
+        },
+        {
+          "n": 35,
+          "refId": "EMRG-WOH-I:35",
+          "translit": "ŠA {ḪUR.SAG}ta-aš-ša {NA₄}pé-ru-nu-uš IŠ-TU SAG.⸢DU-KA⸣ GUL-aḫ-ḫu-u-an-zi",
+          "text": "ŠA {ḪUR.SAG}ta-aš-ša {NA₄}pé-ru-nu-uš IŠ-TU SAG.⸢DU-KA⸣ GUL-aḫ-ḫu-u-an-zi",
+          "cuneiform": "𒊭𒄯𒊕𒋫𒀸𒊭𒉌𒌓𒁉𒊒𒉡𒍑𒅖𒌅𒊕𒁺𒅗𒄢𒄴𒄷𒌋𒀭𒍣",
+          "i18n": {
+            "en": "to strike the rocks of Mount Tasha with your head —"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Mount Tasha (Hittite {ḪUR.SAG}Tašša; the mountain determinative rendered 'Mount', the doubled š written sh once). {NA₄}*perunuš* 'the rocks', with the stone determinative not rendered. GUL-*aḫḫuwanzi* 'to strike' is the Sumerogram GUL for *walḫ-* with a Hittite infinitive ending; it is the object of *zinniškeši* 'you will finish' in i 36. IŠ-TU SAG.DU-KA 'with your head'."
+          },
+          "textual_note": "ŠA {ḪUR.SAG}Tašša {NA₄}perunuš 'the rocks of Mount Tašša' (mountain determinative rendered 'Mount'; stone determinative NA₄ on peru(na)- 'rock' not rendered). IŠ-TU SAG.DU-KA 'with your head' (Akkadogram IŠTU, Sumerogram SAG.DU, Akkadian -KA). GUL-aḫḫuwanzi 'to strike' (Sumerogram GUL for walḫ-, infinitive).",
+          "witness_primary": "KUB 33.120 i 35",
+          "tlhdigLabel": "{€1} Vs. I 35",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            50
+          ],
+          "logograms": [
+            {
+              "form": "ŠA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "IŠ-TU",
+              "type": "akkadogram"
+            },
+            {
+              "form": "SAG.⸢DU",
+              "type": "sumerogram"
+            },
+            {
+              "form": "KA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "GUL",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 36,
+          "refId": "EMRG-WOH-I:36",
+          "translit": "zi-⸢in⸣-ni-iš-ke-ši",
+          "text": "zi-⸢in⸣-ni-iš-ke-ši",
+          "cuneiform": "𒍣𒅔𒉌𒅖𒆠𒅆",
+          "i18n": {
+            "en": "you will finish (it)(?).”"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Nu uwaši … GUL-aḫḫuwanzi zinniškeši* (i 34–36) is read as 'and you will go on to finish striking the rocks of Mount Tasha with your head'. Two points support it. *Zinna-* 'finish' takes an infinitive at i 37, where Anu *memiyawanzi zinnet* 'finished speaking', so 'to strike' most likely depends on 'finish' here too. And *uwa-* 'come' before a second finite verb is the Hittite 'go on to, end up' idiom, so 'you will come … you will finish' means 'you will end up finishing'. The reviewer identified the idiom; the page reference in the Hittite grammars has not been checked. In the line-by-line English, i 34 keeps 'And you will come', i 35 keeps 'to strike … with your head', and this line has 'you will finish (it)(?)', with '(it)' supplied for the striking. The (?) stays until the construction is confirmed. *Zinniškeši* is the imperfective of *zinna-*, 2nd singular present. The English does not give it the book's 'keeps …-ing', which English cannot combine with 'finish'. The edition's paragraph ruling follows this line, and Anu's speech ends here.\n\n*For the Hittitologist.* The *uwa-* + finite verb idiom and *zinna-* with an infinitive (grammar references to be supplied), and whether the imperfective *zinniške-* changes the sense."
+          },
+          "textual_note": "zinniškeši: imperfective of zinna- 'finish', 2nd singular present. Rendered 'you will finish (it)(?)' (Editor revision after review): GUL-aḫḫuwanzi 'to strike' (i 35) taken as the infinitive governed by zinna- 'finish', as memiyawanzi is at i 37, with uwa- … in the 'go on to' idiom; not yet confirmed. Close of Anu's speech; § 6 ends here (TLHdig paragraph ruling).",
+          "witness_primary": "KUB 33.120 i 36",
+          "tlhdigLabel": "{€1} Vs. I 36",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": false,
+          "damaged": true,
+          "editionLines": [
+            50
+          ],
+          "ruling_after": "single"
+        }
+      ]
+    },
+    {
+      "id": "i-the-spitting",
+      "editionParagraph": "§ 7",
+      "label": "Anu goes up to the sky; Kumarbi spits",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 37,
+          "refId": "EMRG-WOH-I:37",
+          "translit": "ma-a-an {d}a-nu-uš me-mi-ia-u-wa-an-zi zi-⸢in⸣-né-et na-aš-ša-an ⸢ša-ra⸣-a AN-ši p[a-it]",
+          "text": "ma-a-an {d}a-nu-uš me-mi-ia-u-wa-an-zi zi-⸢in⸣-né-et na-aš-ša-an ⸢ša-ra⸣-a AN-ši p[a-it]",
+          "cuneiform": "𒈠𒀀𒀭𒀭𒀀𒉡𒍑𒈨𒈪𒅀𒌋𒉿𒀭𒍣𒍣𒅔𒉌𒀉𒈾𒀸𒊭𒀭𒊭𒊏𒀀𒀭𒅆𒉺𒀉",
+          "i18n": {
+            "en": "When Anu finished speaking, he [went] up to heaven,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Mān … memiyawanzi zinnet* 'when … finished speaking': *zinna-* 'finish' with the infinitive *memiyawanzi*. This is the construction read at i 34–36, where 'to strike' depends on 'finish'. Anu goes *šarā AN-ši* 'up to heaven'.\n\n*Tablet.* In p[a-it] only *p* is preserved, so '[went]' rests on the edition's restoration."
+          },
+          "textual_note": "mān … zinnet 'when … finished'. memiyawanzi 'speaking' (infinitive). šarā AN-ši 'up to heaven'. p[a-it]: only p is preserved, so '[went]'.",
+          "witness_primary": "KUB 33.120 i 37",
+          "tlhdigLabel": "{€1} Vs. I 37",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            51,
+            52
+          ],
+          "restorations": [
+            "a-it"
+          ],
+          "logograms": [
+            {
+              "form": "AN",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 38,
+          "refId": "EMRG-WOH-I:38",
+          "translit": "na-aš-za mu-un-na-et-ta-at KAxU-kán pa-ra-a al-la-pa-aḫ-ḫa-aš [{d}k]u-m[ar-pí-iš]",
+          "text": "na-aš-za mu-un-na-et-ta-at KAxU-kán pa-ra-a al-la-pa-aḫ-ḫa-aš [{d}k]u-m[ar-pí-iš]",
+          "cuneiform": "𒈾𒀸𒍝𒈬𒌦𒈾𒀉𒋫𒀜𒅗▒𒌋𒃷𒉺𒊏𒀀𒀠𒆷𒉺𒄴𒄩𒀸𒀭𒂉𒈥𒁉𒅖",
+          "i18n": {
+            "en": "and he hid himself. From (his) mouth [K]um[arbi] spat out;"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Munnaittat* 'he hid himself', the middle of *munnae-* 'hide'. TLHdig also glosses 'become invisible'; the English keeps the plain sense. Kumarbi *allapaḫḫaš* 'spat out' from KAxU 'the mouth' (Hittite *aiš*).\n\n*Tablet.* The subject [{d}k]u-m[ar-pí-iš] is partly restored and printed [K]um[arbi]. The figure is called 'the wise king' in i 39, and the name is written in full at i 40."
+          },
+          "textual_note": "n=aš=za munnaittat 'he hid himself' (middle of munnae- 'hide'). KAxU-kán parā allapaḫḫaš 'spat out from (the) mouth' (Sumerogram KAxU 'mouth'). [{d}k]u-m[ar-pí-iš]: partly restored, printed [K]um[arbi].",
+          "witness_primary": "KUB 33.120 i 38",
+          "tlhdigLabel": "{€1} Vs. I 38",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": false,
+          "editionLines": [
+            53,
+            54
+          ],
+          "restorations": [
+            "{d}k",
+            "ar-pí-iš"
+          ],
+          "logograms": [
+            {
+              "form": "KAxU",
+              "type": "sumerogram"
+            }
+          ]
+        },
+        {
+          "n": 39,
+          "refId": "EMRG-WOH-I:39",
+          "translit": "⸢ḫa-at⸣-ta-an-za ⸢LUGAL⸣-uš ⸢KAxU⸣-kán pa-ra-a al-la-pa-aḫ-ḫa-aš ⸢ŠA KAxU⸣ [...]",
+          "text": "⸢ḫa-at⸣-ta-an-za ⸢LUGAL⸣-uš ⸢KAxU⸣-kán pa-ra-a al-la-pa-aḫ-ḫa-aš ⸢ŠA KAxU⸣ [...]",
+          "cuneiform": "𒄩𒀜𒋫𒀭𒍝𒈗𒍑𒅗▒𒌋𒃷𒉺𒊏𒀀𒀠𒆷𒉺𒄴𒄩𒀸𒊭𒅗▒𒌋▒",
+          "i18n": {
+            "en": "the wise king spat out from (his) mouth. Of the mouth […]"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "kingship-in-heaven-and-court-vocabulary-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Ḫattanza LUGAL-uš* 'the wise king' is Kumarbi (*ḫattant-* 'wise, clever'; TLHdig's automatic lemma *ḫatta-* 'stab' is not followed).\n\n*Tablet.* The end of the line is lost after ŠA KAxU 'of the mouth'. Trabazo 2002, 168 omits ŠA and restores KAxU-[alli? LÚ-natarra?] (TLHdig note 15). That restoration is not the edition's and is not in the English."
+          },
+          "textual_note": "ḫattanza LUGAL-uš 'the wise king' (ḫattant- 'wise'). ⸢ŠA KAxU⸣ [...] 'of the mouth […]'. TLHdig note 15: Trabazo 2002, 168 omits ŠA and restores KAxU-[alli? LÚ-natarra?]; not used.",
+          "witness_primary": "KUB 33.120 i 39",
+          "tlhdigLabel": "{€1} Vs. I 39",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            54,
+            55
+          ],
+          "logograms": [
+            {
+              "form": "LUGAL",
+              "type": "sumerogram"
+            },
+            {
+              "form": "KAxU",
+              "type": "sumerogram"
+            },
+            {
+              "form": "⸢ŠA",
+              "type": "akkadogram"
+            },
+            {
+              "form": "KAxU",
+              "type": "sumerogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "15",
+              "afterText": "]",
+              "text_de": "Trabazo 2002, 168: om. ŠA; KAxU-[al-li? LÚ-na-tar-ra?]."
+            }
+          ]
+        },
+        {
+          "n": 40,
+          "refId": "EMRG-WOH-I:40",
+          "translit": "⸢an-da⸣ im-⸢mi-ia⸣-an {d}ku-mar-pí-iš-kán ku-it ša-ra-a al-[la-pa-aḫ-ḫa-aš]",
+          "text": "⸢an-da⸣ im-⸢mi-ia⸣-an {d}ku-mar-pí-iš-kán ku-it ša-ra-a al-[la-pa-aḫ-ḫa-aš]",
+          "cuneiform": "𒀭𒁕𒅎𒈪𒅀𒀭𒀭𒂉𒈥𒁉𒅖𒃷𒂉𒀉𒊭𒊏𒀀𒀠𒆷𒉺𒄴𒄩𒀸",
+          "i18n": {
+            "en": "mixed in. What Kumarbi [spat] up,"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Anda immiyan* 'mixed in', the participle of *immiya-* 'mix', closes the phrase lost at the end of i 39. *Kuit* 'what' opens a clause that continues in i 41.\n\n*Tablet.* In al-[la-pa-aḫ-ḫa-aš] the verb is restored by the edition from i 38–39, so '[spat]'."
+          },
+          "textual_note": "anda immiyan 'mixed in' (participle of immiya- 'mix'). kuit 'what'. al-[la-pa-aḫ-ḫa-aš]: verb restored from i 38–39, so '[spat]'.",
+          "witness_primary": "KUB 33.120 i 40",
+          "tlhdigLabel": "{€1} Vs. I 40",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            55,
+            56
+          ],
+          "restorations": [
+            "la-pa-aḫ-ḫa-aš"
+          ]
+        },
+        {
+          "n": 41,
+          "refId": "EMRG-WOH-I:41",
+          "translit": "[… {Ḫ]UR.SAG}ga!-an-⸢zu-ra⸣-aš na-aḫ-šar-an-ta-an DINGIR-an ⸢da⸣-[a-aš]",
+          "text": "[… {Ḫ]UR.SAG}ga!-an-⸢zu-ra⸣-aš na-aḫ-šar-an-ta-an DINGIR-an ⸢da⸣-[a-aš]",
+          "cuneiform": "▒▒▒𒄯𒊕𒂵𒀭𒍪𒊏𒀸𒈾𒄴𒊬𒀭𒋫𒀭𒀭𒀭𒁕𒀀𒀸",
+          "i18n": {
+            "en": "[…] [Mount] Kanzura [took] the fearsome(?) god."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "digir-sumerian-divine-lexeme-cross-corpus",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "What Kumarbi spat up, Mount Kanzura took. *Kanzuraš* is read as the subject (nominative) and *naḫšarantan DINGIR-an* as the object; a genitive *Kanzuraš* ('[…] of Mount Kanzura') is also possible. *Naḫšarant-* is the participle of *naḫšariya-* 'fear', and whether it means 'fearsome' or 'frightened' here is not settled, hence 'fearsome(?)'. The draft's '[…]' between the mountain and the god has been removed, because the tablet has no break there (overlay entry `prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence`).\n\n*Tablet.* In [… {Ḫ]UR.SAG} part of the mountain determinative is restored, so '[Mount]' is bracketed. In ga!-an-zu-ra-aš the first sign is an edition correction; the tablet has *ta-* (TLHdig note 16), and the name depends on the correction. CHD L–N 344 reads *naḫšarantan AN an!-da [ … ]* instead of *naḫšarantan DINGIR-an* (note 17; cf. Pecchioli Daddi – Polvani 1990, 130 n. 22). In ⸢da⸣-[a-aš] the ending is restored, and '[took]' (*dā-* 'take', not *dai-* 'put') depends on it.\n\n*For the Hittitologist.* The case of *Kanzuraš*, the sense of *naḫšarant-*, CHD's reading, and the gender mismatch between neuter *kuit* (i 40) and common *DINGIR-an*."
+          },
+          "textual_note": "[… {Ḫ]UR.SAG}ga!-an-⸢zu-ra⸣-aš: Mount Kanzura, first sign corrected (TLHdig note 16: the tablet has ta-); Kanzuraš may be nominative or genitive. naḫšarantan DINGIR-an 'the fearsome god' (accusative). TLHdig note 17: CHD L–N 344 reads naḫšarantan AN an!-da [ … ] instead (cf. Pecchioli Daddi–Polvani 1990, 130 n. 22). ⸢da⸣-[a-aš]: ending restored, the verb dā- 'take' depends on it, so '[took]'.",
+          "witness_primary": "KUB 33.120 i 41",
+          "tlhdigLabel": "{€1} Vs. I 41",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            57
+          ],
+          "restorations": [
+            "… {Ḫ",
+            "a-aš"
+          ],
+          "logograms": [
+            {
+              "form": "DINGIR",
+              "type": "sumerogram"
+            }
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "16",
+              "afterText": "{Ḫ]UR.SAG}ga!",
+              "text_de": "Text: ta-."
+            },
+            {
+              "n": "17",
+              "afterText": "DINGIR-an",
+              "text_de": "Statt na-aḫ-šar-an-ta-an DINGIR-an liest CHD L-N, 344, hier na-aḫ-šar-an-ta-an AN an!-da [ … ]. Vgl. Pecchioli Daddi – Polvani 1990, 130 mit Anm. 22."
+            }
+          ],
+          "ruling_after": "single"
+        }
+      ]
+    },
+    {
+      "id": "i-nippur",
+      "editionParagraph": "§ 8",
+      "label": "Kumarbi goes to Nippur; the months counted (column breaks off)",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 42,
+          "refId": "EMRG-WOH-I:42",
+          "translit": "[{d}ku-ma]r-pí-⸢ša-kán x-x⸣-u-wa-ni-⸢ia⸣-u-⸢an⸣-za {URU}ni-ip-p[u-ur]",
+          "text": "[{d}ku-ma]r-pí-⸢ša-kán x-x⸣-u-wa-ni-⸢ia⸣-u-⸢an⸣-za {URU}ni-ip-p[u-ur]",
+          "cuneiform": "𒀭𒂉𒈥𒁉𒊭𒃷▒▒𒌋𒉿𒉌𒅀𒌋𒀭𒍝𒌷𒉌𒅁𒁍𒌨▒",
+          "i18n": {
+            "en": "But [Kuma]rbi, …uwaniyawant-(?), to Nipp[ur]"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "nibru-nippur-cuneiform-cross-corpus",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "Kumarbi goes to Nippur ({URU}Nippur, the city determinative not rendered; central entry `nibru-nippur-cuneiform-cross-corpus`, which prescribes Nippur for non-Sumerian sources). The participle that describes Kumarbi, ⸢x-x⸣-*uwaniyawanza*, has a disputed first part and is kept untranslated. TLHdig note 18: on collation the signs look most like *:ia* or *i-ia*, and certainly not *ša* or *kat-ta*. Note 19 lists the readings: Forrer *i?-ya?-*; Güterbock, Meriggi and Laroche *ša?-*; Rieken *kattauwaniyawanza*; CHD Š 315 *:ya-uwaniyawant-*, compared with *iyawaniyawant-*.\n\n*Tablet.* In [{d}ku-ma]r-pí- the name is partly restored ([Kuma]rbi); *-a* 'but'. In {URU}ni-ip-p[u-ur] the end of the name is restored (Nipp[ur]).\n\n*For the Hittitologist.* Whether one of the listed readings can be adopted."
+          },
+          "textual_note": "[{d}ku-ma]r-pí-⸢ša-kán: name partly restored, printed [Kuma]rbi; -a 'but'. ⸢x-x⸣-u-wa-ni-⸢ia⸣-u-⸢an⸣-za: a participle of disputed reading, left untranslated (TLHdig notes 18–19: collation suggests :ia or i-ia, not ša or kat-ta; Forrer, Güterbock, Meriggi, Laroche, Rieken and CHD Š 315 read it differently). {URU}ni-ip-p[u-ur]: city determinative not rendered; ending of the name restored, printed Nipp[ur].",
+          "witness_primary": "KUB 33.120 i 42",
+          "tlhdigLabel": "{€1} Vs. I 42",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            58
+          ],
+          "restorations": [
+            "{d}ku-ma",
+            "u-ur"
+          ],
+          "tlhdigNotes": [
+            {
+              "n": "18",
+              "afterText": "x-x⸣",
+              "text_de": "Nach Kollation am Original sehen die Zeichen am ehesten aus wie :ia oder i-ia und keinesfalls wie ša oder kat-ta."
+            },
+            {
+              "n": "19",
+              "afterText": "x-x⸣-u-wa-ni-⸢ia⸣-u-⸢an⸣-za",
+              "text_de": "Forrer: i?-ya?-u-wa-ni-ya-u-an-za; Güterbock, Meriggi & Laroche: ša?-u-wa-ni-ya-u-an-za (s. Trabazo 2002, 170 mit Anm. 61); Rieken: kattauwaniyawanza. CHD Š, 315: „but read :ya(col. photo)-u-wa-ni-ya-u-an-za and cf. iyawaniyawant-“."
+            }
+          ]
+        },
+        {
+          "n": 43,
+          "refId": "EMRG-WOH-I:43",
+          "translit": "[… …]x pa-it iš-ḫa-aš-šar-wa-an-ti-ia-an-za-an i[š-]",
+          "text": "[… …]x pa-it iš-ḫa-aš-šar-wa-an-ti-ia-an-za-an i[š-]",
+          "cuneiform": "▒▒▒▒▒▒▒𒉺𒀉𒅖𒄩𒀸𒊬𒉿𒀭𒋾𒅀𒀭𒍝𒀭𒅖▒",
+          "i18n": {
+            "en": "[… …] … went. Lordly(?) i[š…]"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Pait* 'went'. *Išḫaššarwantiyanzan* is a form of *išḫaššarwant-* 'lordly', from *išḫaššara-* 'lordship'. TLHdig offers both 'ruling' and 'subject' as lemma candidates, so 'lordly' is marked (?). The clause is broken on both sides.\n\n*Tablet.* The start of the line is lost. The '…' before 'went' is the unread sign x before *pa-it*. No sign is lost between *pa-it*, *išḫaššarwantiyanzan* and *i[š-]*, so the English has no ellipsis there. i[š-] at the end is a broken word, not translated.\n\n*For the Hittitologist.* The form and sense of *išḫaššarwantiyanzan*."
+          },
+          "textual_note": "pait 'went'. išḫaššarwantiyanzan: a form of išḫaššarwant- ('lordly', or 'ruling'; TLHdig offers both 'herrschen' and 'untertänig'), rendered 'lordly(?)'. i[š-]: a broken word, left untranslated.",
+          "witness_primary": "KUB 33.120 i 43",
+          "tlhdigLabel": "{€1} Vs. I 43",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": false,
+          "editionLines": [
+            58,
+            59
+          ],
+          "restorations": [
+            "š-"
+          ]
+        },
+        {
+          "n": 44,
+          "refId": "EMRG-WOH-I:44",
+          "translit": "[… … (_)] e-ša-at! {d}ku-mar-pí-iš Ú-U[L]",
+          "text": "[… … (_)] e-ša-at! {d}ku-mar-pí-iš Ú-U[L]",
+          "cuneiform": "▒▒▒▒▒▒?°?▒𒂊𒊭𒀜𒀭𒂉𒈥𒁉𒅖𒌑𒌌▒",
+          "i18n": {
+            "en": "[… … (…)] sat down. Kumarbi [not]"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "restoration-notation-single-witness-song-of-emergence",
+            "hittite-and-hurrian-names-romanisation-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*Ešat* 'sat down' (its last sign is an edition correction). Ú-U[L] 'not' has its second sign restored, so '[not]'; the rest of the clause is lost. '(…)' stands for TLHdig's (_), a possible further lost word."
+          },
+          "textual_note": "(_) is TLHdig's placeholder for a possible further lost word, shown as '(…)'. e-ša-at! 'sat down' (corrected sign). Ú-U[L] 'not', its second sign restored, so '[not]'.",
+          "witness_primary": "KUB 33.120 i 44",
+          "tlhdigLabel": "{€1} Vs. I 44",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": false,
+          "editionLines": [
+            59,
+            60
+          ],
+          "restorations": [
+            "L"
+          ],
+          "logograms": [
+            {
+              "form": "Ú-U[L",
+              "type": "akkadogram"
+            }
+          ],
+          "flags": [
+            "(_) = TLHdig placeholder for a possible further lost word; kept as given."
+          ]
+        },
+        {
+          "n": 45,
+          "refId": "EMRG-WOH-I:45",
+          "translit": "[… … (_) k]ap-pu-iš-ke-ez-zi ITU ⸢7(?)⸣{KAM}!-aš ti-i[a-at] [...]",
+          "text": "[… … (_) k]ap-pu-iš-ke-ez-zi ITU ⸢7(?)⸣{KAM}!-aš ti-i[a-at] [...]",
+          "cuneiform": "▒▒▒▒▒▒?°?𒆏𒁍𒅖𒆠𒄑𒍣𒌗𒐌𒄰𒀸𒋾𒅀𒀜▒▒",
+          "i18n": {
+            "en": "[… … (…)] [keeps counting]. The seventh(?) month [arrived]. […]"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "line-tense-and-aspect-rendering-song-of-emergence",
+            "prophecy-spitting-kanzura-and-nippur-vocabulary-song-of-emergence",
+            "cruxes-kept-visible-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "*[K]appuiškezzi* 'keeps counting' is the imperfective of *kappuwai-* 'count', the verb of 'nine counted years' (i 12, 18). Here the months of Kumarbi's pregnancy are counted. ITU 7(?).KAM 'the seventh(?) month': the numeral is damaged and doubtful in the edition, and KAM is corrected. *Ti-i[at]* 'stepped in, arrived' (*tiya-* 'step').\n\n*Tablet.* The first sign of *kappuiškezzi* and the end of *tiyat* are restored, so '[keeps counting]' and '[arrived]'."
+          },
+          "textual_note": "[… … (_) k]ap-pu-iš-ke-ez-zi: kappuiškezzi 'keeps counting', first sign restored, so '[keeps counting]'. ITU ⸢7(?)⸣{KAM}!-aš 'the seventh(?) month': numeral uncertain, KAM corrected. ti-i[a-at]: tiyat 'stepped (in), arrived', ending restored, so '[arrived]'.",
+          "witness_primary": "KUB 33.120 i 45",
+          "tlhdigLabel": "{€1} Vs. I 45",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": true,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            61,
+            62,
+            63
+          ],
+          "restorations": [
+            "… … (_) k",
+            "a-at"
+          ],
+          "logograms": [
+            {
+              "form": "ITU",
+              "type": "sumerogram"
+            }
+          ],
+          "flags": [
+            "(_) = TLHdig placeholder for a possible further lost word; kept as given."
+          ]
+        },
+        {
+          "n": 46,
+          "refId": "EMRG-WOH-I:46",
+          "translit": "[… … …] ⸢ŠÀ-ši ⸢wa⸣-x-x-x[…]x[...]",
+          "text": "[… … …] ⸢ŠÀ-ši ⸢wa⸣-x-x-x[…]x[...]",
+          "cuneiform": "▒▒▒▒▒▒▒▒▒𒊮𒅆𒉿▒▒▒▒▒▒▒▒",
+          "i18n": {
+            "en": "[… … …] in his insides … […] … […]"
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "restoration-notation-single-witness-song-of-emergence",
+            "bite-insides-and-burdens-vocabulary-song-of-emergence",
+            "tlhdig-readings-against-older-editions-song-of-emergence",
+            "lexical-basis-pending-hittitologist-review-song-of-emergence"
+          ],
+          "commentary": "",
+          "notes": {
+            "official": "ŠÀ-*ši* 'in his insides' is the last legible word before the column breaks off.\n\n*Tablet.* TLHdig's damage markup on this line is unbalanced (a ⸢ opens without a matching ⸣). It is kept as TLHdig has it until the photo check. Column I breaks off after this line ('Vs. I bricht ab'); edition clause 64 begins after the break."
+          },
+          "textual_note": "ŠÀ-ši 'in his insides' (Sumerogram ŠÀ with -ši). ⸢wa⸣-x-x-x: unread. TLHdig's damage markup is unbalanced on this line (kept). Column I breaks off after this line ('Vs. I bricht ab').",
+          "witness_primary": "KUB 33.120 i 46",
+          "tlhdigLabel": "{€1} Vs. I 46",
+          "attestation_line": "primary",
+          "duplicates": [],
+          "restored": false,
+          "broken": true,
+          "damaged": true,
+          "editionLines": [
+            63
+          ],
+          "logograms": [
+            {
+              "form": "ŠÀ",
+              "type": "sumerogram"
+            }
+          ],
+          "flags": [
+            "TLHdig: 'Vs. I bricht ab' (column I breaks off after this line); edition clause 64 begins after the break.",
+            "TLHdig damage markup is unbalanced on this line (a ⸢ opens without a matching ⸣); kept exactly as TLHdig has it; for the Hittitologist and photo check."
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_questions": []
+}

@@ -1,0 +1,1443 @@
+{
+ "schemaVersion": 1,
+ "bookSlug": "song-of-emergence-woh",
+ "chapter": 1,
+ "composition": "CTH 344, tablet A, column I",
+ "source": {
+  "type": "hittite-oldest-witness-edition-dependent",
+  "composition": "Song of Emergence (Kingship in Heaven; Song of Kumarbi), CTH 344: tablet A, obverse column I",
+  "copyTextRule": "Founder rule 2026-12-01 (oldest witness): tablet A (KBo 52.10+ = KUB 33.120+), a New Hittite copy, is the oldest and fullest witness; no Middle Hittite manuscript exists. Tablet B (KUB 36.1) duplicates only A iii 27'-39' (edition ll. 216-234) and has no counterpart for column I, so every column I line is primary. Gaps stay gaps; nothing is filled from a translation or from memory.",
+  "method": "Edition-dependent, photo-checked, labelled (founder ruling 2026-12-14, option A). Transliteration of tablet A (KBo 52.10+ = KUB 33.120+) as published in TLHdig Beta 0.4 (Müller, Prechel, Rieken, Schwemer 2026, CC BY 4.0), which derives from the Mythen der Hethiter edition (Rieken et al.). Sign values, break marks, damage marks and restorations follow that edition and are not an independent reading. Only the markup was converted to house notation, mechanically (scripts/parse_col.py in the build folder). Line structure and paragraph division are to be checked against the Mainz Fotoarchiv photographs (BoFN02279 and others), which are not reproduced. Photo check PENDING.",
+  "witnesses": {
+   "A": "CTH 344 A = KBo 52.10+ (TLHdig docID): KUB 33.120 (Bo 2388, €1, main piece, cols. I-IV) + KUB 33.119 (Bo 3892) + KUB 48.97 (Bo 4301) + KUB 36.31 (Bo 6972) + KBo 52.10 (1194/u) + CHDS 6.157 (Bo 4627). Ḫattuša, Temple I; New Hittite script (Konkordanz: jh.); copied by the scribe Ašḫapala from a worn older tablet (colophon). Every column I line is on KUB 33.120 (TLHdig label {€1} Vs. I n).",
+   "B": "CTH 344 B = KUB 36.1 (Bo 3120), New Hittite: no column I lines (its edition clauses start at 216)."
+  },
+  "copyTextFiles": [
+   "TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 344_XML_MYTH/KBo 52.10+.xml (320,016 bytes; header: created 2005-11-07, joins by TS 2024-04-26, corrected by TS 2024-04-29)",
+   "TLHbasisONLINE25_1_ZENODO_Beta_04/CTH 344_XML_MYTH/KUB 36.1.xml (checked: no column I overlap)"
+  ],
+  "readingAids": [
+   "cuneiform: TLHdig's own Unicode cuneiform rendering per line (the cu attribute of each lb element), CC BY 4.0, copied unchanged. It is a READING AID back-rendered from the transliteration by TLHdig, not a facsimile of the tablet: ▒ marks a sign lost and not restored; restored signs are rendered like preserved signs; damage marks are not shown.",
+   "E. Rieken et al. (ed.), hethiter.net/: CTH 344 (TX 2012-06-08, TRde 2009-08-31): consulted for paragraph numbers only; its text and German translation are not copied.",
+   "TLHdig mrp fields (lemma, German gloss, morphology; CC BY 4.0) are available in the copy-text file as a lexical aid; not copied into this file."
+  ],
+  "numbering": "refId EMRG-WOH-I:n = physical line n of column I (obverse) of KUB 33.120, as numbered in TLHdig Beta 0.4 ({€1} Vs. I n); numbering frozen to that version. editionLines gives the Rieken edition clause-lines (1-63) the physical line carries, a clause running in from the previous line first. editionParagraph per segment = the edition's §; the seven single paragraph rulings TLHdig records (after i 4, 11, 17, 24, 29, 36, 41) coincide with those §§.",
+  "notation": "TLHdig transliteration with its markup converted: [ ] lost (del_in/del_fin); ⸢ ⸣ damaged (laes_in/laes_fin); [...] lost stretch of unstated length (an empty TLHdig break); … TLHdig's placeholder for one lost word (kept); (_) TLHdig placeholder for a possible further lost word (kept); text inside [ ] = the edition's modern restoration; ! corrected sign (corr c=\"!\"); (?) uncertain (corr c=\"?\"); <x> omitted, <<x>> superfluous or erased (TLHdig 〈 〉, 〈〈 〉〉); determinatives in {} ({d} divine, {GIŠ}, {URU}, {ÍD}, {NA₄}, {ḪUR.SAG}, {MEŠ}, {ḪI.A}, {KAM}), with any break mark inside the braces kept where TLHdig puts it; Sumerograms and Akkadograms in capitals as TLHdig gives them, told apart in each line's logograms list (italic Akkadograms cannot be shown in plain text); ˽ TLHdig's joining mark, kept; subscript indices as TLHdig (kit₉, NA₄). Hittite i̯a is written -ia- as in TLHdig (the online edition prints -ya-). No sign was added, removed or changed.",
+  "license": "Transliteration and cuneiform reading aid: TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), Thesaurus Linguarum Hethaeorum digitalis (TLHdig) Beta Version 0.4, Zenodo, doi:10.5281/zenodo.24373727, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); text from E. Rieken et al., Mythen der Hethiter, hethiter.net/: CTH 344. Changes made: markup converted to house notation; lines grouped into segments; restoration, damage and logogram fields derived mechanically; TLHdig footnotes reduced to plain text. The tlhdigNotes (German) are TLHdig's, CC BY 4.0. The project's own apparatus (segment labels, flags, field structure, and all English translation, notes and glossary built on this file) is CC0 1.0. The ancient text is in the public domain.",
+  "verificationStatus": "edition-dependent, photo-check pending; Hittitologist review required",
+  "fetchedAt": "2026-12-14"
+ },
+ "segments": [
+  {
+   "id": "i-proem",
+   "editionParagraph": "§ 1",
+   "label": "Proem: the former gods are called to listen",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 1,
+     "refId": "EMRG-WOH-I:1",
+     "translit": "[...]x[… …] [k]a-[ru]-⸢ú-i-li-ia⸣-aš-⸢kán DINGIR{MEŠ}-iš!⸣ ku-⸢i-e-eš⸣",
+     "cuneiform": "▒▒▒▒▒▒▒▒𒅗𒊒𒌑𒄿𒇷𒅀𒀸𒃷𒀭𒈨𒌍𒅖𒂉𒄿𒂊𒌍",
+     "witness_primary": "KUB 33.120 i 1",
+     "tlhdigLabel": "{€1} Vs. I 1",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      1,
+      2
+     ],
+     "restorations": [
+      "k",
+      "ru"
+     ],
+     "logograms": [
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 2,
+     "refId": "EMRG-WOH-I:2",
+     "translit": "[...] [ka-ru-ú-i-l]i-iš DINGIR{MEŠ}-iš da-aš-ša-u-⸢e-eš⸣ iš-ta-⸢ma-aš-kán!-du⸣ {d}na-[ra-aš]",
+     "cuneiform": "▒▒▒𒅗𒊒𒌑𒄿𒇷𒅖𒀭𒈨𒌍𒅖𒁕𒀸𒊭𒌋𒂊𒌍𒅖𒋫𒈠𒀸𒃷𒁺𒀭𒈾𒊏𒀸",
+     "witness_primary": "KUB 33.120 i 2",
+     "tlhdigLabel": "{€1} Vs. I 2",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      2,
+      3,
+      4
+     ],
+     "restorations": [
+      "ka-ru-ú-i-l",
+      "ra-aš"
+     ],
+     "logograms": [
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 3,
+     "refId": "EMRG-WOH-I:3",
+     "translit": "[{d}mi-in-k]i-iš {d}am-mu-un-⸢ki⸣-iš iš-ta-⸢ma⸣-aš-⸢ke-ed-du⸣ {d}am-me-e[z]-za-du-u[š]",
+     "cuneiform": "▒𒀭𒈪𒅔𒆠𒅖𒀭𒄠𒈬𒌦𒆠𒅖𒅖𒋫𒈠𒀸𒆠𒀉𒁺𒀭𒄠𒈨𒄑𒍝𒁺𒍑",
+     "witness_primary": "KUB 33.120 i 3",
+     "tlhdigLabel": "{€1} Vs. I 3",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      4,
+      5
+     ],
+     "restorations": [
+      "{d}mi-in-k",
+      "z",
+      "š"
+     ]
+    },
+    {
+     "n": 4,
+     "refId": "EMRG-WOH-I:4",
+     "translit": "[...]x-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán-du⸣",
+     "cuneiform": "▒▒𒀸𒀜𒋫𒀸𒀭𒈾𒀸𒅖𒋫𒈠𒀸𒃷𒁺",
+     "witness_primary": "KUB 33.120 i 4",
+     "tlhdigLabel": "{€1} Vs. I 4",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      5
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "i-alalu",
+   "editionParagraph": "§ 2",
+   "label": "The call continues; Alalu king in heaven, Anu serving him",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 5,
+     "refId": "EMRG-WOH-I:5",
+     "translit": "[...]-⸢uš⸣ {d}iš-[ḫ]a-ra-aš at-ta-aš an-na-aš iš-ta-ma-aš-⸢kán⸣-du {d}EN.LÍL-aš",
+     "cuneiform": "▒𒍑𒀭𒅖𒄩𒊏𒀸𒀜𒋫𒀸𒀭𒈾𒀸𒅖𒋫𒈠𒀸𒃷𒁺𒀭𒂗𒆤𒀸",
+     "witness_primary": "KUB 33.120 i 5",
+     "tlhdigLabel": "{€1} Vs. I 5",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      6,
+      7
+     ],
+     "restorations": [
+      "ḫ"
+     ],
+     "logograms": [
+      {
+       "form": "EN.LÍL",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 6,
+     "refId": "EMRG-WOH-I:6",
+     "translit": "[{d}NIN.LÍ]L-[aš … … ša-r]a-a-ia ku-⸢i-e⸣-eš da-aš-ša-u-e-eš wa-ak!-[t]u!-u-ri-iš DINGIR{MEŠ}-iš",
+     "cuneiform": "𒀭𒊩𒈠𒆤𒀸▒▒▒▒▒▒𒊭𒊏𒀀𒅀𒂉𒄿𒂊𒌍𒁕𒀸𒊭𒌋𒂊𒌍𒉿𒀝𒌅𒌋𒊑𒅖𒀭𒈨𒌍𒅖",
+     "witness_primary": "KUB 33.120 i 6",
+     "tlhdigLabel": "{€1} Vs. I 6",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      7
+     ],
+     "restorations": [
+      "{d}NIN.LÍ",
+      "aš … … ša-r",
+      "t"
+     ],
+     "logograms": [
+      {
+       "form": "NIN.LÍ]L",
+       "type": "sumerogram"
+      },
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 7,
+     "refId": "EMRG-WOH-I:7",
+     "translit": "[…]x x[k]u-ul-ku-li-im-ma-aš-ša ⸢iš⸣-ta-ma-aš-⸢kán⸣-du ka-⸢ru⸣-ú-uš-ša-an",
+     "cuneiform": "▒▒▒▒▒𒂉𒌌𒂉𒇷𒅎𒈠𒀸𒊭𒅖𒋫𒈠𒀸𒃷𒁺𒅗𒊒𒌑𒍑𒊭𒀭",
+     "witness_primary": "KUB 33.120 i 7",
+     "tlhdigLabel": "{€1} Vs. I 7",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      8,
+      9
+     ],
+     "restorations": [
+      "k"
+     ]
+    },
+    {
+     "n": 8,
+     "refId": "EMRG-WOH-I:8",
+     "translit": "⸢ka-ru-ú-i⸣-l[i-ia]-aš MU{ḪI.A}-aš {d}a-la-lu-uš AN-ši ⸢LUGAL⸣-uš ⸢e-eš⸣-ta {d}a-la-lu-uš-ša!-an",
+     "cuneiform": "𒅗𒊒𒌑𒄿𒇷𒅀𒀸𒈬𒄭𒀀𒀸𒀭𒀀𒆷𒇻𒍑𒀭𒅆𒈗𒍑𒂊𒌍𒋫𒀭𒀀𒆷𒇻𒍑𒊭𒀭",
+     "witness_primary": "KUB 33.120 i 8",
+     "tlhdigLabel": "{€1} Vs. I 8",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      9,
+      10
+     ],
+     "restorations": [
+      "i-ia"
+     ],
+     "logograms": [
+      {
+       "form": "MU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "AN",
+       "type": "sumerogram"
+      },
+      {
+       "form": "LUGAL",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 9,
+     "refId": "EMRG-WOH-I:9",
+     "translit": "⸢{GIŠ}ŠÚ.A-ki⸣ e-eš-⸢zi⸣ da-aš-šu-ša-aš-ši {d}a-⸢nu-uš⸣ DINGIR⸢{MEŠ}⸣-aš ḫa-⸢an⸣-te-ez-zi-ia-aš-me-iš pé-ra-an-še-[et]",
+     "cuneiform": "𒄑𒋙𒀀𒆠𒂊𒌍𒍣𒁕𒀸𒋗𒊭𒀸𒅆𒀭𒀀𒉡𒍑𒀭𒈨𒌍𒀸𒄩𒀭𒋼𒄑𒍣𒅀𒀸𒈨𒅖𒁉𒊏𒀭𒊺𒀉",
+     "witness_primary": "KUB 33.120 i 9",
+     "tlhdigLabel": "{€1} Vs. I 9",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      10,
+      11
+     ],
+     "restorations": [
+      "et"
+     ],
+     "logograms": [
+      {
+       "form": "ŠÚ.A",
+       "type": "sumerogram"
+      },
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 10,
+     "refId": "EMRG-WOH-I:10",
+     "translit": "ar-⸢ta⸣ GÌR{MEŠ}-aš-[š]a ⸢GAM-an⸣ ḫi-⸢in-ki-iš⸣-ke-[e]t-ta NAG-na-ša-aš-ši-kán GAL{ḪI.A}-uš",
+     "cuneiform": "𒅈𒋫𒄊𒈨𒌍𒀸𒊭𒃵𒀭𒄭𒅔𒆠𒅖𒆠𒀉𒋫𒅘𒈾𒊭𒀸𒅆𒃷𒃲𒄭𒀀𒍑",
+     "witness_primary": "KUB 33.120 i 10",
+     "tlhdigLabel": "{€1} Vs. I 10",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      11,
+      12,
+      13
+     ],
+     "restorations": [
+      "š",
+      "e"
+     ],
+     "logograms": [
+      {
+       "form": "GÌR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GAM",
+       "type": "sumerogram"
+      },
+      {
+       "form": "NAG",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GAL",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "3",
+       "afterText": "GÌR{MEŠ}-aš-[š]a",
+       "text_de": "Vgl. einen ähnlichen Ausdruck in Kolon 22."
+      }
+     ]
+    },
+    {
+     "n": 11,
+     "refId": "EMRG-WOH-I:11",
+     "translit": "ŠU-iš-ši ⸢zi-ik⸣-ke-ez-zi",
+     "cuneiform": "𒋗𒅖𒅆𒍣𒅅𒆠𒄑𒍣",
+     "witness_primary": "KUB 33.120 i 11",
+     "tlhdigLabel": "{€1} Vs. I 11",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      13
+     ],
+     "logograms": [
+      {
+       "form": "ŠU",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "i-anu",
+   "editionParagraph": "§ 3",
+   "label": "Nine years of Alalu; Anu fights him and takes the throne; Kumarbi serves Anu",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 12,
+     "refId": "EMRG-WOH-I:12",
+     "translit": "⸢9⸣ MU{ḪI.A}-aš kap-pu-u-wa-an-ta-aš {d}a-⸢la⸣-lu-uš AN-ši ⸢LUGAL⸣-uš e-⸢eš-ta⸣ ⸢9⸣-ti-ma! MU-ti",
+     "cuneiform": "𒑆𒈬𒄭𒀀𒀸𒆏𒁍𒌋𒉿𒀭𒋫𒀸𒀭𒀀𒆷𒇻𒍑𒀭𒅆𒈗𒍑𒂊𒌍𒋫𒑆𒋾𒈠𒈬𒋾",
+     "witness_primary": "KUB 33.120 i 12",
+     "tlhdigLabel": "{€1} Vs. I 12",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      14,
+      15
+     ],
+     "logograms": [
+      {
+       "form": "MU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "AN",
+       "type": "sumerogram"
+      },
+      {
+       "form": "LUGAL",
+       "type": "sumerogram"
+      },
+      {
+       "form": "MU",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "4",
+       "afterText": "⸢9⸣-ti-ma!",
+       "text_de": "Text: du."
+      }
+     ]
+    },
+    {
+     "n": 13,
+     "refId": "EMRG-WOH-I:13",
+     "translit": "{d}a-la-lu-u-i {d}a-nu-uš me-na-aḫ-ḫa-an-da za-aḫ-ḫa-i[n p]a-⸢iš⸣ tar-uḫ-ta-an-za-an {d}a-la-lu-un",
+     "cuneiform": "𒀭𒀀𒆷𒇻𒌋𒄿𒀭𒀀𒉡𒍑𒈨𒈾𒄴𒄩𒀭𒁕𒍝𒄴𒄩𒅔𒉺𒅖𒋻𒄴𒋫𒀭𒍝𒀭𒀭𒀀𒆷𒇻𒌦",
+     "witness_primary": "KUB 33.120 i 13",
+     "tlhdigLabel": "{€1} Vs. I 13",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      15,
+      16
+     ],
+     "restorations": [
+      "n p"
+     ]
+    },
+    {
+     "n": 14,
+     "refId": "EMRG-WOH-I:14",
+     "translit": "na-aš-ši pé-ra-an ar-ḫa píd-da-a-iš na-an-kán GAM-ta-an-da da-an-ku-wa-i ták-ni-⸢i pa-it⸣",
+     "cuneiform": "𒈾𒀸𒅆𒁉𒊏𒀭𒅈𒄩𒁁𒁕𒀀𒅖𒈾𒀭𒃷𒃵𒋫𒀭𒁕𒁕𒀭𒂉𒉿𒄿𒁖𒉌𒄿𒉺𒀉",
+     "witness_primary": "KUB 33.120 i 14",
+     "tlhdigLabel": "{€1} Vs. I 14",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      17,
+      18
+     ],
+     "logograms": [
+      {
+       "form": "GAM",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 15,
+     "refId": "EMRG-WOH-I:15",
+     "translit": "pa-i-ta-aš-kán kat-ta-an-da da-an-ku-wa-i ⸢ták⸣-ni-i {GIŠ}⸢ŠÚ.A-ki⸣-ma-aš-ša-an {d}a-nu-uš e-ša-at",
+     "cuneiform": "𒉺𒄿𒋫𒀸𒃷𒃰𒋫𒀭𒁕𒁕𒀭𒂉𒉿𒄿𒁖𒉌𒄿𒄑𒋙𒀀𒆠𒈠𒀸𒊭𒀭𒀭𒀀𒉡𒍑𒂊𒊭𒀜",
+     "witness_primary": "KUB 33.120 i 15",
+     "tlhdigLabel": "{€1} Vs. I 15",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      19,
+      20
+     ],
+     "logograms": [
+      {
+       "form": "ŠÚ.A",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 16,
+     "refId": "EMRG-WOH-I:16",
+     "translit": "{d}a-nu-uš-ša-an {GIŠ}ŠÚ.A-iš-ši e-eš-zi ⸢da⸣-aš-šu-ša-aš-ši {d}ku-mar-pí-iš ⸢NAG⸣-na pé-eš-⸢ke⸣-ez-zi",
+     "cuneiform": "𒀭𒀀𒉡𒍑𒊭𒀭𒄑𒋙𒀀𒅖𒅆𒂊𒌍𒍣𒁕𒀸𒋗𒊭𒀸𒅆𒀭𒂉𒈥𒁉𒅖𒅘𒈾𒁉𒌍𒆠𒄑𒍣",
+     "witness_primary": "KUB 33.120 i 16",
+     "tlhdigLabel": "{€1} Vs. I 16",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      21,
+      22
+     ],
+     "logograms": [
+      {
+       "form": "ŠÚ.A",
+       "type": "sumerogram"
+      },
+      {
+       "form": "NAG",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "6",
+       "afterText": "⸢NAG⸣-na",
+       "text_de": "Vgl. zu einer anderen Lesung Pecchioli Daddi – Polvani 1990, 129, Anm. 9."
+      }
+     ]
+    },
+    {
+     "n": 17,
+     "refId": "EMRG-WOH-I:17",
+     "translit": "⸢GÌR⸣{MEŠ}-aš-⸢ša⸣-aš GAM-an ḫi-in-ki-iš-ke-et-ta NAG-na-aš-ši-⸢kán GAL{ḪI⸣.A}-⸢uš⸣ ŠU-iš-ši ⸢zi⸣-ik-ke-ez-zi",
+     "cuneiform": "𒄊𒈨𒌍𒀸𒊭𒀸𒃵𒀭𒄭𒅔𒆠𒅖𒆠𒀉𒋫𒅘𒈾𒀸𒅆𒃷𒃲𒄭𒀀𒍑𒋗𒅖𒅆𒍣𒅅𒆠𒄑𒍣",
+     "witness_primary": "KUB 33.120 i 17",
+     "tlhdigLabel": "{€1} Vs. I 17",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      23,
+      24
+     ],
+     "logograms": [
+      {
+       "form": "GÌR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GAM",
+       "type": "sumerogram"
+      },
+      {
+       "form": "NAG",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GAL",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠU",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "i-kumarbi-revolt",
+   "editionParagraph": "§ 4",
+   "label": "Nine years of Anu; Kumarbi fights him; Anu flees toward the sky and is pulled down",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 18,
+     "refId": "EMRG-WOH-I:18",
+     "translit": "⸢9⸣ MU{Ḫ[I].A}-aš kap-pu-u-wa-an-ta-aš {d}a-nu-uš AN-ši LUGAL-uš e-eš-ta ⸢9⸣-ti-ma! ⸢MU⸣-ti {d}a-⸢nu⸣-uš",
+     "cuneiform": "𒑆𒈬𒄭𒀀𒀸𒆏𒁍𒌋𒉿𒀭𒋫𒀸𒀭𒀀𒉡𒍑𒀭𒅆𒈗𒍑𒂊𒌍𒋫𒑆𒋾𒈠𒈬𒋾𒀭𒀀𒉡𒍑",
+     "witness_primary": "KUB 33.120 i 18",
+     "tlhdigLabel": "{€1} Vs. I 18",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      25,
+      26
+     ],
+     "restorations": [
+      "I"
+     ],
+     "logograms": [
+      {
+       "form": "MU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "AN",
+       "type": "sumerogram"
+      },
+      {
+       "form": "LUGAL",
+       "type": "sumerogram"
+      },
+      {
+       "form": "MU",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "8",
+       "afterText": "⸢9⸣-ti-ma!",
+       "text_de": "Text: an."
+      }
+     ]
+    },
+    {
+     "n": 19,
+     "refId": "EMRG-WOH-I:19",
+     "translit": "{d}ku-mar-pí me-na-aḫ-ḫa-an-ta za-aḫ-ḫa-in pa-iš {d}ku-mar-pí-iš {d}a-la-lu-wa-aš ⸢NUMUN!-ŠU⸣",
+     "cuneiform": "𒀭𒂉𒈥𒁉𒈨𒈾𒄴𒄩𒀭𒋫𒍝𒄴𒄩𒅔𒉺𒅖𒀭𒂉𒈥𒁉𒅖𒀭𒀀𒆷𒇻𒉿𒀸𒆰𒋗",
+     "witness_primary": "KUB 33.120 i 19",
+     "tlhdigLabel": "{€1} Vs. I 19",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      26,
+      27
+     ],
+     "logograms": [
+      {
+       "form": "NUMUN",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠU",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": 20,
+     "refId": "EMRG-WOH-I:20",
+     "translit": "{d}a-nu-u-i me-na-aḫ-ḫa-an-ta za-aḫ-⸢ḫa-in⸣ pa-iš {d}ku-mar-pí-⸢ia⸣-aš ⸢IGI{ḪI⸣.A}-wa Ú-⸢UL⸣",
+     "cuneiform": "𒀭𒀀𒉡𒌋𒄿𒈨𒈾𒄴𒄩𒀭𒋫𒍝𒄴𒄩𒅔𒉺𒅖𒀭𒂉𒈥𒁉𒅀𒀸𒅆𒄭𒀀𒉿𒌑𒌌",
+     "witness_primary": "KUB 33.120 i 20",
+     "tlhdigLabel": "{€1} Vs. I 20",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      27,
+      28
+     ],
+     "logograms": [
+      {
+       "form": "IGI",
+       "type": "sumerogram"
+      },
+      {
+       "form": "Ú-⸢UL",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": 21,
+     "refId": "EMRG-WOH-I:21",
+     "translit": "nam-ma ma-an-za-az-zi {d}a-nu-uš ⸢{d}⸣ku-mar-pí-ia ki-iš-ša-ra-⸢az⸣-za-ši-ta-aš-⸢ta⸣",
+     "cuneiform": "𒉆𒈠𒈠𒀭𒍝𒊍𒍣𒀭𒀀𒉡𒍑𒀭𒂉𒈥𒁉𒅀𒆠𒅖𒊭𒊏𒊍𒍝𒅆𒋫𒀸𒋫",
+     "witness_primary": "KUB 33.120 i 21",
+     "tlhdigLabel": "{€1} Vs. I 21",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      28,
+      29
+     ]
+    },
+    {
+     "n": 22,
+     "refId": "EMRG-WOH-I:22",
+     "translit": "ar-ḫa ḫu-i-el-la-a-et na-aš píd-da-a-iš {d}a-nu-uš na-aš ⸢ne⸣-pí-ši ⸢i-ia⸣-an-ni-eš",
+     "cuneiform": "𒅈𒄩𒄷𒄿𒂖𒆷𒀀𒀉𒈾𒀸𒁁𒁕𒀀𒅖𒀭𒀀𒉡𒍑𒈾𒀸𒉈𒁉𒅆𒄿𒅀𒀭𒉌𒌍",
+     "witness_primary": "KUB 33.120 i 22",
+     "tlhdigLabel": "{€1} Vs. I 22",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      29,
+      30,
+      31
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "10",
+       "afterText": "na",
+       "text_de": "HED 3, 330, liest hier DAnuš MUŠEN-aš. Nach Kollation am Original ist ein über Rasur geschriebenes na- aber wahrscheinlicher."
+      }
+     ]
+    },
+    {
+     "n": 23,
+     "refId": "EMRG-WOH-I:23",
+     "translit": "EGIR-an-da-aš-ši ša-li-ga-aš {d}ku-mar-pí-iš na-an GÌR{MEŠ} e-ep-ta {d}a-nu-un",
+     "cuneiform": "𒂕𒀭𒁕𒀸𒅆𒊭𒇷𒂵𒀸𒀭𒂉𒈥𒁉𒅖𒈾𒀭𒄊𒈨𒌍𒂊𒅁𒋫𒀭𒀀𒉡𒌦",
+     "witness_primary": "KUB 33.120 i 23",
+     "tlhdigLabel": "{€1} Vs. I 23",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": false,
+     "editionLines": [
+      32,
+      33
+     ],
+     "logograms": [
+      {
+       "form": "EGIR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GÌR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 24,
+     "refId": "EMRG-WOH-I:24",
+     "translit": "na-an-kán ne-pí-ša-⸢az⸣ kat-ta ḫu-it-ti-⸢et⸣",
+     "cuneiform": "𒈾𒀭𒃷𒉈𒁉𒊭𒊍𒃰𒋫𒄷𒀉𒋾𒀉",
+     "witness_primary": "KUB 33.120 i 24",
+     "tlhdigLabel": "{€1} Vs. I 24",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      34
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "i-the-bite",
+   "editionParagraph": "§ 5",
+   "label": "Kumarbi bites off Anu's manhood and swallows it; Anu turns to speak",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 25,
+     "refId": "EMRG-WOH-I:25",
+     "translit": "pár-ši-nu-uš-šu-⸢uš⸣ wa-ak-ki-iš ⸢LÚ-na⸣-tar-še-et-kán A-NA {d}ku-mar-pí ŠÀ-⸢ŠU⸣ an-⸢da⸣ ZABAR",
+     "cuneiform": "𒁇𒅆𒉡𒍑𒋗𒍑𒉿𒀝𒆠𒅖𒇽𒈾𒋻𒊺𒀉𒃷𒀀𒈾𒀭𒂉𒈥𒁉𒊮𒋗𒀭𒁕𒌓𒅗𒁇",
+     "witness_primary": "KUB 33.120 i 25",
+     "tlhdigLabel": "{€1} Vs. I 25",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      35,
+      36
+     ],
+     "logograms": [
+      {
+       "form": "LÚ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "A-NA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "⸢ŠU",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ZABAR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 26,
+     "refId": "EMRG-WOH-I:26",
+     "translit": "ma-a-an ú-li-iš-ta ma-a-an {d}ku-mar-pí-iš ŠA {d}⸢a⸣-nu LÚ-⸢na⸣-tar kat-ta pa-aš-ta",
+     "cuneiform": "𒈠𒀀𒀭𒌑𒇷𒅖𒋫𒈠𒀀𒀭𒀭𒂉𒈥𒁉𒅖𒊭𒀭𒀀𒉡𒇽𒈾𒋻𒃰𒋫𒉺𒀸𒋫",
+     "witness_primary": "KUB 33.120 i 26",
+     "tlhdigLabel": "{€1} Vs. I 26",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      36,
+      37
+     ],
+     "logograms": [
+      {
+       "form": "ŠA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "LÚ",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 27,
+     "refId": "EMRG-WOH-I:27",
+     "translit": "na-aš-za du-uš-kit₉-ta na-aš-⸢za⸣ ḫa-aḫ-ḫar-aš-⸢ta⸣ EGIR-ši-[z]a-kán ⸢ne⸣-ia-at {d}a-nu-uš",
+     "cuneiform": "𒈾𒀸𒍝𒁺𒍑𒃰𒋫𒈾𒀸𒍝𒄩𒄴𒄯𒀸𒋫𒂕𒅆𒍝𒃷𒉈𒅀𒀜𒀭𒀀𒉡𒍑",
+     "witness_primary": "KUB 33.120 i 27",
+     "tlhdigLabel": "{€1} Vs. I 27",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      38,
+      39,
+      40
+     ],
+     "restorations": [
+      "z"
+     ],
+     "logograms": [
+      {
+       "form": "EGIR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 28,
+     "refId": "EMRG-WOH-I:28",
+     "translit": "<<x>> ⸢{d}⸣ku-mar-pí me-mi-iš-⸢ke-u⸣-wa-an da-a-iš ⸢A⸣-NA˽PA-NI ŠÀ-[K]A-wa-az",
+     "cuneiform": "𒀭𒂉𒈥𒁉𒈨𒈪𒅖𒆠𒌋𒉿𒀭𒁕𒀀𒅖𒀀𒈾𒉺𒉌𒊮𒅗𒉿𒊍",
+     "witness_primary": "KUB 33.120 i 28",
+     "tlhdigLabel": "{€1} Vs. I 28",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      41,
+      42
+     ],
+     "restorations": [
+      "K"
+     ],
+     "logograms": [
+      {
+       "form": "⸢A⸣-NA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "PA-NI",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "[K]A",
+       "type": "akkadogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "11",
+       "afterText": "〈〈x",
+       "text_de": "Der Satz ist so vermutlich nicht ganz grammatisch, er sollte durch ANA eingeleitet werden. Am Anfang steht vermutlich ein DIŠ über Rasur, das ANA gelesen werden könnte, allerdings kommt diese Variante sonst im Text nicht vor. Kollation am Original hilft nicht weiter."
+      },
+      {
+       "n": null,
+       "afterText": "⸢{d}⸣ku-mar",
+       "text_de": "Nach Kollation am Original über Rasur geschrieben."
+      },
+      {
+       "n": null,
+       "afterText": "me-mi-iš-⸢ke-u⸣-wa",
+       "text_de": "Nach Kollation am Original steht hier im Gegensatz zur Autographie ein normales Zeichen -wa- und kein -ud-."
+      }
+     ],
+     "flags": [
+      "<<x>> = TLHdig 〈〈x〉〉, a superfluous or erased sign (TLHdig note: probably DIŠ over an erasure).",
+      "˽ = TLHdig's joining mark between two Akkadograms written as one unit (A-NA˽PA-NI); kept as given."
+     ]
+    },
+    {
+     "n": 29,
+     "refId": "EMRG-WOH-I:29",
+     "translit": "du-uš-ki-iš-ke-et-ta LÚ-na-tar-mi-it-wa ⸢ku⸣-it pa-aš-ta",
+     "cuneiform": "𒁺𒍑𒆠𒅖𒆠𒀉𒋫𒇽𒈾𒋻𒈪𒀉𒉿𒂉𒀉𒉺𒀸𒋫",
+     "witness_primary": "KUB 33.120 i 29",
+     "tlhdigLabel": "{€1} Vs. I 29",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      42,
+      43
+     ],
+     "logograms": [
+      {
+       "form": "LÚ",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "i-gods-inside",
+   "editionParagraph": "§ 6",
+   "label": "Anu's speech: the gods now inside Kumarbi",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 30,
+     "refId": "EMRG-WOH-I:30",
+     "translit": "le-e-wa-az du-uš-ki-iš-⸢ke-et-ta⸣ PA-NI ŠÀ-⸢KA⸣ I-NA ŠÀ-⸢KA-ták⸣-kán an-da a-im-⸢pa⸣-an",
+     "cuneiform": "𒇷𒂊𒉿𒊍𒁺𒍑𒆠𒅖𒆠𒀉𒋫𒉺𒉌𒊮𒅗𒄿𒈾𒊮𒅗𒁖𒃷𒀭𒁕𒀀𒅎𒉺𒀭",
+     "witness_primary": "KUB 33.120 i 30",
+     "tlhdigLabel": "{€1} Vs. I 30",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      44,
+      45
+     ],
+     "logograms": [
+      {
+       "form": "PA-NI",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "⸢KA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "⸢KA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": 31,
+     "refId": "EMRG-WOH-I:31",
+     "translit": "te-eḫ-ḫu-un a-aš-ma-at-ta ar-ma-aḫ-ḫu-un ⸢{d}!IM⸣-ni-it na-⸢ak⸣-ki-⸢it⸣",
+     "cuneiform": "𒋼𒄴𒄷𒌦𒀀𒀸𒈠𒀜𒋫𒅈𒈠𒄴𒄷𒌦𒀭𒅎𒉌𒀉𒈾𒀝𒆠𒀉",
+     "witness_primary": "KUB 33.120 i 31",
+     "tlhdigLabel": "{€1} Vs. I 31",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      45,
+      46
+     ],
+     "logograms": [
+      {
+       "form": "IM",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 32,
+     "refId": "EMRG-WOH-I:32",
+     "translit": "da-an-ma-at-ta ar-ma-aḫ-ḫu-un {ÍD}a-ra-an-[z]a-ḫi-it Ú-UL ⸢ma⸣-az-zu-wa-aš",
+     "cuneiform": "𒁕𒀭𒈠𒀜𒋫𒅈𒈠𒄴𒄷𒌦𒀀𒇉𒀀𒊏𒀭𒍝𒄭𒀉𒌑𒌌𒈠𒊍𒍪𒉿𒀸",
+     "witness_primary": "KUB 33.120 i 32",
+     "tlhdigLabel": "{€1} Vs. I 32",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      47
+     ],
+     "restorations": [
+      "z"
+     ],
+     "logograms": [
+      {
+       "form": "Ú-UL",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": 33,
+     "refId": "EMRG-WOH-I:33",
+     "translit": "3-an-na-at-ta ar-ma-aḫ-ḫu-un na-ak-ki-it {d}ta-⸢aš-mi-it⸣ 3 DINGIR{MEŠ}-ia-⸢ták-kán⸣",
+     "cuneiform": "𒐈𒀭𒈾𒀜𒋫𒅈𒈠𒄴𒄷𒌦𒈾𒀝𒆠𒀉𒀭𒋫𒀸𒈪𒀉𒐈𒀭𒈨𒌍𒅀𒁖𒃷",
+     "witness_primary": "KUB 33.120 i 33",
+     "tlhdigLabel": "{€1} Vs. I 33",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      48,
+      49
+     ],
+     "logograms": [
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "14",
+       "afterText": "3",
+       "text_de": "Trabazo 2002, 168: „2“. Ebenso Haas, Literatur 2006, 135, Hoffner, Myths2 1998, 43 und Pecchioli Daddi – Polvani 1990, 130 mit Anm. 16. Nach Autographie und Kollation am Original ist jedoch eindeutig „3“ zu lesen."
+      }
+     ]
+    },
+    {
+     "n": 34,
+     "refId": "EMRG-WOH-I:34",
+     "translit": "ḫa-tu-ga-uš I-NA ŠÀ-KA an-⸢da⸣ a-i-im-⸢pu⸣-uš te-eḫ-ḫu-⸢un⸣ nu ú-wa-ši",
+     "cuneiform": "𒄩𒌅𒂵𒍑𒄿𒈾𒊮𒅗𒀭𒁕𒀀𒄿𒅎𒁍𒍑𒋼𒄴𒄷𒌦𒉡𒌑𒉿𒅆",
+     "witness_primary": "KUB 33.120 i 34",
+     "tlhdigLabel": "{€1} Vs. I 34",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      49,
+      50
+     ],
+     "logograms": [
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "KA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": 35,
+     "refId": "EMRG-WOH-I:35",
+     "translit": "ŠA {ḪUR.SAG}ta-aš-ša {NA₄}pé-ru-nu-uš IŠ-TU SAG.⸢DU-KA⸣ GUL-aḫ-ḫu-u-an-zi",
+     "cuneiform": "𒊭𒄯𒊕𒋫𒀸𒊭𒉌𒌓𒁉𒊒𒉡𒍑𒅖𒌅𒊕𒁺𒅗𒄢𒄴𒄷𒌋𒀭𒍣",
+     "witness_primary": "KUB 33.120 i 35",
+     "tlhdigLabel": "{€1} Vs. I 35",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      50
+     ],
+     "logograms": [
+      {
+       "form": "ŠA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "IŠ-TU",
+       "type": "akkadogram"
+      },
+      {
+       "form": "SAG.⸢DU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "KA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "GUL",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 36,
+     "refId": "EMRG-WOH-I:36",
+     "translit": "zi-⸢in⸣-ni-iš-ke-ši",
+     "cuneiform": "𒍣𒅔𒉌𒅖𒆠𒅆",
+     "witness_primary": "KUB 33.120 i 36",
+     "tlhdigLabel": "{€1} Vs. I 36",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": false,
+     "damaged": true,
+     "editionLines": [
+      50
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "i-the-spitting",
+   "editionParagraph": "§ 7",
+   "label": "Anu goes up to the sky; Kumarbi spits",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 37,
+     "refId": "EMRG-WOH-I:37",
+     "translit": "ma-a-an {d}a-nu-uš me-mi-ia-u-wa-an-zi zi-⸢in⸣-né-et na-aš-ša-an ⸢ša-ra⸣-a AN-ši p[a-it]",
+     "cuneiform": "𒈠𒀀𒀭𒀭𒀀𒉡𒍑𒈨𒈪𒅀𒌋𒉿𒀭𒍣𒍣𒅔𒉌𒀉𒈾𒀸𒊭𒀭𒊭𒊏𒀀𒀭𒅆𒉺𒀉",
+     "witness_primary": "KUB 33.120 i 37",
+     "tlhdigLabel": "{€1} Vs. I 37",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      51,
+      52
+     ],
+     "restorations": [
+      "a-it"
+     ],
+     "logograms": [
+      {
+       "form": "AN",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 38,
+     "refId": "EMRG-WOH-I:38",
+     "translit": "na-aš-za mu-un-na-et-ta-at KAxU-kán pa-ra-a al-la-pa-aḫ-ḫa-aš [{d}k]u-m[ar-pí-iš]",
+     "cuneiform": "𒈾𒀸𒍝𒈬𒌦𒈾𒀉𒋫𒀜𒅗▒𒌋𒃷𒉺𒊏𒀀𒀠𒆷𒉺𒄴𒄩𒀸𒀭𒂉𒈥𒁉𒅖",
+     "witness_primary": "KUB 33.120 i 38",
+     "tlhdigLabel": "{€1} Vs. I 38",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      53,
+      54
+     ],
+     "restorations": [
+      "{d}k",
+      "ar-pí-iš"
+     ],
+     "logograms": [
+      {
+       "form": "KAxU",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": 39,
+     "refId": "EMRG-WOH-I:39",
+     "translit": "⸢ḫa-at⸣-ta-an-za ⸢LUGAL⸣-uš ⸢KAxU⸣-kán pa-ra-a al-la-pa-aḫ-ḫa-aš ⸢ŠA KAxU⸣ [...]",
+     "cuneiform": "𒄩𒀜𒋫𒀭𒍝𒈗𒍑𒅗▒𒌋𒃷𒉺𒊏𒀀𒀠𒆷𒉺𒄴𒄩𒀸𒊭𒅗▒𒌋▒",
+     "witness_primary": "KUB 33.120 i 39",
+     "tlhdigLabel": "{€1} Vs. I 39",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      54,
+      55
+     ],
+     "logograms": [
+      {
+       "form": "LUGAL",
+       "type": "sumerogram"
+      },
+      {
+       "form": "KAxU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "⸢ŠA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "KAxU",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "15",
+       "afterText": "]",
+       "text_de": "Trabazo 2002, 168: om. ŠA; KAxU-[al-li? LÚ-na-tar-ra?]."
+      }
+     ]
+    },
+    {
+     "n": 40,
+     "refId": "EMRG-WOH-I:40",
+     "translit": "⸢an-da⸣ im-⸢mi-ia⸣-an {d}ku-mar-pí-iš-kán ku-it ša-ra-a al-[la-pa-aḫ-ḫa-aš]",
+     "cuneiform": "𒀭𒁕𒅎𒈪𒅀𒀭𒀭𒂉𒈥𒁉𒅖𒃷𒂉𒀉𒊭𒊏𒀀𒀠𒆷𒉺𒄴𒄩𒀸",
+     "witness_primary": "KUB 33.120 i 40",
+     "tlhdigLabel": "{€1} Vs. I 40",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      55,
+      56
+     ],
+     "restorations": [
+      "la-pa-aḫ-ḫa-aš"
+     ]
+    },
+    {
+     "n": 41,
+     "refId": "EMRG-WOH-I:41",
+     "translit": "[… {Ḫ]UR.SAG}ga!-an-⸢zu-ra⸣-aš na-aḫ-šar-an-ta-an DINGIR-an ⸢da⸣-[a-aš]",
+     "cuneiform": "▒▒▒𒄯𒊕𒂵𒀭𒍪𒊏𒀸𒈾𒄴𒊬𒀭𒋫𒀭𒀭𒀭𒁕𒀀𒀸",
+     "witness_primary": "KUB 33.120 i 41",
+     "tlhdigLabel": "{€1} Vs. I 41",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      57
+     ],
+     "restorations": [
+      "… {Ḫ",
+      "a-aš"
+     ],
+     "logograms": [
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "16",
+       "afterText": "{Ḫ]UR.SAG}ga!",
+       "text_de": "Text: ta-."
+      },
+      {
+       "n": "17",
+       "afterText": "DINGIR-an",
+       "text_de": "Statt na-aḫ-šar-an-ta-an DINGIR-an liest CHD L-N, 344, hier na-aḫ-šar-an-ta-an AN an!-da [ … ]. Vgl. Pecchioli Daddi – Polvani 1990, 130 mit Anm. 22."
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "i-nippur",
+   "editionParagraph": "§ 8",
+   "label": "Kumarbi goes to Nippur; the months counted (column breaks off)",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": 42,
+     "refId": "EMRG-WOH-I:42",
+     "translit": "[{d}ku-ma]r-pí-⸢ša-kán x-x⸣-u-wa-ni-⸢ia⸣-u-⸢an⸣-za {URU}ni-ip-p[u-ur]",
+     "cuneiform": "𒀭𒂉𒈥𒁉𒊭𒃷▒▒𒌋𒉿𒉌𒅀𒌋𒀭𒍝𒌷𒉌𒅁𒁍𒌨▒",
+     "witness_primary": "KUB 33.120 i 42",
+     "tlhdigLabel": "{€1} Vs. I 42",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      58
+     ],
+     "restorations": [
+      "{d}ku-ma",
+      "u-ur"
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "18",
+       "afterText": "x-x⸣",
+       "text_de": "Nach Kollation am Original sehen die Zeichen am ehesten aus wie :ia oder i-ia und keinesfalls wie ša oder kat-ta."
+      },
+      {
+       "n": "19",
+       "afterText": "x-x⸣-u-wa-ni-⸢ia⸣-u-⸢an⸣-za",
+       "text_de": "Forrer: i?-ya?-u-wa-ni-ya-u-an-za; Güterbock, Meriggi & Laroche: ša?-u-wa-ni-ya-u-an-za (s. Trabazo 2002, 170 mit Anm. 61); Rieken: kattauwaniyawanza. CHD Š, 315: „but read :ya(col. photo)-u-wa-ni-ya-u-an-za and cf. iyawaniyawant-“."
+      }
+     ]
+    },
+    {
+     "n": 43,
+     "refId": "EMRG-WOH-I:43",
+     "translit": "[… …]x pa-it iš-ḫa-aš-šar-wa-an-ti-ia-an-za-an i[š-]",
+     "cuneiform": "▒▒▒▒▒▒▒𒉺𒀉𒅖𒄩𒀸𒊬𒉿𒀭𒋾𒅀𒀭𒍝𒀭𒅖▒",
+     "witness_primary": "KUB 33.120 i 43",
+     "tlhdigLabel": "{€1} Vs. I 43",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      58,
+      59
+     ],
+     "restorations": [
+      "š-"
+     ]
+    },
+    {
+     "n": 44,
+     "refId": "EMRG-WOH-I:44",
+     "translit": "[… … (_)] e-ša-at! {d}ku-mar-pí-iš Ú-U[L]",
+     "cuneiform": "▒▒▒▒▒▒?°?▒𒂊𒊭𒀜𒀭𒂉𒈥𒁉𒅖𒌑𒌌▒",
+     "witness_primary": "KUB 33.120 i 44",
+     "tlhdigLabel": "{€1} Vs. I 44",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      59,
+      60
+     ],
+     "restorations": [
+      "L"
+     ],
+     "logograms": [
+      {
+       "form": "Ú-U[L",
+       "type": "akkadogram"
+      }
+     ],
+     "flags": [
+      "(_) = TLHdig placeholder for a possible further lost word; kept as given."
+     ]
+    },
+    {
+     "n": 45,
+     "refId": "EMRG-WOH-I:45",
+     "translit": "[… … (_) k]ap-pu-iš-ke-ez-zi ITU ⸢7(?)⸣{KAM}!-aš ti-i[a-at] [...]",
+     "cuneiform": "▒▒▒▒▒▒?°?𒆏𒁍𒅖𒆠𒄑𒍣𒌗𒐌𒄰𒀸𒋾𒅀𒀜▒▒",
+     "witness_primary": "KUB 33.120 i 45",
+     "tlhdigLabel": "{€1} Vs. I 45",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": true,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      61,
+      62,
+      63
+     ],
+     "restorations": [
+      "… … (_) k",
+      "a-at"
+     ],
+     "logograms": [
+      {
+       "form": "ITU",
+       "type": "sumerogram"
+      }
+     ],
+     "flags": [
+      "(_) = TLHdig placeholder for a possible further lost word; kept as given."
+     ]
+    },
+    {
+     "n": 46,
+     "refId": "EMRG-WOH-I:46",
+     "translit": "[… … …] ⸢ŠÀ-ši ⸢wa⸣-x-x-x[…]x[...]",
+     "cuneiform": "▒▒▒▒▒▒▒▒▒𒊮𒅆𒉿▒▒▒▒▒▒▒▒",
+     "witness_primary": "KUB 33.120 i 46",
+     "tlhdigLabel": "{€1} Vs. I 46",
+     "attestation_line": "primary",
+     "duplicates": [],
+     "restored": false,
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      63
+     ],
+     "logograms": [
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      }
+     ],
+     "flags": [
+      "TLHdig: 'Vs. I bricht ab' (column I breaks off after this line); edition clause 64 begins after the break.",
+      "TLHdig damage markup is unbalanced on this line (a ⸢ opens without a matching ⸣); kept exactly as TLHdig has it; for the Hittitologist and photo check."
+     ]
+    }
+   ]
+  }
+ ]
+}
