@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "scope": "works-and-days-woh",
-  "description": "Per-translation overlay glossary for Hesiod's Works and Days, chapter 1 (109–201, the five races), the library's first Greek text built on the oldest-witness rule from a manuscript: copy text Paris gr. 2771 (C, 10th c.) with papyrus readings where a 2nd–5th-c. papyrus legibly differs. v1.0.0 records the Editor's adjudication of the Translator's 35 editorial questions, in every case accuracy-first: the English renders the copy text, and witness facts and any Wheel of Heaven salience live in commentary. Contents: two apparatus conventions (witness-driven readings; papyrus-only fragments 173a–e, preserved whole words only); one convention for C's number anomalies (126 open check; 134 unmetrical slip); seventeen lexical entries (μερόπων ἀνθρώπων, γένος/γενεή, ποιέω, the Kronos line 111, ἔργα, δαίμονες, ἀήρ, ὕβρις, μάκαρ, ἤθεα, ἐκ μελιᾶν, ἄπλατοι, ἥρωες/ἡμίθεοι, prophetic tenses, γεινόμενοι, ὄπις, the iron-race personifications); and five extensions that attach ERGA refIds to reused decisions without modifying their home files — four Theogony-overlay conventions (names, place-names, dialectal theonyms, honour vocabulary) and the central paradise-by-negation entry. Extension entries keep the id of the entry they extend and carry an `extends` pointer; their appliesTo lists ERGA refIds only. One entry is `inferred` (ἤθεα at 137, construal of C's unique καί); the rest are `direct`; none is speculative.",
+  "description": "Per-translation overlay glossary for Hesiod's Works and Days, chapter 1 (109–201, the five races), the library's first Greek text built on the oldest-witness rule from a manuscript: copy text Paris gr. 2771 (C, 10th c.) with papyrus readings where a 2nd–5th-c. papyrus legibly differs. v1.0.0 records the Editor's adjudication of the Translator's 35 editorial questions, in every case accuracy-first: the English renders the copy text, and witness facts and any Wheel of Heaven salience live in commentary. Contents: two apparatus conventions (witness-driven readings; papyrus-only fragments 173a–e, preserved whole words only); one convention for C's number anomalies (126 open check; 134 unmetrical slip); seventeen lexical entries (μερόπων ἀνθρώπων, γένος/γενεή, ποιέω, the Kronos line 111, ἔργα, δαίμονες, ἀήρ, ὕβρις, μάκαρ, ἤθεα, ἐκ μελιᾶν, ἄπλατοι, ἥρωες/ἡμίθεοι, prophetic tenses, γεινόμενοι, ὄπις, the iron-race personifications); and five extensions that attach ERGA refIds to reused decisions without modifying their home files — four Theogony-overlay conventions (names, place-names, dialectal theonyms, honour vocabulary) and the central paradise-by-negation entry. Extension entries keep the id of the entry they extend and carry an `extends` pointer; their appliesTo lists ERGA refIds only. One entry is `inferred` (ἤθεα at 137, construal of C's unique καί); the rest are `direct`; none is speculative. v1.0.1 (after review): two entries added (`geraskontas-tokeas-aging-parents-erga`, `cheirodikai-justice-in-hands-erga`); `erga-works-fields-erga` extended to 145 with the 145–146 word order; witness statements corrected at 122 (the ἁγνοί form is only in later quoting authors), 126, 137 (image confirmed, supralinear gloss), 141 (θνητοῖς is a modern conjecture), 177 (Rzach's papyrus B) and 187 (οὐδέ Aldine, κεν Brunck).",
   "sourceLanguages": [
     "grc"
   ],
@@ -17,7 +17,7 @@
       "partOfSpeech": "convention: how witness-driven readings, fills, omissions, absent lines and open checks reach the English",
       "literal": "(not applicable — apparatus)",
       "standardEnglish": "Standard translations (Evelyn-White 1914; Most 2006) translate an eclectic critical text (Rzach 1902; West 1978) and do not mark which witness carries each reading.",
-      "wohChoice": "Translate the copy text exactly as printed in source-grc-1.json: C as running text; a papyrus reading wherever a 2nd–5th-c. papyrus legibly differs (146 ὕβριος, 150 δέ τε, 159 θεῖον, 168 ἐν πείρασι, 174 ὤφελλον); the fill at 148 (μεγάλη δέ) translated and named as a fill in commentary; lines absent from C (120, 169) not translated, with the number gap kept; line 166, absent from P.Berol. 21107, translated unmarked (founder ruling 2026-12-14) with the omission in commentary; readings where C departs from the vulgate on a clear image (137 καί, 141 θνητοί, 187 οὔτε) translated as C has them; open-check readings that do not affect the sense (121, 135, 139, 142, 186) translated in the sense both readings share; unverified papyrus readings (113, 160, 177) kept as variants. Evident slips in C are governed by `number-anomalies-in-c-rendered-by-sense-erga`. The English surface carries no sigla; every witness fact lives in the line's witness fields, notes and commentary.",
+      "wohChoice": "Translate the copy text exactly as printed in source-grc-1.json: C as running text; a papyrus reading wherever a 2nd–5th-c. papyrus legibly differs (146 ὕβριος, 150 δέ τε, 159 θεῖον, 168 ἐν πείρασι, 174 ὤφελλον); the fill at 148 (μεγάλη δέ) translated and named as a fill in commentary; lines absent from C (120, 169) not translated, with the number gap kept; line 166, absent from P.Berol. 21107, translated unmarked (founder ruling 2026-12-14) with the omission in commentary; the reading where C departs from the rest of the manuscript tradition on a clear image (137 καί) translated as C has it; manuscript readings that some modern editions replace (141 θνητοί, where θνητοῖς is a modern conjecture; 187 οὔτε … οὐδὲ μέν, where οὐδέ comes from the Aldine edition and κεν from Brunck) translated as transmitted; open-check readings that do not affect the sense (121, 135, 139, 142, 186) translated in the sense both readings share; unverified papyrus readings (113, 160, 177) kept as variants. Evident slips in C are governed by `number-anomalies-in-c-rendered-by-sense-erga`. The English surface carries no sigla; every witness fact lives in the line's witness fields, notes and commentary.",
       "claim_type": "direct",
       "rationale": "This is the first Works and Days text in the library, and the first Greek text built on the oldest-witness rule from a manuscript rather than from a modern edition, so the translation needs one stated rule for how witness decisions reach the English. The rule chosen is the narrowest one: the English translates what source-grc-1.json prints, line by line, and nothing else; where the copy text prints a papyrus reading, the English follows the papyrus, and where it prints C, the English follows C even when the vulgate differs. Commentary at each witness-driven line states what the witnesses show and whether the English changes; where it does not (150, 174, the open checks), the commentary says so, so that a reader can audit every place where the Greek of this translation differs from the Greek behind Evelyn-White. This is a presentation convention that extends the Theogony translation's athetized-lines convention (transmitted text translated, text-critical status in the apparatus) to a witness-labelled copy text; it carries no interpretive content and no Wheel of Heaven lens, so the claim_type is `direct`.",
       "appliesTo": [
@@ -76,7 +76,7 @@
       "standardEnglish": "'they could not' (134); 'they received' (126) (Evelyn-White 1914, from the plural forms)",
       "wohChoice": "Where C writes a singular verb and every subject in the sentence is plural, translate the plural sense that the context requires ('they could not', 134; 'they received', 126), keep C's form verbatim in the text field, and state in commentary whether the singular is a demonstrable slip (134, unmetrical) or an uncertain reading (126, open check on the image). Surface: 126 becomes 'and this kingly prerogative they received'.",
       "claim_type": "direct",
-      "rationale": "At 134 C writes ἐδύνατο, but the hexameter needs ἐδύναντο: the line ends οὐκ ἐ|δύ|ναν|το, and the sixth foot must open with a long syllable, which only -ναν- supplies, so the singular is unmetrical and must be a scribal slip (most likely a lost nasal or an overlooked suspension stroke); the plural subjects of 133 (ζώεσκον … ἔχοντες) and 136 (ἤθελον) confirm the plural sense. At 126 the singular ἔσχεν is metrically equivalent to ἔσχον, so metre cannot decide it; the source reads it on a poor microfilm image as an open check, and every subject from 122 to 125 is plural, so the singular is either an ε/ο confusion or a collective construction with γένος (121), and in either case the English plural is the faithful rendering of the sense. Translating the plural follows the received sense (direct, standard); keeping C's form verbatim in the text field and stating the case in commentary keeps the decision auditable. The convention carries no lens.",
+      "rationale": "At 134 C writes ἐδύνατο, but the hexameter needs ἐδύναντο: the line ends οὐκ ἐ|δύ|ναν|το, and the sixth foot must open with a long syllable, which only -ναν- supplies, so the singular is unmetrical and must be a scribal slip (most likely a lost nasal or an overlooked suspension stroke); the plural subjects of 133 (ζώεσκον … ἔχοντες) and 136 (ἤθελον) confirm the plural sense. At 126 the singular ἔσχεν is metrically equivalent to ἔσχον, so metre cannot decide it; the source reads it on a poor microfilm image as an open check, and the subject is the plural τοὶ μέν (122), so the singular is best taken as an ε/ο confusion, and the English plural is the faithful rendering of the sense. Translating the plural follows the received sense (direct, standard); keeping C's form verbatim in the text field and stating the case in commentary keeps the decision auditable. The convention carries no lens.",
       "appliesTo": [
         "ERGA-126",
         "ERGA-134"
@@ -170,12 +170,13 @@
       "partOfSpeech": "Greek noun (context-sensitive) and related verb",
       "literal": "ἔργα 'works, deeds; tilled lands'",
       "standardEnglish": "'dwelt in ease and peace upon their lands' (119); 'deeds' (124); 'works of Ares' (146); 'worked' (151) (Evelyn-White 1914)",
-      "wohChoice": "Context-sensitive: 'lands' at 119 (ἔργ' ἐνέμοντο 'dwelt upon their lands'); 'deeds' at 124; 'works' at 146 ('the works of Ares'); the verb 'worked' at 151.",
+      "wohChoice": "Context-sensitive: 'lands' at 119 (ἔργ' ἐνέμοντο 'dwelt upon their lands'); 'deeds' at 124; 'works' at 145–146 ('the groaning works of Ares … and of outrage', with στονόεντα placed next to 'works' in English so that it cannot be read with 'outrage'); the verb 'worked' at 151. Surface: 145 'who cared for the groaning works of Ares,' / 146 'and of outrage; nor any bread'.",
       "claim_type": "direct",
-      "rationale": "Ἔργον is the title word of the poem and covers 'work', 'deed' and, in the plural, the 'works' of the farmer, i.e. tilled fields (LSJ s.v. ἔργον; Iliad 12.283). At 119 the golden race does no farm labour, since the earth bears 'of itself' (117–118), so ἔργ' ἐνέμοντο cannot mean 'did their work'; the standard construal, with ἔργα as their lands and the middle ἐνέμοντο 'dwelt on, had the use of', is followed (Evelyn-White). Elsewhere the passage uses the word in its ordinary senses — the 'cruel deeds' the watchers observe (124), the 'works of Ares' the bronze race cares for (146) — and these are rendered accordingly; a single English word would make at least one site wrong. The decision is lexical and carries no lens.",
+      "rationale": "Ἔργον is the title word of the poem and covers 'work', 'deed' and, in the plural, the 'works' of the farmer, i.e. tilled fields (LSJ s.v. ἔργον; Iliad 12.283). At 119 the golden race does no farm labour, since the earth bears 'of itself' (117–118), so ἔργ' ἐνέμοντο cannot mean 'did their work'; the standard construal, with ἔργα as their lands and the middle ἐνέμοντο 'dwelt on, had the use of', is followed (Evelyn-White). Elsewhere the passage uses the word in its ordinary senses — the 'cruel deeds' the watchers observe (124), the 'works of Ares' the bronze race cares for (146) — and these are rendered accordingly; a single English word would make at least one site wrong. At 145–146 the epithet στονόεντα 'groaning' agrees with ἔργ', not with the genitive ὕβριος, so the English puts 'groaning' with 'works' in 145 and leaves 'and of outrage' to 146; the earlier 'full of groaning, and of outrage' could be read as 'full of outrage'. The decision is lexical and carries no lens.",
       "appliesTo": [
         "ERGA-119",
         "ERGA-124",
+        "ERGA-145",
         "ERGA-146",
         "ERGA-151"
       ]
@@ -188,10 +189,10 @@
       "lemma": "δαίμων",
       "partOfSpeech": "Greek noun (nominative plural)",
       "literal": "'divine powers, divinities' of undefined rank",
-      "standardEnglish": "'spirits' (Evelyn-White 1914, 'pure spirits dwelling on the earth', translating the form of the line with ἁγνοί … καλέονται); 'deities' or 'daimones' in some modern versions",
+      "standardEnglish": "'spirits' (Evelyn-White 1914, 'pure spirits dwelling on the earth', rendering a form of the line with ἁγνοί that is known only from later authors who quote the passage); 'deities' or 'daimones' in some modern versions",
       "wohChoice": "'spirits' (Evelyn-White; = the Theogony translation's 'a divine spirit' for δαίμονα δῖον, THEO-991); not 'demons'; not transliterated. Commentary notes that the word means a divine power, not a disembodied soul, and that C's form of the line lacks ἁγνοί.",
       "claim_type": "direct",
-      "rationale": "In Hesiod δαίμων denotes a divine power of undefined rank — Phaethon becomes a δαίμων δῖος at Theogony 991 — and here it names what the golden race became after death: 'good ones, upon the earth, guardians of mortal men' (123). 'Spirits' is the standard public-domain rendering and the Theogony translation's choice, so it is kept for consistency; 'demons' is a later Christian sense and is excluded, and transliteration ('daimones') is the main alternative, recorded for the founder because 'spirits' can suggest disembodied souls in a sense the Greek does not fix. C's form of the line (δαίμονές εἰσι Διὸς μεγάλου διὰ βουλάς) is translated; the different form with ἁγνοί 'pure' known from the indirect tradition (Plato, Cratylus) and some editions is not in C and is not translated. The guardian role of these beings is Wheel of Heaven salient, but the entry keeps it at the level of the Greek wording.",
+      "rationale": "In Hesiod δαίμων denotes a divine power of undefined rank — Phaethon becomes a δαίμων δῖος at Theogony 991 — and here it names what the golden race became after death: 'good ones, upon the earth, guardians of mortal men' (123). 'Spirits' is the standard public-domain rendering and the Theogony translation's choice, so it is kept for consistency; 'demons' is a later Christian sense and is excluded, and transliteration ('daimones') is the main alternative, recorded for the founder because 'spirits' can suggest disembodied souls in a sense the Greek does not fix. C's form of the line (δαίμονές εἰσι Διὸς μεγάλου διὰ βουλάς) is the form of every Hesiod manuscript (Rzach) and is translated; forms with ἁγνοί 'pure' occur only in later authors who quote the passage — Plato, Cratylus 398a, has ἁγνοὶ ὑποχθόνιοι καλέονται … ἀλεξίκακοι — and are not translated. The guardian role of these beings is Wheel of Heaven salient, but the entry keeps it at the level of the Greek wording.",
       "appliesTo": [
         "ERGA-122"
       ]
@@ -239,9 +240,9 @@
       "partOfSpeech": "Greek adjective, often substantival",
       "literal": "'blessed, happy' (in epic chiefly of the gods)",
       "standardEnglish": "'the blessed ones', 'the blessed gods', 'the islands of the blessed' (Evelyn-White 1914)",
-      "wohChoice": "'blessed' at every site: 'the blessed ones' (136), 'the blessed gods' (139), 'blessed mortals' (141, with C's nominative θνητοί), 'the islands of the blessed' (171, lower case, as a description rather than a toponym).",
+      "wohChoice": "'blessed' at every site: 'the blessed ones' (136), 'the blessed gods' (139), 'blessed mortals' (141, with the manuscripts' nominative θνητοί), 'the islands of the blessed' (171, lower case, as a description rather than a toponym).",
       "claim_type": "direct",
-      "rationale": "Μάκαρ is in epic the standing word for the gods ('the blessed ones'), and Hesiod applies it in this passage also to the dead silver race (141) and to the islands where Zeus settles part of the heroes (171); one English word keeps that transfer visible, as the Theogony translation's 'the blessed ones' does for the gods (THEO-33, 101). At 141 C reads the nominative θνητοί, so the silver race are 'called blessed mortals beneath the earth'; the reference translation's 'by men' presupposes the dative θνητοῖς, and the witness decision is recorded in commentary under `copy-text-witness-apparatus-convention-erga`. At 171 the lower-case 'the islands of the blessed' follows the reference translation and does not turn a description into a fixed place-name, which the Greek does not mark. The decision is lexical and carries no lens.",
+      "rationale": "Μάκαρ is in epic the standing word for the gods ('the blessed ones'), and Hesiod applies it in this passage also to the dead silver race (141) and to the islands where Zeus settles part of the heroes (171); one English word keeps that transfer visible, as the Theogony translation's 'the blessed ones' does for the gods (THEO-33, 101). At 141 C, with most manuscripts, reads the nominative θνητοί, so the silver race are 'called blessed mortals beneath the earth'; the dative θνητοῖς 'by mortals' is a modern conjecture (after Pindar), printed by Rzach and rendered by Evelyn-White ('by men'), and the transmitted reading is translated. At 171 the lower-case 'the islands of the blessed' follows the reference translation and does not turn a description into a fixed place-name, which the Greek does not mark. The decision is lexical and carries no lens.",
       "appliesTo": [
         "ERGA-136",
         "ERGA-139",
@@ -260,7 +261,7 @@
       "standardEnglish": "137 (κατ' ἤθεα): 'as it is right for men to do wherever they dwell' (Evelyn-White 1914, ἤθεα as dwellings); 'according to their customs' in other versions; 167: 'an abode apart from men' (Evelyn-White 1914)",
       "wohChoice": "137 (C's καί): ἤθεα as a second predicate beside θέμις, 'which is right for humans, and customary'; 167: 'abodes'.",
       "claim_type": "inferred",
-      "rationale": "At 137 C reads καὶ ἤθεα on a clear image, where Rzach's silence implies κατ' ἤθεα for every manuscript he collated; with κατ' the clause means 'as is right for humans in their dwellings' or '… according to their customs', but with C's καί, ἤθεα must stand beside θέμις as a second predicate, and only the sense 'custom, way' gives a construable sentence ('which is right for humans, and [is their] custom'). That sense is Hesiodic — ἦθος is 'disposition' at Works and Days 67 and 78, and the Theogony translation renders ἤθεα κεδνά as 'the goodly ways' (THEO-66) — so C's text construes without strain, while at 167 the plural has its Homeric sense 'abodes' (cf. Iliad 6.511), given with the reference translation. Because no edition prints καί at 137 and the construal of C's reading is the editor's own, the entry is `inferred` rather than `direct`; it also flags that κατ' and καί can resemble each other in minuscule abbreviation, so the image should be checked for a compendium before sign-off. No lens is carried.",
+      "rationale": "At 137 C plainly writes καὶ ἤθεα (confirmed on an enlarged crop of the image, 2026-12-14), so Rzach's report of κατ' for the manuscripts is wrong for C; a faint supralinear gloss in lighter ink over ἤθεα, probably ἔθιμα 'customs', shows that a later reader also took the word in the sense 'customs'; with κατ' the clause means 'as is right for humans in their dwellings' or '… according to their customs', but with C's καί, ἤθεα must stand beside θέμις as a second predicate, and only the sense 'custom, way' gives a construable sentence ('which is right for humans, and [is their] custom'). That sense is Hesiodic — ἦθος is 'disposition' at Works and Days 67 and 78, and the Theogony translation renders ἤθεα κεδνά as 'the goodly ways' (THEO-66) — so C's text construes without strain, while at 167 the plural has its Homeric sense 'abodes' (cf. Iliad 6.511), given with the reference translation. Because no edition prints καί at 137 and the construal of C's reading is the editor's own, the entry is `inferred` rather than `direct`. No lens is carried.",
       "appliesTo": [
         "ERGA-137",
         "ERGA-167"
@@ -325,9 +326,9 @@
       "partOfSpeech": "Greek verbs: future middle (177); past dual (199)",
       "literal": "'they will cease' (177); 'the two went' (199)",
       "standardEnglish": "'men never rest from labour and sorrow by day' (177, present); 'will go' (199) (Evelyn-White 1914)",
-      "wohChoice": "177: C's future 'will they cease' kept (the papyrus present unverified); 199: ἴτην translated as a future, 'the two will go', with the reference translation, the past form noted in commentary.",
+      "wohChoice": "177: C's future 'will they cease' kept pending the founder's ruling at sign-off (the present is reported for the Geneva–Berlin codex twice: Rzach 1902, papyrus B, and the DCLP text); 199: ἴτην translated as a future, 'the two will go', with the reference translation, the past form noted in commentary.",
       "claim_type": "direct",
-      "rationale": "From 176 onward the iron race is described in futures (παύσονται, δώσουσι, ὀλέσει, ἔσσεται …), and the English follows the tenses of the copy text. At 177 the papyrus P.Genav. 94 + P.Berol. 7784 reads the present [π]αύονται, which would make the toil a present fact rather than a prophecy; because the Geneva images could not be seen and the reading is unverified, C's future stays in the text and the papyrus present, which the reference translation's 'men never rest' also reflects, is recorded in commentary. At 199 ἴτην is formally a past dual of εἶμι 'go', but it stands after καὶ τότε δή 'and then' at the climax of the future sequence; the reference translation renders it as a future, and a past tense in vivid prophecy is a recognised usage, so 'the two will go' is kept and the form is recorded. No lens is carried.",
+      "rationale": "From 176 onward the iron race is described in futures (παύσονται, δώσουσι, ὀλέσει, ἔσσεται …), and the English follows the tenses of the copy text. At 177 the papyrus P.Genav. 94 + P.Berol. 7784 reads the present [π]αύονται, which would make the toil a present fact rather than a prophecy; Rzach 1902 already reports ΠΑΥΟΝΤΑΙ for his papyrus B, part of the same Geneva–Berlin codex, so the present rests on two independent reports of that codex, though the Geneva images could not be seen here; C's future stays in the text pending the founder's ruling at sign-off, and the papyrus present, which the reference translation's 'men never rest' also reflects, is recorded in commentary. At 199 ἴτην is formally a past dual of εἶμι 'go', but it stands after καὶ τότε δή 'and then' at the climax of the future sequence; the reference translation renders it as a future, and a past tense in vivid prophecy is a recognised usage, so 'the two will go' is kept and the form is recorded. No lens is carried.",
       "appliesTo": [
         "ERGA-177",
         "ERGA-199"
@@ -508,6 +509,41 @@
         "ERGA-115",
         "ERGA-116"
       ]
+    },
+    {
+      "id": "geraskontas-tokeas-aging-parents-erga",
+      "source": "αἶψα δὲ γηράσκοντας ἀτιμήσουσι τοκῆας (185); γηράντεσσι τοκεῦσιν (188)",
+      "translit": "gēraskontas … tokēas; gērantessi tokeusin",
+      "strongs": "LSJ s.vv. γηράσκω, τοκεύς; West 1978, comm. ad 185",
+      "lemma": "γηράσκω; τοκεύς",
+      "partOfSpeech": "Greek participle (present 185, aorist 188) agreeing with the noun 'parents'",
+      "literal": "'parents growing old' (185); 'parents having grown old' (188)",
+      "standardEnglish": "the reference translation (Evelyn-White 1914) uses a clause with 'as they grow … old', which leaves the referent open in English",
+      "wohChoice": "185 'their aging parents' (attributive, so the participle can only refer to the parents); 188 'their aged parents'. Surface: 185 'And swiftly they will dishonor their aging parents;'.",
+      "claim_type": "direct",
+      "rationale": "Γηράσκοντας at 185 is accusative and agrees with τοκῆας, so it is the parents who are growing old, not the children who dishonour them. The draft's 'their parents as they grow old' leaves 'they' open to either reading in English, which the Greek does not allow; the attributive 'their aging parents' removes the ambiguity without adding anything. The aorist γηράντεσσι at 188 is rendered 'aged' to keep the two participles distinct (growing old vs having grown old). The decision is lexical and carries no lens.",
+      "appliesTo": [
+        "ERGA-185",
+        "ERGA-188"
+      ]
+    },
+    {
+      "id": "cheirodikai-justice-in-hands-erga",
+      "source": "χειροδίκαι (189); δίκη δ' ἐν χερσί (192)",
+      "translit": "cheirodikai; dikē d' en chersi",
+      "strongs": "LSJ s.vv. χειροδίκης, δίκη, χείρ; West 1978, comm. ad 189, 192; cf. Strong's G1349 (δίκη), G5495 (χείρ)",
+      "lemma": "χειροδίκης; δίκη; χείρ",
+      "partOfSpeech": "Greek compound noun/adjective (189) and the phrase it anticipates (192)",
+      "literal": "'hand-justice men', those whose δίκη is in their χείρ",
+      "standardEnglish": "free renderings in the reference translation (Evelyn-White 1914) at 189 and 192 that do not keep the word 'hands' at both sites",
+      "wohChoice": "189 'men whose justice is in their hands'; 192 'Justice will be in their hands' — the same English words for χείρ and δίκη at both sites. Surface: 189 'fists' becomes 'hands'.",
+      "claim_type": "direct",
+      "rationale": "Χειροδίκαι is a compound of χείρ 'hand' and δίκη 'justice', and three lines later the poet spells it out as δίκη δ' ἐν χερσί 'justice will be in their hands' (192). Rendering both with 'justice' and 'hands' keeps the echo that the Greek builds deliberately, which the draft's 'fists' broke and which the reference translation's freer renderings obscure. 'Hands' is also the literal sense of χείρ; 'fists' was an interpretive sharpening. The decision is lexical and carries no lens.",
+      "appliesTo": [
+        "ERGA-189",
+        "ERGA-192"
+      ]
     }
-  ]
+  ],
+  "revised": "2026-12-14"
 }

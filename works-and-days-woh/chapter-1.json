@@ -7,7 +7,7 @@
   "translation": {
     "track": "translation",
     "version": "1.0.0-rc1",
-    "status": "editor-review",
+    "status": "awaiting-human",
     "scope": "Works and Days 109–201 (the five races): 96 line objects incl. papyrus-only fragments 173a–e; C lacks 120 and 169 (ERGA-169 = alias of ERGA-173a).",
     "sourceText": "Hesiod, Works and Days 109–201 (the five races) — copy text Paris, BnF grec 2771 (C, 10th c.) with papyrus readings where they legibly differ (source-grc-1.json)",
     "sourceLicense": "The ancient text is public domain. This transcription and apparatus: CC0 1.0. Papyrus texts from DCLP (P.Berol. 21107; P.Genav. 94 + P.Berol. 7784): CC BY 3.0, © Digital Corpus of Literary Papyri and LDAB (Trismegistos), credited here.",
@@ -15,15 +15,1027 @@
     "sourceAccessedVia": "data-library/works-and-days-woh/source-grc-1.json (project transcription of C from Gallica images; DCLP papyrus texts; P.Oxy. read from Oxford images)",
     "referenceTranslation": "H. G. Evelyn-White, Hesiod (Loeb, 1914), public domain — orientation only; its Greek differs from the copy text in many places",
     "glossaryVersion": "2.93.0",
-    "overlayGlossary": "works-and-days-woh/_translation-glossary.json v1.0.0 (adopts the Hesiodic conventions of theogony-woh v1.3.0 and the central paradise-by-negation entry by extension)",
+    "overlayGlossary": "works-and-days-woh/_translation-glossary.json v1.0.1 (adopts the Hesiodic conventions of theogony-woh v1.3.0 and the central paradise-by-negation entry by extension)",
     "modelDrafts": [
       "claude-opus-5-5 (translator)",
       "claude-opus-5-5 (editor)"
     ],
-    "reviewer": "pending",
-    "reviewedAt": null,
+    "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+    "reviewedAt": "2026-12-14T13:26:54Z",
     "editorReport": "chapter-1-editor-report.md",
-    "editedAt": "2026-12-14"
+    "editedAt": "2026-12-14",
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+      "reviewedAt": "2026-12-14T13:26:54Z",
+      "verdicts": [
+        {
+          "refId": "ERGA-109",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. μέροψ",
+            "Chantraine, DELG s.v. μέροπες",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "Re-parsed: χρύσεον … γένος μερόπων ἀνθρώπων. 'Mortal men' for the formula is the conventional rendering, and the commentary says that μέροψ is not θνητός. The commentary also records that its meaning is uncertain (the editor's founder item 2 is a matter of house style)."
+        },
+        {
+          "refId": "ERGA-110",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ποιέω"
+          ],
+          "reasoning": "ἀθάνατοι ποίησαν, with the participle phrase ὀλύμπια δώματ' ἔχοντες, rendered exactly. 'Made', not 'created', is the plain sense of ποιέω."
+        },
+        {
+          "refId": "ERGA-111",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἐπί A.II",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "ἐπί + genitive of a ruler = 'in the time of' (LSJ ἐπί A.II). Reading C's ὅ τ' as ὅτ' is harmless: both the papyrus and the sense support it. οὐρανῷ is correctly a common noun here."
+        },
+        {
+          "refId": "ERGA-112",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ὥς τε θεοί … ἔζωον ἀκηδέα θυμὸν ἔχοντες: 'like gods they lived, having a spirit free from care' is literal."
+        },
+        {
+          "refId": "ERGA-113",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "νόσφιν ἄτερ τε πόνων καὶ ὀϊζύος: the redundant 'apart from and without' is kept honestly. The unverified Geneva reading is correctly left as a variant."
+        },
+        {
+          "refId": "ERGA-114",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "γῆρας ἐπῆν … πόδας καὶ χεῖρας ὁμοῖοι: rendered exactly across the line break."
+        },
+        {
+          "refId": "ERGA-115",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "τέρποντ' ἐν θαλίῃσι κακῶν ἔκτοσθεν ἁπάντων: literal and correct."
+        },
+        {
+          "refId": "ERGA-116",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "θνῆσκον … ὥσθ' ὕπνῳ δεδμημένοι: 'died as if overcome by sleep' is correct. C's odd θ' does not affect the sense."
+        },
+        {
+          "refId": "ERGA-117",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ζείδωρος ἄρουρα 'grain-giving ploughland', with καρπὸν ἔφερε: correct."
+        },
+        {
+          "refId": "ERGA-118",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "αὐτομάτη πολλόν τε καὶ ἄφθονον: 'of itself, abundant and unstinted' is exact. ἐθελημοί 'willingly' is correct."
+        },
+        {
+          "refId": "ERGA-119",
+          "status": "revise",
+          "citations": [
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "Iliad 12.283 (Perseus canonical-greekLit tlg0012.tlg001)"
+          ],
+          "reasoning": "The English is correct. ἔργ' ἐνέμοντο = 'dwelt upon their lands' follows the standard construal, and LSJ ἔργον for tilled lands is borne out by Iliad 12.283 ἀνδρῶν πίονα ἔργα, which I verified. But the commentary misquotes the reference translation for the absent line 120: Evelyn-White has 'rich in flocks and loved by the blessed gods', not 'rich in flocks, dear to the blessed gods'. Correct the quotation, or drop the quotation marks."
+        },
+        {
+          "refId": "ERGA-121",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "αὐτὰρ ἐπεί κεν … κατὰ γαῖα κάλυψεν: 'But when the earth covered over this race' is correct. C's κεν (Rzach reports κε/κεν in part of the tradition) does not affect the English."
+        },
+        {
+          "refId": "ERGA-122",
+          "status": "revise",
+          "citations": [
+            "Plato, Cratylus 397e–398a (Burnet OCT via Perseus canonical-greekLit tlg0059.tlg005, checked 2026-12-14)",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "LSJ s.v. δαίμων"
+          ],
+          "reasoning": "The English renders C's τοὶ μὲν δαίμονές εἰσι Διὸς μεγάλου διὰ βουλάς exactly. The commentary's witness statement needs correcting. (1) Rzach shows that C's form of 122–123 is that of the Hesiodic manuscripts as a whole ('libri'). The ἁγνοί/καλέονται/ἀλεξίκακοι form comes from the indirect tradition (Plato, Aristides, Olympiodorus, Theodoretus, Proclus) and was adopted by modern editors. So 'That form is not in C' should read 'That form is in no manuscript of Hesiod'. (2) Plato does not quote 'that form' exactly. Cratylus 398a (Burnet) reads οἱ μὲν δαίμονες ἁγνοὶ ὑποχθόνιοι καλέονται, / ἐσθλοί, ἀλεξίκακοι, φύλακες θνητῶν ἀνθρώπων, with ὑποχθόνιοι 'beneath the earth', not the ἐπιχθόνιοι behind Evelyn-White's 'dwelling on the earth', and 397e has κατὰ μοῖρ' ἐκάλυψεν at 121. Proposed wording: 'Plato quotes a form with ἁγνοί, καλέονται and ἀλεξίκακοι (Cratylus 397e–398a, where his best manuscripts read ὑποχθόνιοι); Evelyn-White's Greek has ἐπιχθόνιοι.' I verified the Evelyn-White quotation 'pure spirits dwelling on the earth'."
+        },
+        {
+          "refId": "ERGA-123",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἐσθλοὶ ἐπιχθόνιοι φύλακες θνητῶν ἀνθρώπων: 'good ones, upon the earth, guardians of mortal men' is exact."
+        },
+        {
+          "refId": "ERGA-124",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "οἵ ῥα φυλάσσουσί τε δίκας καὶ σχέτλια ἔργα: correct. ἔργα = 'deeds' here."
+        },
+        {
+          "refId": "ERGA-125",
+          "status": "approve",
+          "citations": [
+            "Iliad 3.381; Theogony 9; Works and Days 254–255 (Perseus canonical-greekLit, checked 2026-12-14)",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. ἀήρ I"
+          ],
+          "reasoning": "ἠέρα ἑσσάμενοι = 'clothed in mist' (epic ἀήρ). I verified the cited parallels: Iliad 3.381 ἐκάλυψε δ' ἄρ' ἠέρι πολλῇ; Theogony 9 κεκαλυμμέναι ἠέρι πολλῇ. Op. 124–125 recur verbatim at 254–255 (Perseus Op. 252–255). The claim that 'some editors suspect the lines here' holds: Rzach 1902 brackets 124–125."
+        },
+        {
+          "refId": "ERGA-126",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. ἔχω",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "The plural 'they received' is defensible. (a) The singular is itself unconfirmed: it is an open check on a poor image with ε/ο confusion, and Rzach records no ἔσχεν for C. (b) No singular subject is available: the sentence runs τοὶ μέν … δαίμονες … φύλακες … πλουτοδόται, all plural. A singular English verb would require inventing a subject. Reviewer note: the commentary's alternative, 'a collective construction with γένος (121)', is weak. γένος is the object of the temporal clause, and τοὶ μέν intervenes. I recommend dropping it so that the ε/ο explanation stands alone. The C form stays verbatim in the text field."
+        },
+        {
+          "refId": "ERGA-127",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "δεύτερον αὖτε γένος πολὺ χειρότερον μετόπισθεν: exact."
+        },
+        {
+          "refId": "ERGA-128",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἀργύρεον ποίησαν … ὀλύμπια δώματ' ἔχοντες: exact. 'Made' is consistent with the other making verbs."
+        },
+        {
+          "refId": "ERGA-129",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "χρυσέῳ οὔτε φυὴν ἐναλίγκιον οὔτε νόημα: exact."
+        },
+        {
+          "refId": "ERGA-130",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. κεδνός"
+          ],
+          "reasoning": "ἑκατὸν … ἔτεα παρὰ μητέρι κεδνῇ: 'careful mother' is within LSJ κεδνός ('careful, diligent; dear')."
+        },
+        {
+          "refId": "ERGA-131",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἐτρέφετ' ἀτάλλων μέγα νήπιος ᾧ ἐνὶ οἴκῳ: 'was reared, playing, a great simpleton, in his own house' is accurate."
+        },
+        {
+          "refId": "ERGA-132",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "ἀλλ' ὅτ' ἂρ ἡβήσῃ τε καὶ ἥβης μέτρον ἵκοιτο (C's subjunctive is confirmed by Rzach): rendered correctly as a general past temporal clause."
+        },
+        {
+          "refId": "ERGA-133",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "παυρίδιον ζώεσκον ἐπὶ χρόνον ἄλγε' ἔχοντες: exact. The shift from singular παῖς to plural is the Greek's own."
+        },
+        {
+          "refId": "ERGA-134",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. δύναμαι",
+            "LSJ s.v. ὕβρις",
+            "Fisher, Hybris (1992)"
+          ],
+          "reasoning": "I verified the metrical argument by re-scanning the line: ἀφραδί|ῃς ὕβ|ριν γὰρ ἀ|τάσθαλον| οὐκ ἐδύ|ναντο. The fifth foot is οὐκ ἐ-δυ (a dactyl), so the sixth foot must begin -ναν-. With ἐδύνατο the sixth foot would begin with short -να- (υ in δύναμαι is short), which the hexameter does not allow. Rzach confirms that C has ἐδύνατο (others οὔ κε δύναντο), so the slip is C's, whether by a lost nasal or a missed suspension. The plural rendering is right. 'Reckless outrage' for ὕβριν ἀτάσθαλον is accurate."
+        },
+        {
+          "refId": "ERGA-135",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "ἀλλήλων ἀπέχειν, οὐδ' ἀθανάτοις θεραπεύειν: the dative after θεραπεύειν is irregular (the vulgate has the accusative ἀθανάτους), but the English 'serve the immortals' is the same either way."
+        },
+        {
+          "refId": "ERGA-136",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "οὐδ' ἔρδειν μακάρων ἱεροῖς ἐπὶ βωμοῖς: 'make sacrifice on the holy altars of the blessed ones' is exact."
+        },
+        {
+          "refId": "ERGA-137",
+          "status": "flag-for-human",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. ἦθος",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "Theogony 66; Works and Days 67, 78 (Perseus)"
+          ],
+          "reasoning": "Rzach's apparatus is not silent here. It prints ἀνθρώποις κατά as an editor's correction and gives ἀνθρώποισι κατ' as the reading of the manuscripts ('libri'). This is a positive report of κατ' that includes C, so the source's καί stands against a named collation of C, not against silence. If καί is confirmed, the English 'which is right for humans, and customary' is a fair but strained rendering: it turns the noun ἤθεα into a predicate adjective, and no edition construes it this way. If the image shows a κατ' compendium, the line should read 'as is right for humans in their dwellings' (Evelyn-White's sense, κατὰ ἤθεα) or '… according to their ways'. I could not reach the Gallica images (DNS failure), so this needs a human check of the image before sign-off."
+        },
+        {
+          "refId": "ERGA-138",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Ζεὺς Κρονίδης ἔκρυψε χολωσάμενος (C; vulgate χολούμενος): 'hid away in his anger' fits either form. οὕνεκα τιμάς runs on correctly."
+        },
+        {
+          "refId": "ERGA-139",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "οὐκ ἐδίδων μακάρεσσι θεοῖς οἳ Ὄλυμπον ἔχουσιν: Rzach confirms ἐδίδων for C's first hand. The English is exact."
+        },
+        {
+          "refId": "ERGA-140",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Formula as at 121/156: exact."
+        },
+        {
+          "refId": "ERGA-141",
+          "status": "revise",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "Pindar fr. 133 Snell-Maehler (as cited in Rzach ad loc.)"
+          ],
+          "reasoning": "The English 'these, beneath the earth, are called blessed mortals' correctly renders C's nominative θνητοί. The commentary and the apparatus convention frame θνητοί as C departing from the vulgate, and that framing is wrong. Rzach's apparatus gives θνητοί for the bulk of the manuscripts (and Proclus). The dative θνητοῖς, which Evelyn-White's Greek prints and his 'by men' translates, is a modern conjecture that Rzach adopted with reference to Pindar's ἥρωες ἁγνοὶ πρὸς ἀνθρώπων καλεῦνται (fr. 133). Proposed wording: 'C, with most manuscripts, has the nominative θνητοί; the dative θνητοῖς of Rzach's text and Evelyn-White is a conjecture.' Rzach also seems to record a superscript γρ. θεοί in C, which the source should check. The note on ὑπο- (later hand over an erasure) matches Rzach."
+        },
+        {
+          "refId": "ERGA-142",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "δεύτεροι· ἀλλ' ἔμπης τιμὴ καὶ τοῖσιν ὀπηδῇ: 'second in rank; but nonetheless honor attends these too' is exact. ὀπηδῆ/ὀπηδεῖ does not affect the sense."
+        },
+        {
+          "refId": "ERGA-143",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Ζεὺς δὲ πατὴρ τρίτον ἄλλο γένος μερόπων ἀνθρώπων, with ποίησ' (144) brought forward as 'made': an acceptable redistribution across lines."
+        },
+        {
+          "refId": "ERGA-144",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "χάλκειον … οὐκ ἀργυρέῳ οὐδὲν ὁμοῖον: exact."
+        },
+        {
+          "refId": "ERGA-145",
+          "status": "revise",
+          "citations": [
+            "LSJ s.v. μελία",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "West, Works and Days (1978), comm. ad 145"
+          ],
+          "reasoning": "ἐκ μελιᾶν 'from ash-trees' is correct, and the commentary fairly records the Meliai (Theogony 187) and ash-spear readings. The revision concerns the English across 145–146; see 146. Proposed 145: 'from ash-trees, terrible and mighty, who cared for the groaning works of Ares'."
+        },
+        {
+          "refId": "ERGA-146",
+          "status": "revise",
+          "citations": [
+            "LSJ s.v. στονόεις",
+            "LSJ s.v. ὕβρις",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Printing the papyrus ὕβριος over C's ὕβριες follows the copy-text rule and is correctly labelled (P.Berol. 21107). With the genitive, ἔργ' … στονόεντα governs both Ἄρηος and ὕβριος: 'the groaning works of Ares and of outrage'. The current English, '…the works of Ares, / full of groaning, and of outrage', invites the reading 'full of groaning and full of outrage', which is neither witness's construction. Proposed 146: 'and of outrage; nor any bread'. That moves στονόεντα into 145 as 'groaning', a redistribution like the one already made at 143–144."
+        },
+        {
+          "refId": "ERGA-147",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "οὐδέ τι σῖτον ἤσθιον, ἀλλ' ἀδάμαντος ἔχον κρατερόφρονα θυμόν: exact."
+        },
+        {
+          "refId": "ERGA-148",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἄπλατος",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Theogony 151–153 (Perseus)"
+          ],
+          "reasoning": "ἄπλατοι = 'unapproachable' (LSJ ἄπλατος = ἄπλητος). Rzach gives ἄπλατοι for part of the tradition, ἄπλαστοι for the rest. The fill μεγάλη δέ is correctly labelled. Rzach reports C's μεγάλοι τε as a later hand over an erasure and the first hand as probably μεγάλη δέ, so the fill is well founded. I verified the parallels at Theogony 151 (ἄπλαστοι) and 153 (ἄπλητος)."
+        },
+        {
+          "refId": "ERGA-149",
+          "status": "approve",
+          "citations": [
+            "Theogony 152 (Perseus)"
+          ],
+          "reasoning": "ἐξ ὤμων ἐπέφυκον ἐπὶ στιβαροῖσι μέλεσσι, verbatim = Theogony 152 (verified): 'that grew from their shoulders upon their sturdy limbs' is exact."
+        },
+        {
+          "refId": "ERGA-150",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "δέ τε from the papyri: 'Of bronze was their armor, and of bronze their houses' is correct. Rzach and Evelyn-White's Greek already print δέ τε, so this is not a departure from the vulgate."
+        },
+        {
+          "refId": "ERGA-151",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "χαλκῷ δ' εἰργάζοντο· μέλας δ' οὐκ ἔσκε σίδηρος: exact."
+        },
+        {
+          "refId": "ERGA-152",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "χείρεσσιν ὑπὸ σφετέρῃσι δαμέντες: 'overcome by their own hands' is exact."
+        },
+        {
+          "refId": "ERGA-153",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "εὐρώεντα δόμον κρυεροῦ Ἀΐδαο: 'the dank house of chill Hades' is exact. The Hades normalization follows the signed-off convention."
+        },
+        {
+          "refId": "ERGA-154",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "νώνυμοι (C; Rzach's text νώνυμνοι) 'nameless': correct. The concessive ἐκπάγλους περ ἐόντας is rendered correctly."
+        },
+        {
+          "refId": "ERGA-155",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "εἷλε μέλας· λαμπρὸν δ' ἔλιπον φάος ἠελίοιο: exact."
+        },
+        {
+          "refId": "ERGA-156",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Formula: exact."
+        },
+        {
+          "refId": "ERGA-157",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "αὖτις ἔτ' ἄλλο τέταρτον ἐπὶ χθονὶ πουλυβοτείρῃ: exact."
+        },
+        {
+          "refId": "ERGA-158",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Ζεὺς Κρονίδης ποίησε, δικαιότερον καὶ ἄρειον: exact."
+        },
+        {
+          "refId": "ERGA-159",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Iliad 12.23 (Perseus)",
+            "LSJ s.v. θεῖος"
+          ],
+          "reasoning": "θεῖον from the papyrus, confirmed by C's first-hand superscript. Rzach has 'm. eadem superscr.' in C, which I verified. I also verified that Iliad 12.23 reads ἡμιθέων γένος ἀνδρῶν. 'A divine race of men, heroes' is accurate."
+        },
+        {
+          "refId": "ERGA-160",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "C's dative προτέρῃ γενεῇ (Rzach confirms C) is correctly kept against the unverified Geneva nominative. 'In the former generation' is exact."
+        },
+        {
+          "refId": "ERGA-161",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "πόλεμός τε κακὸς καὶ φύλοπις αἰνή: exact."
+        },
+        {
+          "refId": "ERGA-162",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ὑφ' ἑπταπύλῳ Θήβῃ: 'below seven-gated Thebe' is correct for ὑπό + dative. The singular Thebe matches Evelyn-White and the signed-off Theogony convention."
+        },
+        {
+          "refId": "ERGA-163",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ὤλεσε μαρναμένους μήλων ἕνεκ' Οἰδιπόδαο: exact."
+        },
+        {
+          "refId": "ERGA-164",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἐν νήεσσιν ὑπὲρ μέγα λαῖτμα θαλάσσης: exact."
+        },
+        {
+          "refId": "ERGA-165",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἐς Τροίην ἀγαγών: 'it led to Troia' correctly keeps war (πόλεμος) as subject. 'Troia' applies the signed-off normalization rule (Parnassos, Hestia precedents). The cost to reader familiarity is a house-style matter that the editor has already escalated."
+        },
+        {
+          "refId": "ERGA-166",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἔνθ' ἤτοι τοὺς μὲν θανάτου τέλος ἀμφεκάλυψε: exact. The omission in P.Berol. 21107 is stated honestly, per the founder ruling."
+        },
+        {
+          "refId": "ERGA-167",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἦθος I"
+          ],
+          "reasoning": "δίχ' ἀνθρώπων βίοτον καὶ ἤθε' ὀπάσσας: 'abodes' is the Homeric sense of the plural (cf. Iliad 6.511)."
+        },
+        {
+          "refId": "ERGA-168",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Papyrus ἐν πείρασι over C's ἐς πείρατα (Rzach's text and Evelyn-White's Greek also have ἐς πείρατα). Correctly labelled; 'at the ends of the earth' fits the locative."
+        },
+        {
+          "refId": "ERGA-170",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ναίουσιν ἀκηδέα θυμὸν ἔχοντες: exact."
+        },
+        {
+          "refId": "ERGA-171",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἐν μακάρων νήσοισι παρ' Ὠκεανὸν βαθυδίνην: exact. Lower-case 'islands of the blessed' is defensible."
+        },
+        {
+          "refId": "ERGA-172",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ὄλβιοι ἥρωες, τοῖσιν μελιηδέα καρπόν: exact."
+        },
+        {
+          "refId": "ERGA-173",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "τρὶς ἔτεος θάλλοντα φέρει ζείδωρος ἄρουρα: exact. The papyrus split is stated honestly."
+        },
+        {
+          "refId": "ERGA-173a",
+          "status": "approve",
+          "citations": [
+            "DCLP 60068",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Only ]νος ἐν[ survives. ἐν[ is open on the right and very likely the start of ἐν[βασιλεύει] (Rzach 169 ἐμβασιλεύει), so it is correctly not a whole word. '[…]' alone is right."
+        },
+        {
+          "refId": "ERGA-173b",
+          "status": "approve",
+          "citations": [
+            "DCLP 60155",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Whole words only: ἔλυσε and τε, with πατ[ and θε[ left untranslated. 'And' for τε stands in the right place relative to the lost words. Word division in the papyrus is DCLP's editorial division (scriptio continua), and the commentary could say so."
+        },
+        {
+          "refId": "ERGA-173c",
+          "status": "approve",
+          "citations": [
+            "DCLP 60155",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Whole words: τοισι, τιμή, ως. Choosing 'so' to leave ὣς/ὡς open is sound. ]̣ετα and ]χ̣ει are correctly left untranslated. Rzach reports the same letters (ΕΤΑΤΟΙΣΙΤΙΜΗ) for his papyrus B."
+        },
+        {
+          "refId": "ERGA-173d",
+          "status": "approve",
+          "citations": [
+            "DCLP 60155"
+          ],
+          "reasoning": "Only γένος is whole. ]λλο and θηκ[ are correctly not translated, although ἄλλο … θῆκ[ε] is the obvious supplement."
+        },
+        {
+          "refId": "ERGA-173e",
+          "status": "approve",
+          "citations": [
+            "DCLP 60155",
+            "LSJ s.v. γίγνομαι"
+          ],
+          "reasoning": "γεγάασιν (perfect of γίγνομαι) and ἐπί are whole. 'Have been born upon' is correct, and the object is lost."
+        },
+        {
+          "refId": "ERGA-174",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Papyrus ὤφελλον over C's ὤφειλον (Rzach confirms C ὤφειλον and the papyrus ὤφελλον). Unattainable wish: 'Would that I were no longer among the fifth' is correct."
+        },
+        {
+          "refId": "ERGA-175",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἀλλ' ἢ πρόσθε θανεῖν ἢ ἔπειτα γενέσθαι: exact."
+        },
+        {
+          "refId": "ERGA-176",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "νῦν γὰρ δὴ γένος ἐστὶ σιδήρεον: exact. No making verb, as the commentary notes."
+        },
+        {
+          "refId": "ERGA-177",
+          "status": "flag-for-human",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "DCLP 60155 (P.Genav. inv. 94 + P.Berol. 7784)"
+          ],
+          "reasoning": "The English correctly renders C's future παύσονται. But the reason for keeping the papyrus present [π]αύονται as an unverified variant does not hold as stated. Rzach 1902 already reports ΠΑΥΟΝΤΑΙ for his papyrus B. By his own note, B carries 174–180 and comes from the same codex as Nicole's Geneva fragments, so it appears to be the Berlin part, P.Berol. 7784. If so, the present is attested independently of the Geneva images. Under the copy-text rule ('where a 2nd–5th-c. papyrus legibly differs, the papyrus reading is printed'), the text would then print παύονται and the English would read 'never by day do they cease'. Evelyn-White's own Greek is παύονται ('men never rest'). This is a decision about the text at source level, with a semantic consequence (present fact vs prophecy). It needs a human check against the Berlin images, or Rzach's printed page."
+        },
+        {
+          "refId": "ERGA-178",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "φθειρόμενοι· χαλεπὰς δὲ θεοὶ δώσουσι μερίμνας: exact."
+        },
+        {
+          "refId": "ERGA-179",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "ἀλλ' ἔμπης καὶ τοῖσι μεμίξεται ἐσθλὰ κακοῖσι: exact. (Rzach brackets 179–181 as an interpolation; C has the lines, and they are rightly translated.)"
+        },
+        {
+          "refId": "ERGA-180",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Ζεὺς δ' ὀλέσει καὶ τοῦτο γένος μερόπων ἀνθρώπων: exact."
+        },
+        {
+          "refId": "ERGA-181",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. γείνομαι",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "γινόμενοι (C first hand), corrected to γεινόμενοι, which is the papyrus reading. Rzach confirms 'ε m. alia superscr.' The birth sense is the standard reading and the commentary records the alternative. The English is accurate."
+        },
+        {
+          "refId": "ERGA-182",
+          "status": "approve",
+          "citations": [
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "οὐδὲ πατὴρ παίδεσσιν ὁμοίιος: 'be at one with' is a fair rendering of ὁμοίιος in the sense 'like-minded' (Evelyn-White 'agree with')."
+        },
+        {
+          "refId": "ERGA-183",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "οὐδὲ ξεῖνος ξεινοδόκῳ καὶ ἑταῖρος ἑταίρῳ: exact."
+        },
+        {
+          "refId": "ERGA-184",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "οὐδὲ κασίγνητος φίλος ἔσσεται ὡς τὸ πάρος περ: exact."
+        },
+        {
+          "refId": "ERGA-185",
+          "status": "revise",
+          "citations": [
+            "LSJ s.v. γηράσκω",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "αἶψα δὲ γηράσκοντας ἀτιμήσουσι τοκῆας: in the Greek, γηράσκοντας agrees unambiguously with τοκῆας. The English 'they will dishonor their parents as they grow old' lets 'they' be read as the children. Proposed: 'And swiftly they will dishonor their parents as these grow old', or '…their aging parents'. The construal of αἶψα with the verb, not with the participle as in Evelyn-White's 'grow quickly old', is acceptable."
+        },
+        {
+          "refId": "ERGA-186",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "μέμψονται δ' ἄρα τοὺς χαλεποῖσι βάζοντες ἔπεσσι: exact. The P.Oxy. 3223 χαλεποῖς is rightly kept as a variant."
+        },
+        {
+          "refId": "ERGA-187",
+          "status": "revise",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. ὄπις",
+            "Chantraine, DELG s.v. ὄπις",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "The English is correct, and 'watchful regard' for ὄπις stays within LSJ ('regard', 'visitation') and the etymology (*okʷ- 'see', Chantraine). But the witness framing is wrong. Rzach reports οὔτε as the reading of the manuscripts ('libri', Tzetzes, Moschopulus); οὐδέ is the reading of the Aldine edition. Likewise οὐδὲ μέν at line-end is the manuscript reading, and the οὐδέ κεν printed by Rzach and Evelyn-White is Brunck's correction. The commentary should say so rather than present οὔτε as peculiar to C."
+        },
+        {
+          "refId": "ERGA-188",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "γηράντεσσι τοκεῦσιν ἀποθρεπτήρια δοῖεν: 'repay their aged parents the cost of their rearing' is exact."
+        },
+        {
+          "refId": "ERGA-189",
+          "status": "revise",
+          "citations": [
+            "LSJ s.v. χειροδίκης",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "χειροδίκαι: 'men whose justice is in their fists' goes slightly beyond the Greek (χείρ = hand) and breaks the echo with 192 δίκη δ' ἐν χερσί, which is rendered 'Justice will be in their hands'. Proposed: 'men whose justice is in their hands; one will sack another's city.'"
+        },
+        {
+          "refId": "ERGA-190",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "οὐδέ τις εὐόρκου χάρις ἔσσεται οὐδὲ δικαίου: exact. Rzach confirms C's οὐδέ."
+        },
+        {
+          "refId": "ERGA-191",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "κακῶν ῥεκτῆρα καὶ ὕβριν ἀνέρα: 'the man of outrage' keeps the noun ὕβρις."
+        },
+        {
+          "refId": "ERGA-192",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ἀνέρα τιμήσουσι· δίκη δ' ἐν χερσί, καὶ αἰδώς: correct. 'Justice' is capitalized only because it begins a sentence, and αἰδώς is correctly a common noun here."
+        },
+        {
+          "refId": "ERGA-193",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "οὐκ ἔσται· βλάψει δ' ὁ κακὸς τὸν ἀρείονα φῶτα: exact."
+        },
+        {
+          "refId": "ERGA-194",
+          "status": "approve",
+          "citations": [
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "μύθοισι σκολιοῖς ἐνέπων, ἐπὶ δ' ὅρκον ὀμεῖται: 'swear an oath upon them' (= Evelyn-White) is correct."
+        },
+        {
+          "refId": "ERGA-195",
+          "status": "approve",
+          "citations": [
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "ζῆλος δ' ἀνθρώποισιν ὀϊζυροῖσιν ἅπασι: capitalizing Envy follows the reference translation and the personification of 196."
+        },
+        {
+          "refId": "ERGA-196",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "δυσκέλαδος κακόχαρτος ὁμαρτήσει στυγερώπης: the three epithets and 'will keep them company' are exact."
+        },
+        {
+          "refId": "ERGA-197",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "καὶ τότε δὴ πρὸς Ὄλυμπον ἀπὸ χθονὸς εὐρυοδείης: exact."
+        },
+        {
+          "refId": "ERGA-198",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "λευκοῖσιν φαρέεσσι καλυψαμένω χρόα καλόν: the dual participle is rendered correctly with a plural English pronoun."
+        },
+        {
+          "refId": "ERGA-199",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. εἶμι",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "ἴτην is formally an unaugmented past dual of εἶμι, and the commentary is right about this. Rendering it as a future within the prophecy follows Evelyn-White and is noted. 'The two' honestly reflects the dual morphology."
+        },
+        {
+          "refId": "ERGA-200",
+          "status": "approve",
+          "citations": [
+            "Theogony 223 (Perseus)"
+          ],
+          "reasoning": "Αἰδὼς καὶ Νέμεσις transliterated as a pair: consistent with Theogony 223 Nemesis, which I verified. The link to 192 is carried in the commentary."
+        },
+        {
+          "refId": "ERGA-201",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "θνητοῖς ἀνθρώποισι· κακοῦ δ' οὐκ ἔσσεται ἀλκή: exact."
+        }
+      ],
+      "glossaryReview": [
+        {
+          "glossary_id": "copy-text-witness-apparatus-convention-erga",
+          "status": "revise",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "The convention is sound and honestly applied. Two factual characterizations need correcting. (1) wohChoice lists '137 καί, 141 θνητοί, 187 οὔτε' as readings where C departs from the vulgate. Rzach gives θνητοί (141) as the majority manuscript reading and οὔτε (187) as the reading of all manuscripts; the forms they are contrasted with (θνητοῖς, οὐδέ) are a conjecture and the Aldine edition's reading. Only 137 καί is a reading singular to C. (2) 177 is listed among unverified papyrus readings, but Rzach 1902 already reports ΠΑΥΟΝΤΑΙ for his papyrus B (apparently P.Berol. 7784), so that status should be revisited (see ERGA-177)."
+        },
+        {
+          "glossary_id": "papyrus-only-fragments-preserved-words-only-erga",
+          "status": "approve",
+          "citations": [
+            "DCLP 60068, 60155",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "The rule is conservative and correctly applied at 173a–e: only whole words are translated, and ἐν[ at 173a is rightly treated as partial. Suggest adding one sentence: word division in the papyri is the DCLP editors' (scriptio continua), so 'whole word' means whole under that division."
+        },
+        {
+          "glossary_id": "number-anomalies-in-c-rendered-by-sense-erga",
+          "status": "approve",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. δύναμαι"
+          ],
+          "reasoning": "The metrical argument at 134 is sound (sixth foot – ×; δύναμαι has short υ), and Rzach confirms ἐδύνατο for C. At 126 the plural is defensible because the reading is unconfirmed and there is no singular subject. I recommend deleting the 'collective construction with γένος (121)' alternative, which the syntax does not support (τοὶ μέν is the subject)."
+        },
+        {
+          "glossary_id": "meropes-anthropoi-mortal-men-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. μέροψ",
+            "Chantraine, DELG s.v. μέροπες",
+            "Beekes, EDG s.v. μέροψ"
+          ],
+          "reasoning": "Accurate: the meaning of μέροψ is unknown, and the 'dividing the voice' etymology is unproven. The conventional 'mortal men' is honestly disclosed. Whether to mark the formula separately in the English is a house-style question, already with the founder."
+        },
+        {
+          "glossary_id": "genos-genee-race-generation-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. γένος",
+            "LSJ s.v. γενεά",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "'Race' for γένος and 'generation' for γενεή (160) is lexically sound and consistent. Evelyn-White's interchangeable use of the two words is correctly reported (verified: 'a second generation', 'a brazen race')."
+        },
+        {
+          "glossary_id": "poieo-made-races-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ποιέω"
+          ],
+          "reasoning": "'Made' is the plain sense, and the refusal of 'created'/'designed' keeps the lens out of the text. The observation about how the making verbs are distributed is accurate (110, 128, 144, 158; none at 176)."
+        },
+        {
+          "glossary_id": "kronos-golden-race-time-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἐπί",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "ἐπί + genitive of a ruler is temporal (LSJ ἐπί A.II). The ὅ τ'/ὅτ' handling and the common-noun οὐρανῷ are correct."
+        },
+        {
+          "glossary_id": "erga-works-fields-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἔργον",
+            "Iliad 12.283",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "The context-sensitive rendering is justified. ἔργα = tilled lands is supported by Iliad 12.283 ἀνδρῶν πίονα ἔργα, which I verified, and Evelyn-White's 'upon their lands' is correctly quoted."
+        },
+        {
+          "glossary_id": "daimones-spirits-golden-race-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. δαίμων",
+            "Plato, Cratylus 397e–398a (Burnet)",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "'Spirits' matches Evelyn-White (quotation 'pure spirits dwelling on the earth' verified) and THEO-991. The rationale is careful to say that the ἁγνοί form comes from the indirect tradition. Optional precision: that form is in no Hesiod manuscript (Rzach), and Plato's best manuscripts read ἁγνοὶ ὑποχθόνιοι, not ἐπιχθόνιοι."
+        },
+        {
+          "glossary_id": "aer-mist-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἀήρ",
+            "Iliad 3.381",
+            "Theogony 9",
+            "Works and Days 254–255"
+          ],
+          "reasoning": "Epic ἀήρ = mist. Iliad 3.381, Theogony 9 and the 254–255 recurrence are all verified. 'Clothed in mist' adds nothing beyond the Greek."
+        },
+        {
+          "glossary_id": "hybris-outrage-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ὕβρις",
+            "Fisher, Hybris (1992)",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "One English word for ὕβρις is defensible (LSJ; Fisher). The quotations of Evelyn-White's variations are accurate in substance (his wording is 'from sinning and from wronging one another', 'deeds of violence', 'violent dealing')."
+        },
+        {
+          "glossary_id": "makares-blessed-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. μάκαρ",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "Consistent 'blessed' is sound. Optional precision at 141: θνητοί is the majority manuscript reading, and the dative behind Evelyn-White's 'by men' is a conjecture (Rzach)."
+        },
+        {
+          "glossary_id": "ethea-custom-abode-erga",
+          "status": "flag-for-human",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. ἦθος",
+            "Theogony 66; Works and Days 67, 78 (Perseus)"
+          ],
+          "reasoning": "The lexical evidence is real: ἦθος = custom/disposition at Op. 67, 78 and Theog. 66, and 'haunts' at Iliad 6.511 (all checked). But the inferred construal depends on C reading καί. Rzach positively reports κατ' for the manuscripts ('ἀνθρώποισι κατ' libri'), which is stronger than the silence the entry assumes. Until the image is checked for a compendium, the entry should not be ratified. If κατ' is read, withdraw 137 from the entry and revert to the κατ' ἤθεα rendering."
+        },
+        {
+          "glossary_id": "ek-melian-ash-trees-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. μελία",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "Theogony 187"
+          ],
+          "reasoning": "The literal 'from ash-trees' (= Evelyn-White 'sprung from ash-trees', verified) is correct. The alternatives are fairly recorded and the scope relative to meliai-crux-theogony is correctly limited."
+        },
+        {
+          "glossary_id": "aplatoi-unapproachable-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἄπλατος",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Theogony 151–153",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "ἄπλατοι = ἄπλητος. Rzach shows the ἄπλατοι/ἄπλαστοι split in the tradition, and Theogony 151/153 are verified. Evelyn-White's 'fearful men' is correctly quoted."
+        },
+        {
+          "glossary_id": "heroes-hemitheoi-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ἡμίθεος",
+            "Iliad 12.23",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+          ],
+          "reasoning": "Standard renderings. Iliad 12.23 is verified, and the θεῖον witness basis (papyrus plus C's first-hand superscript) is confirmed in Rzach."
+        },
+        {
+          "glossary_id": "iron-race-prophetic-tenses-erga",
+          "status": "flag-for-human",
+          "citations": [
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "LSJ s.v. εἶμι",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "The 199 half is sound: ἴτην is a past dual, and its rendering as a future is disclosed. The 177 half rests on 'the papyrus present is unverified because the Geneva images could not be seen'. But Rzach 1902 reports ΠΑΥΟΝΤΑΙ for his papyrus B, apparently the Berlin part of the same codex, which he says carries 174–180. If confirmed, the copy-text rule would print the present, and the entry's 177 decision would reverse."
+        },
+        {
+          "glossary_id": "geinomenoi-grey-at-birth-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. γείνομαι",
+            "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "The birth sense is supported by the papyrus and the C correction (both confirmed in Rzach). The alternative is fairly recorded, and Evelyn-White's 'at their birth' is verified."
+        },
+        {
+          "glossary_id": "opis-divine-regard-erga",
+          "status": "approve",
+          "citations": [
+            "LSJ s.v. ὄπις",
+            "Chantraine, DELG s.v. ὄπις",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "'Watchful regard' stays within LSJ ('regard'; 'visitation, vengeance'), and the root *okʷ- 'see' supports 'watchful'. Evelyn-White's 'the fear of the gods' is quoted accurately. The witness remark about οὔτε belongs in the corrected copy-text entry (see ERGA-187)."
+        },
+        {
+          "glossary_id": "personified-abstractions-iron-race-erga",
+          "status": "approve",
+          "citations": [
+            "Theogony 223, 384",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14",
+            "LSJ s.v. αἰδώς"
+          ],
+          "reasoning": "Applies the Theogony principle consistently (Nemesis Th. 223 and Zelos Th. 384 verified). Evelyn-White's 'Envy' and 'Aidos and Nemesis' are quoted accurately."
+        },
+        {
+          "glossary_id": "theogony-name-and-title-conventions",
+          "status": "approve",
+          "citations": [
+            "theogony-woh overlay v1.3.0"
+          ],
+          "reasoning": "An unchanged extension of the signed-off convention. Correctly scoped to ERGA refIds."
+        },
+        {
+          "glossary_id": "place-name-greek-forms-block-c-theogony",
+          "status": "approve",
+          "citations": [
+            "theogony-woh overlay v1.3.0",
+            "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+          ],
+          "reasoning": "An unchanged extension. 'Troia' follows the normalization precedent (Parnassos, Hestia), and 'Thebe' matches Evelyn-White (verified: 'seven-gated Thebe')."
+        },
+        {
+          "glossary_id": "dialectal-theonym-normalization-theogony",
+          "status": "approve",
+          "citations": [
+            "theogony-woh overlay v1.3.0",
+            "LSJ s.v. Ἅιδης"
+          ],
+          "reasoning": "Ἀΐδαο → Hades: an unchanged extension."
+        },
+        {
+          "glossary_id": "time-geras-moira-honor-vocabulary-theogony",
+          "status": "approve",
+          "citations": [
+            "theogony-woh overlay v1.3.0",
+            "LSJ s.v. τιμή"
+          ],
+          "reasoning": "An unchanged extension, consistently applied at 126, 138, 142, 185, 192 and 173c."
+        },
+        {
+          "glossary_id": "paradise-by-negation-no-predation-no-illness-no-aging-cross-corpus",
+          "status": "approve",
+          "citations": [
+            "central translation-glossary.json v2.93.0",
+            "LSJ s.v. ἀκηδής"
+          ],
+          "reasoning": "The central entry (v2.93.0) is claim_type direct and prescribes literal rendering of each negation, which 112–116 do. The extension does not change the claim_type."
+        }
+      ],
+      "lens-leakage-flags": [],
+      "lensLeakageNote": "Lens-leakage check performed on all 96 lines. None of the English carries Wheel of Heaven interpretation: ποιέω = 'made' (not created/designed), δαίμονες = 'spirits', ἠέρα ἑσσάμενοι = 'clothed in mist', no Raëlian terminology, and no ambiguity resolved in the lens's favour. Every lens-salient point (makers of races, watchers, heroes) stays in commentary and glossary rationale.",
+      "factChecks": [
+        {
+          "claim": "Evelyn-White wording: 'pure spirits dwelling on the earth', 'wherever they dwell', 'men never rest'",
+          "result": "verified",
+          "source": "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+        },
+        {
+          "claim": "Evelyn-White wording for absent line 120 quoted as 'rich in flocks, dear to the blessed gods'",
+          "result": "fails: actual 'rich in flocks and loved by the blessed gods' (ERGA-119)",
+          "source": "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+        },
+        {
+          "claim": "Other Evelyn-White quotations ('blessed spirits of the underworld by men', 'royal right', 'sprung from ash-trees', 'fearful men', 'deeds of violence', 'violent dealing', 'the fear of the gods', 'praise', 'at their birth', 'seven-gated Thebe')",
+          "result": "verified",
+          "source": "Evelyn-White, Hesiod (Loeb 1914), Project Gutenberg #348, checked 2026-12-14"
+        },
+        {
+          "claim": "Plato, Cratylus 397e–398a quotes Op. 122 with ἁγνοί",
+          "result": "verified in part: 397e quotes 121 (κατὰ μοῖρ' ἐκάλυψεν), 398a reads οἱ μὲν δαίμονες ἁγνοὶ ὑποχθόνιοι καλέονται / ἐσθλοί, ἀλεξίκακοι, φύλακες θνητῶν ἀνθρώπων. ἁγνοί and καλέονται are confirmed, but Plato has ὑποχθόνιοι, not the ἐπιχθόνιοι behind Evelyn-White's 'dwelling on the earth', so 'Plato quotes the passage in that form' is imprecise (ERGA-122)",
+          "source": "Perseus canonical-greekLit tlg0059.tlg005.perseus-grc2 (Burnet)"
+        },
+        {
+          "claim": "Op. 124–125 recur at 254–255",
+          "result": "verified verbatim (252–255: τρὶς γὰρ μύριοι … ἠέρα ἑσσάμενοι, πάντη φοιτῶντες ἐπ' αἶαν)",
+          "source": "Perseus canonical-greekLit tlg0020.tlg002"
+        },
+        {
+          "claim": "Iliad 3.381 (mist hiding a god's protégé) and 12.23 (ἡμιθέων γένος ἀνδρῶν)",
+          "result": "verified: 3.381 ἐκάλυψε δ' ἄρ' ἠέρι πολλῇ; 12.23 καὶ ἡμιθέων γένος ἀνδρῶν",
+          "source": "Perseus canonical-greekLit tlg0012.tlg001"
+        },
+        {
+          "claim": "Theogony 9, 66, 151–153, 223, 384, 991 and Iliad 12.283 as cited in commentary and glossary",
+          "result": "verified",
+          "source": "Perseus canonical-greekLit tlg0020.tlg001, tlg0012.tlg001"
+        },
+        {
+          "claim": "Rzach reports for C: ἐδύνατο (134), ἐδίδων m¹ (139), μεγάλοι τε later hand (148), θεῖον first-hand superscript (159), προτέρηι γενεῆι (160), ὤφειλον (174), γινόμενοι with ε added (181)",
+          "result": "consistent with the Rzach apparatus (OCR text)",
+          "source": "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+        },
+        {
+          "claim": "Rzach silent at 137, at 141 (θνητοί) and at 187 (οὔτε)",
+          "result": "fails: at 137 Rzach positively reports ἀνθρώποισι κατ' for the manuscripts; at 141 θνητοί is the majority manuscript reading and θνητοῖς a conjecture; at 187 οὔτε is the reading of all manuscripts and οὐδέ is the Aldine's",
+          "source": "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+        },
+        {
+          "claim": "177 papyrus present awaits the Geneva images",
+          "result": "new information: Rzach reports ΠΑΥΟΝΤΑΙ for his papyrus B, which carries 174–180 (apparently P.Berol. 7784)",
+          "source": "Rzach, Hesiodi Carmina (Teubner 1902), apparatus ad loc. (archive.org hesiodicarmina00hesigoog, OCR text checked 2026-12-14)"
+        }
+      ],
+      "metricalCheck134": "Sound. ἀφραδί|ῃς ὕβ|ριν γὰρ ἀ|τάσθαλον| οὐκ ἐδύ|ναντο: the fifth foot is a dactyl οὐκ ἐ-δυ, so the sixth must open with a long syllable, and only -ναν- supplies one. ἐδύνατο would give short -να- (υ of δύναμαι is short). The plural is metrically required, and Rzach confirms that C has the singular.",
+      "ruling126": "The plural 'they received' is defensible and is preferred to following C literally: the singular is an unconfirmed reading, and every possible subject is plural. Drop the γένος-collective alternative from the commentary and glossary.",
+      "fragments173": "Confirmed: only whole preserved words are translated at 173a–e (ἔλυσε, τε; τοισι, τιμή, ως; γένος; γεγάασιν, ἐπί). All partials and supplements are untranslated, and 173a's ἐν[ is correctly treated as partial. 'Whole' rests on the DCLP word division.",
+      "escalationReportAdjustments": "Read after my initial verdicts. No verdict changed. The report confirms my independent findings and adds nothing that overturns them. Item 1 (137): the editor treats Rzach as silent, but Rzach's apparatus positively reports κατ'. This strengthens the editor's own recommendation to check the image, and the flag stands. Items 4 and 5 (134, 126): agree. Items 2, 3, 6, 7 and 9 are house-style or structural matters already escalated by the editor; I take no position beyond approving the entries as philologically sound. Item 8 (173c): agree. The open-image-check list for the Geneva images includes 177: per Rzach, that reading should be checkable on the Berlin side of the codex (see ERGA-177).",
+      "summary": "Approve 86 of 96 lines. Revise 8 (119, 122, 141, 187: commentary facts; 145–146, 185, 189: English wording). Flag 2 for human (137 καί vs κατ', 177 papyrus present attested in Rzach). Glossary: 22 approve, 1 revise (copy-text convention), 2 flag-for-human (ethea, prophetic tenses). Zero lens-leakage flags. Status → awaiting-human."
+    }
   },
   "lines": [
     {
@@ -308,7 +1320,7 @@
         "copy-text-witness-apparatus-convention-erga",
         "erga-works-fields-erga"
       ],
-      "commentary": "*Ἔργ' ἐνέμοντο*: *ἔργα* are here 'tilled lands, fields' (LSJ s.v. ἔργον; cf. *Iliad* 12.283), and the middle *ἐνέμοντο* means 'dwelt on, had the use of'. Since the earth bears 'of itself' (117–118), the line does not say that the golden race worked. 'Dwelt upon their lands' follows the standard construal (Evelyn-White). See `erga-works-fields-erga`.\n\nC lacks line 120 of the vulgate ('rich in flocks, dear to the blessed gods' in the reference translation). Nothing is translated for it, and the numbering passes from 119 to 121.",
+      "commentary": "*Ἔργ' ἐνέμοντο*: *ἔργα* are here 'tilled lands, fields' (LSJ s.v. ἔργον; cf. *Iliad* 12.283), and the middle *ἐνέμοντο* means 'dwelt on, had the use of'. Since the earth bears 'of itself' (117–118), the line does not say that the golden race worked. 'Dwelt upon their lands' follows the standard construal (Evelyn-White). See `erga-works-fields-erga`.\n\nC lacks line 120 of the vulgate ('rich in flocks and loved by the blessed gods' in the reference translation). Nothing is translated for it, and the numbering passes from 119 to 121.",
       "notes": {},
       "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
       "attestation_line": "manuscript",
@@ -355,7 +1367,7 @@
         "copy-text-witness-apparatus-convention-erga",
         "daimones-spirits-golden-race-erga"
       ],
-      "commentary": "*Δαίμονες* is rendered 'spirits', with Evelyn-White and with the Theogony translation's 'a divine spirit' for *δαίμονα δῖον* (THEO-991). In Hesiod a *δαίμων* is a divine power of undefined rank, not the later 'demon'; 'spirits' should not be read as 'disembodied souls'. See `daimones-spirits-golden-race-erga`.\n\nWitness: C reads *τοὶ μὲν δαίμονές εἰσι Διὸς μεγάλου διὰ βουλάς*, 'they are spirits, through the counsels of great Zeus', followed at 123 by *ἐσθλοὶ ἐπιχθόνιοι*. The reference translation renders a different form of 122–123, with *ἁγνοί* 'pure' and *καλέονται* 'are called' ('pure spirits dwelling on the earth'); Plato quotes the passage in that form (*Cratylus* 397e–398a). That form is not in C and is not translated.",
+      "commentary": "*Δαίμονες* is rendered 'spirits', with Evelyn-White and with the Theogony translation's 'a divine spirit' for *δαίμονα δῖον* (THEO-991). In Hesiod a *δαίμων* is a divine power of undefined rank, not the later 'demon'; 'spirits' should not be read as 'disembodied souls'. See `daimones-spirits-golden-race-erga`.\n\nWitness: C reads *τοὶ μὲν δαίμονές εἰσι Διὸς μεγάλου διὰ βουλάς*, 'they are spirits, through the counsels of great Zeus', followed at 123 by *ἐσθλοὶ ἐπιχθόνιοι*. This is the form of every Hesiod manuscript (Rzach). Forms with *ἁγνοί* 'pure' are found only in later authors who quote the passage, and they differ from one another. Plato, *Cratylus* 398a, reads *ἁγνοὶ ὑποχθόνιοι καλέονται … ἀλεξίκακοι*. Evelyn-White's 'pure spirits dwelling on the earth' renders such a quoted form, not the manuscripts. None of these forms is translated.",
       "notes": {},
       "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
       "attestation_line": "manuscript"
@@ -426,7 +1438,7 @@
         "time-geras-moira-honor-vocabulary-theogony",
         "number-anomalies-in-c-rendered-by-sense-erga"
       ],
-      "commentary": "C reads *ἔσχεν* (singular) where the vulgate has *ἔσχον* 'they received'. The reading is an open check: the final vowel is open, like *ε*, on a poor microfilm image. Every subject from 122 to 125 is plural, and *ἔσχεν* and *ἔσχον* scan alike. The singular is either an *ε/ο* confusion or a collective construction with *γένος* (121). The English follows the plural sense the context requires: 'this kingly prerogative they received'. See `number-anomalies-in-c-rendered-by-sense-erga`.\n\n*Γέρας βασιλήϊον* 'kingly prerogative' follows the Theogony honour vocabulary (*γέρας* 'prerogative'; Evelyn-White 'royal right').",
+      "commentary": "C reads *ἔσχεν* (singular) where the vulgate has *ἔσχον* 'they received'. The reading is an open check: the final vowel is open, like *ε*, on a poor microfilm image. The subject is the plural *τοὶ μέν* (122), and *ἔσχεν* and *ἔσχον* scan alike, so the singular is best taken as an *ε/ο* confusion. The English follows the plural sense the context requires: 'this kingly prerogative they received'. See `number-anomalies-in-c-rendered-by-sense-erga`.\n\n*Γέρας βασιλήϊον* 'kingly prerogative' follows the Theogony honour vocabulary (*γέρας* 'prerogative'; Evelyn-White 'royal right').",
       "notes": {
         "source": "ἔσχεν read on the image (the final vowel is open, like ε); Rzach is silent, which would imply ἔσχον. Open check."
       },
@@ -621,7 +1633,7 @@
         "copy-text-witness-apparatus-convention-erga",
         "ethea-custom-abode-erga"
       ],
-      "commentary": "C reads *ἣ θέμις ἀνθρώποισι καὶ ἤθεα*, and the image is clear. Rzach reports no variant here, which implies *κατ' ἤθεα* in every manuscript he used, C included. With *κατ'* the clause means 'as is right for humans in their dwellings' (Evelyn-White: 'wherever they dwell') or '… according to their customs'. With C's *καί*, *ἤθεα* must stand beside *θέμις* as a second predicate: 'which is right for humans, and (their) custom'. The English 'and customary' renders that construction.\n\n*Ἦθος* in the sense 'way, custom, disposition' is Hesiodic (*Works and Days* 67, 78; Theogony 66, *ἤθεα κεδνά* 'the goodly ways'), so C's text construes without strain. At 167 the same plural has its Homeric sense 'abodes'. No edition prints *καί* here, so the entry `ethea-custom-abode-erga` is `inferred`. *Κατ'* and *καί* can look alike in minuscule abbreviation, so the image should be checked for a compendium before sign-off.",
+      "commentary": "C plainly writes *ἣ θέμις ἀνθρώποισι καὶ ἤθεα*; an enlarged crop of the image confirms it. Rzach reports *κατ'* for the manuscripts, which is wrong for C. A faint gloss in lighter ink stands above *ἤθεα*, probably *ἔθιμα* 'customs': a later reader took the word in that sense. With *κατ'* the clause means 'as is right for humans in their dwellings' (Evelyn-White: 'wherever they dwell') or '… according to their customs'. With C's *καί*, *ἤθεα* must stand beside *θέμις* as a second predicate: 'which is right for humans, and (their) custom'. The English 'and customary' renders that construction.\n\n*Ἦθος* in the sense 'way, custom, disposition' is Hesiodic (*Works and Days* 67, 78; Theogony 66, *ἤθεα κεδνά* 'the goodly ways'), so C's text construes without strain. At 167 the same plural has its Homeric sense 'abodes'. No edition prints *καί* here, so the entry `ethea-custom-abode-erga` is `inferred`.",
       "notes": {
         "source": "C reads καί ἤθεα; Rzach's apparatus implies κατ' for all manuscripts. The image is clear."
       },
@@ -701,7 +1713,7 @@
         "copy-text-witness-apparatus-convention-erga",
         "makares-blessed-erga"
       ],
-      "commentary": "C has the nominative *θνητοί*: 'these, beneath the earth, are called blessed mortals'. Evelyn-White's 'they are called blessed spirits of the underworld by men' presupposes the dative *θνητοῖς* 'by mortals'. The sense differs: with C, 'mortals' is what the silver race are called; with the dative, it names who calls them so. C's reading scans and construes, so it is translated.\n\nThe prefix *ὑπο-* of *ὑποχθόνιοι* is written by a later hand over an erasure (Rzach). The first hand cannot be read. The later reading is translated; it fits the contrast with the golden race, who are *ἐπιχθόνιοι* 'upon the earth' (123).",
+      "commentary": "C has the nominative *θνητοί*, the reading of most manuscripts: 'these, beneath the earth, are called blessed mortals'. The dative *θνητοῖς* 'by mortals' is a modern conjecture (after Pindar). Rzach prints it, and Evelyn-White translates it ('they are called blessed spirits of the underworld by men'). The sense differs: with the manuscripts, 'mortals' is what the silver race are called; with the conjecture, it names who calls them so. C agrees with the manuscript tradition here, and its reading is translated.\n\nThe prefix *ὑπο-* of *ὑποχθόνιοι* is written by a later hand over an erasure (Rzach). The first hand cannot be read. The later reading is translated; it fits the contrast with the golden race, who are *ἐπιχθόνιοι* 'upon the earth' (123).",
       "notes": {
         "source": "ὑπο- written by a later hand over an erasure (Rzach)."
       },
@@ -800,13 +1812,14 @@
       "text": "ἐκ μελιᾶν· δεινόν τε καὶ ὄβριμον· οἷσιν ἄρηος",
       "translit": "ek melian deinon te kai obrimon hoisin Arēos",
       "i18n": {
-        "en": "from ash-trees, terrible and mighty, who cared for the works of Ares,"
+        "en": "from ash-trees, terrible and mighty, who cared for the groaning works of Ares,"
       },
       "glossaryRefs": [
         "ek-melian-ash-trees-erga",
-        "theogony-name-and-title-conventions"
+        "theogony-name-and-title-conventions",
+        "erga-works-fields-erga"
       ],
-      "commentary": "*Ἐκ μελιᾶν* 'from ash-trees': *μελία* is the ash, and *ἐκ* gives the race's origin (Evelyn-White, 'sprung from ash-trees'). Two other readings exist. One takes the word as the Meliai, the ash-tree nymphs of Theogony 187; the other, a minority view, takes it as 'ash spears', since *μελία* is also the Homeric spear-shaft. The literal rendering does not exclude the nymphs and is kept. The Theogony overlay's `meliai-crux-theogony` rules on a different sentence (Theogony 563) and is not extended. See `ek-melian-ash-trees-erga`.",
+      "commentary": "*Ἐκ μελιᾶν* 'from ash-trees': *μελία* is the ash, and *ἐκ* gives the race's origin (Evelyn-White, 'sprung from ash-trees'). Two other readings exist. One takes the word as the Meliai, the ash-tree nymphs of Theogony 187; the other, a minority view, takes it as 'ash spears', since *μελία* is also the Homeric spear-shaft. The literal rendering does not exclude the nymphs and is kept. The Theogony overlay's `meliai-crux-theogony` rules on a different sentence (Theogony 563) and is not extended. See `ek-melian-ash-trees-erga`.\n\n*Στονόεντα* 'groaning' (146) agrees with *ἔργ'* 'works', so the English places it in this line, 'the groaning works of Ares', and 146 continues 'and of outrage'. See `erga-works-fields-erga`.",
       "notes": {},
       "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
       "attestation_line": "manuscript",
@@ -831,14 +1844,14 @@
       "text": "ἔργ' ἔμελε στονόεντα καὶ ὕβριος· οὐδέ τι σῖτον",
       "translit": "erg' emele stonoenta kai hybrios oude ti siton",
       "i18n": {
-        "en": "full of groaning, and of outrage; nor any bread"
+        "en": "and of outrage; nor any bread"
       },
       "glossaryRefs": [
         "copy-text-witness-apparatus-convention-erga",
         "erga-works-fields-erga",
         "hybris-outrage-erga"
       ],
-      "commentary": "The papyrus P.Berol. 21107 (2nd c. AD) reads the genitive *ὕβριος*. C has the nominative plural *ὕβριες*, which is also what the reference translation renders ('deeds of violence'). The construction differs. With the papyrus, *ἔργ'* governs both genitives: 'the works of Ares … and of outrage'. With C, 'acts of outrage' is a second subject of *ἔμελε*: 'the works of Ares and acts of outrage were their care'. The papyrus is printed under the oldest-witness rule, and the English follows it. On *ὕβρις* 'outrage', see on 134.",
+      "commentary": "The papyrus P.Berol. 21107 (2nd c. AD) reads the genitive *ὕβριος*. C has the nominative plural *ὕβριες*, which is also what the reference translation renders ('deeds of violence'). The construction differs. With the papyrus, *ἔργ'* governs both genitives: 'the works of Ares … and of outrage'. With C, 'acts of outrage' is a second subject of *ἔμελε*: 'the works of Ares and acts of outrage were their care'. The papyrus is printed under the oldest-witness rule, and the English follows it. *Στονόεντα* belongs with *ἔργ'*, so 'groaning' stands with 'works' in 145 and cannot be read with 'outrage'. On *ὕβρις* 'outrage', see on 134.",
       "notes": {},
       "witness_primary": "P.Berol. 21107 (2nd c. AD; DCLP 60068 text, CC BY 3.0) for «ὕβριος»; rest of the line from Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
       "attestation_line": "papyrus-reading-over-manuscript",
@@ -1881,7 +2894,7 @@
         "copy-text-witness-apparatus-convention-erga",
         "iron-race-prophetic-tenses-erga"
       ],
-      "commentary": "C reads the future *παύσονται* 'will they cease'. P.Genav. 94 + P.Berol. 7784 has the present *[π]αύονται* 'they cease', and the reference translation also renders a present ('men never rest'). The difference is real: with the present, the toil of the iron race is a fact of the poet's time; with the future, it is part of the prophecy that runs to 201. The Geneva images could not be seen, so the papyrus reading is unverified and C's future stays in the text. P.Oxy. 3223 does not preserve the verb. See `iron-race-prophetic-tenses-erga`.",
+      "commentary": "C reads the future *παύσονται* 'will they cease'. P.Genav. 94 + P.Berol. 7784 has the present *[π]αύονται* 'they cease', and the reference translation also renders a present ('men never rest'). The difference is real: with the present, the toil of the iron race is a fact of the poet's time; with the future, it is part of the prophecy that runs to 201. Rzach 1902 already reports ΠΑΥΟΝΤΑΙ for his papyrus B, which belongs to the same Geneva–Berlin codex, so the present rests on two independent reports. The Geneva images could not be seen here. C's future stays in the text until the founder rules at sign-off. P.Oxy. 3223 does not preserve the verb. See `iron-race-prophetic-tenses-erga`.",
       "notes": {
         "source": "P.Genav. 94 reads [π]αύονται (C παύσονται); the Geneva images were not reachable, so it stays a variant."
       },
@@ -2132,12 +3145,13 @@
       "text": "αἶψα δὲ γηράσκοντας ἀτιμήσουσι τοκῆας·",
       "translit": "aipsa de gēraskontas atimēsousi tokēas",
       "i18n": {
-        "en": "And swiftly they will dishonor their parents as they grow old;"
+        "en": "And swiftly they will dishonor their aging parents;"
       },
       "glossaryRefs": [
-        "time-geras-moira-honor-vocabulary-theogony"
+        "time-geras-moira-honor-vocabulary-theogony",
+        "geraskontas-tokeas-aging-parents-erga"
       ],
-      "commentary": "",
+      "commentary": "*Γηράσκοντας* agrees with *τοκῆας*: it is the parents who are growing old. 'Their aging parents' makes that unambiguous in English. See `geraskontas-tokeas-aging-parents-erga`.",
       "notes": {},
       "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
       "attestation_line": "manuscript",
@@ -2190,7 +3204,7 @@
         "copy-text-witness-apparatus-convention-erga",
         "opis-divine-regard-erga"
       ],
-      "commentary": "C reads *οὔτε θεῶν ὄπιν εἰδότες*, answered by *οὐδὲ μέν* at the end of the line; the reference text has *οὐδέ* in the first place. P.Oxy. 3223 preserves only *]ε θεων*, which fits either. The correlation does not change the English.\n\n*Ὄπις* is the gods' regard for human conduct, which becomes retribution when it is ignored (LSJ s.v. ὄπις: 'regard', 'visitation, vengeance'). 'Watchful regard' keeps both sides; 'vengeance' would choose one, and Evelyn-White's 'the fear of the gods' moves the sense from the gods to the humans. See `opis-divine-regard-erga`.",
+      "commentary": "C reads *οὔτε θεῶν ὄπιν εἰδότες*, as do all the manuscripts; *οὐδέ*, printed in some later texts, goes back to the Aldine edition. At the end of the line C's *οὐδὲ μέν* is likewise the manuscript reading; *κεν* is Brunck's correction. P.Oxy. 3223 preserves only *]ε θεων*. None of this changes the English.\n\n*Ὄπις* is the gods' regard for human conduct, which becomes retribution when it is ignored (LSJ s.v. ὄπις: 'regard', 'visitation, vengeance'). 'Watchful regard' keeps both sides; 'vengeance' would choose one, and Evelyn-White's 'the fear of the gods' moves the sense from the gods to the humans. See `opis-divine-regard-erga`.",
       "notes": {},
       "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
       "attestation_line": "manuscript",
@@ -2217,7 +3231,9 @@
       "i18n": {
         "en": "repay their aged parents the cost of their rearing;"
       },
-      "glossaryRefs": [],
+      "glossaryRefs": [
+        "geraskontas-tokeas-aging-parents-erga"
+      ],
       "commentary": "",
       "notes": {},
       "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
@@ -2243,10 +3259,12 @@
       "text": "χειροδίκαι· ἕτερος δ' ἑτέρου πόλιν ἐξαλαπάξει·",
       "translit": "cheirodikai heteros d' heterou polin exalapaxei",
       "i18n": {
-        "en": "men whose justice is in their fists; one will sack another's city."
+        "en": "men whose justice is in their hands; one will sack another's city."
       },
-      "glossaryRefs": [],
-      "commentary": "",
+      "glossaryRefs": [
+        "cheirodikai-justice-in-hands-erga"
+      ],
+      "commentary": "*Χειροδίκαι* is a compound of *χείρ* 'hand' and *δίκη* 'justice', and 192 spells it out: *δίκη δ' ἐν χερσί* 'justice will be in their hands'. Both lines use 'justice' and 'hands' so the echo stays visible. See `cheirodikai-justice-in-hands-erga`.",
       "notes": {},
       "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
       "attestation_line": "manuscript",
@@ -2348,7 +3366,8 @@
       },
       "glossaryRefs": [
         "personified-abstractions-iron-race-erga",
-        "time-geras-moira-honor-vocabulary-theogony"
+        "time-geras-moira-honor-vocabulary-theogony",
+        "cheirodikai-justice-in-hands-erga"
       ],
       "commentary": "*Αἰδώς* here is the common noun 'reverence', the restraint that respects others. At 200 the same word names one of the two figures who leave the earth. See `personified-abstractions-iron-race-erga`.",
       "notes": {},

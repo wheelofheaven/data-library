@@ -165,3 +165,39 @@ Added, extensions of reused decisions (same id, `extends` pointer, ERGA refIds o
 - `dialectal-theonym-normalization-theogony` (`direct`): 153
 - `time-geras-moira-honor-vocabulary-theogony` (`direct`): 126, 138, 142, 185, 192, 173c
 - `paradise-by-negation-no-predation-no-illness-no-aging-cross-corpus` (central; `direct`): 112–116
+
+---
+
+## Revisions after review (2026-12-14)
+
+Applied from the Reviewer's revisions. `translation.reviewerReport` is untouched and the status stays `awaiting-human`. The overlay goes from v1.0.0 to **v1.0.1**, as instructed; see the versioning note at the end.
+
+**English changes (each governed by an entry):**
+
+| Line | Before | Now | Entry |
+|---|---|---|---|
+| 145 | …who cared for the works of Ares, | …who cared for the groaning works of Ares, | `erga-works-fields-erga` (modified; 145 added) |
+| 146 | full of groaning, and of outrage; nor any bread | and of outrage; nor any bread | same |
+| 185 | …dishonor their parents as they grow old; | …dishonor their aging parents; | `geraskontas-tokeas-aging-parents-erga` (new) |
+| 189 | men whose justice is in their fists; … | men whose justice is in their hands; … | `cheirodikai-justice-in-hands-erga` (new; also governs 192) |
+
+**Commentary corrections:**
+- **119:** Evelyn-White's wording for the missing line 120 is now quoted correctly: "rich in flocks and loved by the blessed gods".
+- **122:** C's line is the form of every Hesiod manuscript (Rzach). The *ἁγνοί* forms occur only in later authors who quote the passage. Plato, *Cratylus* 398a, reads *ἁγνοὶ ὑποχθόνιοι καλέονται … ἀλεξίκακοι*. The commentary no longer says that Plato quotes the form behind Evelyn-White's "dwelling on the earth".
+- **126:** the collective-*γένος* explanation is dropped, because *τοὶ μέν* is the subject. The English stays "they received".
+- **137:** the reading is now confirmed on the image. C plainly writes *καὶ ἤθεα*, so Rzach's "libri κατ'" is wrong for C. A faint supralinear gloss in lighter ink, probably *ἔθιμα* 'customs', is recorded. The translation and the `inferred` entry are kept, and the request for an image check is removed.
+- **141:** *θνητοί* is the reading of most manuscripts. *θνητοῖς* is a modern conjecture (after Pindar), printed by Rzach and Evelyn-White. C does not depart from the vulgate here.
+- **177:** the text and English are unchanged (future), pending the founder's ruling at sign-off. The commentary adds that Rzach 1902 already reports ΠΑΥΟΝΤΑΙ for his papyrus B, which belongs to the same Geneva–Berlin codex, so the present tense rests on two independent reports.
+- **187:** *οὔτε* is in all manuscripts; *οὐδέ* goes back to the Aldine edition. *οὐδὲ μέν* is the manuscript reading; *κεν* is Brunck's correction.
+- New short notes at 145, 146, 185 and 189 explain the changes in wording.
+
+**Overlay changes:**
+- **`copy-text-witness-apparatus-convention-erga`:** 141 and 187 are removed from the places where C departs from the vulgate. They are now listed as manuscript readings that some editions replace. Only 137 remains as a real departure by C.
+- **Entries corrected to match the above:** `daimones-spirits-golden-race-erga` (122), `makares-blessed-erga` (141), `number-anomalies-in-c-rendered-by-sense-erga` (126), `ethea-custom-abode-erga` (137 image confirmed; claim type still `inferred`), `iron-race-prophetic-tenses-erga` (177).
+- **`erga-works-fields-erga`:** 145 added to `appliesTo`, and the word order for 145–146 is recorded.
+- **Added:** `geraskontas-tokeas-aging-parents-erga` (`direct`; 185, 188) and `cheirodikai-justice-in-hands-erga` (`direct`; 189, 192).
+- Still no speculative entries. The overlay now has 26 `direct` entries and 1 `inferred`.
+
+**Founder items now closed or changed:** item 1 (137) is settled on the image. Item 5 (126) stands, with the reasoning simplified. Item 177 (tense) is added for the founder's ruling at sign-off.
+
+**Versioning note:** this pass adds two entries and changes fields of existing entries. The editor charter would make that a minor bump for the additions and a major bump for the modifications. The overlay is set to 1.0.1 as instructed, since v1.0.0 has not shipped. Raise it to 2.0.0 if the charter's semver rule is to apply to unreleased overlays as well.
