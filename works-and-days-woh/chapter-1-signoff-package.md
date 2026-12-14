@@ -1,7 +1,7 @@
 # Works and Days 109–201 — sign-off package
 
 **Book:** `works-and-days-woh`, chapter 1 (the five races)
-**Status:** `awaiting-human` · **Version:** `1.0.0-rc1` · compiled 2026-12-14
+**Status:** `stable` · **Version:** `1.0.0` · signed off by the founder 2026-12-14 (177 papyrus present printed; δαίμονες = 'spirits'; items 3–7 accepted as recommended) · compiled 2026-12-14
 **Copy text:** Paris, BnF grec 2771 (C, 10th c.), with papyrus readings where legibly preserved (oldest-witness rule, founder rulings 2026-12-14).
 
 ## Summary

@@ -6,8 +6,8 @@
   "title": "Works and Days — the five races, from the golden race to the race of iron (109–201)",
   "translation": {
     "track": "translation",
-    "version": "1.0.0-rc1",
-    "status": "awaiting-human",
+    "version": "1.0.0",
+    "status": "stable",
     "scope": "Works and Days 109–201 (the five races): 96 line objects incl. papyrus-only fragments 173a–e; C lacks 120 and 169 (ERGA-169 = alias of ERGA-173a).",
     "sourceText": "Hesiod, Works and Days 109–201 (the five races) — copy text Paris, BnF grec 2771 (C, 10th c.) with papyrus readings where they legibly differ (source-grc-1.json)",
     "sourceLicense": "The ancient text is public domain. This transcription and apparatus: CC0 1.0. Papyrus texts from DCLP (P.Berol. 21107; P.Genav. 94 + P.Berol. 7784): CC BY 3.0, © Digital Corpus of Literary Papyri and LDAB (Trismegistos), credited here.",
@@ -20,8 +20,8 @@
       "claude-opus-5-5 (translator)",
       "claude-opus-5-5 (editor)"
     ],
-    "reviewer": "claude-opus-5-5 acting as woh-reviewer",
-    "reviewedAt": "2026-12-14T13:26:54Z",
+    "reviewer": "zarazinsfuss",
+    "reviewedAt": "2026-12-14T15:00:00Z",
     "editorReport": "chapter-1-editor-report.md",
     "editedAt": "2026-12-14",
     "reviewerReport": {
@@ -1035,7 +1035,13 @@
       "fragments173": "Confirmed: only whole preserved words are translated at 173a–e (ἔλυσε, τε; τοισι, τιμή, ως; γένος; γεγάασιν, ἐπί). All partials and supplements are untranslated, and 173a's ἐν[ is correctly treated as partial. 'Whole' rests on the DCLP word division.",
       "escalationReportAdjustments": "Read after my initial verdicts. No verdict changed. The report confirms my independent findings and adds nothing that overturns them. Item 1 (137): the editor treats Rzach as silent, but Rzach's apparatus positively reports κατ'. This strengthens the editor's own recommendation to check the image, and the flag stands. Items 4 and 5 (134, 126): agree. Items 2, 3, 6, 7 and 9 are house-style or structural matters already escalated by the editor; I take no position beyond approving the entries as philologically sound. Item 8 (173c): agree. The open-image-check list for the Geneva images includes 177: per Rzach, that reading should be checkable on the Berlin side of the codex (see ERGA-177).",
       "summary": "Approve 86 of 96 lines. Revise 8 (119, 122, 141, 187: commentary facts; 145–146, 185, 189: English wording). Flag 2 for human (137 καί vs κατ', 177 papyrus present attested in Rzach). Glossary: 22 approve, 1 revise (copy-text convention), 2 flag-for-human (ethea, prophetic tenses). Zero lens-leakage flags. Status → awaiting-human."
-    }
+    },
+    "founderRulings": [
+      "2026-12-14: 177 papyrus present παύονται printed",
+      "2026-12-14: δαίμονες = 'spirits'",
+      "2026-12-14: accepted as recommended — 'mortal men' for μερόπων ἀνθρώπων; 'Troia'; 166 noted in commentary only; extension entries keep home ids; overlay 1.0.1",
+      "2026-12-14: 173a–e kept with the split noted; 166 kept from C"
+    ]
   },
   "lines": [
     {
@@ -2885,21 +2891,21 @@
       "refId": "ERGA-177",
       "segment": "iron",
       "segmentLabel": "The iron race",
-      "text": "παύσονται καμάτου καὶ ὀϊζύος· οὐδέ τι νύκτωρ",
-      "translit": "pausontai kamatou kai oizyos oude ti nyktōr",
+      "text": "παύονται καμάτου καὶ ὀϊζύος· οὐδέ τι νύκτωρ",
+      "translit": "pauontai kamatou kai oizyos oude ti nyktōr",
       "i18n": {
-        "en": "will they cease from toil and misery, nor at all by night,"
+        "en": "do they cease from toil and misery, nor at all by night,"
       },
       "glossaryRefs": [
         "copy-text-witness-apparatus-convention-erga",
         "iron-race-prophetic-tenses-erga"
       ],
-      "commentary": "C reads the future *παύσονται* 'will they cease'. P.Genav. 94 + P.Berol. 7784 has the present *[π]αύονται* 'they cease', and the reference translation also renders a present ('men never rest'). The difference is real: with the present, the toil of the iron race is a fact of the poet's time; with the future, it is part of the prophecy that runs to 201. Rzach 1902 already reports ΠΑΥΟΝΤΑΙ for his papyrus B, which belongs to the same Geneva–Berlin codex, so the present rests on two independent reports. The Geneva images could not be seen here. C's future stays in the text until the founder rules at sign-off. P.Oxy. 3223 does not preserve the verb. See `iron-race-prophetic-tenses-erga`.",
+      "commentary": "The text prints the present *παύονται* 'they cease' from the papyrus P.Genav. 94 + P.Berol. 7784 (4th–5th c.), which preserves ]αύονται; Rzach 1902 already reports ΠΑΥΟΝΤΑΙ for his papyrus B, part of the same Geneva–Berlin codex, so the reading rests on two independent reports of it. C (10th c.) has the future *παύσονται* 'will they cease', recorded as a variant. The difference is real: with the present, the toil of the iron race is a fact of the poet's own time; with the future it joins the prophecy that runs from 180 to 201. The reference translation also renders a present ('men never rest'). P.Oxy. 3223 does not preserve the verb. Founder ruling 2026-12-14. See `iron-race-prophetic-tenses-erga`.",
       "notes": {
-        "source": "P.Genav. 94 reads [π]αύονται (C παύσονται); the Geneva images were not reachable, so it stays a variant."
+        "source": "Founder ruling 2026-12-14: the papyrus present παύονται is printed (]αύονται preserved in P.Genav. 94 + P.Berol. 7784; Rzach 1902 independently reports ΠΑΥΟΝΤΑΙ for his papyrus B from the same codex); C's future παύσονται goes to variants."
       },
-      "witness_primary": "Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
-      "attestation_line": "manuscript",
+      "witness_primary": "P.Genav. inv. 94 + P.Berol. 7784 (4th–5th c. AD; DCLP 60155 text, CC BY 3.0) for «παύονται» (π supplied; ]αύονται preserved; also reported by Rzach 1902, papyrus B); rest of the line from Paris, BnF, grec 2771 (C), 10th c. — Gallica ark:/12148/btv1b100772413",
+      "attestation_line": "papyrus-reading-over-manuscript",
       "papyri": [
         {
           "witness": "P.Genav. inv. 94 + P.Berol. 7784 (4th–5th c. AD; DCLP 60155 text, CC BY 3.0)",
@@ -2910,6 +2916,12 @@
           "witness": "P.Oxy. XLV 3223 (2nd c. AD; read from the Oxford image, two readers)",
           "preserved": "[…]α̣τ̣ου κ̣[…]ζυος ουδε τι νυκτωρ",
           "differs_from_C": "none"
+        }
+      ],
+      "variants": [
+        {
+          "witness": "C",
+          "reading": "παύσονται"
         }
       ]
     },
