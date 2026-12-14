@@ -1,10 +1,10 @@
 # Song of Emergence, column I — sign-off package
 
 **Book:** `song-of-emergence-woh`, chapter 1 (KUB 33.120 column I)
-**Status:** `awaiting-human` · **Version:** `1.0.0-rc1` · compiled 2026-12-14
+**Status:** `stable` · **Version:** `1.0.0` · **Provisional** · signed off by the founder 2026-12-14 · compiled 2026-12-14
 **Copy text:** TLHdig Beta 0.4 (Zenodo 24373727, CC BY 4.0; Müller, Prechel, Rieken, Schwemer), labelled; founder rulings 2026-12-14.
 
-**Not ready for stable.** The founder ruled that a Hittitologist must review the chapter before it goes stable. The meanings rest on the Translator's and Editor's knowledge checked only against TLHdig's lemma glosses; no Hittite dictionary (CHD, HW², HED) was reachable.
+**Signed off as Provisional (2026-12-14).** The Hittitologist review is still owed and stays an open check. The meanings rest on the Translator's and Editor's knowledge checked only against TLHdig's lemma glosses; no Hittite dictionary (CHD, HW², HED) was reachable.
 
 ## Summary
 

@@ -6,8 +6,8 @@
   "title": "Song of Emergence, Column I — the former gods, the kings in heaven, and Kumarbi's bite",
   "translation": {
     "track": "translation",
-    "version": "1.0.0-rc1",
-    "status": "awaiting-human",
+    "version": "1.0.0",
+    "status": "stable",
     "sourceText": "Song of Emergence (Kingship in Heaven), CTH 344, tablet A (KBo 52.10+ = KUB 33.120+), obverse column I, 46 lines, all on KUB 33.120 (Bo 2388); TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent); see source-hit-1.json",
     "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 344); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
     "sourceUrl": "https://doi.org/10.5281/zenodo.24373727",
@@ -23,8 +23,8 @@
       "claude-opus-5-5",
       "claude-opus-5-5 (editor)"
     ],
-    "reviewer": "claude-opus-5-5 acting as woh-reviewer",
-    "reviewedAt": "2026-12-14T14:43:35Z",
+    "reviewer": "zarazinsfuss",
+    "reviewedAt": "2026-12-14T16:00:00Z",
     "bracketConvention": "[word] = English standing on signs the edition (TLHdig Beta 0.4 / Rieken et al.) restores inside a break; column I has one witness, so no bracket claims a second manuscript, and each line's note names what is restored and on what basis. Bracketed only where the English depends on the restored signs; in names the bracket sits where the edition's does (Na[ra], Ish[h]ara, [K]um[arbi]). < > and ⟨ ⟩ are not used in the English (in Hittitology they mark scribal omissions). […] = lost and not restored; … = a lost or unread sign or word (TLHdig x, …); (…) = TLHdig's (_), a possible further lost word. Damaged-but-read signs (⸢ ⸣) are translated as ordinary text; corrected signs (!) as corrected; << >> not rendered. ( ) = English supplied for idiom; (?) = sense or reading not secured. Overlay entry `restoration-notation-single-witness-song-of-emergence` (escalated as a founder item; it departs from the letter of the central `lacuna-bracket-convention-sumerian-mesopotamian-project-standard`).",
     "translatorNote": "Translator draft 2026-12-14, the program's first Hittite text. 46 lines in 8 segments (edition §§ 1–8). Line by line (ruling D4): where a clause runs over a line break, small words move to the line where English needs them (Q08). Hittite tenses are kept (Q06). Divine names are given in the Hittite/Hurrian citation form with š and ḫ (Q03); logograms are translated by sense and listed with their Hittite readings in textual_note. notes.official and commentary are empty for the Editor. 'text' repeats 'translit' because the library reader reads 'text' for the original script; all source fields (witness_primary, tlhdigLabel, attestation_line, duplicates, restored, broken, damaged, editionLines, restorations, logograms, tlhdigNotes, flags, ruling_after) are carried over unchanged. No reference English was used (ruling D6). Lexical aid: TLHdig mrp lemma glosses (CC BY 4.0), which are automatic candidate analyses and partly unreliable (e.g. Anu as 'an(u)- (Kraut)'); no Hittite dictionary was consulted directly (Q60).",
     "glossaryNote": "Central glossary 6.5.0 (pinned; read-only for this round). New overlay _translation-glossary.json 1.0.0 (16 entries): 12 book entries (11 direct, 1 inferred, 0 speculative) and 4 extensions attaching EMRG-WOH refIds to central entries without modifying the central file (lacuna-bracket-convention-sumerian-mesopotamian-project-standard, dingir-prefix-prose-drop-convention, digir-sumerian-divine-lexeme-cross-corpus, nibru-nippur-cuneiform-cross-corpus; each with an `extends` pointer). theogony-woh and enuma-elish-woh overlays consulted as precedent (names: Aššur → Ashur; cruxes kept visible; [ ] over ⟨ ⟩), not extended.",
@@ -617,7 +617,8 @@
       "2026-12-14: TLHdig text accepted as copy text, labelled; Column I pilot; no reference English; Hittitologist review required before stable",
       "2026-12-14: F1 — [word] for the edition's restorations in this single-witness text, explained in each line's note; < > not used in the English",
       "2026-12-14: F2 — {d}IM at i 31 rendered 'the Storm-god'",
-      "2026-12-14: names follow the house convention (š→sh, ḫ→h, doubled š once), incl. 'Mount Tasha'"
+      "2026-12-14: names follow the house convention (š→sh, ḫ→h, doubled š once), incl. 'Mount Tasha'",
+      "2026-12-14: signed off by the founder as Provisional; the Hittitologist review, the photo check against the Mainz photographs and the courtesy note to the Mainz portal stay open checks"
     ]
   },
   "segments": [
@@ -2840,5 +2841,6 @@
       ]
     }
   ],
-  "editorial_questions": []
+  "editorial_questions": [],
+  "verificationTier": "provisional"
 }
