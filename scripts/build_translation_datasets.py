@@ -122,6 +122,20 @@ SOURCE_LICENSES = [
      "credit": "Gospel of Thomas, Sahidic Coptic text of Nag Hammadi Codex II,2, ed. Paul C. Dilley, "
                "in the Coptic Scriptorium corpus (thomas-gospel). Licensed under CC BY 4.0 "
                "(https://creativecommons.org/licenses/by/4.0/). Source: https://copticscriptorium.org/"},
+    # DCLP papyrus texts are CC BY 3.0; the bundle carries them under CC BY 4.0
+    # (BY 3.0 allows that with the attribution kept), so one known licence id
+    # serves both hubs.
+    {"match": ("Digital Corpus of Literary Papyri", "CC BY 3.0"), "spdx": "cc-by-4.0",
+     "kaggle": "Attribution 4.0 International (CC BY 4.0)",
+     "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/",
+     "terms": "this attribution",
+     "why": "the `original` column includes papyrus readings taken from DCLP texts (CC BY 3.0)",
+     "provenance": "the project's own transcription of Paris, BnF grec 2771 (10th c.) from the Gallica images (CC0), with papyrus readings from the Digital Corpus of Literary Papyri (CC BY 3.0) and the Oxford P.Oxy. images",
+     "credit": "Papyrus readings from the Digital Corpus of Literary Papyri (DCLP), "
+               "© Digital Corpus of Literary Papyri and LDAB (Trismegistos), licensed under "
+               "CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/): P.Berol. 21107 "
+               "(DCLP 60068) and P.Genav. inv. 94 + P.Berol. 7784 (DCLP 60155). "
+               "Source: https://github.com/papyri/idp.data"},
     {"match": ("CC BY-SA 4.0",), "spdx": "cc-by-sa-4.0", "kaggle": "CC-BY-SA-4.0",
      "name": "CC BY-SA 4.0", "url": "https://creativecommons.org/licenses/by-sa/4.0/",
      "terms": "this attribution, and adaptations of it must be shared under the same licence",
@@ -370,7 +384,7 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
     provenance = meta.get("sourceCitation") or meta.get("versionSource") or ""
     withheld = bool(src_lic and src_lic.get("withhold"))
     if src_lic and not withheld:
-        provenance = f"{orig_name} text: {src_lic['credit']}"
+        provenance = src_lic.get("provenance") or f"{orig_name} text: {src_lic['credit']}"
     langs = "\n".join(f"- {c}" for c in dict.fromkeys(["en"] + ([] if withheld else [orig_lang, *row_langs])) if c)
     pretty = f"{en_title} — Wheel of Heaven Translation"
     has_ref = ref_status == "ok" and n_ref
@@ -447,8 +461,8 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         + "## License & citation\n\n"
         + (f"**The {orig_name} text is not included.** It comes from {src_lic['credit']}, which is "
            "not openly licensed; read it there.\n\n" if withheld else "")
-        + (f"**This dataset is licensed {src_lic['name']}** because the `original` column reproduces "
-           f"a {src_lic['name']} edition. Reuse of that column requires {src_lic['terms']}:\n\n"
+        + (f"**This dataset is licensed {src_lic['name']}** because "
+           + (src_lic.get("why") or f"the `original` column reproduces a {src_lic['name']} edition") + f". Reuse of that column requires {src_lic['terms']}:\n\n"
            f"> {src_lic['credit']}\n\n"
            "The other columns carry no such condition. " if src_lic and not withheld else "")
         + "The Wheel of Heaven layer — source pointing, English translation, per-verse commentary, "
@@ -526,8 +540,10 @@ def kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss, ref_ver, ref_lic, re
         f"**Rows:** {n_rows} (one per verse). **Columns:** ref, chapter, verse, original, "
         f"original_license, original_lang, original_attestation, transliteration, cuneiform, cuneiform_confidence, english (WoH), reference_english, reference_version, "
         f"reference_license, commentary, glossary_refs, witness_primary, witness_secondary, manuscript_rasm.\n\n"
-        + (f"**License: {src_lic['name']}.** The `original` column reproduces a {src_lic['name']} "
-           f"edition; reusing it requires {src_lic['terms']}: {src_lic['credit']}\n\n" if src_lic else "")
+        + (f"**License: {src_lic['name']}.** "
+           + (src_lic["why"][0].upper() + src_lic["why"][1:] if src_lic.get("why")
+              else f"The `original` column reproduces a {src_lic['name']} edition")
+           + f"; reusing it requires {src_lic['terms']}: {src_lic['credit']}\n\n" if src_lic else "")
         + f"**{'Other columns' if src_lic else 'License'}:** the Wheel of Heaven layer (translation, "
         f"commentary, glossary) is CC0-1.0; any "
         f"bundled reference translation is public domain. Documented reading edition + citation "
