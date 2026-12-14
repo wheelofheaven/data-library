@@ -50,7 +50,7 @@ RIGHTS_REVIEW = set()
 
 # Books in the repository but not yet released: the founder requires a
 # specialist review before they go stable and ship a dataset.
-PENDING_REVIEW = {"song-of-emergence-woh"}  # Hittitologist review (ruling 2026-12-14)
+PENDING_REVIEW = set()  # song-of-emergence-woh released Provisional 2026-12-14
 
 
 def discover_books():
@@ -69,7 +69,7 @@ def discover_books():
 
 # ISO-639 code -> human name (for the card).
 LANG_NAME = {"he": "Hebrew", "arc": "Aramaic", "grc": "Ancient Greek",
-             "akk": "Akkadian", "sux": "Sumerian", "ar": "Arabic", "arb": "Arabic",
+             "akk": "Akkadian", "hit": "Hittite", "sux": "Sumerian", "ar": "Arabic", "arb": "Arabic",
              "fa": "Persian", "gez": "Geʿez", "cop": "Coptic", "uga": "Ugaritic",
              "ave": "Avestan", "ja": "Japanese", "vi": "Vietnamese",
              "lzh": "Classical Chinese", "pka": "Ardhamāgadhī Prakrit", "pli": "Pāli", "sa": "Vedic Sanskrit",
@@ -126,6 +126,15 @@ SOURCE_LICENSES = [
      "credit": "Gospel of Thomas, Sahidic Coptic text of Nag Hammadi Codex II,2, ed. Paul C. Dilley, "
                "in the Coptic Scriptorium corpus (thomas-gospel). Licensed under CC BY 4.0 "
                "(https://creativecommons.org/licenses/by/4.0/). Source: https://copticscriptorium.org/"},
+    {"match": ("TLHdig", "CC BY 4.0"), "spdx": "cc-by-4.0",
+     "kaggle": "Attribution 4.0 International (CC BY 4.0)",
+     "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/",
+     "terms": "this attribution",
+     "credit": "Transliteration and cuneiform reading aid from TLHdig Beta 0.4: G. Müller, D. Prechel, "
+               "E. Rieken, D. Schwemer (2026), Thesaurus Linguarum Hethaeorum digitalis, Zenodo, "
+               "doi:10.5281/zenodo.24373727, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); "
+               "text from E. Rieken et al., Mythen der Hethiter (hethiter.net, CTH 344). "
+               "Changes made: markup converted to the house notation."},
     # DCLP papyrus texts are CC BY 3.0; the bundle carries them under CC BY 4.0
     # (BY 3.0 allows that with the attribution kept), so one known licence id
     # serves both hubs.
@@ -366,7 +375,10 @@ def review_status(book_dir, meta):
         last = max((t.get("reviewedAt") or "")[:10] for t in chs)
         n = len(chs)
         return (f"{'all ' + str(n) + ' chapters' if n > 1 else 'the chapter'} approved by editor and "
-                f"reviewer and human-signed-off (latest sign-off {last})")
+                f"reviewer and human-signed-off (latest sign-off {last})"
+                + (f"; verification tier: **{meta['verificationTier']}**"
+                   + (f" ({meta['verificationNote']})" if meta.get("verificationNote") else "")
+                   if meta.get("verificationTier") else ""))
     vs = meta.get("verificationStatus") or ""
     if vs.startswith("human-signed-off"):
         return f"editor + reviewer approved, human-signed-off ({vs.split('human-signed-off-')[-1]})"
