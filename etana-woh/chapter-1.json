@@ -1,0 +1,2557 @@
+{
+  "schemaVersion": 2,
+  "bookCode": "ETANA-WOH",
+  "bookSlug": "etana-woh",
+  "n": 1,
+  "title": "Etana, the Morgan tablet — the gods without a king for the people, and the eagle and Etana",
+  "translation": {
+    "track": "translation",
+    "version": "1.0.0",
+    "status": "stable",
+    "sourceText": "Etana, Old Babylonian version, the Morgan tablet (MLC 1363, Yale Babylonian Collection; CDLI P363405); transliteration by J. Novotny (Oracc cams/etana), unchanged, checked line by line against A. T. Clay's hand copy; see source-akk-1.json",
+    "sourceLicense": "Transliteration: J. Novotny, Oracc cams/etana, released CC0. Hand copy and photographs: A. T. Clay 1922 (public domain). Yale photograph via CDLI (CC0). Scheil 1901 (public domain).",
+    "sourceUrl": "Oracc cams/etana P363405 (CC0); A. T. Clay, Yale Oriental Series Researches V/3 (1922), pl. III and VII; V. Scheil, Recueil de travaux 23 (1901) 18–22",
+    "sourceAccessedVia": "Novotny's transliteration as copy text; Clay 1922 copy and photographs and the Yale photograph for the copy check (recorded in copy_check); Clay 1922 English (ll. 1–14, 44–52) and Scheil 1901 French used for comparison only",
+    "glossaryVersion": "6.5.0",
+    "overlayGlossaryVersion": "1.1.0",
+    "modelDrafts": [
+      "claude-opus-5-5",
+      "claude-opus-5-5 (editor)"
+    ],
+    "reviewer": "zarazinsfuss",
+    "reviewedAt": "2026-12-15T00:00:00Z",
+    "fillConvention": "[…] marks a gap: signs lost, or signs the edition does not read (x, or unread sign-group capitals with no recoverable word). No restorations from Clay, Scheil or the later versions. Damaged-but-readable signs (⸢ ⸣) are translated as ordinary text. Where only an ending is lost after a preserved stem, the stem is translated (Enūma eliš precedent). ⟨ ⟩ marks editorial supply of a scribally omitted sign (r vi 6'). ( ) marks English supplied for idiom only. (?) marks a word whose reading or sense is uncertain. A line end that Clay's copy shows uninscribed but the edition gives as [...] keeps the edition's […], with the observation in the note (r v 14'). Overlay entry `fill-notation-edition-dependent-etana`.",
+    "translatorNote": "Translator draft 2026-12-15. 53 lines in 2 segments. notes.official left empty for the Editor. copy_check and earlier_editions carried over from source-akk-1.json unchanged. No overlay glossary exists for etana-woh. Divine names follow the Atrahasis precedent ('the great Anunna who decree…', 'the Igigi', 'Shamash').",
+    "editorNote": "Editor pass 2026-12-15 (claude-opus-5-5, editor). 21 of 21 editorial questions resolved into overlay entries (etana-woh/_translation-glossary.json 1.0.0) or escalated in chapter-1-editor-report.md. notes.official written on the lines that have a copy observation, an earlier-edition variant, an uncertain reading or a lexical point. English changed on o i 2, o i 5, o i 8 and r vi 2', each governed by an overlay entry. No speculative entries. Status cannot pass editor-review until the Assyriologist review required in _meta.json.",
+    "reviewerReport": {
+      "reviewer": "claude-opus-5-5 acting as woh-reviewer",
+      "reviewedAt": "2026-12-15T12:29:53Z",
+      "verdicts": [
+        {
+          "refId": "ETANA-WOH-OBM:o.i.1",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "rabûtum Anunna šāʾimū šīmtim: plural participle in construct with šīmtim; 'who decree destiny' is exact."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.2",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 19 'mi-li-ik ša ma-a-ta-am', note p. 21",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'mi-li-ik ša', p. 38 'took counsel concerning the land'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 2606 o i 10 'im-tal-li-ku mi-lik-šu-nu' (SB has 'their counsel')"
+          ],
+          "reasoning": "ušbū imlikū milikša mātam: proleptic suffix -ša anticipating mātam; 'took counsel about the land' is accurate and the word-division difference is disclosed."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.3",
+          "status": "revise",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): line 3 attached to the Igigi of line 4 ('les créateurs des régions, les auteurs de la nature, les dieux Igigi étaient hostiles')",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 38 'Builders of the quarters, the authors of nature, / The Igigi, being against the people'",
+            "Foster, Before the Muses, OB Etana (standard reference, not public domain, not checked against the page)"
+          ],
+          "reasoning": "English is a correct rendering of bānû kibrātim šākinū šikittim, but the full stop after line 2 and the dash after line 3 commit the line to apposition with the Igigi of line 4; the plural nominative participles can equally continue the Anunna of lines 1-2. Proposed: add to the note 'Line 3 can describe the Anunna of lines 1-2 or the Igigi of line 4; the English follows Scheil and Clay in joining it to line 4' (or punctuate neutrally)."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.4",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 19 'maḫ(?)-ru', 'étaient hostiles aux hommes'",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'si-ru', p. 38 'being against the people'"
+          ],
+          "reasoning": "ṣīrū ana nišī: 'too lofty for' is an idiomatic rendering of the plural adjective/stative with ana; the 'exalted over' alternative and both older renderings are in the note."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.5",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 19 and note pp. 21-22",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'i-zi-nam', p. 38 'enmity'",
+            "CAD I/J s.v. isinnu (standard reference, not public domain, not checked against the page)"
+          ],
+          "reasoning": "isinnam ... išīmū (G preterite šâmu 'decree') is grammatical; the contextual sense is genuinely open, and the (?) and note say so."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.6",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 19 'e-bi-a-tim', note p. 21",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37, p. 38 'shut up the people in the dwellings'",
+            "CAD A/2 s.v. apâtu (standard reference, not public domain, not checked against the page)"
+          ],
+          "reasoning": "nišū apâtu 'the numerous (teeming) people' is a fixed phrase; 'for' is idiomatic English for the unmarked relation and acceptable."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.7",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 19 'i-na lim-me-tim', note p. 21 on qaṣrat",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37, p. 38 'In that time(?)'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 2606 o i 14 'i-na u₄-mi-šu-ma' (SB 'at that time' supports the edition's ina šiātim)"
+          ],
+          "reasoning": "ina šiātim 'at that (time)' is confirmed in sense by the SB parallel; the 3rd fem. sg. stative kaṣrat with masculine nouns is a real problem and is rightly put to the Assyriologist."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.8",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 19 'as-ni-a-am', note p. 21",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'uk-ni-a-am', p. 38 'sceptre of lapislazuli'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 2606 o i 15 'u₃ GIŠ.GIDRU ⸢NA₄⸣.ZA.GIN₃' (SB 'sceptre of lapis lazuli' supports uqniam)"
+          ],
+          "reasoning": "uqniam is supported by the SB parallel against Scheil's as-ni-a-am; ṣaprat 'inlaid(?)' is properly marked."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.9",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "lā banû ištiniš parakkū: plural stative, 'had not been built'; 'all as one' for ištiniš is acceptable."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.10",
+          "status": "revise",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 si-bi-te ba-bu ud-du-lu, p. 38 'The Sibitu locked the gates against the mighty'",
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 si-bi te-ba pu-ud-du-lu ('les Sept, violents ...'), note p. 22 'les Sept ... sont les Igigi'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 2606 (P394541) o i 17 '{d}se-bet-tum UGU um-ma-ni u₂-di-lu', i 18 'UGU da-ad₂-me u₂-di-lu' (Neo-Assyrian SB parallel: the divine Seven as subject of an active D preterite)",
+            "CAD E s.v. edēlu (D 'to bar, bolt') (standard reference, not public domain, not checked against the page)"
+          ],
+          "reasoning": "The English follows the edition, and ud-du-lu in OB spelling is the D stative uddulū, which fits bābū as subject; approve the rendering. But the note and the glossary rationale ('the grammar decides ... does not fit Clay's The Sibitu locked') omit that the later version, in Novotny's own CC0 corpus, has {d}Sebettu as subject of uddilū 'barred' against the people and the settlements. Proposed: add one sentence to the note citing K 2606 i 17-18 as comparison (not restoration), and soften the glossary rationale from 'decides' to 'favours, in this OB spelling'."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.11",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "A list of four nouns, correctly rendered as in line 7-8."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.12",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 'anciennement comme le firmament'",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 38 'As in former times, before Anu'"
+          ],
+          "reasoning": "qudmiš Anim 'before Anu', šaknū plural stative 'were set down'; correct."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.13",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 'ni-ši ša', relative clause into line 14",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'ni-si-sa', p. 38 'There is no counsel for its people'"
+          ],
+          "reasoning": "ul ibašši mitluku nišīša: 'there was no taking counsel for its people' is accurate; Scheil's division is disclosed."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.14",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 '[šar-]ru-tum i-na ša-ma-i lik-da-am', note p. 22 on likdam",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 '[šar]-ru-tum ... ur-da-am', p. 38 'The kingship has gone down from the heavens'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: MLC 1363 o i 14 '[x]-⸢el⸣-tum'; K 2606 o i 27 'LUGAL-u₂-tu [...]' (kingship appears later in the SB opening, after Ishtar's search, i 20-23)"
+          ],
+          "reasoning": "Re-parsed: urdam is G preterite of warādu + ventive, 'came down (hither)', subject a feminine noun in -tum whose head is lost. The gap is the only rendering the edition supports; the PD restoration needs RU where the edition reads ⸢el⸣. I viewed the copy and the Yale photograph: the copy matches the Editor's description (narrow hatching, then a sign of several verticals), but I cannot adjudicate the sign from the images; leave to the Assyriologist. Not lens leakage and no restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.i.15",
+          "status": "revise",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 2606 (P394541) o i 20-21 '{d}iš-tar re-e₂-a [...] / u₃ LUGAL i-še-eʾ-i [...]', i 22-23 '{d}in-nin-na re-⸢e₂⸣-[...] / u₃ LUGAL i-še-[...]' (SB parallel: Ishtar seeks a shepherd and a king)",
+            "MLC 1363 r vi 4' e-mu-qa₂-am i-šu: the same scribe writes īšu 'had' as i-šu",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'i-si-i', p. 38 'had ....'",
+            "CAD Š/2 s.v. šeʾû 'to seek'; CAD I/J s.v. išû; von Soden GAG §106 (išû preterite īšu) (standard reference, not public domain, not checked against the page)"
+          ],
+          "reasoning": "'Had(?)' rests only on Clay; i-ši-i does not fit the paradigm of išû (3rd sg. īšu, spelled i-šu on this very tablet at r vi 4'), and it does fit the G preterite of šeʾû 'to seek' (išʾi). The NA parallel K 2606 i 20-21 has Ishtar 'seeking' (i-še-eʾ-i) a king. Proposed English: '[…] Ishtar […] sought(?) a king(?).' The note should give the morphology and cite the parallel as comparison only; nothing lost is restored by this change."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.1",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.2",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.3",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.4",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.5",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.6",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.7",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.8",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.9",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.10",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.11",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.12",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20 (col. ii readings, cited in notes)"
+          ],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:o.ii.13",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Column ii line: the edition leaves the words unidentified or broken; the English gives only the secure particles (u, ana, ina) and otherwise a gap, and Scheil's 1901 guesses stay in the note. Copy observations are recorded, not read. No restoration."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.1'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Edition's signs do not yield an identified word; the English is a gap, which is correct under the fill convention. Copy observation recorded in the note, not read."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.2'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Edition's signs do not yield an identified word; the English is a gap, which is correct under the fill convention. Copy observation recorded in the note, not read."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.3'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ṣēru 'steppe(?)' with alternatives noted; nothing restored."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.4'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Edition's signs do not yield an identified word; the English is a gap, which is correct under the fill convention. Copy observation recorded in the note, not read."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.5'",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: Berkshire 7.6 (X000010) r 4' 'ki-i šak-na-ku še-ret-ka' (SB 'how I bear your punishment')"
+          ],
+          "reasoning": "šērtka 'your punishment' matches the SB parallel; the 'sin, guilt' alternative is noted."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.6'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Edition's signs do not yield an identified word; the English is a gap, which is correct under the fill convention. Copy observation recorded in the note, not read."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.7'",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 1547 (P393910) o 8' 'bu-qu-un-šu₂-ma' (SB 'pluck him')"
+          ],
+          "reasoning": "ibqunšu (G preterite baqāmu + -šu, m assimilated) 'he plucked him' is grammatical and the verb recurs in the SB."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.8'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Edition's signs do not yield an identified word; the English is a gap, which is correct under the fill convention. Copy observation recorded in the note, not read."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.9'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Adverb in -iš from paʾāṣu, marked (?); e-⸢ri⸣-[...] read as erû with ending lost, consistent with the fill convention."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.11'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "išpil G preterite šapālu; 'he sank(?)' marked and the subject question noted; the missing 10' is correctly explained as a numbering skip."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.12'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "ūmišamma 'every day', correct; parallels SB 'u₄-me-šam-ma'."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.13'",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: Berkshire 7.6 (X000010) r 3' 'u₄-me-šam-ma im-da-na-ḫa-ra {⸢d}UTU⸣' (SB 'every day he appealed to Shamash')"
+          ],
+          "reasoning": "ṣabat (imperative) fits ṣa-⸢ba⸣-[...]; qātī ṣabat 'take my hand' is idiomatic; the Shamash reading is supported by 15' and by the SB parallel to 12'-13'."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.14'",
+          "status": "flag-for-human",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): pl. III col. V line 41 (reviewer viewed: ia-ti-i then clean, unhatched surface to the edge) and pl. VII reverse photograph (reviewer viewed: halftone too coarse to identify line 41 or to see whether its right half is inscribed)",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: MLC 1363 r v 14' 'ia-ti-i [...]'; Berkshire Museum 7.6 (X000010) r 5' '⸢ia⸣-a-ši TI₈.MUŠEN bul-liṭ-an-ni-ma' (SB parallel continues after 'me' with 'eagle, keep me alive')"
+          ],
+          "reasoning": "yâti 'me' is right, and keeping the edition's […] is right for now. I checked Clay's pl. VII photograph myself as asked: at the plate's halftone resolution the line cannot be isolated, so the photograph neither confirms nor refutes the blank on the copy. The SB parallel shows the later version continuing the line with a verb, which weighs slightly against a complete 'me!' (OB may differ). Proposed note change: replace 'until the reverse can be checked on a photograph' with 'Clay's photograph (pl. VII) was checked and is too coarse to decide; a high-resolution reverse image (CDLI P363405) or collation is needed'. Decision on dropping […] needs the Assyriologist or the founder."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.15'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "pīšu īpu[šam-ma] 'opened his mouth', the epic speech formula; correct."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.16'",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: Berkshire 7.6 (X000010) r 8' 'lem-ne₂-ta-ma kab-ta-ti tu-šam-ri-⸢iṣ⸣' (SB parallel)"
+          ],
+          "reasoning": "lemnēti 'evil things' is right; ⸢kab⸣-[...] is correctly left unidentified (the SB has kabtatī 'my mood/heart'; not to be restored)."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.v.17'",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: Berkshire 7.6 (X000010) o 7' 'an-⸢zil⸣-[x] ša₂ DINGIR.MEŠ' (SB parallel)"
+          ],
+          "reasoning": "anzillam ša i-[...] 'the abomination that […]' is accurate; the gap is kept (the SB has 'of the gods', not restored)."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.1'",
+          "status": "approve",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'ḫa-as-su is-ba-ta-am si-bi-e it ...', p. 38 'Took care; on the seventh'",
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 21 (line not transliterated)"
+          ],
+          "reasoning": "qāssu iṣbatam 'he took his hand' (G preterite + ventive) and sebet ITI.[x] 'seven months' are grammatical; the unstated agent is left unstated."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.2'",
+          "status": "approve",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'u-si-te-ga su-ut-ta-as-su', p. 38 'On the eighth month he proceeded to his hole'",
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 21 'Sa-am-na wa-ar-ḫa-am šam-ši te-ga šu-ut-ta...'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 1547 (P393910) o 8' 'id-di-šu₂ ana šu-ut-ta-ti' and Berkshire 7.6 r 4' 'šu-ut-ta-ti' (šuttatu 'pit' in the SB)"
+          ],
+          "reasoning": "ušētiqa is Š preterite of etēqu with a ventive (-a written without -m); no object suffix, so '(him)' is rightly marked as supplied and 'past(?)' rightly doubtful, with the alternative construal in the note."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.3'",
+          "status": "revise",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 transliteration, p. 38 'The eagle having received food, like a roaring lion / Became strong' (simile attached to line 4')",
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 21 'l'aigle reçut de la nourriture, comme un apport de secours; il reprit force' (simile attached to line 3')"
+          ],
+          "reasoning": "Re-parsed: erû maḫir ukultam (stative, 'the eagle received food') kīma nēšim nāʾiri 'like a roaring lion'; the English is correct. But the note says 'Clay reads the same words', hiding that Clay attaches the simile to 'became strong' (line 4'), which the English's semicolon excludes. Proposed note addition: 'Clay joins the simile to line 4' (like a roaring lion he became strong); the English keeps it with its own line, as Scheil does.'"
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.4'",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 21 'il reprit force'",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 38 'Became strong'"
+          ],
+          "reasoning": "emūqam īšu 'he had strength', G preterite išû (spelled i-šu)."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.5'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Speech formula with ventive and -šu; correct."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.6'",
+          "status": "approve",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): pl. III, circle after a-na and margin note '50° [KU] omitted by scribe' (reviewer viewed); p. 37 'a-na[-ku] u at-ta', p. 38 'I and thou'",
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 21 'ib-ri ... ra-nu a-na ... at-ta'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: Berkshire Museum 7.6 (X000010) o 3' '⸢lu-u⸣ it-ba-ru a-⸢na⸣-[...]' (SB parallel of the formula)"
+          ],
+          "reasoning": "ibrī lū itbarānu: precative lū + 1st pl. stative of itbaru, 'let us be companions'; anāku u atta 'I and you' is the only sense, and ⟨ ⟩ for a scribal omission is standard Assyriological practice. Approve; whether ⟨ ⟩ may appear in the English of an Akkadian book is the founder's call (escalated)."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.7'",
+          "status": "approve",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'lu-ud-di-ik-ma', p. 38 'Command, and when thou hast cured me, I will kill'",
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 21 'ki-bi ...'"
+          ],
+          "reasoning": "Re-parsed: qibiam-ma imperative + ventive; ša tērrišanni G present 2nd sg. of erēšu with -anni 'what you ask of me'; luddikku = lū + iddin + -kum 'let me give you'. The edition's reading is grammatical and Clay's 'I will kill' is correctly reported as superseded."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.8'",
+          "status": "approve",
+          "citations": [],
+          "reasoning": "Speech formula; correct."
+        },
+        {
+          "refId": "ETANA-WOH-OBM:r.vi.9'",
+          "status": "approve",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): pl. III line 53 (reviewer viewed: I, then a hatched break about two signs wide, then signs with a second hatched patch), p. 35 (last column not filled), p. 38 '. covered'",
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 21 'i ... ka-ti-im-ti'",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: VAT 10529 (P369138) o 3' '[x].MEŠ-ia pi-ti kat-ma-ti' (Middle Assyrian parallel: 'my [...]s, open what is hidden')"
+          ],
+          "reasoning": "piti katimti 'open what is hidden' (imperative petî, katimtu) is secure and is paralleled in the MA Assur version. The copy confirms ni falls in a break although the edition prints i-ni-ma unbracketed; 'My eyes(?)' and 'the shade(?)' are properly marked and the English adds no verb. Approve; the note could add the MA parallel as comparison."
+        }
+      ],
+      "glossaryReview": [
+        {
+          "glossary_id": "fill-notation-edition-dependent-etana",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: MLC 1363 transliteration markup",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): pl. III margin note at line 50"
+          ],
+          "reasoning": "Accurate account of how Oracc markup maps to the English; I checked that no lost word is restored anywhere in the 53 lines. The r v 14' clause should be updated to record that Clay pl. VII was checked by the Reviewer and is inconclusive."
+        },
+        {
+          "glossary_id": "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally"
+          ],
+          "reasoning": "Extension only; the mapping of [ ], x, ⸢ ⸣ and ⟨ ⟩ is applied consistently in the English."
+        },
+        {
+          "glossary_id": "dingir-prefix-prose-drop-convention",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: o i 1, r v 15'"
+          ],
+          "reasoning": "Applied correctly; the absence of {d} at r v 13' and with U.DAR at o i 15 is noted where it matters."
+        },
+        {
+          "glossary_id": "sumerian-proper-name-transliteration-convention",
+          "status": "approve",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37 'dAnunnaki (A-Nun-na)'"
+          ],
+          "reasoning": "Anunna follows the tablet's a-nun-na; Shamash, Ishtar, Etana are standard."
+        },
+        {
+          "glossary_id": "anunnaki-igigi-mesopotamian-divine-classes-popular-fringe-acknowledgment-cross-corpus",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 19 'Les grands dieux Anunna ... les dieux Igigi'",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 38"
+          ],
+          "reasoning": "ilū rendered 'gods'; the central entry's lens is not carried into the line notes. Direct is right for the naming convention."
+        },
+        {
+          "glossary_id": "utu-shamash-sun-god-justice-divinity-cross-corpus",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: Berkshire 7.6 (X000010) r 3', 7' (SB: the eagle appeals to {d}UTU, who answers)"
+          ],
+          "reasoning": "The Shamash reading of ša-am-šu at r v 13' is supported by the SB parallel as well as by r v 15'."
+        },
+        {
+          "glossary_id": "edition-readings-against-older-editions-etana",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR)",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates)"
+          ],
+          "reasoning": "Every Scheil and Clay page reference I checked in the OCR (pp. 19-22; pp. 35-38) matches the notes. Several edition readings are independently supported by Novotny's CC0 SB parallels (K 2606 i 14 ina ūmīšuma, i 15 NA₄.ZA.GIN₃)."
+        },
+        {
+          "glossary_id": "prologue-gods-and-insignia-vocabulary-etana",
+          "status": "revise",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 2606 (P394541) o i 17-18 '{d}se-bet-tum UGU um-ma-ni u₂-di-lu / UGU da-ad₂-me u₂-di-lu'",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 38 'The Sibitu locked the gates'",
+            "CAD E s.v. edēlu (standard reference, not public domain, not checked against the page)"
+          ],
+          "reasoning": "Inferred is the right claim type. Two rationale changes: (1) o i 10: replace 'the grammar decides' with 'the OB spelling ud-du-lu (D stative) favours the gates as subject', and record that the SB version (K 2606 i 17-18) has the divine Seven as subject of active uddilū, so Clay's reading has a later-tradition counterpart; (2) note the o i 3 apposition ambiguity (Anunna or Igigi)."
+        },
+        {
+          "glossary_id": "kingship-restoration-not-followed-o-i-14-etana",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR): p. 20",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 37-38",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: o i 14 '[x]-⸢el⸣-tum'; K 2606 o i 27 'LUGAL-u₂-tu'"
+          ],
+          "reasoning": "Direct is right for a decision that follows the edition's signs. Suggest adding that kingship (LUGAL-u₂-tu) does appear later in the SB opening (K 2606 i 27), so the reader sees the motif exists in the tradition but not on this line. The Editor report's statement that the segment id is still 'kingship' is stale: the id is 'council'."
+        },
+        {
+          "glossary_id": "eagle-and-etana-vocabulary-etana",
+          "status": "approve",
+          "citations": [
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 1547 o 8' (buqunšu ... šuttati); Berkshire 7.6 r 4'-8' (šērtka, iāši, lemnēta); VAT 10529 o 3' (pitî katmāti)"
+          ],
+          "reasoning": "Direct is defensible: the r v-vi vocabulary is standard and much of it recurs in Novotny's CC0 SB/MA witnesses, which the rationale could cite. No flight is implied."
+        },
+        {
+          "glossary_id": "cruxes-kept-visible-etana",
+          "status": "revise",
+          "citations": [
+            "MLC 1363 r vi 4' 'i-šu' (same scribe's spelling of īšu)",
+            "J. Novotny, Oracc cams/etana (CC0), transliterations read locally: K 2606 o i 21 'u₃ LUGAL i-še-eʾ-i'",
+            "CAD Š/2 s.v. šeʾû (standard reference, not public domain, not checked against the page)"
+          ],
+          "reasoning": "The o i 15 crux is resolved in the wrong direction: i-ši-i cannot be īšu 'had' (which this tablet spells i-šu) and fits šeʾû 'to seek'; the SB parallel has Ishtar seeking a king. Proposed: 'sought(?)' in the English, with 'had' (Clay) moved to the note."
+        },
+        {
+          "glossary_id": "scope-and-lens-etana",
+          "status": "approve",
+          "citations": [
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates): p. 35 (the closing lines concern the eagle's recovery; flight not on this tablet)"
+          ],
+          "reasoning": "Correct and honest: the tablet stops before the flight; not attaching the ascent entry is right."
+        },
+        {
+          "glossary_id": "lexical-basis-pending-assyriologist-review-etana",
+          "status": "approve",
+          "citations": [
+            "Scheil 1901, RT 23, pp. 19-22 (PD, read in OCR)",
+            "Clay 1922, YOS Researches V/3, pp. 35-38 and pl. III, VII (PD, read in OCR and on the plates)"
+          ],
+          "reasoning": "Honest disclosure. The Reviewer also did not read CAD/AHw pages; every dictionary citation in this report is labelled as not checked against the page."
+        }
+      ],
+      "lens-leakage-flags": [],
+      "summary": {
+        "counts": {
+          "approve": 48,
+          "revise": 4,
+          "flag-for-human": 1
+        },
+        "lensLeakage": "None. Scanned all 53 English lines, notes, titles and segment labels: no Elohim, canon, Raëlian or ancient-astronaut vocabulary; ilū = 'gods'; 'creators' at o i 3 is the dictionary sense of bānû (Scheil 'créateurs', Clay 'Builders').",
+        "restorations": "None found. o i 14 keeps the gap against the PD 'kingship'; o ii keeps gaps against Scheil's 1901 readings; r v 16'-17' and r vi 6' supply nothing beyond the marked ⟨I⟩ (scribal omission, not a break).",
+        "method": "Re-parsed every line from Novotny's transliteration; checked Scheil and Clay readings and page numbers in the OCR; viewed Clay pl. III (lines 10, 14-15, 40-42, 50 margin note, 52-53), Clay pl. VII reverse (col. V lower) and the Yale obverse photograph (lines 9-11, 13-15). Sign identification on the images (o i 10 ta/te, o i 14 ⸢el⸣) was not attempted beyond structure and is left to the Assyriologist. Comparative lines quoted from Novotny's CC0 Oracc corpus (K 2606, K 1547, Berkshire Museum 7.6, VAT 10529) are comparison only, never restoration.",
+        "escalationReportAdjustments": "Escalation report read after the verdicts. No verdict changed. Added information: (1) the report says the segment id is still 'kingship' but the chapter's segment id is already 'council', so that item is stale; (2) the report recommends checking Clay pl. VII for r v 14': done by the Reviewer, inconclusive at halftone resolution, so the r v 14' flag stands; (3) r vi 6' ⟨I⟩ is confirmed philologically and left to the founder as a house-style question.",
+        "founderDecisions": [
+          "r v 14': drop the edition's […] after ia-ti-i or keep it; needs a high-resolution reverse photograph (CDLI P363405) or collation, since Clay pl. VII is inconclusive.",
+          "r vi 6': confirm ⟨I⟩ (scribal-omission mark) in the English of an Akkadian book.",
+          "o i 15: accept 'sought(?)' for 'had(?)' (Reviewer recommendation).",
+          "Whether to cite Novotny's CC0 later-version parallels in the notes (comparison only) at o i 7, 8, 10, 15, r v 5', 13', 14', 16', r vi 9'."
+        ]
+      }
+    },
+    "revisionsAfterReview": [
+      {
+        "refId": "ETANA-WOH-OBM:o.i.15",
+        "change": "English 'had(?)' replaced by 'sought(?)': '[…] Ishtar […] sought(?) a king(?).' Note gives the morphology (i-ši-i = išʾi, G preterite of šeʾû; this tablet spells īšu as i-šu, r vi 4') and the later-version comparison (K 2606 i 20–23).",
+        "ruling": "founder rulings 2026-12-15, 1 (Reviewer revise)",
+        "glossary": [
+          "cruxes-kept-visible-etana",
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:o.i.10",
+        "change": "Note and glossary rationale: the grammar 'favours' the gates (was 'decides'); later-version comparison added (K 2606 i 17–18, the divine Seven as subject of active uddilū). English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 1 and 3 (Reviewer revise)",
+        "glossary": [
+          "prologue-gods-and-insignia-vocabulary-etana",
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:o.i.3",
+        "change": "Note: line 3 may describe the Anunna of lines 1–2 or the Igigi of line 4. Punctuation made neutral: o i 2 now ends with a dash ('… about the land —') and o i 3 begins lower-case ('the creators …'), so the line stands between dashes. Words unchanged.",
+        "ruling": "founder rulings 2026-12-15, 1 (Reviewer revise)",
+        "glossary": [
+          "prologue-gods-and-insignia-vocabulary-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:o.i.2",
+        "change": "Final full stop replaced by a dash, as part of the o i 3 revision. Words unchanged.",
+        "ruling": "founder rulings 2026-12-15, 1",
+        "glossary": [
+          "prologue-gods-and-insignia-vocabulary-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:r.vi.3'",
+        "change": "Note: Clay attaches 'like a roaring lion' to 'became strong' (r vi 4'); Scheil and the English keep it with line 3'. English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 1 (Reviewer revise)",
+        "glossary": [
+          "edition-readings-against-older-editions-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:r.v.14'",
+        "change": "Gap kept. Note: Clay's copy shows clean surface; Clay pl. VII photograph checked and too coarse to decide; later Berkshire fragment continues the line (comparison only). Open check: high-resolution photograph of the reverse (CDLI P363405) or collation.",
+        "ruling": "founder rulings 2026-12-15, 2 (Reviewer flag-for-human)",
+        "glossary": [
+          "fill-notation-edition-dependent-etana",
+          "cruxes-kept-visible-etana",
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:o.i.7",
+        "change": "Later-version comparison added to the note (K 2606 i 14). English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 3",
+        "glossary": [
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:o.i.8",
+        "change": "Later-version comparison added to the note (K 2606 i 15). English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 3",
+        "glossary": [
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:r.v.5'",
+        "change": "Later-version comparison added to the note (Berkshire Museum 7.6 r 4'). English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 3",
+        "glossary": [
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:r.v.13'",
+        "change": "Later-version comparison added to the note (Berkshire Museum 7.6 r 3', r 11'). English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 3",
+        "glossary": [
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:r.v.16'",
+        "change": "Later-version comparison added to the note (Berkshire Museum 7.6 r 8'). English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 3",
+        "glossary": [
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:r.vi.9'",
+        "change": "Later-version comparison added to the note (VAT 10529 o 3'). English unchanged.",
+        "ruling": "founder rulings 2026-12-15, 3",
+        "glossary": [
+          "later-versions-comparison-only-etana"
+        ]
+      },
+      {
+        "refId": "ETANA-WOH-OBM:r.vi.6'",
+        "change": "None: ⟨I⟩ kept.",
+        "ruling": "founder rulings 2026-12-15, 4 (tier Provisional)",
+        "glossary": [
+          "fill-notation-edition-dependent-etana"
+        ]
+      },
+      {
+        "refId": "(reviewerReport.glossaryReview)",
+        "change": "Repaired one Reviewer citation on utu-shamash-sun-god-justice-divinity-cross-corpus that a string-formatting bug had filled with a 72 KB dump of the chapter in place of '{d}UTU'; restored to '… (SB: the eagle appeals to {d}UTU, who answers)'. No verdict or reasoning changed.",
+        "ruling": "editorial repair",
+        "glossary": []
+      }
+    ],
+    "signoffNote": "Founder sign-off 2026-12-15 (Provisional tier): Morgan tablet (MLC 1363) only; Novotny/Oracc CC0 transliteration checked on Clay 1922; r v 14′ gap kept; later versions cited as comparison only; Assyriologist review pending."
+  },
+  "segments": [
+    {
+      "id": "council",
+      "label": "Obverse i–ii: the gods take counsel; no king is set over the people; something comes down from heaven",
+      "preceding_lacuna": null,
+      "lines": [
+        {
+          "n": 1,
+          "refId": "ETANA-WOH-OBM:o.i.1",
+          "label": "o i 1",
+          "clay_line": 1,
+          "translit": "ra-bu-tum {d}a-nun-na ša-i-mu ši-im-tim",
+          "cuneiform": null,
+          "i18n": {
+            "en": "The great Anunna, who decree destiny,"
+          },
+          "notes": {
+            "official": "The Anunna (written {d}a-nun-na, with the divine determinative) are the great gods 'who decree destiny' (*šāʾimū šīmtim*); the name is also spelled Anunnaki. Scheil and Clay read the line as the edition does. Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "anunnaki-igigi-mesopotamian-divine-classes-popular-fringe-acknowledgment-cross-corpus",
+            "dingir-prefix-prose-drop-convention",
+            "fill-notation-edition-dependent-etana",
+            "sumerian-proper-name-transliteration-convention",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 1 — Old Babylonian; Clay 1922 pl. III line 1",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 2,
+          "refId": "ETANA-WOH-OBM:o.i.2",
+          "label": "o i 2",
+          "clay_line": 2,
+          "translit": "uš-bu im-li-ku mi-li-ik-ša ma-a-ta-am",
+          "cuneiform": null,
+          "i18n": {
+            "en": "sat down and took counsel about the land —"
+          },
+          "notes": {
+            "official": "The edition divides mi-li-ik-ša, *milikša* 'its counsel': the suffix -ša (feminine) points forward to *mātam* 'the land', so the phrase means 'counsel about the land'. Scheil and Clay read the same signs but divided them *milik ša mātam*, 'the counsel that (concerns) the land' (Scheil 'tinrent conseil au sujet de la terre'; Clay 'took counsel concerning the land'). Only the word division differs, and the sense is close. Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 2 — Old Babylonian; Clay 1922 pl. III line 2",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 19: 'mi-li-ik ša ma-a-ta-am' (milik + relative ša; note p. 21); Clay 1922 (YOS Researches V-3) p. 37: 'mi-li-ik ša ma-a-ta-am'. Edition: mi-li-ik-ša (word division)."
+          ]
+        },
+        {
+          "n": 3,
+          "refId": "ETANA-WOH-OBM:o.i.3",
+          "label": "o i 3",
+          "clay_line": 3,
+          "translit": "ba-nu ki-ib-ra-tim ša-ki-nu ši-ki-it-tim",
+          "cuneiform": null,
+          "i18n": {
+            "en": "the creators of the world regions, who set in place (their) form —"
+          },
+          "notes": {
+            "official": "*bānû kibrātim* 'the creators of the world regions'; *šikittu* is 'form, shape, the way a thing is made'. Scheil and Clay rendered *šākinū šikittim* 'the authors of nature'. The '(their)' is English supplied for idiom.\n\nLine 3 can describe the Anunna of lines 1–2 or the Igigi of line 4: the plural participles *bānû* and *šākinū* fit either. Scheil ('les créateurs des régions, les auteurs de la nature, les dieux Igigi …') and Clay ('Builders of the quarters, the authors of nature, / The Igigi …') join it to line 4. The English sets the line between dashes so that both readings stay open."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 3 — Old Babylonian; Clay 1922 pl. III line 3",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 4,
+          "refId": "ETANA-WOH-OBM:o.i.4",
+          "label": "o i 4",
+          "clay_line": 4,
+          "translit": "ṣi-ru a-na ni-ši i-lu i-gi₄-gu",
+          "cuneiform": null,
+          "i18n": {
+            "en": "the gods, the Igigi, were too lofty for the people;"
+          },
+          "notes": {
+            "official": "The edition reads ṣi-ru, *ṣīrū* 'exalted, lofty'; with *ana nišī* it is taken as 'too lofty for the people' ('exalted over the people' is also possible). Clay reads ṣi-ru too, but translates 'The Igigi, being against the people', to suit his reading of line 5. Scheil read maḫ(?)-ru and translated 'étaient hostiles aux hommes' ('were hostile to men'). Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "anunnaki-igigi-mesopotamian-divine-classes-popular-fringe-acknowledgment-cross-corpus",
+            "fill-notation-edition-dependent-etana",
+            "sumerian-proper-name-transliteration-convention",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 4 — Old Babylonian; Clay 1922 pl. III line 4",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 19: 'maḫ(?)-ru a-na ni-ši' ('étaient hostiles aux hommes') for edition ṣi-ru; Clay p. 37 agrees with the edition (ṣi-ru)."
+          ]
+        },
+        {
+          "n": 5,
+          "refId": "ETANA-WOH-OBM:o.i.5",
+          "label": "o i 5",
+          "clay_line": 5,
+          "translit": "i-si₂-nam a-na ni-ši i-ši-mu",
+          "cuneiform": null,
+          "i18n": {
+            "en": "they decreed a festival(?) for the people."
+          },
+          "notes": {
+            "official": "The edition reads i-si₂-nam, *isinnam* 'festival'. The signs are not in doubt: Scheil and Clay transliterated the same signs as i-zi-nam (zi and si₂ are values of one sign) and took the word differently. Clay translated 'Determined upon enmity for the people'. Scheil (pp. 21–22) rejected 'fête cultuelle' as unsuited to the hostility he saw in line 4, and translated 'le désordre (?)'. The edition's word is kept. 'Festival' is marked (?) because its sense in this context is not settled. Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 5 — Old Babylonian; Clay 1922 pl. III line 5",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 19: 'i-zi-nam' (note pp. 21-22 rejects isinnam 'fête cultuelle'); Clay 1922 (YOS Researches V-3) p. 37: 'i-zi-nam', translated 'enmity' (p. 38). Edition: i-si₂-nam."
+          ]
+        },
+        {
+          "n": 6,
+          "refId": "ETANA-WOH-OBM:o.i.6",
+          "label": "o i 6",
+          "clay_line": 6,
+          "translit": "šar-ra-am la iš-ku-nu ka-lu ni-ši e-pi₂-a-tim",
+          "cuneiform": null,
+          "i18n": {
+            "en": "They had not set up a king for all the teeming people."
+          },
+          "notes": {
+            "official": "The edition reads e-pi₂-a-tim, *apâtim*, as in *nišū apâtu* 'the teeming (numerous) people'. Scheil and Clay read the same signs as e-bi-a-tim (pi₂ is a value of the sign bi) and took it as 'dwellings': Clay 'they shut up the people in the dwellings', Scheil 'des hommes habitant des maisons'. Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 6 — Old Babylonian; Clay 1922 pl. III line 6",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 19 and Clay 1922 (YOS Researches V-3) p. 37: 'e-bi-a-tim' (Clay: 'shut up the people in the dwellings'; Scheil: 'habitant des maisons'). Edition: e-pi₂-a-tim."
+          ]
+        },
+        {
+          "n": 7,
+          "refId": "ETANA-WOH-OBM:o.i.7",
+          "label": "o i 7",
+          "clay_line": 7,
+          "translit": "i-na ši-a₃-tim la ka-aṣ-ra-at ku-ub-šum me-a-nu",
+          "cuneiform": null,
+          "i18n": {
+            "en": "At that time no headdress, (no) tiara had been bound on,"
+          },
+          "notes": {
+            "official": "The edition reads i-na ši-a₃-tim, *ina šiātim* 'at that (time)'. Scheil and Clay read i-na lim-me-tim (ši and lim are values of the same first sign): Clay 'In that time(?)', Scheil 'dans un district' (he also suggests si-pi-tim, 'place of judgement'). Clay's copy agrees with the edition. *kubšum* and *mēanu* are two kinds of royal headdress, rendered 'headdress' and 'tiara'.\n\n*For the Assyriologist.* The stative *kaṣrat* is feminine singular. Scheil took the people of line 6 as its subject ('no one … had put on tiara and diadem'); the English takes the headdress as the subject.\n\n*Later versions (comparison only).* The later Nineveh version opens the corresponding passage with i-na u₄-mi-šu-ma, *ina ūmīšuma* 'at that time' (K 2606 i 14, Novotny, Oracc, CC0), which agrees in sense with the edition's *ina šiātim*. Nothing is taken from it."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 7 — Old Babylonian; Clay 1922 pl. III line 7",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 19: 'i-na lim-me-tim' ('dans un district'); Clay 1922 (YOS Researches V-3) p. 37: 'i-na lim-me-tim' ('In that time(?)'). Edition: i-na ši-a₃-tim."
+          ]
+        },
+        {
+          "n": 8,
+          "refId": "ETANA-WOH-OBM:o.i.8",
+          "label": "o i 8",
+          "clay_line": 8,
+          "translit": "u₃ ḫa-aṭ-ṭu₃-um uq-ni-a-am la ṣa-ap-ra-at",
+          "cuneiform": null,
+          "i18n": {
+            "en": "and the sceptre had not been inlaid(?) with lapis lazuli;"
+          },
+          "notes": {
+            "official": "The edition reads uq-ni-a-am, *uqniam* 'with lapis lazuli'; Clay (uk-ni-a-am) agrees. Scheil read as-ni-a-am, a second kind of staff, and rejected 'lapis'. *ṣaprat* is marked (?): 'inlaid' is the sense taken here. Scheil ('n'a tenu') and Clay ('had not been possessed', reading sa-ab-ra-at) took the verb as 'held'. Clay's copy agrees with the edition.\n\n*Later versions (comparison only).* The later Nineveh version has u₃ GIŠ.GIDRU ⸢NA₄⸣.ZA.GIN₃, 'and the sceptre of lapis lazuli' (K 2606 i 15, Novotny, Oracc, CC0), which agrees with the edition's *uqniam* against Scheil's as-ni-a-am. The rest of that line is lost, so it does not decide the verb *ṣaprat*."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 8 — Old Babylonian; Clay 1922 pl. III line 8",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 19: 'u ḫa-at-tu-um as-ni-a-am la sa-ap-ra-at' (as-ni-a-am for edition uq-ni-a-am 'lapis lazuli'); Clay p. 37 'uk-ni-a-am' agrees with the edition."
+          ]
+        },
+        {
+          "n": 9,
+          "refId": "ETANA-WOH-OBM:o.i.9",
+          "label": "o i 9",
+          "clay_line": 9,
+          "translit": "la ba-nu-u₂ iš-ti-ni-iš pa-ra-ak-ku",
+          "cuneiform": null,
+          "i18n": {
+            "en": "the daises, all as one, had not been built;"
+          },
+          "notes": {
+            "official": "*parakku* is the raised dais of a throne or a shrine (Scheil 'trône', Clay 'shrine'); *ištiniš* 'together, all alike'. No reading differs."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 9 — Old Babylonian; Clay 1922 pl. III line 9",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 10,
+          "refId": "ETANA-WOH-OBM:o.i.10",
+          "label": "o i 10",
+          "clay_line": 10,
+          "translit": "se-be₂-ta ba-bu ud-du-lu e-lu da-ap-nim",
+          "cuneiform": null,
+          "i18n": {
+            "en": "the seven gates were bolted against the mighty one."
+          },
+          "notes": {
+            "official": "The edition reads se-be₂-ta ba-bu ud-du-lu, *sebetta bābū uddulū* 'the seven gates were bolted'. In this Old Babylonian spelling ud-du-lu is most naturally the plural D stative *uddulū* ('were bolted'), so the grammar favours the gates as subject; Clay's 'The Sibitu locked' needs an active verb. Clay read the first signs as a name, si-bi-te, and translated 'The Sibitu locked the gates against the mighty'. Scheil divided si-bi te-ba pu-ud-du-lu and read a list of epithets: 'les Sept, violents, éminents, sublimes, puissants'. Where the edition has ta, both earlier editors read te. Clay's copy agrees with the edition. *eli dapnim* is taken as 'against the mighty one' (*dapnu* 'aggressive, martial'); 'against the aggressor' is also possible.\n\n*Later versions (comparison only).* The later Nineveh version has the divine Seven as subject of an active verb: {d}se-bet-tum UGU um-ma-ni u₂-di-⸢lu⸣ […] / UGU da-ad₂-me u₂-di-lu […], 'the Seven barred […] against the people, barred […] against the settlements' (K 2606 i 17–18, Novotny, Oracc, CC0). Clay's reading therefore has a counterpart in the later tradition. The Morgan tablet writes no divine determinative and has *bābū* 'gates', and the English keeps the edition's reading."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 10 — Old Babylonian; Clay 1922 pl. III line 10",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'si-bi te-ba pu-ud-du-lu e-lu da-ap-nim' ('les Sept, violents, éminents ...'); Clay 1922 (YOS Researches V-3) p. 37: 'si-bi-te ba-bu ud-du-lu' ('The Sibitu locked the gates against the mighty'). Edition: se-be₂-ta ba-bu ud-du-lu."
+          ]
+        },
+        {
+          "n": 11,
+          "refId": "ETANA-WOH-OBM:o.i.11",
+          "label": "o i 11",
+          "clay_line": 11,
+          "translit": "ḫa-aṭ-ṭu₃-um me-a-nu-um ku-ub-šum u₃ ši-bi-ir-ru",
+          "cuneiform": null,
+          "i18n": {
+            "en": "Sceptre, tiara, headdress and staff"
+          },
+          "notes": {
+            "official": "The insignia of lines 7–8 are listed again: *ḫaṭṭu* 'sceptre', *mēanu* 'tiara', *kubšu* 'headdress', *šibirru* 'staff'."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 11 — Old Babylonian; Clay 1922 pl. III line 11",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 12,
+          "refId": "ETANA-WOH-OBM:o.i.12",
+          "label": "o i 12",
+          "clay_line": 12,
+          "translit": "qu₂-ud-mi-iš a-ni-im i-na ša-ma-i ša-ak-nu",
+          "cuneiform": null,
+          "i18n": {
+            "en": "were set down before Anu in heaven."
+          },
+          "notes": {
+            "official": "*qudmiš Anim* 'before Anu'. Clay renders 'As in former times, before Anu'; Scheil read the same signs and translated 'anciennement comme le firmament'."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 12 — Old Babylonian; Clay 1922 pl. III line 12",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 13,
+          "refId": "ETANA-WOH-OBM:o.i.13",
+          "label": "o i 13",
+          "clay_line": 13,
+          "translit": "u₂-ul i-ba-aš-ši mi-it-lu-ku ni-ši-ša",
+          "cuneiform": null,
+          "i18n": {
+            "en": "There was no taking counsel for its people."
+          },
+          "notes": {
+            "official": "The edition reads ni-ši-ša, *nišīša* 'its people' (the land's), and the line is a complete sentence. *mitluku* is 'taking counsel, deliberation'. Scheil divided ni-ši ša and ran the line into line 14 as a relative clause: 'il n'y a pas de projet d'hommes qui, du ciel, la royauté puisse enlever' ('no plan of men that could take kingship from heaven'). Clay agrees with the edition ('There is no counsel for its people'). Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "prologue-gods-and-insignia-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 13 — Old Babylonian; Clay 1922 pl. III line 13",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'ni-ši ša' (relative clause running into line 14: 'il n'y a pas de projet d'hommes qui, du ciel, la royauté puisse enlever'). Edition: ni-ši-ša."
+          ]
+        },
+        {
+          "n": 14,
+          "refId": "ETANA-WOH-OBM:o.i.14",
+          "label": "o i 14",
+          "clay_line": 14,
+          "translit": "[x]-⸢el⸣-tum i-na ša-ma-i ur-da-am",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…] came down from heaven."
+          },
+          "notes": {
+            "official": "The subject of 'came down' is lost. The edition reads [x]-⸢el⸣-tum: only the end of a noun is preserved, and the edition does not identify the word. The English leaves the subject as a gap and does not restore 'kingship'.\n\n*Tablet.* Clay's copy shows only a narrow hatched strip at the start of the line, then a fully drawn sign of several verticals where the edition reads ⸢el⸣. The drawing leaves little room for a whole lost sign. The edition's [x] is kept.\n\n*Earlier editions.* Scheil and Clay restored [šar]-ru-tum, 'kingship': Clay 'The kingship has gone down from the heavens'; Scheil (reading lik-da-am for the edition's ur-da-am) 'la royauté'. Their restoration needs a ru sign where the edition reads ⸢el⸣, so it is not followed."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "kingship-restoration-not-followed-o-i-14-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 14 — Old Babylonian; Clay 1922 pl. III line 14",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy shows only a narrow hatched strip at the line start, then a fully drawn sign of several verticals where the edition reads ⸢el⸣; the drawing leaves little room for a whole lost sign, but the edition's [x] is kept. A thin diagonal hatched band crosses the line about three-quarters along (around ur-da), touching one sign; damage marking only.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: '[šar-]ru-tum i-na ša-ma-i lik-da-am' (lik-da-am for edition ur-da-am); Clay 1922 (YOS Researches V-3) p. 37: '[šar]-ru-tum i-na ša-ma-i ur-da-am' ('The kingship has gone down from the heavens'). Edition: [x]-⸢el⸣-tum."
+          ]
+        },
+        {
+          "n": 15,
+          "refId": "ETANA-WOH-OBM:o.i.15",
+          "label": "o i 15",
+          "clay_line": 15,
+          "translit": "[...] x ⸢U.DAR šar-ra⸣-[x] ⸢i⸣-ši-⸢i⸣",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…] Ishtar […] sought(?) a king(?)."
+          },
+          "notes": {
+            "official": "Only a few words of the line can be read: U.DAR, the logogram for Ishtar (here without the divine determinative); šar-ra-[x], the stem 'king' with the ending lost; and ⸢i⸣-ši-⸢i⸣, taken as *išʾi* 'sought', the G preterite of *šeʾû* 'to seek'. Clay translated 'had ....' (*īšu*), but i-ši-i does not fit that verb: this tablet spells 'he had' i-šu (r vi 4', *emūqam īšu* 'he had strength'). 'Sought' and 'king' are marked (?).\n\n*Tablet.* Clay's copy shows a break at the start, then about 8–10 sign groups where the edition reads only x U.DAR šar-ra. Their lower parts run into the broken lower edge. The Yale photograph shows a full but worn bottom row. These signs are not read here, and the edition's count is kept.\n\n*Earlier editions.* Clay gives only i-si-i and translates 'had ....'; Scheil gives no reading of the line.\n\n*Later versions (comparison only).* The later Nineveh version has Ishtar seeking a shepherd and a king: {d}iš-tar re-e₂-a […] / u₃ LUGAL i-še-eʾ-i […] (K 2606 i 20–21, Novotny, Oracc, CC0), repeated with Innina in i 22–23. It agrees with the reading 'sought', but nothing is restored from it: 'shepherd' is not supplied, and the English gives only what the Morgan tablet reads."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "sumerian-proper-name-transliteration-convention",
+            "fill-notation-edition-dependent-etana",
+            "dingir-prefix-prose-drop-convention",
+            "edition-readings-against-older-editions-etana",
+            "cruxes-kept-visible-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. i 15 — Old Babylonian; Clay 1922 pl. III line 15",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy shows a hatched break at the line start, then more sign groups (roughly 8-10, the lowest parts running into the broken lower edge) than the edition's x U.DAR šar-ra; then a hatched patch with a trace where the edition has [x], then three signs (⸢i⸣-ši-⸢i⸣) with a small lower-tier trace at the right. The Yale photo shows a full but abraded bottom row. Further signs not read here; the edition's sign count is kept.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Clay 1922 (YOS Researches V-3) p. 37: gives only 'i-si-i' for this line (translation p. 38: 'had ....'); Scheil 1901 (RT 23) p. 20 gives no transliteration of it."
+          ]
+        },
+        {
+          "n": 16,
+          "refId": "ETANA-WOH-OBM:o.ii.1",
+          "label": "o ii 1",
+          "clay_line": 16,
+          "translit": "LI KI x [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "The edition reads LI KI x and does not identify the words, so the English is a gap.\n\n*Tablet.* Clay's copy draws the sign given as x complete, and one more sign partly preserved at the edge. The Yale photograph shows the line nearly to the edge. These signs are not read here.\n\n*Earlier editions.* Scheil read li-ki ku-[ubšum], 'prends le diadème' ('take the headdress'). Clay gives no reading of column ii."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 1 — Old Babylonian; Clay 1922 pl. III line 16",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws LI and KI, then a complete sign with stacked horizontals where the edition has x, then a further sign partly hatched at the right edge where the edition has [...]; the Yale photo shows the line preserved nearly to the edge. About one further sign, not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'li-ki ku-[ubsum] ...' ('prends le diadème'), reading the edition's x as ku. Edition: LI KI x [...]."
+          ]
+        },
+        {
+          "n": 17,
+          "refId": "ETANA-WOH-OBM:o.ii.2",
+          "label": "o ii 2",
+          "clay_line": 17,
+          "translit": "mar-ḫi-is-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "mar-ḫi-is-[…]: the edition does not identify the word.\n\n*Tablet.* Clay's copy and the Yale photograph show a fourth sign after is, not read here.\n\n*Earlier editions.* Scheil read mar-ḫi-is and glossed it 'sa femme' ('his wife')."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 2 — Old Babylonian; Clay 1922 pl. III line 17",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws a fourth sign (box with horizontals) clean after is, at the right edge, where the edition has [...]; it is also visible on the Yale photo. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 18,
+          "refId": "ETANA-WOH-OBM:o.ii.3",
+          "label": "o ii 3",
+          "clay_line": 18,
+          "translit": "la-aḫ-⸢bu⸣-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "la-aḫ-⸢bu⸣-[…]: the edition does not identify the word. Scheil read 'la aḫ-li (?)'. Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 3 — Old Babylonian; Clay 1922 pl. III line 18",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'la aḫ-li (?)...'. Edition: la-aḫ-⸢bu⸣-[...]."
+          ]
+        },
+        {
+          "n": 19,
+          "refId": "ETANA-WOH-OBM:o.ii.4",
+          "label": "o ii 4",
+          "clay_line": 19,
+          "translit": "BU ŠU [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "BU ŠU: the edition does not identify the words.\n\n*Tablet.* Clay's copy draws a third sign before the break, not read here.\n\n*Earlier editions.* Scheil read bu-su."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 4 — Old Babylonian; Clay 1922 pl. III line 19",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws a third sign (stacked horizontals with a vertical) clean after ŠU, before the hatched break, where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'bu-su ...'. Edition: BU ŠU [...]."
+          ]
+        },
+        {
+          "n": 20,
+          "refId": "ETANA-WOH-OBM:o.ii.5",
+          "label": "o ii 5",
+          "clay_line": 20,
+          "translit": "u₃ a-⸢na⸣ [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "and to […]"
+          },
+          "notes": {
+            "official": "*u ana* 'and to', then the break."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 5 — Old Babylonian; Clay 1922 pl. III line 20",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 21,
+          "refId": "ETANA-WOH-OBM:o.ii.6",
+          "label": "o ii 6",
+          "clay_line": 21,
+          "translit": "LU ḪU [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "LU ḪU: the edition does not identify the words. Clay's copy may show a small third sign group before the break, possibly part of ḪU; it is not read here. Scheil read lu-paq, 'qu'il confie' ('let him entrust')."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 6 — Old Babylonian; Clay 1922 pl. III line 21",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "A possible small third sign group stands before the break; it may belong to ḪU. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'lu-paq ...' ('qu'il confie'). Edition: LU ḪU [...]."
+          ]
+        },
+        {
+          "n": 22,
+          "refId": "ETANA-WOH-OBM:o.ii.7",
+          "label": "o ii 7",
+          "clay_line": 22,
+          "translit": "il-LUM [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "il-LUM: the edition does not identify the word. Clay's copy may show a third sign group before the break, possibly part of LUM; it is not read here. Scheil read il-li, 'il alla' ('he went')."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 7 — Old Babylonian; Clay 1922 pl. III line 22",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "The copy may show a third, Winkelhaken-headed sign group before the break after il-LUM; it may be part of LUM. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'il-li ...' ('il alla'). Edition: il-LUM [...]."
+          ]
+        },
+        {
+          "n": 23,
+          "refId": "ETANA-WOH-OBM:o.ii.8",
+          "label": "o ii 8",
+          "clay_line": 23,
+          "translit": "wa-aš-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "wa-aš-[…]: the edition does not identify the word (Scheil: wa-as)."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 8 — Old Babylonian; Clay 1922 pl. III line 23",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 24,
+          "refId": "ETANA-WOH-OBM:o.ii.9",
+          "label": "o ii 9",
+          "clay_line": 24,
+          "translit": "i-na [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "in […]"
+          },
+          "notes": {
+            "official": "Clay's copy draws three sign groups where the edition reads i-na; the sign i, written in several parts, may account for the extra group. Not read here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 9 — Old Babylonian; Clay 1922 pl. III line 24",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws three sign groups before the hatching where the edition reads i-na; the composite sign I may account for the extra group. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 25,
+          "refId": "ETANA-WOH-OBM:o.ii.10",
+          "label": "o ii 10",
+          "clay_line": 25,
+          "translit": "i-na [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "in […]"
+          },
+          "notes": {
+            "official": ""
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 10 — Old Babylonian; Clay 1922 pl. III line 25",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 26,
+          "refId": "ETANA-WOH-OBM:o.ii.11",
+          "label": "o ii 11",
+          "clay_line": 26,
+          "translit": "i-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": ""
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 11 — Old Babylonian; Clay 1922 pl. III line 26",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 27,
+          "refId": "ETANA-WOH-OBM:o.ii.12",
+          "label": "o ii 12",
+          "clay_line": 27,
+          "translit": "il-x [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "il-x: the edition does not read the second sign.\n\n*Tablet.* Clay's copy draws it complete, and a wedge at the break may begin a third sign. Neither is read here.\n\n*Earlier editions.* Scheil read il-ki, 'il prit' ('he took')."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 12 — Old Babylonian; Clay 1922 pl. III line 27",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Second sign drawn complete on the copy where the edition has x; a triangular wedge drawn against the hatching may be the start of a third sign. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 20: 'il-ki ...' ('il prit'). Edition: il-x [...]."
+          ]
+        },
+        {
+          "n": 28,
+          "refId": "ETANA-WOH-OBM:o.ii.13",
+          "label": "o ii 13",
+          "clay_line": 28,
+          "translit": "⸢u₃⸣ [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "and […]"
+          },
+          "notes": {
+            "official": "Clay's copy draws the first sign complete, with the break directly after it; the edition marks it as damaged."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) obv. ii 13 — Old Babylonian; Clay 1922 pl. III line 28",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        }
+      ]
+    },
+    {
+      "id": "eagle",
+      "label": "Reverse v–vi: the eagle in the pit, fed and recovering, and its words with Etana",
+      "preceding_lacuna": "The rest of obv. col. ii, cols iii and iv, and the top of rev. col. v are lost.",
+      "lines": [
+        {
+          "n": 29,
+          "refId": "ETANA-WOH-OBM:r.v.1'",
+          "label": "r v 1'",
+          "clay_line": 29,
+          "translit": "lu-ta-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "Most of column ii, all of columns iii and iv, and the top of column v are lost. What stood in them is not known from this tablet. Neither Scheil nor Clay gives a reading of column v."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 1' — Old Babylonian; Clay 1922 pl. III line 29",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 30,
+          "refId": "ETANA-WOH-OBM:r.v.2'",
+          "label": "r v 2'",
+          "clay_line": 30,
+          "translit": "DA AB [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "DA AB: the edition does not identify the words."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 2' — Old Babylonian; Clay 1922 pl. III line 30",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 31,
+          "refId": "ETANA-WOH-OBM:r.v.3'",
+          "label": "r v 3'",
+          "clay_line": 31,
+          "translit": "ṣe-ru ⸢pa⸣-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "the steppe(?) […]"
+          },
+          "notes": {
+            "official": "ṣe-ru is translated 'the steppe(?)' (*ṣēru*, 'open country'). The same lemma also means 'back', and a different word, *ṣerru* 'snake', is usually written ṣe-er-ru. The rest of the line is lost, so the context does not decide.\n\n*Tablet.* Below this line Clay's copy shows about one line-height of uninscribed surface; no line is lost there."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 3' — Old Babylonian; Clay 1922 pl. III line 31",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Below this line the copy shows about one line-height of uninscribed surface, crossed only by a long vertical tail from this line; no line is lost there.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 32,
+          "refId": "ETANA-WOH-OBM:r.v.4'",
+          "label": "r v 4'",
+          "clay_line": 32,
+          "translit": "ma-a u₂-wa-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "ma-a u₂-wa-[…]: the edition does not identify the words."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 4' — Old Babylonian; Clay 1922 pl. III line 32",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 33,
+          "refId": "ETANA-WOH-OBM:r.v.5'",
+          "label": "r v 5'",
+          "clay_line": 33,
+          "translit": "še₂₀-re-et-⸢ka⸣ [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "your punishment […]"
+          },
+          "notes": {
+            "official": "*šērtka* 'your punishment'; *šērtu* also means 'sin, guilt'. Who speaks to whom is lost.\n\n*Later versions (comparison only).* A later Nineveh fragment has the same noun in a prayer to Shamash: ki-i šak-na-ku še-ret-ka, 'how I bear your punishment' (Berkshire Museum 7.6 r 4', Novotny, Oracc, CC0). The Morgan line breaks after the noun, and nothing is taken from the later line."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 5' — Old Babylonian; Clay 1922 pl. III line 33",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 34,
+          "refId": "ETANA-WOH-OBM:r.v.6'",
+          "label": "r v 6'",
+          "clay_line": 34,
+          "translit": "ut-ta-si₂₀-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "[…]"
+          },
+          "notes": {
+            "official": "ut-ta-si₂₀-[…]: the edition does not identify the word. Clay's copy draws a fourth sign, partly hatched, before the break; it is not read here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 6' — Old Babylonian; Clay 1922 pl. III line 34",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws a fourth sign (stacked horizontals), partly hatched, before the break where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 35,
+          "refId": "ETANA-WOH-OBM:r.v.7'",
+          "label": "r v 7'",
+          "clay_line": 35,
+          "translit": "ib-qu₂-un-šu-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "he plucked him […]"
+          },
+          "notes": {
+            "official": "*ibqumšu* 'he plucked him' (*baqāmu*, used of plucking feathers or wool); the rest is lost. Clay's copy draws one or two further sign groups after šu; they are not read here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 7' — Old Babylonian; Clay 1922 pl. III line 35",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws about one or two further sign groups after šu, the last partly at the hatching edge, where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 36,
+          "refId": "ETANA-WOH-OBM:r.v.8'",
+          "label": "r v 8'",
+          "clay_line": 36,
+          "translit": "a-ša-ar mu-u₂-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "where […]"
+          },
+          "notes": {
+            "official": "*ašar* 'where, the place where'; mu-u₂-[…] is not identified. Clay's copy draws about two further sign groups; they are not read here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 8' — Old Babylonian; Clay 1922 pl. III line 36",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws about two further sign groups after u₂, the last (several verticals) partly hatched at the edge, where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 37,
+          "refId": "ETANA-WOH-OBM:r.v.9'",
+          "label": "r v 9'",
+          "clay_line": 37,
+          "translit": "pa-ʾa₄-ṣi₂-iš e-⸢ri⸣-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "crushingly(?) the eagle […]"
+          },
+          "notes": {
+            "official": "pa-ʾa₄-ṣi₂-iš is an adverb in -iš, apparently from *paʾāṣu* 'to crush, smash'; 'crushingly' is marked (?). e-⸢ri⸣-[…] is read as *erû* 'eagle' with the ending lost. Clay's copy draws about one further sign group before the break; it is not read here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 9' — Old Babylonian; Clay 1922 pl. III line 37",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws about one further sign group after ⸢ri⸣ before the hatching at the edge, where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 38,
+          "refId": "ETANA-WOH-OBM:r.v.11'",
+          "label": "r v 11'",
+          "clay_line": 38,
+          "translit": "iš-pi-il ŠI ⸢ID⸣ [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "he sank(?) […]"
+          },
+          "notes": {
+            "official": "*išpil* is from *šapālu* 'to be or become low, deep'. 'He sank' is marked (?), and the subject (the eagle, or the pit) is not stated. ŠI ⸢ID⸣ is not identified. Clay's copy draws one or two further sign groups before the edge; they are not read here. The edition has no line 10': this is a skip in the numbering only, and the copy has no line here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 11' — Old Babylonian; Clay 1922 pl. III line 38",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws about one or two further sign groups (B: two or three) before the hatched edge, where the edition has [...]. Not read here. The edition's missing 10' is a numbering skip only: the copy has no line between Clay 37 and 38.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 39,
+          "refId": "ETANA-WOH-OBM:r.v.12'",
+          "label": "r v 12'",
+          "clay_line": 39,
+          "translit": "u₄-mi-ša-am-ma [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "Every day […]"
+          },
+          "notes": {
+            "official": "*ūmišamma* 'every day'. Clay's copy draws about two further sign groups before the edge; they are not read here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 12' — Old Babylonian; Clay 1922 pl. III line 39",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws about two further sign groups before the hatched edge, where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 40,
+          "refId": "ETANA-WOH-OBM:r.v.13'",
+          "label": "r v 13'",
+          "clay_line": 40,
+          "translit": "ša-am-šu qa₂-ti ṣa-⸢ba⸣-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "Shamash, take(?) my hand […]"
+          },
+          "notes": {
+            "official": "ša-am-šu is written without the divine determinative, so it could be the noun 'sun' as well as the god's name. It is taken as Shamash, addressed here, because Shamash ({d}UTU) answers in line 15'. ṣa-⸢ba⸣-[…] is read as a form of *ṣabātu* 'to take, seize', with the ending lost; 'take my hand' means 'help me'. 'Take' is marked (?). On Clay's copy a further sign at the edge after ⸢ba⸣ is possible but not distinct.\n\n*Later versions (comparison only).* A later Nineveh fragment has '[…] every day he appealed to Shamash' (⸢u₄⸣-me-šam-ma im-da-na-ḫa-ra {⸢d}UTU⸣, Berkshire Museum 7.6 r 3'), and in Shamash's reply the same idiom with *ṣabātu*: ŠU-ka li-iṣ-bat, 'let him take your hand' (r 11'; Novotny, Oracc, CC0). This agrees with the readings Shamash and *ṣabātu* here; the lost ending is not restored."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "sumerian-proper-name-transliteration-convention",
+            "fill-notation-edition-dependent-etana",
+            "dingir-prefix-prose-drop-convention",
+            "utu-shamash-sun-god-justice-divinity-cross-corpus",
+            "eagle-and-etana-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 13' — Old Babylonian; Clay 1922 pl. III line 40",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "The line runs to the tablet edge; a further sign at the edge after ⸢ba⸣ is possible but not distinct on the copy. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 41,
+          "refId": "ETANA-WOH-OBM:r.v.14'",
+          "label": "r v 14'",
+          "clay_line": 41,
+          "translit": "ia-ti-i [...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "me […]"
+          },
+          "notes": {
+            "official": "*yâti* 'me'.\n\n*Tablet.* The edition gives a break, [...], after ia-ti-i. On Clay's copy the rest of the line is clean, unhatched surface, as if the scribe left it blank; if so, the line would be complete ('me!'). Clay's photograph of the reverse (pl. VII) was checked and is too coarse to show whether the rest of the line is inscribed, so it cannot decide. The English keeps the edition's […]. Open check: a high-resolution photograph of the reverse (CDLI P363405) or collation of the tablet.\n\n*Later versions (comparison only).* In the corresponding prayer a later Nineveh fragment continues after 'me': ⸢ia⸣-a-ši TI₈.MUŠEN bul-liṭ-an-ni-ma, 'me, the eagle, keep me alive' (Berkshire Museum 7.6 r 5', Novotny, Oracc, CC0). The later version may differ from the Old Babylonian one, so this does not decide whether the Morgan line is complete, and nothing is restored from it."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 14' — Old Babylonian; Clay 1922 pl. III line 41",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "ia-ti-i fills four sign groups (IA as I+A); the rest of the line to the edge is clean surface without hatching: the end of the line is uninscribed, where the edition has [...].",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": true,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 42,
+          "refId": "ETANA-WOH-OBM:r.v.15'",
+          "label": "r v 15'",
+          "clay_line": 42,
+          "translit": "{d}UTU pi-šu i-⸢pu⸣-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "Shamash opened his mouth […]"
+          },
+          "notes": {
+            "official": "{d}UTU is Shamash, here written with the divine determinative. 'Opened his mouth' means 'began to speak'; the speech is lost."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "dingir-prefix-prose-drop-convention",
+            "sumerian-proper-name-transliteration-convention",
+            "fill-notation-edition-dependent-etana",
+            "utu-shamash-sun-god-justice-divinity-cross-corpus",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 15' — Old Babylonian; Clay 1922 pl. III line 42",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 43,
+          "refId": "ETANA-WOH-OBM:r.v.16'",
+          "label": "r v 16'",
+          "clay_line": 43,
+          "translit": "le-em-ne₂-ti ⸢kab⸣-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "evil things […]"
+          },
+          "notes": {
+            "official": "*lemnēti* 'evil things'; ⸢kab⸣-[…] is not identified. Clay's copy draws one or two further sign groups up to the edge, without hatching; they are not read here.\n\n*Later versions (comparison only).* A later Nineveh fragment has, in Shamash's reply, lem-ne₂-ta-ma kab-ta-ti tu-šam-ri-⸢iṣ⸣, 'you are evil, and you have grieved my heart' (Berkshire Museum 7.6 r 8', Novotny, Oracc, CC0), with the stative *lemnēta* 'you are evil' and *kabtatu* 'heart, mood'. ⸢kab⸣-[…] on the Morgan tablet may begin the same word, but it is not restored."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 16' — Old Babylonian; Clay 1922 pl. III line 43",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws about one or two further sign groups after ⸢kab⸣ up to the tablet edge, without hatching, where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 44,
+          "refId": "ETANA-WOH-OBM:r.v.17'",
+          "label": "r v 17'",
+          "clay_line": 44,
+          "translit": "an-zi-lam ša i-[...]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "the abomination that […]"
+          },
+          "notes": {
+            "official": "*anzillu* is 'abomination, taboo', a thing forbidden by the gods. Clay's copy draws two or three further sign groups after i-, clean up to the corner, with no break shown; they are not read here."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. v 17' — Old Babylonian; Clay 1922 pl. III line 44",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws about two or three further sign groups after i-, clean, to the rounded corner with no hatching, where the edition has [...]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 45,
+          "refId": "ETANA-WOH-OBM:r.vi.1'",
+          "label": "r vi 1'",
+          "clay_line": 45,
+          "translit": "⸢qa₂⸣-as-su iṣ-ba-⸢ta⸣-am se-be₂-e-et ⸢ITI⸣.[x]",
+          "cuneiform": null,
+          "i18n": {
+            "en": "He took his hand. Seven months […];"
+          },
+          "notes": {
+            "official": "The edition reads ⸢qa₂⸣-as-su iṣ-ba-⸢ta⸣-am, *qāssu iṣbatam* 'he took his hand' (who took whose hand is not stated), then *sebet* ITI.[x] 'seven months'. The plural marker after ITI is lost, and 'months' translates the stem.\n\n*Tablet.* Clay's copy draws signs up to the column divider; the last group may be the start of the sign the edition gives as [x]. It is not read here.\n\n*Earlier editions.* Clay read ḫa-as-su is-ba-ta-am si-bi-e it …, 'Took care; on the seventh'. Scheil gives no reading of this line."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 1' — Old Babylonian; Clay 1922 pl. III line 45",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Copy draws signs up to the column divider, their tops under the hatched upper break; the last group at the divider (verticals with a long horizontal) may be the beginning of the sign the edition gives as [x]. Not read here.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Clay 1922 (YOS Researches V-3) p. 37: 'ḫa-as-su is-ba-ta-am si-bi-e it ...' ('Took care; on the seventh'), for edition ⸢qa₂⸣-as-su iṣ-ba-⸢ta⸣-am se-be₂-e-et ⸢ITI⸣.[x]. Scheil 1901 (RT 23) p. 21 does not transliterate this line (his col. begins with Sa-am-na)."
+          ]
+        },
+        {
+          "n": 46,
+          "refId": "ETANA-WOH-OBM:r.vi.2'",
+          "label": "r vi 2'",
+          "clay_line": 46,
+          "translit": "⸢sa⸣-am-na-am wa-ar-ḫa-am u₂-še₂₀-te-qa₂ šu-ut-ta-as-su",
+          "cuneiform": null,
+          "i18n": {
+            "en": "the eighth month he got (him) past(?) his pit."
+          },
+          "notes": {
+            "official": "*samnam warḫam* 'the eighth month'. *ušētiqa* is the Š-stem of *etēqu* 'to pass', 'to make pass, get across'; *šuttassu* is 'his pit'. 'Got (him) past' is marked (?): the verb has no object suffix, so 'him' is supplied in ( ), and 'he let the eighth month pass (in) his pit' is also possible.\n\n*Earlier editions.* Clay read u-si-te-ga, as the edition does, and translated 'On the eighth month he proceeded to his hole'. Scheil read šam-ši te-ga šu-ut-ta…, translating only 'Le huitième mois'. Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 2' — Old Babylonian; Clay 1922 pl. III line 46",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 21: 'Sa-am-na wa-ar-ḫa-am šam-ši te-ga šu-ut-ta...' ('Le huitième mois ...'), for edition u₂-še₂₀-te-qa₂ šu-ut-ta-as-su; Clay p. 37 'u-ši-te-ga' agrees with the edition."
+          ]
+        },
+        {
+          "n": 47,
+          "refId": "ETANA-WOH-OBM:r.vi.3'",
+          "label": "r vi 3'",
+          "clay_line": 47,
+          "translit": "e-ru-u₂ ma-ḫi-ir u₂-ku-ul-ta-am ki-ma ne₂-ši-im na-e-ri",
+          "cuneiform": null,
+          "i18n": {
+            "en": "The eagle took food like a roaring lion;"
+          },
+          "notes": {
+            "official": "*erû maḫir ukultam* 'the eagle took food', *kīma nēšim nāʾiri* 'like a roaring lion'. Clay reads the same words but joins the simile to line 4': 'The eagle having received food, like a roaring lion / Became strong'. Scheil keeps it with line 3' ('l'aigle reçut de la nourriture, comme un apport de secours; il reprit force'), and so does the English; the Akkadian allows either. Scheil read ki-ma ni-si-im na-ra-ri, 'comme un apport de secours' ('as a bringing of help'). Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 3' — Old Babylonian; Clay 1922 pl. III line 47",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 21: 'ki-ma ni-si-im na-ra-ri' ('comme un apport de secours'), for edition ki-ma ne₂-ši-im na-e-ri 'like a roaring lion' (Clay p. 37 'na-e-ri', 'like a roaring lion')."
+          ]
+        },
+        {
+          "n": 48,
+          "refId": "ETANA-WOH-OBM:r.vi.4'",
+          "label": "r vi 4'",
+          "clay_line": 48,
+          "translit": "e-mu-qa₂-am i-šu",
+          "cuneiform": null,
+          "i18n": {
+            "en": "he had strength."
+          },
+          "notes": {
+            "official": "*emūqam īšu* 'he had strength'; Clay 'Became strong', Scheil 'il reprit force'."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 4' — Old Babylonian; Clay 1922 pl. III line 48",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 49,
+          "refId": "ETANA-WOH-OBM:r.vi.5'",
+          "label": "r vi 5'",
+          "clay_line": 49,
+          "translit": "e-ru-um ⸢pa-a⸣-šu i-pu-ša-am-ma a-na e-ta-na-ma is-⸢sa₃⸣-qa₂-ar-šu",
+          "cuneiform": null,
+          "i18n": {
+            "en": "The eagle opened his mouth and spoke to Etana:"
+          },
+          "notes": {
+            "official": ""
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "sumerian-proper-name-transliteration-convention",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 5' — Old Babylonian; Clay 1922 pl. III line 49",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 50,
+          "refId": "ETANA-WOH-OBM:r.vi.6'",
+          "label": "r vi 6'",
+          "clay_line": 50,
+          "translit": "ib-ri lu-u₂ it-ba-ra-nu a-na u₃ at-ta",
+          "cuneiform": null,
+          "i18n": {
+            "en": "“My friend, let us be companions, ⟨I⟩ and you!"
+          },
+          "notes": {
+            "official": "'Let us be companions': *ibrī lū itbarānu*. The scribe wrote a-na and left out the next sign, so the text has a-na for *anāku* 'I'. The English supplies 'I' in ⟨ ⟩, the mark for a sign that the scribe omitted and the editor supplies. Read as the preposition *ana* 'to', the line gives no sense.\n\n*Tablet.* Clay marks the place with a small circle after a-na and notes in the margin that a sign was 'omitted by scribe'. The sign he draws there is KU, which completes a-na-⟨ku⟩. The edition transliterates a-na without a supplement, and the transliteration here is left as the edition has it.\n\n*Earlier editions.* Clay reads a-na[-ku] u at-ta, 'I and thou'. Scheil gives only ib-ri … ra-nu a-na … at-ta."
+          },
+          "glossaryRefs": [
+            "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 6' — Old Babylonian; Clay 1922 pl. III line 50",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "Clay marks a sign omitted by the scribe after a-na; the edition transliterates a-na without a supplement. Recorded here, not added to the text.",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": {
+              "mark": "small circle (°) on the upper ruling of line 50, at about 64% of the line width (plate px x≈1265, y≈2260), directly after the signs a-na and before u₃ at-ta",
+              "margin_note": "'50° [sign] omitted by scribe.' written in the blank lower area of col. VI (plate px x≈1220-1720, y≈2680-2810)",
+              "sign_supplied": "KU: drawn as a vertical, three horizontals and a closing vertical; it completes a-na-<ku> 'I' (anāku u atta 'I and you'). Clay's own transliteration (1922 p. 37) reads 'a-na[-ku]'.",
+              "crops": [
+                "check/R/r_vi6_margin_note.jpg",
+                "check/R/r_vi6_line50_right.jpg",
+                "check/R/r_vi_left_overview.jpg"
+              ]
+            }
+          },
+          "earlier_editions": [
+            "Clay 1922 (YOS Researches V-3) p. 37: 'a-na[-ku] u at-ta'; Scheil 1901 (RT 23) p. 21: 'ib-ri ... ra-nu a-na ... at-ta' (gaps). Edition: a-na u₃ at-ta, no supplement."
+          ]
+        },
+        {
+          "n": 51,
+          "refId": "ETANA-WOH-OBM:r.vi.7'",
+          "label": "r vi 7'",
+          "clay_line": 51,
+          "translit": "qi₂-bi-a-am-ma ša te-e-er-ri-ša-an-ni lu-ud-di-ik-ku",
+          "cuneiform": null,
+          "i18n": {
+            "en": "Tell me what you ask of me, and I will give it to you.”"
+          },
+          "notes": {
+            "official": "The edition reads lu-ud-di-ik-ku, *luddikku* 'let me give (it) to you', and *ša tērrišanni* 'what you ask of me'. Clay read lu-ud-di-ik-ma and translated 'Command, and when thou hast cured me, I will kill', which reverses the sense of the eagle's offer. Scheil gives only ki-bi …. Clay's copy agrees with the edition."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 7' — Old Babylonian; Clay 1922 pl. III line 51",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Clay 1922 (YOS Researches V-3) p. 37: 'lu-ud-di-ik-ma' ('I will kill', p. 38), for edition lu-ud-di-ik-ku; Scheil 1901 (RT 23) p. 21 gives only 'ki-bi ...'."
+          ]
+        },
+        {
+          "n": 52,
+          "refId": "ETANA-WOH-OBM:r.vi.8'",
+          "label": "r vi 8'",
+          "clay_line": 52,
+          "translit": "e-ta-na ⸢pa-a⸣-šu i-pu-ša-am-ma a-na e-ri-im-ma is-sa₃-qa₂-ar-šu",
+          "cuneiform": null,
+          "i18n": {
+            "en": "Etana opened his mouth and spoke to the eagle:"
+          },
+          "notes": {
+            "official": ""
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "sumerian-proper-name-transliteration-convention",
+            "eagle-and-etana-vocabulary-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 8' — Old Babylonian; Clay 1922 pl. III line 52",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-confirmed",
+            "copy_note": "",
+            "edition_vs_copy": "",
+            "uncertain_words": [],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": ""
+        },
+        {
+          "n": 53,
+          "refId": "ETANA-WOH-OBM:r.vi.9'",
+          "label": "r vi 9'",
+          "clay_line": 53,
+          "translit": "i-ni-ma ⸢GIŠ⸣.GI₆ ⸢pi-ti⸣ ka-ti-im-ti",
+          "cuneiform": null,
+          "i18n": {
+            "en": "“My eyes(?), the shade(?): open what is hidden!”"
+          },
+          "notes": {
+            "official": "This is the last line on the tablet, and the text breaks off in the middle of the dialogue. Clay (1922, 35) notes that the last column is not filled to the end. *piti katimti* 'open what is hidden' (imperative of *petû*, and *katimtu* 'hidden thing, secret') is secure. The first two words are not. i-ni-ma is taken as *īnī-ma* 'my eyes' and marked (?); *inūma* 'when' is also possible. ⸢GIŠ⸣.GI₆ is read as *ṣillu* 'shade, shadow; protection' and marked (?). How the three parts are joined is not clear, and the English adds no verb.\n\n*Tablet.* On Clay's copy the first sign (i) is drawn, followed by a hatched break about two signs wide, so ni falls in the break and ma falls in the break or in a trace at its edge. Clay's photograph (pl. VII) shows a worn surface after the first sign. The edition reads i-ni-ma without brackets; its reading is kept and marked uncertain.\n\n*Earlier editions.* Scheil gives i … ka-ti-im-ti, Clay '. covered'. Neither reads i-ni-ma.\n\n*Later versions (comparison only).* The Middle Assyrian tablet from Assur has [x].MEŠ-ia pi-ti kat-ma-ti, 'my […]s, open what is hidden' (VAT 10529 o 3', Novotny, Oracc, CC0), with the same imperative and object. Its first word is broken, so it does not decide i-ni-ma, and nothing is restored from it."
+          },
+          "glossaryRefs": [
+            "fill-notation-edition-dependent-etana",
+            "edition-readings-against-older-editions-etana",
+            "eagle-and-etana-vocabulary-etana",
+            "cruxes-kept-visible-etana",
+            "later-versions-comparison-only-etana",
+            "scope-and-lens-etana",
+            "lexical-basis-pending-assyriologist-review-etana"
+          ],
+          "witness_primary": "MLC 1363 (Yale, Morgan tablet; CDLI P363405) rev. vi 9' — Old Babylonian; Clay 1922 pl. III line 53",
+          "attestation_line": "primary",
+          "edition": "J. Novotny, Oracc cams/etana P363405 (CC0)",
+          "copy_check": {
+            "decision": "edition-with-notes",
+            "copy_note": "",
+            "edition_vs_copy": "Copy: the first sign (i) is drawn, then a hatched break about two signs wide with a trace at its right edge, then the signs continue. The edition reads i-ni-ma without brackets; on the copy ni falls in the break, and ma either in the break or in the trace at its edge. The Clay pl. VII photo shows abraded surface after the first sign. The edition's reading is kept and marked uncertain.",
+            "uncertain_words": [
+              "i-ni-ma"
+            ],
+            "blank_on_copy": false,
+            "scribal_omission": ""
+          },
+          "earlier_editions": [
+            "Scheil 1901 (RT 23) p. 21: 'i ... ka-ti-im-ti' (break after i); Clay 1922 (YOS Researches V-3) p. 38: OCR 'i mi-, .-ti ka-ti-im-ti', translation '. covered': neither earlier edition reads i-ni-ma."
+          ]
+        }
+      ]
+    }
+  ],
+  "editorial_questions": []
+}
