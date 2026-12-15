@@ -18,33 +18,43 @@ def digest(value):
 
 
 QUOTATIONS = ROOT / 'reviews/lwte-quotations-2026-12'
+NOTES_SPEAKERS = ROOT / 'reviews/lwte-notes-speakers-2026-12'
+# Later migrations first: each receipt is undone in turn.
+RECEIPTS = [NOTES_SPEAKERS, QUOTATIONS]
 
 
-def before_quotations(chapter):
-    """The chapter as it was before the quotations migration (2026-12),
-    rebuilt from that migration's receipt; the chapter as it is when the
-    chapter has no such receipt."""
-    path = QUOTATIONS / f'chapter-{chapter}.json'
-    if not path.exists():
-        return (ROOT / json.loads((REVIEW / f'chapter-{chapter}.json').read_text())['path']).read_bytes()
-    receipt = json.loads(path.read_text())
-    raw = (ROOT / receipt['path']).read_bytes()
+def undo_receipt(raw, receipt):
+    """The chapter bytes before the migration that wrote `receipt`."""
     if digest(raw) != receipt['afterSha256']:
-        raise ValueError('French chapter changed since the quotations migration')
+        raise ValueError(f"Chapter changed since {receipt['ruling']}")
     data = json.loads(raw)
     units = data['paragraphs']
     by_ref = {u['refId']: i for i, u in enumerate(units)}
     for change in receipt['changes']:
         i = by_ref[change['refId']]
         if units[i] != change['after']:
-            raise ValueError('Invalid quotations receipt')
+            raise ValueError('Invalid receipt')
         units[i] = change['before']
     for r in receipt['removed']:
         units.insert(r['index'], r['unit'])
     baseline = encoded(data)
     if digest(baseline) != receipt['beforeSha256']:
-        raise ValueError('Quotations receipt does not reconstruct its baseline')
+        raise ValueError('Receipt does not reconstruct its baseline')
     return baseline
+
+
+def before_quotations(chapter):
+    """The chapter as it was before the quotations migration (2026-12),
+    rebuilt by undoing that migration's receipt and every later one; the
+    chapter as it is when it has no such receipts."""
+    receipts = [json.loads((d / f'chapter-{chapter}.json').read_text())
+                for d in RECEIPTS if (d / f'chapter-{chapter}.json').exists()]
+    if not receipts:
+        return (ROOT / json.loads((REVIEW / f'chapter-{chapter}.json').read_text())['path']).read_bytes()
+    raw = (ROOT / receipts[0]['path']).read_bytes()
+    for receipt in receipts:
+        raw = undo_receipt(raw, receipt)
+    return raw
 
 
 def preceding_chapter(chapter, verify_witness=False):
