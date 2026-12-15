@@ -175,8 +175,8 @@ ROMAN_CHAPTER_RE = re.compile(r'(?<![A-Za-z0-9.])([IVXLC])(?:(?=\s*[,，、]\s*\
 # A one-letter chapter with no verse after it: "Josué, V", "Zacharie V",
 # "Cantique des Cantiques (V)", "여호수아 V의". Only V and X: "I" is the
 # English pronoun, and L/C stand alone as letters. "Job I" is the one
-# chapter I in prose, in its own rule.
-LONE_CHAPTER_RE = re.compile(r'(?<![A-Za-zÀ-ɏ0-9.\'’-])([VX])(?![A-Za-zÀ-ɏ0-9.\'’-])')
+# chapter I in prose, in its own rule. "rayons X" is X-rays (LWTE 1:167).
+LONE_CHAPTER_RE = re.compile(r'(?<![A-Za-zÀ-ɏ0-9.\'’-])(?<!rayons )([VX])(?![A-Za-zÀ-ɏ0-9.\'’-])')
 JOB_ONE_RE = re.compile(r'(Job|Hiob|Иове|ヨブ記|욥기|约伯记|約伯記)\s+I(?![A-Za-z])')
 # "Nombres, 11,7-8": chapter and verse joined by a bare comma read as a
 # decimal; a descending pair "17-6" is chapter 17, verse 6, not a range.

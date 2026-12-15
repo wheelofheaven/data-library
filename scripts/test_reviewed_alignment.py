@@ -95,17 +95,20 @@ class ReviewedAlignmentTests(unittest.TestCase):
                     self.assertFalse(prepare(root, manifest)[2])
 
     def test_cited_passages_and_edition_gaps(self):
+        # by address, not list position: merged quotations (2026-12) hold
+        # several addresses in one unit
         def paragraphs(c):
-            return json.loads((ROOT / f'lets-welcome-the-extraterrestrials/chapter-{c}.json').read_text())['paragraphs']
-        self.assertIn('There is no “God”, but there are the Elohim', paragraphs(1)[69]['i18n']['en'])
-        self.assertIn('each human to be like a cell', paragraphs(2)[100]['i18n']['en'])
-        self.assertIn('Joseph Smith', paragraphs(3)[26]['i18n']['en'])
+            units = json.loads((ROOT / f'lets-welcome-the-extraterrestrials/chapter-{c}.json').read_text())['paragraphs']
+            return {u['n']: u for u in units}
+        self.assertIn('There is no “God”, but there are the Elohim', paragraphs(1)[70]['i18n']['en'])
+        self.assertIn('each human to be like a cell', paragraphs(2)[101]['i18n']['en'])
+        self.assertIn('Joseph Smith', paragraphs(3)[27]['i18n']['en'])
         ch4 = paragraphs(4)
-        self.assertIn('Kojiki', ch4[105]['i18n']['en'])
-        self.assertIn('Nazca', ch4[108]['i18n']['en'])
+        self.assertIn('Kojiki', ch4[106]['i18n']['en'])
+        self.assertIn('Nazca', ch4[109]['i18n']['en'])
         for n in (40, 41, 220, 312):
-            self.assertEqual(ch4[n-1]['i18n']['en'], '')
-            self.assertEqual(ch4[n-1]['alignment']['en']['status'], 'not-in-witness')
+            self.assertEqual(ch4[n]['i18n']['en'], '')
+            self.assertEqual(ch4[n]['alignment']['en']['status'], 'not-in-witness')
 
 
 if __name__ == '__main__':

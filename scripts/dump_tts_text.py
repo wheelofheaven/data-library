@@ -195,7 +195,10 @@ def process_chapter(book: str, chap: int, lang: str, review: bool = False) -> di
                                   for pt, t in zip(parts, part_texts)]
         # A restored edition heading printed before this unit is read
         # aloud before it (founder heading ruling, 2026-12-12).
-        if p.get('cites') and 'text' not in override:
+        # A text override that only cuts the end of the unit (LWTE 1:20–21:
+        # its bibliographic footnote) leaves the marks where they were.
+        if p.get('cites') and ('text' not in override
+                               or get_source_text(p, lang).startswith(override['text'])):
             entry['cited'] = cited_pieces(p, lang, source, unit_speaker, 'parts' in entry)
         heading = p.get('headingBefore') or {}
         heading_text = heading.get('text', '') if lang == 'fr' else (heading.get('i18n') or {}).get(lang, '')

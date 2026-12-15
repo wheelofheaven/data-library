@@ -11,7 +11,14 @@ from dump_tts_text import LIB
 from migrate_quotations_citations import PROSE, spans
 
 BOOKS = {'the-book-which-tells-the-truth': 'TBWTT',
-         'extraterrestrials-took-me-to-their-planet': 'ETTMTTP'}
+         'extraterrestrials-took-me-to-their-planet': 'ETTMTTP',
+         'lets-welcome-the-extraterrestrials': 'LWTE'}
+# LWTE exists in French and English only (migrated 2026-12).
+BOOK_LANGS = {'lets-welcome-the-extraterrestrials': ['fr', 'en']}
+
+
+def langs_of(slug):
+    return BOOK_LANGS.get(slug, LANGS)
 OPEN, CLOSE = '«“', '»”'
 CJK = {'ja', 'ko', 'zh', 'zh-Hant'}
 
@@ -37,7 +44,7 @@ class Citations(unittest.TestCase):
                 if u['refId'] in PROSE:
                     continue
                 for piece in [u] + u.get('parts', []):
-                    for lang in LANGS:
+                    for lang in langs_of(slug):
                         t = text_of(piece, lang)
                         self.assertEqual(spans(t), [], (u['refId'], lang, t))
 
@@ -52,11 +59,12 @@ class Citations(unittest.TestCase):
                         self.assertIsInstance(ref['chapter'], int, where)
                         for v in ref['verses']:
                             self.assertRegex(v, r'^\d+(-\d+)?$', where)
-                    self.assertEqual(set(cite['label']), set(LANGS), where)
+                    langs = langs_of(slug)
+                    self.assertEqual(set(cite['label']), set(langs), where)
                     self.assertTrue(all(cite['label'].values()), where)
                     if 'at' in cite:
-                        self.assertEqual(set(cite['at']), set(LANGS), where)
-                    for lang in LANGS:
+                        self.assertEqual(set(cite['at']), set(langs), where)
+                    for lang in langs:
                         t = text_of(u, lang)
                         at = position(cite, lang, t)
                         self.assertTrue(0 < at <= len(t), (where, lang))
@@ -108,7 +116,7 @@ class Citations(unittest.TestCase):
         """The citation version reads the plain text plus the citations."""
         for slug, c, data in chapters():
             by_n = {str(u['n']): u for u in data['paragraphs']}
-            for lang in LANGS:
+            for lang in langs_of(slug):
                 path = LIB / slug / 'tts' / f'chapter-{c}.{lang}.json'
                 sidecar = json.loads(path.read_text())
                 for n, entry in sidecar.items():

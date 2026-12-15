@@ -25,7 +25,9 @@ class NarrationOverridesTests(unittest.TestCase):
                 self.assertEqual(process_chapter(SLUG, c, 'en')['sidecar'], existing)
 
     def test_reviewed_spoken_reference_counts(self):
-        for c, count in enumerate((200, 203, 85, 219), 1):
+        # 200, 203, 85, 219 until the quotations merges (2026-12): 1:21 and
+        # 35 spoken units of chapter 2 now belong to the unit before them.
+        for c, count in enumerate((199, 168, 85, 219), 1):
             side = process_chapter(SLUG, c, 'fr')['sidecar']
             self.assertEqual(sum(bool(p['text']) and not p.get('skip') for p in side.values()), count)
 

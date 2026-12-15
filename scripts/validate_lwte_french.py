@@ -17,9 +17,39 @@ def digest(value):
     return hashlib.sha256(value).hexdigest()
 
 
+QUOTATIONS = ROOT / 'reviews/lwte-quotations-2026-12'
+
+
+def before_quotations(chapter):
+    """The chapter as it was before the quotations migration (2026-12),
+    rebuilt from that migration's receipt; the chapter as it is when the
+    chapter has no such receipt."""
+    path = QUOTATIONS / f'chapter-{chapter}.json'
+    if not path.exists():
+        return (ROOT / json.loads((REVIEW / f'chapter-{chapter}.json').read_text())['path']).read_bytes()
+    receipt = json.loads(path.read_text())
+    raw = (ROOT / receipt['path']).read_bytes()
+    if digest(raw) != receipt['afterSha256']:
+        raise ValueError('French chapter changed since the quotations migration')
+    data = json.loads(raw)
+    units = data['paragraphs']
+    by_ref = {u['refId']: i for i, u in enumerate(units)}
+    for change in receipt['changes']:
+        i = by_ref[change['refId']]
+        if units[i] != change['after']:
+            raise ValueError('Invalid quotations receipt')
+        units[i] = change['before']
+    for r in receipt['removed']:
+        units.insert(r['index'], r['unit'])
+    baseline = encoded(data)
+    if digest(baseline) != receipt['beforeSha256']:
+        raise ValueError('Quotations receipt does not reconstruct its baseline')
+    return baseline
+
+
 def preceding_chapter(chapter, verify_witness=False):
     receipt = json.loads((REVIEW / f'chapter-{chapter}.json').read_text())
-    raw = (ROOT / receipt['path']).read_bytes()
+    raw = before_quotations(chapter)
     if digest(raw) != receipt['afterSha256']:
         raise ValueError('French chapter changed since review')
     source = ROOT.parent / receipt['source']['path']

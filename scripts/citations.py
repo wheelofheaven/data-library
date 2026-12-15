@@ -48,6 +48,8 @@ BOOK_NAMES = {
     'Mark': ['Marc', 'Mark', 'Markus', 'Marcos', 'Марк', 'マルコ', '마가', '马可', '馬可', 'מרקוס'],
     'Luke': ['Luc', 'Luke', 'Lukas', 'Lucas', 'Лука', 'ルカ', '누가', '路加', '路加', 'לוקס'],
     'Acts': ['Actes des apôtres', 'Acts of the Apostles', 'Apostelgeschichte', 'Hechos de los apóstoles', 'Деяния апостолов', '使徒行伝', '사도행전', '使徒行传', '使徒行傳', 'מעשי השליחים'],
+    'Revelation': ['Apocalypse', 'Revelation', 'Offenbarung', 'Apocalipsis', 'Откровение', 'ヨハネの黙示録', '요한계시록', '启示录', '啟示錄', 'ההתגלות'],
+    '1 Thessalonians': ['Première épître aux Thessaloniciens', 'First Thessalonians', 'Erster Thessalonicherbrief', 'Primera epístola a los Tesalonicenses', 'Первое послание к Фессалоникийцам', 'テサロニケの信徒への手紙一', '데살로니가전서', '帖撒罗尼迦前书', '帖撒羅尼迦前書', 'האיגרת הראשונה אל התסלוניקים'],
     'Quran': ['Le Coran', 'The Koran', 'Der Koran', 'El Corán', 'Коран', 'コーラン', '코란', '古兰经', '古蘭經', 'הקוראן'],
 }
 
