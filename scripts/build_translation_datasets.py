@@ -72,7 +72,7 @@ LANG_NAME = {"he": "Hebrew", "arc": "Aramaic", "grc": "Ancient Greek",
              "akk": "Akkadian", "hit": "Hittite", "sux": "Sumerian", "ar": "Arabic", "arb": "Arabic",
              "fa": "Persian", "gez": "Geʿez", "cop": "Coptic", "uga": "Ugaritic",
              "ave": "Avestan", "ja": "Japanese", "vi": "Vietnamese",
-             "lzh": "Classical Chinese", "pka": "Ardhamāgadhī Prakrit", "pli": "Pāli", "sa": "Vedic Sanskrit",
+             "lzh": "Classical Chinese", "lat": "Latin", "pka": "Ardhamāgadhī Prakrit", "pli": "Pāli", "sa": "Vedic Sanskrit",
              "egy": "Middle Egyptian"}
 
 # Catalog tradition per book: the card's subject tag says "biblical-studies"
@@ -284,6 +284,8 @@ def attestation(slug, lang, witness, original):
         if re.search(r"not preserved|reconstruct|retrovers", w):
             return "reconstruction"
         return "fragment-with-reconstruction"
+    if re.search(r"latin of|armenian version", (witness or "").lower()):
+        return "version-in-translation"
     return "complete-witness"
 
 
@@ -459,7 +461,9 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         "`original_attestation` (`complete-witness`: a full manuscript tradition; "
         "`fragment-with-reconstruction`: a Dead Sea Scrolls fragment whose gaps the editor filled; "
         "`reconstruction`: not preserved in this language, reconstructed; "
-        "`composite-reconstruction`: a composite text assembled from several tablets with restorations), "
+        "`composite-reconstruction`: a composite text assembled from several tablets with restorations; "
+        "`version-in-translation`: the original is lost and the row gives an early translation of it, "
+        "e.g. the Latin of the Armenian Eusebius), "
         "`transliteration`, `cuneiform` (Unicode cuneiform back-rendered from the transliteration "
         "with the OGSL sign list — a reading aid, not an attested tablet; cuneiform books only), "
         "`cuneiform_confidence` (`full` / `partial` / `low`), "
@@ -695,7 +699,7 @@ def build_corpus(kaggle_owner=None):
         + "\n".join(table) + "\n\n"
         "## Columns\n\n`book` plus the per-book schema: `ref`, `chapter`, `verse`, `original`, "
         "`original_license`, `original_lang`, `original_attestation` (`complete-witness`, "
-        "`fragment-with-reconstruction`, `reconstruction`, `composite-reconstruction`), `transliteration`, "
+        "`fragment-with-reconstruction`, `reconstruction`, `composite-reconstruction`, `version-in-translation`), `transliteration`, "
         "`cuneiform`, `cuneiform_confidence`, `english`, `reference_english`, `reference_version`, "
         "`reference_license`, `commentary`, `glossary_refs`, `witness_primary`, `witness_secondary`, `manuscript_rasm`.\n\n"
         "Transliterations are partly machine-generated (each book card says which); cuneiform is "
