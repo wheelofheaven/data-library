@@ -326,7 +326,11 @@ def main():
         sys.exit(1)
 
     meta = json.loads((LIB / args.slug / '_meta.json').read_text())
-    chapters = [args.chapter] if args.chapter else list(range(1, meta['chapterCount'] + 1))
+    # Published chapters come from chapterFiles (LWTE 1 and 4 are kept in
+    # the data but unpublished); chapterCount is only the fallback.
+    chapters = [args.chapter] if args.chapter else (
+        [int(c['n']) for c in meta.get('chapterFiles', [])]
+        or list(range(1, meta['chapterCount'] + 1)))
 
     print(f'Book: {args.slug} | Lang: {args.lang} | Chapters: {chapters}')
     print(f'Scenes defined: {", ".join(sorted(scenes_cfg.keys()))}')

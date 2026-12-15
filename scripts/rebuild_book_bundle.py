@@ -25,7 +25,9 @@ def rebuild(slug: str) -> None:
     chapters_out = []
     chapter_files_out = []
     total = 0
-    for n in range(1, chapter_count + 1):
+    # Only published chapters (chapterFiles) go into the bundle.
+    published = [int(c['n']) for c in meta.get('chapterFiles', [])] or range(1, chapter_count + 1)
+    for n in published:
         ch_path = book_dir / f'chapter-{n}.json'
         ch = json.loads(ch_path.read_text())
         para_count = len(ch['paragraphs'])
