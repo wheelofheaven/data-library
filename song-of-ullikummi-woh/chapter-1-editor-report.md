@@ -419,3 +419,53 @@ Every `appliesTo` list equals the set of lines that cite the entry; the verifica
 - Every fill named in `fills[]` is named, with its copy and line, in the line's note, and no note claims a fill without a record.
 - `translation.status` is `awaiting-human`, `version` is `1.0.0-rc1`, `overlayGlossaryVersion` is `1.1.0`, and `reviewerReport` totals are 191/11/2.
 - Both JSON files parse.
+
+## Revision 1.0.1 (2026-12-20)
+
+Tablet I aligned with the founder rulings F4, F5, F8 (with its converse, confirmed 2026-12-20) and F9, made on Tablet II on 2026-12-20.
+20 lines changed, English only; no reading changed. Status stays `stable`, and `reviewer` and `reviewedAt` are unchanged.
+
+- `translation.version` is now `1.0.1`, with a `translation.revisions` entry.
+- The four rulings are appended to `founderRulings`, marked "(from Tablet II)".
+- `notes.official` is updated on each changed line, where it named the old form or the bracket placement.
+- Source fields are unchanged.
+
+| refId | Witness | Before | After | Ruling and reason |
+|---|---|---|---|---|
+| `ULLI-WOH-1.I:6` | A i 6 (KUB 33.96) | And he [keeps raising] an evil day, an evil man. | And [he keeps raising] an evil day, an evil man. | F8: ending restored (šalla[nuškezzi]) |
+| `ULLI-WOH-1.I:7` | A i 7 (KUB 33.96) | And against the Storm-god he [keeps seeking] wickedness. | And against the Storm-god [he keeps seeking] wickedness. | F8: ending restored (ša[nḫiškezzi]) |
+| `ULLI-WOH-1.I:8` | A i 8 (KUB 33.96) | And for the Storm-god he [keeps raising] a substitute. | And for the Storm-god [he keeps raising] a substitute. | F8: ending restored (šallanu[škezzi]) |
+| `ULLI-WOH-1B.I:19` | B i 19 (KUB 33.98 + KUB 36.8) | […] [and] (he) took it five times. | […] [and] he took it five times. | F9: dāš carries the person |
+| `ULLI-WOH-1B.I:20` | B i 20 (KUB 33.98 + KUB 36.8) | [Again] (he) took it ten times. | [Again] he took it ten times. | F9: dāš carries the person |
+| `ULLI-WOH-1B.I:21` | B i 21 (KUB 33.98 + KUB 36.8) | […] that staff (he) [took]. | […] that staff he [took]. | F9; F8: ending -aš preserved, only DA's restored part in the stem |
+| `ULLI-WOH-1.II:12` | A ii 12 (KUB 17.7) | […] […] [I looked] | […] […] I [looked] | F8: ending -nun preserved, [k] restored in the stem |
+| `ULLI-WOH-1.II:14` | A ii 14 (KUB 17.7) | (It) heard [Impal]uri's words. | It heard [Impal]uri's words. | F9: IŠME is a finite form |
+| `ULLI-WOH-1.II:15` | A ii 15 (KUB 17.7) | (It) began to speak back to [Impaluri]: | It began to speak back to [Impaluri]: | F9: daiš carries the person |
+| `ULLI-WOH-1C.II:28` | C ii 28 (KUB 33.102) | [they brought] to drink. Once they drank, twice they drank, | they [brought] to drink. Once they drank, twice they drank, | F8: ending -er preserved ([ú-t]e-er, restoration in the stem) |
+| `ULLI-WOH-1C.III:12` | C iii 12 (KUB 33.102) | [But] about what matter he [calls] [you], | [But] about what matter [he calls] [you], | F8: verb and ending wholly restored |
+| `ULLI-WOH-1C.III:15` | C iii 15 (KUB 33.102) | [They hurried(?)]. | They [hastened(?)]. | F4 ('hasten(?)' for liliwaḫḫ-); F8: ending -er preserved, first sign restored |
+| `ULLI-WOH-1C.III:16` | C iii 16 (KUB 33.102) | [They rose], and they at once | They [rose], and they at once | F8: ending -er preserved ([a-ra]-e-er) |
+| `ULLI-WOH-1.IV:7` | A iv 7 (KUB 33.95 + KUB 33.93) | they took (him) away from Kumarb[i]'s [… …] [lap] — the Irshirra. | and they took (him) away from Kumarb[i]'s [… …] [lap] — the Irshirra. | F5: nu after the 'when' clause of iv 6 |
+| `ULLI-WOH-1.IV:18` | A iv 18 (KUB 33.95 + KUB 36.7b + KUB 33.93) | raised, so against [him] (he) [this] basalt(?) | raised, so against [him] [he] [this] basalt(?) | F9 and F8: the subject is carried by šalla[nut] (iv 19), whose ending is restored |
+| `ULLI-WOH-1.IV:24` | A iv 24 (KUB 33.93) | [he keeps growing high]. But on his head | he [keeps growing high]. But on his head | F8: ending -tari preserved; only the first sign is restored |
+| `ULLI-WOH-1.IV:25` | A iv 25 (KUB 33.93) | [it keeps being struck], and it for the eyes | it [keeps being struck], and it for the eyes | F8: ending -ettari preserved; the stem is restored |
+| `ULLI-WOH-1.IV:33` | A iv 33 (KUB 33.93) | [(He) looked]. And he keeps looking at Ullikummi. | He [looked]. And he keeps looking at Ullikummi. | F9; F8: ending -et preserved, first sign restored |
+| `ULLI-WOH-1.IV:40` | A iv 40 (KUB 33.93 + KBo 26.58) | […] (he) *tameu[mm]aḫtat*. | […] he *tameu[mm]aḫtat*. | F9 (last sign only partly restored, so no bracket) |
+| `ULLI-WOH-1.IV:41` | A iv 41 (KUB 33.93 + KBo 26.58) | [When] the Sun-god [of heaven] saw the god, the Sun-god (his) rays | [When] the Sun-god [of heaven] saw the god, and the Sun-god (his) rays | F5: nu after the 'when' clause |
+
+The F8 test was applied sign by sign:
+- the pronoun goes inside the bracket when any sign of the person ending is restored, except a partly restored last sign;
+- it stays outside when the ending is on the tablet and only the stem is restored.
+
+Lines already consistent with F8 were not touched: C ii 29–30 '[they drank]', C ii 32 '[I speak]', C iii 13 '[I do not know]', iv 11 'he keeps looking', iv 53 'he did not [reach]'.
+
+Overlay patched to `1.3.1` (wording only). These entries quoted a changed Tablet I rendering and now quote the aligned one:
+- `restoration-notation-three-copies-song-of-ullikummi`, `line-tense-and-aspect-rendering-song-of-ullikummi`, `cruxes-kept-visible-song-of-ullikummi`;
+- `sea-messenger-and-meal-vocabulary-song-of-ullikummi`, `irshirra-summons-and-hiding-vocabulary-song-of-ullikummi`, `bulls-wagons-and-storm-vocabulary-song-of-ullikummi`;
+- `sun-god-meal-and-ascent-vocabulary-song-of-ullikummi`: its literal list now matches decision (10).
+
+`chapter-1.json` keeps `overlayGlossaryVersion` `1.1.0`, the version it was signed against; every one of its glossaryRefs resolves in `1.3.1`.
+
+Verification (script, 2026-12-20), ERRORS 0 for both chapters:
+- Chapter 1: 204 lines in 24 segments, source fields identical to `source-hit-1.json`. Only `i18n.en` and `notes.official` changed, on these 20 lines. Brackets balanced; quotation marks balanced (11 pairs “ ”, 1 pair ‘ ’); every ref resolves.
+- Chapter 2: 129 lines, source fields identical to `source-hit-2.json`; refs resolve in `1.3.1`; `appliesTo` equals the citing lines; `chapter-2.json` was not touched.

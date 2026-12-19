@@ -97,12 +97,13 @@ for el in events:
                 # "Vs. II 12/1′" (KBo 26.61+): column line / fragment's own line
                 own, lab = lab, own
         mm = re.match(r"(.*?)\s*(\d+[a-z]?[′″]*)$", lab)
-        colname, ln = mm.group(1).strip(), mm.group(2)
+        unnumbered = mm is None  # e.g. "{€4} lk. Rd." (KBo 26.64+): a one-line edge with no number
+        colname, ln = (lab.strip(), "1") if unnumbered else (mm.group(1).strip(), mm.group(2))
         in_col = colname == col
         if in_col:
             cur = {"lnr": lnr, "frag": ("€" + frag) if frag else "", "line": ln, "ownLine": own.strip(), "cu": el.get("cu"),
                    "words": [], "logograms": [], "notes": [], "clauses": [],
-                   "continues_clause": last_clause, "continues_clause_id": last_id, "clause_ids": [], "ruling_after": None, "gap_after": None, "gaps_after": []}
+                   "continues_clause": last_clause, "unnumbered": unnumbered, "continues_clause_id": last_id, "clause_ids": [], "ruling_after": None, "gap_after": None, "gaps_after": []}
             lines.append(cur)
         else:
             cur = None
