@@ -170,7 +170,7 @@ for sid, para, lines in SEG3:
     if sid == "iii-p25":
         lab += " (column III ends)"
     seg = {"id": sid, "editionParagraph": para, "label": lab,
-           "preceding_lacuna": "a gap of about 20 lines (TLHdig: 'Lücke von ca. 20 Zeilen'); TLHdig resumes the numbering at 62″" if sid == "iii-p23" else None,
+           "preceding_lacuna": {"type": "damage", "text": "A gap of about 20 lines (TLHdig: 'Lücke von ca. 20 Zeilen'); TLHdig resumes the numbering at iii 62″ on the piece KUB 36.31 joined to KUB 33.120.", "approx_lines_missing": 20, "i18n": {"en": "[About 20 lines are lost here.]"}} if sid == "iii-p23" else None,
            "lines": []}
     for ln in lines:
         a = Amap[ln]
