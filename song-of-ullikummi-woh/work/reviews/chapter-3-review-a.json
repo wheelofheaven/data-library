@@ -1,0 +1,227 @@
+{
+  "reviewer": "woh-reviewer A",
+  "agent": "claude-opus-5-5 acting as woh-reviewer",
+  "date": "2026-12-20",
+  "chapter": "song-of-ullikummi-woh/chapter-3.json 1.0.0-rc1 (editor-review)",
+  "method": "Every one of the 235 lines was re-read in the TLHdig transliteration (translit) against i18n.en and notes.official. The contested forms were checked against the TLHdig mrp fields in KBo 26.65+.xml (read only). Tablet I–II precedent and founder rulings F1–F9 were checked in chapter-1/2.json, and the overlay 1.4.0 entries were read in full. Verdicts were formed before the escalation report was opened. The report brought no new information that changed a verdict, and it repeats the omission of copy C (see other). No copyrighted modern translation was consulted. Scholarly works are cited from the Reviewer's knowledge and are marked as such.",
+  "summary": {
+    "approve": 226,
+    "revise": 9,
+    "flag_for_human": 0,
+    "lines_total": 235,
+    "note": "Approve count includes the plain approves not listed in lines[] and the listed approve-with-comment entries."
+  },
+  "lines": [
+    {
+      "refId": "ULLI-WOH-3.I:8p",
+      "verdict": "revise",
+      "reason": "Re-parsed: te-et-ḫe-eš-na-an-za. The note and the overlay give two options, an ablative written with -an- or TLHdig's allative + -an=za. They leave out the obvious third one. tetḫeššar is a neuter r/n-stem, and a neuter noun that is the agent of a transitive verb takes the ergative in -anza on the oblique stem (cf. uttar → uddananza, watar → witenanza). So tetḫešn- + -anza = tetḫešnanza, 'the thunder' (ergative subject). This explains the -an- the rationale calls 'not explained', and it needs no enclitics out of place. The English 'with thunder(?)' keeps its (?), so it can stand for now. But the note, the *For the Hittitologist* point and the rationale of `ashtabi-and-hepat-vocabulary` should name the ergative, and the Hittitologist should choose between it and the ablative. If the ergative is preferred, the English becomes the one proposed.",
+      "proposed_en": "And the thunder(?) A[shtabi] […]",
+      "proposed_note_addition": "A third analysis: tetḫešnanza as the ergative of the neuter tetḫeššar ('the thunder' as agent, -anza on the stem tetḫešn-), which accounts for the written -an-.",
+      "citation": "Hoffner & Melchert, A Grammar of the Hittite Language (2008), the ergative -anza of neuter nouns (Reviewer's knowledge, not re-checked against the printed work in this pass); HW²/CHD T s.v. tetḫai-/tetḫeššar to confirm the attestation"
+    },
+    {
+      "refId": "ULLI-WOH-3.I:30p",
+      "verdict": "revise",
+      "reason": "This line opens the speech that closes at i 33′. That close is not secured (see I:33p), so under the house rule (no quotation marks where the beginning or end may be lost) the opening mark goes too.",
+      "proposed_en": "Hepat began [to speak] to Taki[ti … …]: [The words] [for me]",
+      "citation": "House rule (Song of Emergence, restated 2026-12-19); overlay `speech-quotation-marks-song-of-ullikummi`"
+    },
+    {
+      "refId": "ULLI-WOH-3.I:33p",
+      "verdict": "revise",
+      "reason": "Re-parsed from the TLHdig XML: nu-wa-mu me-<del_in/>mi-an <w><del_fin/></w>, then the paragraph ruling. The right end of the line is in the break. nu=wa=mu memian 'and to me the word' has no verb, and an imperative such as 'send!' is expected. The Editor's note admits this ('No verb is written or restored'). The last word of the speech may therefore be lost in the break, and the speech does not have 'first and last words on the tablet'. The closing quotation mark (and so the opening one in i 30′) should go, and the note should say why. Contrast i 25′–29′, where the last word …-an survives before the ruling.",
+      "proposed_en": "the [basalt(?)], [my man, the Storm-god, the important] king. And to me [the word]",
+      "citation": "House rule as above; TLHdig Beta 0.4, KBo 26.65+ Vs. I 33′ (markup <del_fin/> at line end)"
+    },
+    {
+      "refId": "ULLI-WOH-3.II:8",
+      "verdict": "revise",
+      "reason": "Re-parsed: … wa-ak-ka₄-re-eš [ma]-an / ti-ia-at ma-na-aš-kán šu-uḫ-ḫa-az kat-ta ma-uš-ta-at. This is the standard Hittite contrary-to-fact conditional, with man in both the protasis and the apodosis: 'if she had stepped, she would have fallen'. TLHdig itself glosses man 'wenn'. The English 'she [would have] stepped; she would have fallen' renders both man as the potential particle. That loses the condition and turns the protasis into a second unreal statement, which is not what the Hittite says. The bracket stays on the restored [ma]; 'she' stays outside it because tiyat's ending survives (F8).",
+      "proposed_en": "and Hepat, from the roof down to fall, *wakkareš*; [if] she",
+      "citation": "Hoffner & Melchert, GrHL (2008), on man in unreal conditions (protasis and apodosis) (Reviewer's knowledge, not re-checked against the printed work in this pass); CHD L–N s.v. man; Hoffner, Hittite Myths² (1998), Ullikummi III, renders this as a contrary-to-fact condition (from memory)"
+    },
+    {
+      "refId": "ULLI-WOH-3.II:9",
+      "verdict": "revise",
+      "reason": "The apodosis of the conditional begun in ii 8 (see II:8). The note should say 'man … man: unreal condition'.",
+      "proposed_en": "had stepped, she would have fallen down from the roof, and the maidservants her",
+      "citation": "As II:8"
+    },
+    {
+      "refId": "ULLI-WOH-3.II:29",
+      "verdict": "revise",
+      "reason": "Re-parsed: na-at 1-an-ki ša[r-re-er]. The note says 'What divided means here (perhaps crossed a distance) is open', yet the English prints '[divided]' without (?). The brief requires (?) where the meaning is not secure. šarra- also has the sense 'cross; transgress', which fits a journey better than 'divide'. Keep the word and add (?), and give 'crossed' in the note and in the tashmishu-journey entry.",
+      "proposed_en": "And [Tashmishu] with (the) hand held on; and they at once [divided](?); [and] they to Abzuwa",
+      "citation": "CHD Š s.v. šarra- ('to divide; to cross, transgress') (Reviewer's knowledge, not re-checked against the printed work in this pass)"
+    },
+    {
+      "refId": "ULLI-WOH-3.II:31",
+      "verdict": "revise",
+      "reason": "Re-parsed against the TLHdig mrp fields: for [{GIŠ}a-r]a-ša-aš-ma-aš, TLHdig makes no selection (mrp0sel empty), and its first analysis is araš(a)- D/L + =ma=aš CNJctr=PPRO.3SG.C.NOM, 'but he'. -šmaš 'to them' comes only third/fourth. The note's '(TLHdig araš=a- …; -šmaš \"to them\" kept literal)' therefore misreports the edition. '=ma=aš' fits much better. E rev. 9′ writes the same clause with -ma (a-ra-ša-aš-ma-wa-aš-ši). The verb ḫinikta is 3sg, so a subject clitic 'he' suits it. And 'to them' leaves '[the inner door]' with no case role in the English. A ii 22 (… a-ra-ši-ia-aš 'at Ea's inner doors') gives the locative sense.",
+      "proposed_en": "[… … … …] But [at the inner door] five times he bowed. [Before] Ea they arrived;",
+      "proposed_note": "[{GIŠ}a-r]a-ša-aš-ma-aš = araša(š)=ma=aš 'but he … at the inner door' (TLHdig's first analysis, CNJctr=PPRO.3SG.C.NOM; no selection made; araša=šmaš 'to them/you' is TLHdig's other option); cf. E rev. 9′ a-ra-ša-aš-ma-wa-aš-ši.",
+      "citation": "TLHdig Beta 0.4 KBo 26.65+ Vs. II 31 mrp1; E (KUB 36.15) rev. 9′"
+    },
+    {
+      "refId": "ULLI-WOH-3F.I:4p",
+      "verdict": "revise",
+      "reason": "The English and the note do not agree, and the English breaks decision (5). The note says n[a-aš(?)] has its NA sign partly restored, so ''and' (a restored first sign brackets) and 'he' both inside the bracket'. But the English prints 'and [he(?)]', with 'and' outside. Under decision (5) (cf. A ii 13 '[When]' for [k]u-wa-pí) the partly restored first sign brackets the word, and the edition's (?) belongs to -aš.",
+      "proposed_en": "And he stepped up, [and he(?)]",
+      "citation": "Overlay `restoration-notation-three-copies-song-of-ullikummi` decision (5)"
+    },
+    {
+      "refId": "ULLI-WOH-3.IV:28p",
+      "verdict": "revise",
+      "reason": "A note-only error. The English 'I [scatter]' is right, but the note says 'a middle sign is wholly restored'. In iš-ḫu-w[a-a]ḫ-ḫi only the vowels of wa and aḫ are restored, so both are partly restored middle signs. The bracket still follows the rule (a restored sign that is not the last), as at iv 12′ ma-aḫ-ḫ[a]-an. Correct the wording so that it matches the edition.",
+      "proposed_note": "… iš-ḫu-w[a-a]ḫ-ḫi = išḫuwa- 'schütten' 1SG.PRS; two middle signs (wa, aḫ) are partly restored, so the verb is bracketed; the ending -ḫi survives, so 'I' stands outside: 'I [scatter]'.",
+      "citation": "TLHdig Beta 0.4 KBo 26.65+ Rs. IV 28′"
+    },
+    {
+      "refId": "ULLI-WOH-3.IV:21p",
+      "verdict": "approve",
+      "reason": "Approved. A suggestion only: ma-a-an wa-at-ku-ut is the same formula as Tablet I iii 18 ('like a spear … sprang') and A i 5′ 'sprang'. The overlay allows 'leapt'/'sprang', but 'sprang' here would keep the formula uniform. Not a requirement."
+    },
+    {
+      "refId": "ULLI-WOH-3.I:23p",
+      "verdict": "approve",
+      "reason": "a-ra-a-iš with the accusative Hepat cannot be the overlay's intransitive 'rose', so 'raised(?)' with (?) and a Hittitologist point is defensible."
+    },
+    {
+      "refId": "ULLI-WOH-3.II:27",
+      "verdict": "approve",
+      "reason": "Founder item F4. The genitive reading is the coherent one: the addressee (the Storm-god) hears, rises from the throne (ii 28) and sets out with Tashmishu (ii 29). The provisional note is accurate.",
+      "citation": "Hoffner, Hittite Myths² (1998), Ullikummi III (the Storm-god hears Tashmishu's words), from memory"
+    },
+    {
+      "refId": "ULLI-WOH-3.III:12p",
+      "verdict": "approve",
+      "reason": "Disputed against TLHdig, but defensible. memiyan=a 'even a word' is the object of udaš at iii 31′, where an infinitive gives no sense. The (?) and the Hittitologist point are kept.",
+      "citation": "Güterbock, JCS 6 (1952) 26–28, and Hoffner, Hittite Myths², read 'has no one brought you word?' (Reviewer's knowledge, not re-checked against the printed work in this pass)"
+    },
+    {
+      "refId": "ULLI-WOH-3.II:25",
+      "verdict": "approve",
+      "reason": "genzu dai-/dā- 'have pity, show mercy' is a recognised idiom, so 'takes pity(?)' is defensible. The (?) could even be dropped after the Hittitologist's check.",
+      "citation": "CHD / HEG s.v. genzu ('lap; compassion, mercy') (Reviewer's knowledge, not re-checked against the printed work in this pass)"
+    },
+    {
+      "refId": "ULLI-WOH-3.III:9p",
+      "verdict": "approve",
+      "reason": "'of calming' follows TLHdig's 'Beruhigung' for waršula-, but the sense in context is not secure. Consider adding (?) and a Hittitologist point. Optional."
+    },
+    {
+      "refId": "ULLI-WOH-3.II:48p",
+      "verdict": "approve",
+      "reason": "Minor notation point. 'pí-…' (ii 48′) is in roman type, while '*šan*-…' (ii 47′) and '*k[u](?)*-…' (ii 54′) are in italics. Unify (italics for an unidentified Hittite word fragment). Optional."
+    }
+  ],
+  "glossary": [
+    {
+      "id": "tablet-iii-divine-names-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "The romanisation follows the book rule, and Hepat joining three spellings is an honest normalisation. Takiti against TLHdig's mechanical Taga/Tagi+-tti parse is right (the addressee and the messenger of A i 25′–37′; Takiti is the form in the literature). 'Inferred' is honest."
+    },
+    {
+      "id": "abzuwa-kandurna-lalapaduwa-place-names-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Rendering Abzuwa as written, with the identification in the note and the central abzu entry not applied, is source-honest and avoids importing a cosmography. 'Mount' for ḪUR.SAG follows the Tablet II precedent. 'Inferred' is right for the normalisation of kán-dur-na / ga-an-du-ur-na."
+    },
+    {
+      "id": "ashtabi-and-hepat-vocabulary-song-of-ullikummi",
+      "verdict": "revise",
+      "reason": "The rationale for 'with thunder(?)' says the -an- 'is not explained'. The ergative of neuter tetḫeššar (tetḫešn- + -anza) explains it and should be added as the third option beside the ablative and TLHdig's allative (see I:8p). Everything else is approved."
+    },
+    {
+      "id": "tashmishu-journey-to-ea-vocabulary-song-of-ullikummi",
+      "verdict": "revise",
+      "reason": "(1) šarr- after 1-anki: wohChoice prints '[divided]' while the chapter's own note calls the sense open. Make it '[divided](?)', with 'crossed' (CHD Š šarra-) in the note. (2) Add araša(š)=ma=aš 'but he … at the inner door' for A ii 31 (TLHdig's first analysis) beside the 'inner doors' item. (3) Add man … man as an unreal condition for ii 8–9 if that revision is accepted."
+    },
+    {
+      "id": "ea-ellil-and-upelluri-vocabulary-song-of-ullikummi",
+      "verdict": "revise",
+      "reason": "The source field has factual errors. It lists 'GALGA-tar (F i 3′)', but F i 3′ is ḫa-ad-da-tar (ḫattatar). It lists '{GIŠ}ḫi-i-la (F i 5′)', but F i 5′ is {É}ḫi-i-li. The wohChoice ''wisdom' or 'understanding' for GALGA-tar' blurs a distinction the chapter keeps (FR iii 8′ note). It should read: 'wisdom' for ḫattatar (F i 3′, FR iii 8′); 'understanding' for GALGA-tar (A iv 24′, 30′; FR iii 4′, 7′). The renderings themselves are approved, and 'inferred' is honest."
+    },
+    {
+      "id": "ea-tashmishu-and-the-basalt-vocabulary-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Choices and (?) marks are sound, and the organ list is honest (NÍG.GIG TLHdig's; ḫaḫri- 'lungs' from knowledge, which agrees with HW² s.v. ḫaḫri- per the Reviewer's knowledge; the ÉLLAG.GÙN.A logogram kept). A trivial point: the lemma glosses ('zuerst', 'vernichten') differ slightly from the chapter notes ('erstens', 'zerstören'). Align when convenient."
+    },
+    {
+      "id": "ea-a-a-logogram-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "The extension to {d}É-A is supported within the tablet. The list of {d}A.A occurrences in wohChoice is incomplete: add A ii 30, ii 31, iii 30′ and iv 1′(?). That is a bookkeeping fix, with no change of meaning."
+    },
+    {
+      "id": "copy-text-duplicates-and-fills-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Fills checked against the copies: A ii 25 / E rev. 12′, A iii 13′ / D 4′ (li partly, in damaged; AL restored on D too) and A iii 55′ / B 6′ (IGI-an-da whole) are all as stated. The clause 86 note is accurate: E rev. 6′ = 84–85, rev. 7′ = 86 + 91, and no E line for 87–90. The fragment is kept unpaired."
+    },
+    {
+      "id": "cruxes-kept-visible-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "The list matches the chapter. If the revisions are accepted, add '[divided](?)' (ii 29) to the senses-with-(?) list."
+    },
+    {
+      "id": "journey-rock-staff-and-shoes-vocabulary-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "namma with a negation 'no longer' is a correct and well-established use."
+    },
+    {
+      "id": "speech-quotation-marks-song-of-ullikummi",
+      "verdict": "revise",
+      "reason": "Move A i 30′–33′ from the marked list to the unmarked list (the end may be lost: no verb after memian in the line-end break), unless the founder rules otherwise. The other boundaries are checked and correct."
+    },
+    {
+      "id": "variant-name-spellings-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Joins checked and consistent in the English."
+    },
+    {
+      "id": "hittite-and-hurrian-names-romanisation-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Pointer extension only."
+    },
+    {
+      "id": "restoration-notation-three-copies-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Recording F2 as open, not decided, is correct procedure. Note F i 4′ (decision 5) under the revision above."
+    },
+    {
+      "id": "lexical-basis-pending-hittitologist-review-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Pointer only. Add the ergative for i 8′ and araša=ma=aš for ii 31 to the Hittitologist list."
+    }
+  ],
+  "founder_items": [
+    {
+      "id": "F1",
+      "support": "option 1",
+      "reason": "The edition does not place the fragment. The likenesses to A iv 24′–28′ are real but not line for line (A iv 25′ ZI-za KI.MIN kiššan ḫarkun against FR iii 6′–7′ ammuk=wa=za ZI-ni EGIR-pa … GALGA-tar memiškinun), so pairing it would be the Editor's claim. Keep it unpaired, with likeness notes."
+    },
+    {
+      "id": "F2",
+      "support": "option 1",
+      "reason": "Where a clause begins in a break, the subject may stand in the break. Printing 'he' would add a word the tablet may contradict. This matches the signed-off Tablet II iv 9′ '[stepped]' and does not conflict with F9, which governs clauses whose start is on the tablet. Recommend making it decision (11) of the notation entry once ruled. It is applied consistently (also iv 6′, iv 31′)."
+    },
+    {
+      "id": "F3",
+      "support": "option 1",
+      "reason": "In A ii 5–7 the quotative -wa marks the words as speech and both ends survive. In A iv 25′–28′ the opening repeats iv 23′ and both ends survive. Marks with a note, and no supplied speaker, keep the English faithful without guessing who speaks (option 3 would add an identification the tablet does not write)."
+    },
+    {
+      "id": "F4",
+      "support": "option 1",
+      "reason": "The genitive reading makes the narrative coherent: the addressee, the Storm-god, hears, rises from the throne (ii 28) and goes with Tashmishu, who holds on to him (ii 29). Hurrian u-stem names often stand uninflected. The provisional note already names the alternative."
+    }
+  ],
+  "lens_leakage": [],
+  "lens_leakage_note": "None found. The English, notes, segment labels and the six new overlay entries carry no Wheel of Heaven framework reading or vocabulary. Abzuwa is deliberately not rendered as a cosmographic 'Abzu/deep', and the gods, Ea, Ellil and the 'former gods' are rendered as written.",
+  "other": [
+    "translation.sourceText says 'copies B, D and E (KUB 36.15) reported in the notes', and sourceAccessedVia lists A, B, D, E, F and the fragment. Both omit copy C (KBo 26.68, C 1′–6′, clauses 265–268), which the notes of A iv 21′–23′ report and which source-hit-3.json lists as witness C. The editor report (lines 4, 268) repeats the omission. Add C.",
+    "The editorNote lists ''paternal(?), grandpaternal(?)' A ii 60′, iii 50′', but iii 50′ prints 'the paternal, the grandpaternal(?)' (no (?) on attalla, which TLHdig glosses). The text is right and the editorNote wording is not. Correct the editorNote.",
+    "The placement of (?) inside or outside the bracket ('[heard](?)' against '[began(?)]', '[he(?)]') is mixed here, as in Tablets I–II (Tablet III: 19 inside, 34 outside). It looks partly principled (outside = the restoration is doubtful; inside = the restored word's sense is doubtful) but is not written down. Recommend a one-line notation decision at the next overlay revision. No line change is asked for now.",
+    "A iii 49′ ka-ru-ú-i-li-ia-aš DINGIR{MEŠ}-iš 'former gods': the note fairly says karuiliyaš is not nominative. Fine as is.",
+    "A i 18′ *ma[lt]ani* against Tablet II ii 1′ *ma[ldani]*-…: each is spelled as written, with the cross-reference in the cruxes entry. Acceptable. If the founder prefers one citation form for one word (as for names), use the TLHdig lemma maldan(i)- with the written form in the note."
+  ]
+}
