@@ -1,0 +1,78 @@
+{
+ "reviewer": "woh-reviewer B",
+ "model": "claude-opus-5-5 acting as woh-reviewer",
+ "date": "2026-12-20",
+ "reviewOrder": "I.10 to I.4; chapter-4-editor-report.md read only after the verdicts were formed. No verdict changed after reading it; the report showed that the word order of I.4 7′ was deliberate, and that reason is answered below.",
+ "summary": {
+  "approve": 62,
+  "revise": 3,
+  "flag_for_human": 0
+ },
+ "lines": [
+  {
+   "refId": "ULLI-WOH-4.I6:8p",
+   "verdict": "revise",
+   "reason": "The English prints '[…] […]', but the line has one '[...]' only (iš-tar-na-ma-ká[n] [...]). Compare I.6 4′ and 7′, each with one '[...]' and one '[…]'. The [n] belongs to -kan, which carries no English, so nothing accounts for the second gap.",
+   "proposed_en": "But in the midst […]"
+  },
+  {
+   "refId": "ULLI-WOH-4.I4:7p",
+   "verdict": "revise",
+   "reason": "Here the verb is preserved, and the book then uses English order: Tablet I iv 38 '[arrived] [forth] at the sea', Tablet III iv 22′ 'arrived down at the sea', and I.5 3′ in this chapter 'went up [to heaven]' (Hittite: to heaven up went). The line keeps Hittite order ('[at the sea](?) [forth] arrived') although its textual_note says 'English as Tablet I iv 38' and the official note states the likeness. The Editor's report gives Hittite order as the choice for a line with no verb (6′); that reason does not reach 7′. The brackets are right: a-ru-ni(?) wholly restored with (?) outside; [p]a-ra-a first sign partly restored.",
+   "proposed_en": "arrived [forth] [at the sea](?) [(…)]",
+   "proposed_note": "Add to the existing note, at the likeness: 'Tablet I iv 38 has the same three words, with the Sun-god as subject; parā and āraš are largely restored there on copy A.'",
+   "citation": "Parse ar-/er- 'ankommen' 3SG.PST: TLHdig Beta 0.4. āraš beside parā as 'arrived' agrees with HW² s.v. ar-/er- (from memory, not checked)."
+  },
+  {
+   "refId": "ULLI-WOH-4.I6:7p",
+   "verdict": "revise",
+   "reason": "English approved; the note's argument needs correction. It takes 'stepped(?)' 'because no object is written on the line'. But TLHdig's clause 7 starts in the lost part of 6′ and ends here (clause ids: 6′ = 6, 7; 7′ = 7, 8), so an object could have stood in that gap. The missing object is therefore weak evidence. (TLHdig lists dai- 'setzen' first, but the overlay rightly says that its selected parse is not recorded for I.4–I.6.) The (?) is justified, but the note should say why the choice is weak.",
+   "proposed_en": "stepped(?) away […]",
+   "proposed_note": "ar-ḫa 'away'. ti-i-e-e[r(?)]: a 3rd person plural past, its last sign partly restored with the edition's (?). TLHdig gives two verbs, 'setzen' ('they set') and 'treten' ('they stepped'). 'Stepped(?)' is taken because it needs no object; but the clause begins in the lost end of 6′, where an object may have stood, so 'put … away' is equally possible. No pronoun is printed, because the clause begins in a break.\n\n*For the Hittitologist.* 'They stepped away' or 'they put away'?",
+   "citation": "TLHdig Beta 0.4, mrp1 dai-/te-/ti(ya)- 3PL.PST, mrp2 tiye/a- 3PL.PST. The homography of the 3PL.PST of dai- and tiya- is standard (Hoffner & Melchert, GrHL 2008, verb paradigms; from memory, not checked)."
+  }
+ ],
+ "glossary": [
+  {
+   "id": "unplaced-fragments-vocabulary-song-of-ullikummi",
+   "verdict": "approve",
+   "reason": "'inferred' is honest: the glosses are TLHdig's or the book's, but case and construction are chosen without context. The glosses match work/aids/tlhdig-mrp-fragments.txt, and the entry marks ḪUR.SAG, ZAG and -SÚ as Translator's knowledge. Optional: in the rationale, after ''stepped(?)' needs none either', add that the clause begins in a break, so a lost object is possible (see I.6 7′)."
+  },
+  {
+   "id": "restoration-notation-three-copies-song-of-ullikummi",
+   "verdict": "revise",
+   "reason": "Decision (14) is sound and 'direct' is right for a notation rule, but its scope is worded too widely. 'A short word-beginning that the edition restores with (?), so that the whole stem is not on the tablet or not securely restored' also describes words that the book rightly translates: n[e-nu-wa-za(?)] I.4 5′ '[from] N[ineveh](?)', d[a-a-iš(?)] Tablet III iii 6′ '[began](?)', ú-e[z(?)-zi(?)] iii 8′ '[comes](?)'. The difference is that there the edition restores a complete word, while ne-[pí(?)-], ne-[ia(?)-] and a[n(?)-] end in a hyphen: the edition restores a beginning and no word.",
+   "proposed_text": "(14) where the edition restores only the beginning of a word (the transliteration ends in a hyphen) and marks that restoration with (?), the beginning stays in italic Hittite … A word that the edition restores to its end, with (?), is translated as before, '[word](?)' (decision (13))."
+  },
+  {
+   "id": "cruxes-kept-visible / lexical-basis-pending / copy-text-duplicates-and-fills / speech-quotation-marks / variant-name-spellings / tablet-iii-divine-names (-song-of-ullikummi), chapter 4 additions",
+   "verdict": "approve",
+   "reason": "The chapter 4 additions to the wohChoice of all six entries were read and match the chapter: the fragments stay unplaced, the colon at I.5 2′ follows the book's rule, and the names agree with Tablets I–III. Claim types unchanged."
+  }
+ ],
+ "founder_items": [
+  {
+   "id": "F1",
+   "support": "option 2: bracket A ii 61′ only; keep A iii 16′ and A i 13′, with the reason written into the note of iii 16′",
+   "reason": "Facts verified in chapter-3.json. (a) A ii 61′ pa-ra-[a]: the last sign is wholly restored, the English is bare 'forth', and the note wrongly says 'partly restored'. This breaks decision (1); compare '[forth]' at Tablet I iii 39, iv 38, iv 42 and I.4 6′, I.9 1′ here, and '[up]' for ša-ra-[a] at III ii 6–7. Correct to '[forth]' and 'last sign wholly restored'. (b) A i 13′ GAM-a[n-da] 'down' is correct: GAM alone already means 'down' in this book (Tablet I iii 20), so the restored complement carries no English. (c) A iii 16′ IGI-a[n-da] '[against]' is the disputed point. By the letter of the rule (a phonetic complement is English-neutral) the Editor is right and it would lose its bracket. But IGI alone is 'eye' in this book (IGI{ḪI.A}-in, Tablet II i 25′); only the complement -anda makes it 'against'. By decision (2), a restored ending that carries English is not neutral, so '[against]' is better kept. Option 1 is defensible if the founder prefers the letter; no meaning changes either way. (d) My own script over chapters 1–3, listing every word with a wholly restored last sign and a surviving earlier sign, found no other breach. Words left unbracketed are covered by stated exemptions: case endings (Tablet I iii 20, iv 57; II ii 15′; III i 20′, i 27′, ii 3), complements, names, and the stem notation ('speak…' III FR iii 9′). The converse check (only a partly restored last sign, yet bracketed) found only one-sign enclitics, which decision (11) covers."
+  },
+  {
+   "id": "F2",
+   "support": "option 1 (as in the text): *ne[pi](?)*-…, *ne[ya](?)*-…",
+   "reason": "Only ne- is written in both lines, the edition doubts its own second sign, and TLHdig gives no parse. An English '[heaven](?)' would rest on one sign. Tablet III ii 54′ *k[u](?)*-… is a true precedent. The notes name nepiš- and neya- honestly. Support is subject to the narrower wording of decision (14) proposed above."
+  }
+ ],
+ "lens_leakage": [],
+ "other": [
+  "Lens check done on all 65 lines, the notes, the labels and the title: no Wheel of Heaven reading. 'Went up [to heaven]', 'terrible god' and 'the wheels(?)' are plain glosses of TLHdig's parses.",
+  "Source check: translit is identical to source-hit-4.json on all 65 lines.",
+  "Disputed lines approved. I.8 3′ 'set(?)': dāiš without a written supine, as Tablet III i 38′; 'began' is in the note. I.5 8′ apposition: TLHdig's clause 8 runs into 9′; the nominal sentence is in the note. I.5 9′: iwar follows its genitive, as normal in Hittite (GrHL; from memory, not checked); the case of ḫurkiyaš is left open. I.5 5′ 'who goes' without a question mark: relative and interrogative are both in the note. I.10 3′ 'arrived': TLHdig's parse; the longer-verb alternative and TLHdig's 'a-?' are in the note. I.10 2′ arkammi-: both candidate words are real and the choice is left open.",
+  "Likeness statements checked against chapters 1–3 and real: I.4 4′ (Tablet II ii 7′, 9′, 27′), I.4 5′ (II ii 6′), I.4 7′ (I iv 38), I.5 3′ (II i 13′), I.7 4′ (II ii 14′), I.9 5′ (III i 6′, iv 21′). Each is stated as wording only.",
+  "Decision (12) is applied at every line where a verb ending survives after a break (I.4 7′, I.5 2′, I.5 3′, I.6 7′, I.8 3′, I.10 1′, I.10 3′). 'He' and 'him' at I.4 5′, I.6 5′ and I.7 3′ stand on written enclitics, so they are allowed.",
+  "Labels and title list words only, separated by semicolons, and build no story. The fragments stay unplaced and unpaired.",
+  "textual_note now contradicts the English at three lines, because it was kept as an audit trail: I.5 2′ ('No colon is printed'), I.7 6′ ('hence (?)'), I.9 7′ ('the word is bracketed with (?) outside', written for '[heaven](?)'). If textual_note is published, correct these or mark the field as the Translator's draft; chapter 3 has the same pattern (A i 38′).",
+  "The overlay's top-level description still opens by scoping itself to Tablets I and II; add Tablet III and chapter 4. _meta.json is also out of date (noted by the Editor).",
+  "Scholarly works marked 'from memory' were not consulted in this session. No modern translation was used."
+ ],
+ "recommendedStatus": "awaiting-human"
+}

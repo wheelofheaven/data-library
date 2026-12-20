@@ -1,0 +1,174 @@
+{
+  "reviewer": "woh-reviewer A",
+  "agent": "claude-opus-5-5 acting as woh-reviewer",
+  "date": "2026-12-20",
+  "chapter": "song-of-ullikummi-woh chapter 4 (CTH 345.I.4–I.10), 1.0.0-rc1",
+  "method": "All 65 lines read from translit and parsed against the TLHdig parses before the Editor report was opened. Chapter source fields compared with source-hit-4.json by script: 65 lines, no differences. Every cited line of Tablets I–III opened. For F1, two scripted lists (words with a lost end; words with a lost beginning) over all 568 lines of chapters 1–3 were read against the English. The report changed no line verdict; it only supplied the wording of F1 and F2. No modern translation used; no dictionary was at hand, and works cited from memory are marked.",
+  "summary": {
+    "approve": 58,
+    "revise": 7,
+    "flag_for_human": 0,
+    "lines_total": 65,
+    "note": "Four revises change the English of signs already read (I.4 5′, I.6 3′, I.9 8′, I.10 3′); three change a note only (I.4 7′, I.5 10′, I.6 7′). Lines not listed are plain approves. Comments on approved lines are optional."
+  },
+  "lines": [
+    {
+      "refId": "ULLI-WOH-4.I4:5p",
+      "verdict": "revise",
+      "reason": "The edition's (?) stands on the last restored sign, -za(?), which is the only ground for 'from'. In '[from] N[ineveh](?)' the (?) reads as belonging to the name alone, so the most doubtful element looks secure. Where doubtful restored elements are split in English, the book marks each one (Tablet III A i 31′: '[take](?) [the staff](?)! And [on](?)'). Sense, 'he' and the note are right.",
+      "proposed_en": "[…]… And he [from](?) N[ineveh](?)",
+      "citation": "source-hit-4.json; work/aids/tlhdig-mrp-fragments.txt (TLHdig Beta 0.4, CC BY 4.0); overlay decisions (3), (13)"
+    },
+    {
+      "refId": "ULLI-WOH-4.I4:7p",
+      "verdict": "revise",
+      "reason": "English approved; only the note needs work. 'Tablet I iv 38 has the same three words' overstates the likeness. Here a-ru-ni(?) is the edition's doubtful restoration, so only parā and āraš can be compared; at I iv 38 copy A itself has most of parā and āraš restored (pa-r[a-a a-ar-a]š; copy D preserves them). The shared word 'at the sea' may have been supplied from such a passage, so it is not independent evidence.",
+      "proposed_note": "Replace the last sentence with: 'Likeness in wording only: Tablet I iv 38 has aruni parā āraš, with the Sun-god as subject (parā and āraš there partly restored on copy A). Here aruni is itself the edition's doubtful restoration, so only the last two words can be compared.'",
+      "citation": "chapter-1.json I iv 38, translit and note; source-hit-4.json; work/aids/tlhdig-mrp-fragments.txt (TLHdig Beta 0.4, CC BY 4.0)"
+    },
+    {
+      "refId": "ULLI-WOH-4.I5:10p",
+      "verdict": "revise",
+      "reason": "English approved. The note offers a form of nini(n)k- 'lift', 1st person singular, without saying that the spelling does not fit a regular form: the imperfective would be expected in -ki-iš-ke-mi (compare ni-ni-in-ki-i[š-ke-et] at Tablet III i 6′), and the plain stem has no -iš- before -mi. An enclitic -šmi is another possibility. The textual_note goes further and states 'the end of a 1st-person singular present in -šmi' as fact.",
+      "proposed_note": "Replace the Hittitologist item with: '-ninkišmi: a 1st person singular present is possible, but a form of nini(n)k- 'lift' would be expected as -ninkiškemi; a word with the enclitic -šmi is also possible (Reviewer's knowledge). The edition restores nothing.'",
+      "citation": "chapter-3.json A i 6′ for the imperfective spelling; Hoffner & Melchert, A Grammar of the Hittite Language, on -ške- verbs and enclitic possessives (from memory, not checked)"
+    },
+    {
+      "refId": "ULLI-WOH-4.I6:3p",
+      "verdict": "revise",
+      "reason": "Minor consistency. Tablet III prints an unidentified word-beginning followed by an unread sign with its syllable hyphens: '*ḫu-u*-…' (iv 34′, ḫu-u-x) and '*e-eš*-…' (iv 42′, e-eš-x). tar-ša-x is the same case; '*tarša*' looks like an identified stem. Note correct; the gloss wedge is handled as before.",
+      "proposed_en": "[… (…)]… *tar-ša*-…[…] […]",
+      "citation": "chapter-3.json A iv 34′, iv 42′"
+    },
+    {
+      "refId": "ULLI-WOH-4.I6:7p",
+      "verdict": "revise",
+      "reason": "English acceptable: 'stepped(?)' carries the doubt and III F i 7′ gives the same verb. The note's reason is too strong. TLHdig's clause 7 begins in the break at the end of 6′, so an object could have stood there; and an accusative whose verb is lost (the basalt(?), clause 6) stands just before. That no object is written on 7′ does not favour 'stepped', and TLHdig lists 'setzen' first. The overlay rationale ('needs none') has the same weakness.",
+      "proposed_note": "Replace ''stepped(?)' is taken because no object is written on the line' with: ''stepped(?)' is taken because no object is preserved; but the clause begins in the break at the end of 6′, where an object may have stood, so 'they put away' remains equally possible.'",
+      "citation": "source-hit-4.json tlhdigClauseIds I6:6p [6,7], I6:7p [7,8]; source-hit-4.json; work/aids/tlhdig-mrp-fragments.txt (TLHdig Beta 0.4, CC BY 4.0)"
+    },
+    {
+      "refId": "ULLI-WOH-4.I9:8p",
+      "verdict": "revise",
+      "reason": "Minor consistency, as I.6 3′: ú-i-x is an unidentified word-beginning with an unread next sign, printed with syllable hyphens at Tablet III iv 34′ ('*ḫu-u*-…'). '*ui*-…' normalises a word nobody has identified.",
+      "proposed_en": "*ú-i*-…[…]",
+      "citation": "chapter-3.json A iv 34′, iv 42′"
+    },
+    {
+      "refId": "ULLI-WOH-4.I10:3p",
+      "verdict": "revise",
+      "reason": "The break stands directly before e-, and TLHdig note 1 doubts the first sign ('Oder a-?'). The note itself says a longer word such as ku-e-re-er 'they cut' is possible, yet the English prints a plain 'arrived'. At I.9 2′ the chapter prints 'which(?)' for exactly this reason (a break directly at the word's edge). TLHdig's selected parse (ar-/er- 'ankommen' 3PL.PST) supports keeping the word, with (?).",
+      "proposed_en": "[…] arrived(?). And(?) …[…]",
+      "proposed_note": "After ''arrived', 3rd person plural past (TLHdig 'ankommen')' add: 'the (?) marks the open word-beginning'. The segment label 'i10-p1' should read '… arrived(?)'.",
+      "citation": "source-hit-4.json tlhdigNotes I10:3p; chapter-3.json A iii 42′ ku-e-re-er"
+    },
+    {
+      "refId": "ULLI-WOH-4.I5:8p",
+      "verdict": "approve",
+      "reason": "Approve with comment. Apposition is the right default, because TLHdig's clause 8 runs into 9′. 'Here spelled with da' suggests an unusual spelling, but Tablet III i 10′ has aš-da-bi-iš and i 7′ aš-d[a-bi-iš].",
+      "proposed_note": "Optional: '(spelled with da, as at Tablet III i 7′ and i 10′)'.",
+      "citation": "chapter-3.json A i 7′, i 10′"
+    },
+    {
+      "refId": "ULLI-WOH-4.I5:9p",
+      "verdict": "approve",
+      "reason": "Approve with comment. iwar follows its noun, so 'like the Storm-god' is right, and the open case of ḫurkiyaš is marked. The note could add that TLHdig's clause 9 starts in this line and continues into 10′, so 'the wheels' may be the object of the lost verb there; this is worth giving to the Hittitologist.",
+      "citation": "source-hit-4.json tlhdigClauseIds I5:9p [8,9], I5:10p [9,10,11]"
+    },
+    {
+      "refId": "ULLI-WOH-4.I8:1p",
+      "verdict": "approve",
+      "reason": "Approve with comment. 'He is the object' follows TLHdig's first parse; its second is the bare logogram with -an 'him'. 'Accusative (TLHdig's first parse)' would be exact.",
+      "citation": "source-hit-4.json; work/aids/tlhdig-mrp-fragments.txt (TLHdig Beta 0.4, CC BY 4.0)"
+    },
+    {
+      "refId": "ULLI-WOH-4.I8:3p",
+      "verdict": "approve",
+      "reason": "Approve. Clause boundary (TLHdig clauses 3, 4) supports the full stop; 'set(?)' matches Tablet III i 38′; no supine is invented and no quotation marks are set.",
+      "citation": "chapter-3.json A i 38′"
+    },
+    {
+      "refId": "ULLI-WOH-4.I9:7p",
+      "verdict": "approve",
+      "reason": "Approve. Only ne- is on the tablet and the edition doubts pí; Hittite with (?) outside the bracket is right under decisions (13) and (14). See F2.",
+      "citation": "chapter-3.json A ii 54′"
+    },
+    {
+      "refId": "ULLI-WOH-4.I10:4p",
+      "verdict": "approve",
+      "reason": "Approve, as I.9 7′. See F2.",
+      "citation": "chapter-3.json A ii 54′"
+    }
+  ],
+  "glossary": [
+    {
+      "id": "unplaced-fragments-vocabulary-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "claim_type 'inferred' is honest: the glosses are TLHdig's, the choices among cases and verbs are the Editor's, and logogram values without a parse are labelled as Translator's knowledge. SAG.KI-SÚ is sound: Akkadian pūt- + -šu gives pūssu, written -SÚ (from memory). Two small edits if the line verdicts are taken: 'arrived(?)' for erer, and drop the argument that 'stepped(?)' is preferred because it needs no object (the clause begins in a break)."
+    },
+    {
+      "id": "restoration-notation-three-copies-song-of-ullikummi",
+      "verdict": "revise",
+      "reason": "Decision (14) itself is sound and 'direct' is right for an editorial convention. But the rationale says it 'applies what Tablet III ii 54′ already does', and two other Tablet III lines do otherwise: ii 37 ša-a[k((?))(-)…] is printed '[know]…(?)', with English on a doubtful restored second sign and no TLHdig lemma, which is exactly the case (14) excludes; and ii 53′ w[a-] is printed '…', where (14) would give '*w[a]*-…'. Either align them with F1 or name them in (14) as published exceptions. Also state that an unidentified beginning keeps its syllable hyphens ('*ḫu-u*-…', '*e-eš*-…' in Tablet III; '*tar-ša*-…', '*ú-i*-…' here).",
+      "proposed": "Add to (14): 'Tablet III ii 37 (ša-a[k((?))(-)) and ii 53′ (w[a-]) are aligned to this decision / are kept as published.' Aligned forms: '*ša[k](?)*-… [(…)]' and 'and to him *w[a]*-…'."
+    },
+    {
+      "id": "copy-text-duplicates-and-fills-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Fragments as own witnesses, unplaced and unpaired, as founder ruling F1 of chapter 3."
+    },
+    {
+      "id": "speech-quotation-marks-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Colon at I.5 2′ matches Tablet II iv 15′, Tablet III iv 6′ and FR i 1′; no speech has a preserved beginning or end."
+    },
+    {
+      "id": "cruxes-kept-visible-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "List agrees with the lines; update *tarša*, *ui* and 'arrived(?)' if those verdicts are taken."
+    },
+    {
+      "id": "variant-name-spellings-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Nineveh and Impaluri as in Tablets I–II."
+    },
+    {
+      "id": "tablet-iii-divine-names-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "Correct; the spelling aš-da-bi- is not new to I.5 8′ (Tablet III i 7′, i 10′)."
+    },
+    {
+      "id": "lexical-basis-pending-hittitologist-review-song-of-ullikummi",
+      "verdict": "approve",
+      "reason": "The missing selected-parse field for I.4–I.6 is honestly recorded."
+    }
+  ],
+  "founder_items": [
+    {
+      "id": "F1",
+      "support": "option 1, with one addition",
+      "reason": "Facts verified in chapter-3.json. A ii 61′ pa-ra-[a]: the last sign is wholly restored, the English is an unbracketed 'forth', and the note wrongly says 'partly restored'; decision (1) requires '[forth]' (as A ii 6–7 '[up]' and I.4 6′ here). A iii 16′ IGI-a[n-da] '[against]' and A i 13′ GAM-a[n-da] 'down' have the same pattern with opposite treatment; a restored phonetic complement on a preserved logogram is neutral by the founder's rule, so 'against' loses its bracket and A i 13′ stays. The counter-argument (IGI alone means 'eye', so the complement helps identify the word) is real, but the rule makes no such exception and part of -a[n- survives. Search of chapters 1–3: no further line breaks decision (1) or the complement rule. Look-alikes checked and defensible: Tablet I iv 20 INIM[{MEŠ}-ar] '[the words]' and Tablet II iii 9′ pé-ru-ni-[iš] '[rocks]' (the restored ending alone carries the plural).",
+      "further_line": {
+        "refId": "ULLI-WOH-2.IV:12p",
+        "finding": "A different breach of the same whole-word bracket rule (restored beginning, not end). In {N[A₄}ŠU.U-zi IGI{Ḫ]I.⸢A}⸣-in the bracket opens in the determinative NA₄ and closes inside ḪI, so the logogram IGI is wholly restored; source-hit-2.json restorations confirm it ('A₄}ŠU.U-zi IGI{Ḫ'). The English prints 'eye' without a bracket, and the note says only that part of the plural marker is restored. By decision (5) it should be '[eye]'.",
+        "proposed_en": "And the Storm-god set (his) [eye] on the [basalt(?)], and [he looked at] him.",
+        "proposed_note": "Replace 'despite the plural marker, part of which is restored; English-neutral' with 'despite the plural marker); the logogram and part of the plural marker are restored, so '[eye]' is bracketed'."
+      }
+    },
+    {
+      "id": "F2",
+      "support": "option 1",
+      "reason": "Only ne- is on the tablet in both lines, and the edition itself doubts the second sign. English there would present a guess as a reading, and treating 'heaven' and 'turn' differently would depend on which word is better known. The likely word is in the note, where it belongs. Condition: the founder should know that Tablet III ii 37 '[know]…(?)' follows the opposite practice; align it (with ii 53′ w[a-]) in the same Tablet III revision as F1, or record it as an exception."
+    }
+  ],
+  "lens_leakage": [],
+  "lens_leakage_note": "All 65 lines, notes, labels and title checked: no framework vocabulary, no framework reading, no story built across fragments.",
+  "other": [
+    "Labels: i9-p1 prints 'the tiyarit' plain although only ti- is preserved and the rest is the edition's restoration; write 'the tiyarit(?)'. i10-p1 '… arrived' becomes '… arrived(?)' with I.10 3′. i4-p1 'the BALAG.DI(?) and the tambourine(?)': no 'and' is written; use a comma as in the line.",
+    "Likenesses checked and real: I.4 4′ (Tablet II ii 7′, 9′, 27′), I.4 5′ (II ii 6′), I.5 3′ (II i 13′), I.7 4′ (II ii 14′), I.9 5′ (III i 6′, iv 21′). All are stated as likenesses only; only the one at I.4 7′ needs the correction above.",
+    "textual_note was left as the audit trail, as in Tablets I–III, but three now contradict the English: I.5 2′ ('No colon is printed'), I.7 6′ ('hence (?)'), I.9 7′ (word 'bracketed', case ending lost). If the API or datasets expose this field, correct these sentences.",
+    "TLHdig's three notes (I.7 2′, I.9 10′, I.10 3′) are all reported correctly. Paragraph lines after I.4 6′, I.5 6′ and I.5 11′ agree with the source.",
+    "_meta.json still lists three chapters and 568 lines; update at release.",
+    "Standing limits: edition-dependent text, photo check and Hittitologist review pending. I verified against TLHdig's transliteration and parses, not against photographs."
+  ]
+}
