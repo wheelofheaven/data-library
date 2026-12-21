@@ -65,6 +65,8 @@ def render_inner(el, logos, notes, s=""):
             s += "<<" + (ch.get("c") or "") + ">>"
         elif t == "gap":  # "(Rasur)" inside a word (KUB 17.10): an erasure on the tablet, nothing lost
             notes.append({"after": s, "n": None, "text": "TLHdig: " + (ch.get("c") or "")})
+        elif t == "clb":  # KBo 26.74 i 2′: a clause break written inside a word element; no signs
+            pass
         elif t == "note":
             notes.append({"after": s, "n": ch.get("n"), "text": strip_note(ch.get("c", ""))})
         else:

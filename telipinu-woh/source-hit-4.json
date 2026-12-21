@@ -1,0 +1,2593 @@
+{
+ "schemaVersion": 1,
+ "bookSlug": "telipinu-woh",
+ "chapter": 4,
+ "composition": "Telipinu, third version (CTH 324.3)",
+ "source": {
+  "type": "hittite-oldest-witness-edition-dependent",
+  "composition": "Telipinu, third version (CTH 324.3)",
+  "copyTextRule": "Founder rule 2026-12-01 (oldest witness), script dates from the Konkordanz (read 2026-12-21): B (KUB 33.10) and E (KBo 34.26 + 34.28) are in Middle Hittite script ('mh.'), A (KUB 33.9) and C (KUB 33.12) in New Hittite ('jh.'). A and C are the text only where B and E are lost; of the first two lines of E, which hold only traces, A has the words. The other copies are in duplicates[]. No version is filled from another version.",
+  "missing": "The edition also lists a copy D (445/z, unpublished); the same number is now joined to the first version (KBo 55.8, chapter 1).",
+  "method": "Edition-dependent, labelled. Transliteration as published in TLHdig Beta 0.4 (CC BY 4.0), from E. Rieken et al., Mythen der Hethiter. Sign values, breaks, damage and restorations follow that edition and are not an independent reading. Markup converted mechanically (work/scripts/parse_any.py, build_v1.py). Photo check PENDING.",
+  "witnesses": {
+   "3A": "KUB 33.9",
+   "3B": "KUB 33.10",
+   "3C": "KUB 33.12",
+   "3E": "KBo 34.26 + KBo 34.28"
+  },
+  "readingAids": [
+   "cuneiform: TLHdig's own Unicode rendering per line, a reading aid back-rendered from the transliteration, not a facsimile.",
+   "E. Rieken et al., hethiter.net/: CTH 324.2–.8 (exemplar pages, read 2026-12-21): line and clause numbers only; text and translation not copied."
+  ],
+  "numbering": "refId TELI-WOH-{chapter}.{group}{copy}[.{column}]:{n}: the edition's group number (2 = CTH 324.2) and copy letter, line n as numbered in TLHdig Beta 0.4 (frozen; p = ′); joined pieces of 324.2 C and 324.3 E use the number of the whole column. editionClauses = the edition's clause numbers inside the group; copies are paired by them.",
+  "notation": "As chapters 1 and 2: [ ] lost (text inside = the edition's restoration); [...] lost stretch; ⸢ ⸣ damaged; … lost-word placeholder; (_) possible further lost word; ! corrected sign; (?) uncertain; <x> omitted sign supplied by the edition; determinatives in {}; logograms in capitals.",
+  "license": "Transliteration and cuneiform reading aid: TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727, CC BY 4.0; text from E. Rieken et al., Mythen der Hethiter, hethiter.net/: CTH 324.2–.8. Changes made: markup converted; segments, order, gap lines, parallels and restoration/damage/logogram fields derived. tlhdigNotes (German) are TLHdig's, CC BY 4.0. The project's apparatus and all English built on this file are CC0 1.0. The ancient text is in the public domain.",
+  "verificationStatus": "edition-dependent, photo-check pending; Hittitologist review required",
+  "fetchedAt": "2026-12-21 (TLHdig zip from Zenodo 24373727, md5 a31a1ac9808ac77432466a910ed85969)",
+  "copyTextFiles": [
+   "KUB 33.9.xml",
+   "KUB 33.10.xml",
+   "KUB 33.12.xml",
+   "KBo 34.28+.xml"
+  ]
+ },
+ "segments": [
+  {
+   "id": "v3-p1",
+   "label": "CTH 324.3, A ii 1′",
+   "editionPiece": "3",
+   "witness": "A",
+   "preceding_lacuna": {
+    "type": "damage",
+    "text": "The beginning of the tablet is lost.",
+    "approx_lines_missing": null,
+    "i18n": {
+     "en": "[The beginning of the tablet is lost.]"
+    }
+   },
+   "lines": [
+    {
+     "n": "1′",
+     "refId": "TELI-WOH-4.3A.II:1p",
+     "translit": "[...]x ⸢du-wa-az⸣[...]",
+     "cuneiform": "▒▒𒁺𒉿𒊍▒",
+     "witness_primary": "3 A ii 1′ (KUB 33.9)",
+     "tlhdigLabel": "Vs. II 1′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      1
+     ],
+     "restored": false,
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p2",
+   "label": "CTH 324.3, A ii 2′ – A ii 6′",
+   "editionPiece": "3",
+   "witness": "A",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "2′",
+     "refId": "TELI-WOH-4.3A.II:2p",
+     "translit": "[...]x-ni-aš-ta-aš d[a- ...]",
+     "cuneiform": "▒▒𒉌𒀸𒋫𒀸𒁕▒",
+     "witness_primary": "3 A ii 2′ (KUB 33.9)",
+     "tlhdigLabel": "Vs. II 2′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      2
+     ],
+     "restored": true,
+     "restorations": [
+      "a- ..."
+     ]
+    },
+    {
+     "n": "3′",
+     "refId": "TELI-WOH-4.3A.II:3p",
+     "translit": "[... ša-an-ḫ]a ma-a-na-an ú-⸢e⸣-[mi-ia-ši]",
+     "cuneiform": "▒𒊭𒀭𒄩𒈠𒀀𒈾𒀭𒌑𒂊𒈪𒅀𒅆",
+     "witness_primary": "3 A ii 3′ (KUB 33.9)",
+     "tlhdigLabel": "Vs. II 3′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      3,
+      4
+     ],
+     "restored": true,
+     "restorations": [
+      "... ša-an-ḫ",
+      "mi-ia-ši"
+     ]
+    },
+    {
+     "n": "4′",
+     "refId": "TELI-WOH-4.3A.II:4p",
+     "translit": "[... š]i-i-ia-a na-aš ša-r[a-a]",
+     "cuneiform": "▒𒅆𒄿𒅀𒀀𒈾𒀸𒊭𒊏𒀀",
+     "witness_primary": "3 A ii 4′ (KUB 33.9)",
+     "tlhdigLabel": "Vs. II 4′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      5,
+      6
+     ],
+     "restored": true,
+     "restorations": [
+      "... š",
+      "a-a"
+     ]
+    },
+    {
+     "n": "5′",
+     "refId": "TELI-WOH-4.3A.II:5p",
+     "translit": "[...] nu IGI{ḪI.A}-ŠU QA-TI-Š[U]",
+     "cuneiform": "▒▒▒▒𒉡𒅆𒄭𒀀𒋗𒋡𒋾𒋗",
+     "witness_primary": "3 A ii 5′ (KUB 33.9)",
+     "tlhdigLabel": "Vs. II 5′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      6,
+      7,
+      8
+     ],
+     "restored": true,
+     "restorations": [
+      "U"
+     ],
+     "logograms": [
+      {
+       "form": "IGI",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠU",
+       "type": "akkadogram"
+      },
+      {
+       "form": "QA-TI-Š[U",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "6′",
+     "refId": "TELI-WOH-4.3A.II:6p",
+     "translit": "[... pár-k]u-nu-ut na-an am-me-el kat-t[a] ⸢ú-wa⸣-ti",
+     "cuneiform": "▒▒▒𒁇𒂉𒉡𒌓𒈾𒀭𒄠𒈨𒂖𒃰𒋫𒌑𒉿𒋾",
+     "witness_primary": "3 A ii 6′ (KUB 33.9)",
+     "tlhdigLabel": "Vs. II 6′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      8,
+      9,
+      10
+     ],
+     "restored": true,
+     "restorations": [
+      "... pár-k",
+      "a"
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p3",
+   "label": "CTH 324.3, B ii 1 – B ii 5",
+   "editionPiece": "3",
+   "witness": "B",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "1",
+     "refId": "TELI-WOH-4.3B.II:1",
+     "translit": "[...] NIM.⸢LÀL⸣-aš pár-ga-mu-uš ḪUR.S[AG{MEŠ}-uš ...]",
+     "cuneiform": "▒▒𒉏𒋭𒀸𒁇𒂵𒈬𒍑𒄯𒊕𒈨𒌍𒍑▒▒▒",
+     "witness_primary": "3 B ii 1 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 1",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A ii 7′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:7p",
+       "translit": "[...] [pár-ga-mu-u]š ḪUR.SAG{MEŠ}-uš ša-a-an-aḫ-t[a]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        11,
+        12
+       ]
+      },
+      {
+       "witness": "3 A ii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:8p",
+       "translit": "[... š]a-[an-ḫ]a-at-ta ḫu-u-wa-an-ḫu-e[š-šar-kán]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        13
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      11,
+      12,
+      13
+     ],
+     "restored": true,
+     "restorations": [
+      "AG{MEŠ}-uš ..."
+     ],
+     "logograms": [
+      {
+       "form": "NIM.⸢LÀL⸣",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ḪUR.S[AG",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "2",
+     "refId": "TELI-WOH-4.3B.II:2",
+     "translit": "[ḫal-lu-wa-m]u-uš ša-aḫ-ta ḫu-wa-an-ḫu-e[š-šar-kán ...]",
+     "cuneiform": "𒄬𒇻𒉿𒈬𒍑𒊭𒄴𒋫𒄷𒉿𒀭𒄷𒌍𒊬𒃷▒",
+     "witness_primary": "3 B ii 2 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 2",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A ii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:8p",
+       "translit": "[... š]a-[an-ḫ]a-at-ta ḫu-u-wa-an-ḫu-e[š-šar-kán]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        13,
+        14
+       ]
+      },
+      {
+       "witness": "3 A ii 9′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:9p",
+       "translit": "[...] [_ _ _-t]a LÀL-it zi-i[n-né-et]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        14
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      13,
+      14
+     ],
+     "restored": true,
+     "restorations": [
+      "ḫal-lu-wa-m",
+      "š-šar-kán ..."
+     ]
+    },
+    {
+     "n": "3",
+     "refId": "TELI-WOH-4.3B.II:3",
+     "translit": "[...] [_]-it-za-ta LÀL-it zi-in-né-e[t] [...]",
+     "cuneiform": "▒▒▒▒𒀉𒍝𒋫𒋭𒀉𒍣𒅔𒉌𒀉▒▒",
+     "witness_primary": "3 B ii 3 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 3",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A ii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:8p",
+       "translit": "[... š]a-[an-ḫ]a-at-ta ḫu-u-wa-an-ḫu-e[š-šar-kán]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        14
+       ]
+      },
+      {
+       "witness": "3 A ii 9′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:9p",
+       "translit": "[...] [_ _ _-t]a LÀL-it zi-i[n-né-et]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        14,
+        15
+       ]
+      },
+      {
+       "witness": "3 A ii 10′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:10p",
+       "translit": "[... z]i-in-né-et",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        16
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      14,
+      15,
+      16
+     ],
+     "restored": true,
+     "restorations": [
+      "t"
+     ],
+     "logograms": [
+      {
+       "form": "LÀL",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "2",
+       "afterText": "]-it-za-ta",
+       "text_de": "CHD L-N 251b liest hier: [ŠÀ]-itza‹š›ta LÀL-it zinni[t]; vgl. die Anmerkung in der Übersetzung."
+      }
+     ]
+    },
+    {
+     "n": "4",
+     "refId": "TELI-WOH-4.3B.II:4",
+     "translit": "[zi-in-n]é-et na-an ú-e-el-lu-i {U[RU}li-iḫ-zi-ni ...]",
+     "cuneiform": "𒍣𒅔𒉌𒀉𒈾𒀭𒌑𒂊𒂖𒇻𒄿𒌷𒇷𒄴𒍣𒉌▒",
+     "witness_primary": "3 B ii 4 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 4",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A ii 10′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:10p",
+       "translit": "[... z]i-in-né-et",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        16
+       ]
+      },
+      {
+       "witness": "3 A ii 11′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:11p",
+       "translit": "[... {URU}li-iḫ-z]i-ni {GIŠ}TIR-[ni ...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        17
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      16,
+      17
+     ],
+     "restored": true,
+     "restorations": [
+      "zi-in-n",
+      "RU}li-iḫ-zi-ni ..."
+     ]
+    },
+    {
+     "n": "5",
+     "refId": "TELI-WOH-4.3B.II:5",
+     "translit": "[na-an-ká]n ŠU{ḪI.A}-ŠU GÌR{ḪI.A}-ŠU ši-i-e-[et] [...]",
+     "cuneiform": "𒈾𒀭𒃷𒋗𒄭𒀀𒋗𒄊𒄭𒀀𒋗𒅆𒄿𒂊𒀉▒▒",
+     "witness_primary": "3 B ii 5 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 5",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A ii 12′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:12p",
+       "translit": "[... ši-e-e]t na-aš a-r[a-iš]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        18,
+        19
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      18,
+      19
+     ],
+     "restored": true,
+     "restorations": [
+      "na-an-ká",
+      "et"
+     ],
+     "logograms": [
+      {
+       "form": "ŠU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠU",
+       "type": "akkadogram"
+      },
+      {
+       "form": "GÌR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠU",
+       "type": "akkadogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p4",
+   "label": "CTH 324.3, B ii 6 – B ii 12",
+   "editionPiece": "3",
+   "witness": "B",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "6",
+     "refId": "TELI-WOH-4.3B.II:6",
+     "translit": "[...] ⸢{d}⸣te-li-pí-nu-MA ú-uk-wa-az-za-an [ša-a-nu-un]",
+     "cuneiform": "▒▒𒀭𒋼𒇷𒁉𒉡𒈠𒌑𒊌𒉿𒊍𒍝𒀭𒊭𒀀𒉡𒌦",
+     "witness_primary": "3 B ii 6 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 6",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A ii 13′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:13p",
+       "translit": "[...] [ú-uk-wa-a]z ša-a-nu-u[n]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        20,
+        21
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      20,
+      21
+     ],
+     "restored": true,
+     "restorations": [
+      "ša-a-nu-un"
+     ],
+     "logograms": [
+      {
+       "form": "MA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "7",
+     "refId": "TELI-WOH-4.3B.II:7",
+     "translit": "[... -u]n šu-me-ša-wa-mu ša-ša-an-da-an [...]",
+     "cuneiform": "▒𒌦𒋗𒈨𒊭𒉿𒈬𒊭𒊭𒀭𒁕𒀭▒▒",
+     "witness_primary": "3 B ii 7 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 7",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A ii 14′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.II:14p",
+       "translit": "[...]x[...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        22
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      22,
+      23
+     ],
+     "restored": true,
+     "restorations": [
+      "... -u"
+     ]
+    },
+    {
+     "n": "8",
+     "refId": "TELI-WOH-4.3B.II:8",
+     "translit": "[...] ⸢ša⸣-a-an-ta-an ku!-wa-at me-ma-nu-ut-te!-⸢en⸣ [...]",
+     "cuneiform": "▒▒𒊭𒀀𒀭𒋫𒀭𒂉𒉿𒀜𒈨𒈠𒉡𒌓𒋼𒂗▒▒",
+     "witness_primary": "3 B ii 8 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 8",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      24,
+      25
+     ],
+     "restored": false,
+     "tlhdigNotes": [
+      {
+       "n": "4",
+       "afterText": "⸢ša⸣-a-an",
+       "text_de": "an über Rasur."
+      }
+     ]
+    },
+    {
+     "n": "9",
+     "refId": "TELI-WOH-4.3B.II:9",
+     "translit": "[le-e-la]-ni-e-⸢et⸣-ta-at na-aš-ta PÚ-ru ši-⸢il⸣-ma-[...]",
+     "cuneiform": "𒇷𒂊𒆷𒉌𒂊𒀉𒋫𒀜𒈾𒀸𒋫𒇥𒊒𒅆𒅋𒈠▒",
+     "witness_primary": "3 B ii 9 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 9",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      25,
+      26
+     ],
+     "restored": true,
+     "restorations": [
+      "le-e-la"
+     ],
+     "logograms": [
+      {
+       "form": "PÚ",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "5",
+       "afterText": "[le-e-la]-ni-e-⸢et⸣-ta-at",
+       "text_de": "Vgl. CHD Š 13b."
+      },
+      {
+       "n": "6",
+       "afterText": "PÚ-ru",
+       "text_de": "Zum Problem der hethitischen Lesung des Sumerograms vgl. CHD Š 78a."
+      }
+     ]
+    },
+    {
+     "n": "10",
+     "refId": "TELI-WOH-4.3B.II:10",
+     "translit": "[... -t]a(?) ÍD{ḪI.A} ar-šar-šu-u-ru-uš ḫu-it-ti-i[a-at]",
+     "cuneiform": "▒𒋫𒀀𒇉𒄭𒀀𒅈𒊬𒋗𒌋𒊒𒍑𒄷𒀉𒋾𒅀𒀜",
+     "witness_primary": "3 B ii 10 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 10",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      26,
+      27
+     ],
+     "restored": true,
+     "restorations": [
+      "... -t",
+      "a-at"
+     ],
+     "logograms": [
+      {
+       "form": "ÍD",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "11",
+     "refId": "TELI-WOH-4.3B.II:11",
+     "translit": "[...]x-aḫ-ta nu-uš wa-⸢at-ga⸣-nu-ut wa-ap-pa-mu-uš x[...]",
+     "cuneiform": "▒▒𒄴𒋫𒉡𒍑𒉿𒀜𒂵𒉡𒌓𒉿𒀊𒉺𒈬𒍑▒▒",
+     "witness_primary": "3 B ii 11 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 11",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      28,
+      29
+     ],
+     "restored": false,
+     "tlhdigNotes": [
+      {
+       "n": "7",
+       "afterText": "wa-⸢at-ga⸣-nu-ut",
+       "text_de": "Lesung als walganut nach Neu, StBoT 5, 1968, 187 mit Anm. 7. Tischler: „watganu- lies walganu- ‚niederreißen‘“."
+      },
+      {
+       "n": "8",
+       "afterText": "x",
+       "text_de": "Mazoyer 2003, 61: w[a?- . Diese Lesung ist nach Kollation am Foto möglich."
+      }
+     ]
+    },
+    {
+     "n": "12",
+     "refId": "TELI-WOH-4.3B.II:12",
+     "translit": "[URU{DIDLI.ḪI].⸢A}⸣-uš pí-ip-pa-aš É{ḪI.A}-⸢TIM⸣ pí-i[p-pa-aš]",
+     "cuneiform": "𒌷𒐀𒄭𒀀𒍑𒁉𒅁𒉺𒀸𒂍𒄭𒀀𒁴𒁉𒅁𒉺𒀸",
+     "witness_primary": "3 B ii 12 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 12",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      30,
+      31
+     ],
+     "restored": true,
+     "restorations": [
+      "URU{DIDLI.ḪI",
+      "p-pa-aš"
+     ],
+     "logograms": [
+      {
+       "form": "URU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "É",
+       "type": "sumerogram"
+      },
+      {
+       "form": "⸢TIM",
+       "type": "akkadogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "9",
+       "afterText": "[URU{DIDLI.ḪI].⸢A}⸣-uš",
+       "text_de": "Trabazo 2002, 120: [lu-ut-ta]-a-uš?."
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p5",
+   "label": "CTH 324.3, B ii 13 – B ii 16",
+   "editionPiece": "3",
+   "witness": "B",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "13",
+     "refId": "TELI-WOH-4.3B.II:13",
+     "translit": "[DUMU.LÚ].⸢U₁₉⸣.LU ḫar-ni-⸢ik-ta⸣ ⸢GU₄{ḪI⸣.A} UDU{ḪI.A} ḫar-ni-i[k-ta]",
+     "cuneiform": "𒌉𒇽𒌷𒇻𒄯𒉌𒅅𒋫𒄞𒄭𒀀𒇻𒄭𒀀𒄯𒉌𒅅𒋫",
+     "witness_primary": "3 B ii 13 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 13",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      32,
+      33
+     ],
+     "restored": true,
+     "restorations": [
+      "DUMU.LÚ",
+      "k-ta"
+     ],
+     "logograms": [
+      {
+       "form": "DUMU.LÚ].⸢U₁₉",
+       "type": "sumerogram"
+      },
+      {
+       "form": ".LU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GU₄",
+       "type": "sumerogram"
+      },
+      {
+       "form": "UDU",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "10",
+       "afterText": "ḫar",
+       "text_de": "ḫar über Rasur."
+      }
+     ]
+    },
+    {
+     "n": "14",
+     "refId": "TELI-WOH-4.3B.II:14",
+     "translit": "[...]-e-ez-zi DINGIR{M[EŠ} ... -l]e(?)-e-er nu ku(?)-x[...]",
+     "cuneiform": "▒𒂊𒄑𒍣𒀭𒈨𒌍𒇷𒂊𒅕𒉡𒂉▒▒",
+     "witness_primary": "3 B ii 14 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 14",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      34,
+      35,
+      36
+     ],
+     "restored": true,
+     "restorations": [
+      "EŠ} ... -l"
+     ],
+     "logograms": [
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "11",
+       "afterText": "-l]e(?)",
+       "text_de": "Die Lesung nach Kollation am Foto wahrscheinlich."
+      },
+      {
+       "n": "12",
+       "afterText": "ku(?)",
+       "text_de": "Oder ma-?"
+      }
+     ]
+    },
+    {
+     "n": "15",
+     "refId": "TELI-WOH-4.3B.II:15",
+     "translit": "[...] ⸢{d}⸣te-li-pí-nu-u[š=wa le-e-l]a-ni-it-ta-a[t]",
+     "cuneiform": "▒▒𒀭𒋼𒇷𒁉𒉡▒𒇷𒂊𒆷𒉌𒀉𒋫𒀜",
+     "witness_primary": "3 B ii 15 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 15",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      37
+     ],
+     "restored": true,
+     "restorations": [
+      "š=wa le-e-l",
+      "t"
+     ]
+    },
+    {
+     "n": "16",
+     "refId": "TELI-WOH-4.3B.II:16",
+     "translit": "[ma-a-a]n-wa i-ia-u-[e-ni] [ku-it-wa] ⸢i⸣-ia-u-e-n[i]",
+     "cuneiform": "𒈠𒀀𒀭𒉿𒄿𒅀𒌋𒂊𒉌𒂉𒀉𒉿𒄿𒅀𒌋𒂊𒉌",
+     "witness_primary": "3 B ii 16 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 16",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      38,
+      39
+     ],
+     "restored": true,
+     "restorations": [
+      "ma-a-a",
+      "e-ni",
+      "ku-it-wa",
+      "i"
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p6",
+   "label": "CTH 324.3, B ii 17 – B ii 22",
+   "editionPiece": "3",
+   "witness": "B",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "17",
+     "refId": "TELI-WOH-4.3B.II:17",
+     "translit": "[DUMU.LÚ].U₁₉.LU ḫal-zi-i[š-te-en] [nu-wa-aš-ši] a-pa-a-a[š …]",
+     "cuneiform": "𒌉𒇽𒌷𒇻𒄬𒍣𒅖𒋼𒂗𒉡𒉿𒀸𒅆𒀀𒉺𒀀𒀸▒▒▒",
+     "witness_primary": "3 B ii 17 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 17",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      40,
+      41
+     ],
+     "restored": true,
+     "restorations": [
+      "DUMU.LÚ",
+      "š-te-en",
+      "nu-wa-aš-ši",
+      "š …"
+     ],
+     "logograms": [
+      {
+       "form": "DUMU.LÚ].U₁₉",
+       "type": "sumerogram"
+      },
+      {
+       "form": ".LU",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "13",
+       "afterText": "a-pa-a-a[š",
+       "text_de": "Trabazo 2002, 120: a-pa-a-a[š ḪUR.SAGam-mu-na?]."
+      }
+     ]
+    },
+    {
+     "n": "18",
+     "refId": "TELI-WOH-4.3B.II:18",
+     "translit": "[{GIŠ}ḫ]a-at-ta-ra-an [... d]a(?)-a-⸢ú⸣ nu[...]",
+     "cuneiform": "𒄑𒄩𒀜𒋫𒊏𒀭▒𒁕𒀀𒌑𒉡▒",
+     "witness_primary": "3 B ii 18 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 18",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      41,
+      42
+     ],
+     "restored": true,
+     "restorations": [
+      "{GIŠ}ḫ",
+      "... d"
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "14",
+       "afterText": "nu",
+       "text_de": "Trabazo 2002, 120: nu-[wa-ra-an a-pa-a-aš ar-nu-ud-du?]."
+      }
+     ]
+    },
+    {
+     "n": "19",
+     "refId": "TELI-WOH-4.3B.II:19",
+     "translit": "[ḫa-a]-ra-aš{MUŠEN} ti-⸢e⸣-[…] [na-an wa-a]r-nu-u[d-du] […]",
+     "cuneiform": "𒄩𒀀𒊏𒀸𒄷𒋾𒂊▒▒▒𒈾𒀭𒉿𒅈𒉡𒌓𒁺▒▒▒▒▒",
+     "witness_primary": "3 B ii 19 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 19",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      43,
+      44,
+      45
+     ],
+     "restored": true,
+     "restorations": [
+      "ḫa-a",
+      "na-an wa-a",
+      "d-du"
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "15",
+       "afterText": "ti-⸢e⸣",
+       "text_de": "Trabazo 2002, 122, Mazoyer 2003, 62: ti-x.[ Die Zeichenspuren nach Kollation am Foto wohl als e zu lesen."
+      },
+      {
+       "n": "16",
+       "afterText": "wa-a]r-nu-u[d-du]",
+       "text_de": "Trabazo 2002, 122: pár-ta-u-ni-it? a]r-nu-ud-[du."
+      },
+      {
+       "n": "17",
+       "afterText": "…",
+       "text_de": "Trabazo 2002, 122: da-an-? ."
+      }
+     ]
+    },
+    {
+     "n": "20",
+     "refId": "TELI-WOH-4.3B.II:20",
+     "translit": "[wa-a]r-nu-ut ḫa-a-r[a-aš{MUŠEN} pár-ta-u-ni-i]t w[a- ...]",
+     "cuneiform": "𒉿𒅈𒉡𒌓𒄩𒀀𒊏𒀸𒄷𒁇𒋫𒌋𒉌𒀉𒉿▒",
+     "witness_primary": "3 B ii 20 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 20",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      45,
+      46
+     ],
+     "restored": true,
+     "restorations": [
+      "wa-a",
+      "a-aš{MUŠEN} pár-ta-u-ni-i",
+      "a- ..."
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "18",
+       "afterText": "[wa-a]r-nu-ut",
+       "text_de": "Trabazo 2002, 122, Mazoyer 2002, 62: [na-an a]r-nu-ut."
+      }
+     ]
+    },
+    {
+     "n": "21",
+     "refId": "TELI-WOH-4.3B.II:21",
+     "translit": "[ša-an] ⸢ki-iš-nu-er⸣ [...]x-ŠU[...]",
+     "cuneiform": "𒊭𒀭𒆠𒅖𒉡𒅕▒▒𒋗▒",
+     "witness_primary": "3 B ii 21 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 21",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      47,
+      48
+     ],
+     "restored": true,
+     "restorations": [
+      "ša-an"
+     ],
+     "logograms": [
+      {
+       "form": "ŠU",
+       "type": "akkadogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "19",
+       "afterText": "⸢ki-iš-nu-er",
+       "text_de": "Mazoyer 2002, 62: [ḫa-at-k]i-iš-nu-ir; Trabazo 2002, 122: [ḫa-at-k]iš-nu-ir."
+      }
+     ]
+    },
+    {
+     "n": "22",
+     "refId": "TELI-WOH-4.3B.II:22",
+     "translit": "[...]-⸢ti(?)⸣[...]",
+     "cuneiform": "▒𒋾▒",
+     "witness_primary": "3 B ii 22 (KUB 33.10)",
+     "tlhdigLabel": "Vs. II 22",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      49
+     ],
+     "restored": false,
+     "flags": [
+      "TLHdig gap note on or after this line: 'Vs. II bricht ab'."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-p7",
+   "label": "CTH 324.3, A iii 1′ – A iii 3′",
+   "editionPiece": "3",
+   "witness": "A",
+   "preceding_lacuna": {
+    "type": "damage",
+    "text": "[An unknown number of lines is lost.]",
+    "approx_lines_missing": null,
+    "i18n": {
+     "en": "[An unknown number of lines is lost.]"
+    }
+   },
+   "lines": [
+    {
+     "n": "1′",
+     "refId": "TELI-WOH-4.3A.III:1p",
+     "translit": "[...]x-ma x[...]",
+     "cuneiform": "▒▒𒈠▒▒",
+     "witness_primary": "3 A iii 1′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 1′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      50
+     ],
+     "restored": false
+    },
+    {
+     "n": "2′",
+     "refId": "TELI-WOH-4.3A.III:2p",
+     "translit": "[...]x-an pa-i[t] […(?)]",
+     "cuneiform": "▒▒𒀭𒉺𒀉▒▒▒▒▒",
+     "witness_primary": "3 A iii 2′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 2′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      51,
+      52
+     ],
+     "restored": true,
+     "restorations": [
+      "t"
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "20",
+       "afterText": "pa",
+       "text_de": "pa nach Kollation am Foto eindeutig."
+      }
+     ],
+     "flags": [
+      "…(?) = a possible lost word; kept as given."
+     ]
+    },
+    {
+     "n": "3′",
+     "refId": "TELI-WOH-4.3A.III:3p",
+     "translit": "[... ša-r]a-a ú-et [ ]",
+     "cuneiform": "▒𒊭𒊏𒀀𒌑𒀉",
+     "witness_primary": "3 A iii 3′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 3′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      52
+     ],
+     "restored": true,
+     "restorations": [
+      "... ša-r"
+     ],
+     "ruling_after": "single",
+     "flags": [
+      "[ ] = an empty bracket in TLHdig: the edge is damaged, and the edition marks no text as lost."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-p8",
+   "label": "CTH 324.3, A iii 4′ – E iii 7′",
+   "editionPiece": "3",
+   "witness": "A+E",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "4′",
+     "refId": "TELI-WOH-4.3A.III:4p",
+     "translit": "[... tu-eg-g]a-aš-⸢ša⸣-aš an-da-a[n]",
+     "cuneiform": "▒𒌅𒅅𒂵𒀸𒊭𒀸𒀭𒁕𒀭",
+     "witness_primary": "3 A iii 4′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 4′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 E iii 1′ (KBo 34.26 + KBo 34.28)",
+       "refId": "TELI-WOH-4.3E.III:1p",
+       "translit": "[...]x[...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        53
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      53
+     ],
+     "restored": true,
+     "restorations": [
+      "... tu-eg-g",
+      "n"
+     ]
+    },
+    {
+     "n": "5′",
+     "refId": "TELI-WOH-4.3A.III:5p",
+     "translit": "[... ar-ḫ]a pár-aḫ-ta kar-p[í-in ...]",
+     "cuneiform": "▒▒▒𒅈𒄩𒁇𒄴𒋫𒋼𒀀𒁉𒅔▒",
+     "witness_primary": "3 A iii 5′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 5′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 E iii 1′ (KBo 34.26 + KBo 34.28)",
+       "refId": "TELI-WOH-4.3E.III:1p",
+       "translit": "[...]x[...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        53
+       ]
+      },
+      {
+       "witness": "3 E iii 2′ (KBo 34.26 + KBo 34.28)",
+       "refId": "TELI-WOH-4.3E.III:2p",
+       "translit": "[...]x-ka-a[z ...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        54,
+        55
+       ]
+      },
+      {
+       "witness": "3 E iii 3′ (KBo 34.26 + KBo 34.28)",
+       "refId": "TELI-WOH-4.3E.III:3p",
+       "translit": "[kar-di-mi-ia-at-ta]-an wa-aš-du-ul ⸢i(?)⸣-[da-lu-un(?)]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 E iii 4′ (KBo 34.26 + KBo 34.28)",
+       "refId": "TELI-WOH-4.3E.III:4p",
+       "translit": "[... i-da-a-lu]-un pa-ta-al-ḫa-an x[...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 E iii 5′ (KBo 34.26 + KBo 34.28)",
+       "refId": "TELI-WOH-4.3E.III:5p",
+       "translit": "[... a]r-ša-na-an-da-an k[a(?)- ...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      53,
+      54,
+      55
+     ],
+     "restored": true,
+     "restorations": [
+      "... ar-ḫ",
+      "í-in ..."
+     ]
+    },
+    {
+     "n": "3′",
+     "refId": "TELI-WOH-4.3E.III:3p",
+     "translit": "[kar-di-mi-ia-at-ta]-an wa-aš-du-ul ⸢i(?)⸣-[da-lu-un(?)]",
+     "cuneiform": "𒋼𒀀𒁲𒈪𒅀𒀜𒋫𒀭𒉿𒀸𒁺𒌌𒄿𒁕𒇻𒌦",
+     "witness_primary": "3 E iii 3′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€2} 3′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 5′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:5p",
+       "translit": "[... ar-ḫ]a pár-aḫ-ta kar-p[í-in ...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 6′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:6p",
+       "translit": "[... EM]E-an ⸢i-da⸣-a-lu-un pa-ta-a[l-ḫa-an]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 7′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:7p",
+       "translit": "[... -d]a ša-a-ku-wa ar-ša-na-an-d[a]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:8p",
+       "translit": "[... an-da-a]n da-a-la-aš na-aš-kán pa-ra-a ša[r-a ú-e-et]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      55
+     ],
+     "restored": true,
+     "restorations": [
+      "kar-di-mi-ia-at-ta",
+      "da-lu-un(?)"
+     ]
+    },
+    {
+     "n": "4′",
+     "refId": "TELI-WOH-4.3E.III:4p",
+     "translit": "[... i-da-a-lu]-un pa-ta-al-ḫa-an x[...]",
+     "cuneiform": "▒𒄿𒁕𒀀𒇻𒌦𒉺𒋫𒀠𒄩𒀭▒▒",
+     "witness_primary": "3 E iii 4′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€2} 4′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 5′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:5p",
+       "translit": "[... ar-ḫ]a pár-aḫ-ta kar-p[í-in ...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 6′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:6p",
+       "translit": "[... EM]E-an ⸢i-da⸣-a-lu-un pa-ta-a[l-ḫa-an]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 7′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:7p",
+       "translit": "[... -d]a ša-a-ku-wa ar-ša-na-an-d[a]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:8p",
+       "translit": "[... an-da-a]n da-a-la-aš na-aš-kán pa-ra-a ša[r-a ú-e-et]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      55
+     ],
+     "restored": true,
+     "restorations": [
+      "... i-da-a-lu"
+     ]
+    },
+    {
+     "n": "5′",
+     "refId": "TELI-WOH-4.3E.III:5p",
+     "translit": "[... a]r-ša-na-an-da-an k[a(?)- ...]",
+     "cuneiform": "▒𒅈𒊭𒈾𒀭𒁕𒀭𒅗▒",
+     "witness_primary": "3 E iii 5′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€2} 5′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 5′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:5p",
+       "translit": "[... ar-ḫ]a pár-aḫ-ta kar-p[í-in ...]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 6′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:6p",
+       "translit": "[... EM]E-an ⸢i-da⸣-a-lu-un pa-ta-a[l-ḫa-an]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 7′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:7p",
+       "translit": "[... -d]a ša-a-ku-wa ar-ša-na-an-d[a]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      },
+      {
+       "witness": "3 A iii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:8p",
+       "translit": "[... an-da-a]n da-a-la-aš na-aš-kán pa-ra-a ša[r-a ú-e-et]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        55
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      55
+     ],
+     "restored": true,
+     "restorations": [
+      "... a",
+      "a(?)- ..."
+     ]
+    },
+    {
+     "n": "6′",
+     "refId": "TELI-WOH-4.3E.III:6p",
+     "translit": "[... a]n-da-an da-a-la-aš ⸢na⸣-[aš-kán ...]",
+     "cuneiform": "▒𒀭𒁕𒀭𒁕𒀀𒆷𒀸𒈾𒀸𒃷▒",
+     "witness_primary": "3 E iii 6′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€2} 6′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:8p",
+       "translit": "[... an-da-a]n da-a-la-aš na-aš-kán pa-ra-a ša[r-a ú-e-et]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        56,
+        57
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      56,
+      57
+     ],
+     "restored": true,
+     "restorations": [
+      "... a",
+      "aš-kán ..."
+     ]
+    },
+    {
+     "n": "7′",
+     "refId": "TELI-WOH-4.3E.III:7p",
+     "translit": "[...] ú-e-et",
+     "cuneiform": "▒▒𒌑𒂊𒀉",
+     "witness_primary": "3 E iii 7′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€2} 7′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 8′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:8p",
+       "translit": "[... an-da-a]n da-a-la-aš na-aš-kán pa-ra-a ša[r-a ú-e-et]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        57
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      57
+     ],
+     "restored": false,
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p9",
+   "label": "CTH 324.3, E iii 8′ – E iii 12′",
+   "editionPiece": "3",
+   "witness": "E",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "8′",
+     "refId": "TELI-WOH-4.3E.III:8p",
+     "translit": "[...]x-ma-aš-ta [...] UDUN-ia-az pa-ra-a ⸢ú⸣-[da-aš]",
+     "cuneiform": "▒▒𒈠𒀸𒋫▒▒𒌋𒈬𒅀𒊍𒉺𒊏𒀀𒌑𒁕𒀸",
+     "witness_primary": "3 E iii 8′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1+2} Rs. III 1′/8′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 9′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:9p",
+       "translit": "[... UDUN-ia-a]z pa-ra-a ú-da-aš ḫal-ki-in {d}im-mar-ni-i[n]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        58
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      58
+     ],
+     "restored": true,
+     "restorations": [
+      "da-aš"
+     ],
+     "logograms": [
+      {
+       "form": "UDUN",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "9′",
+     "refId": "TELI-WOH-4.3E.III:9p",
+     "translit": "[ḫal-k]i-in {d}mi-i[a-ta-a]n-zi-pa-an {d}te-li-[pí-nu-un]",
+     "cuneiform": "𒄬𒆠𒅔𒀭𒈪𒅀𒋫𒀭𒍣𒉺𒀭𒀭𒋼𒇷𒁉𒉡𒌦",
+     "witness_primary": "3 E iii 9′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1+2} Rs. III 2′/9′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 9′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:9p",
+       "translit": "[... UDUN-ia-a]z pa-ra-a ú-da-aš ḫal-ki-in {d}im-mar-ni-i[n]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      },
+      {
+       "witness": "3 A iii 10′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:10p",
+       "translit": "[a-aš-š]a-mu-uš ḫe-e-a-mu-uš a-aš-ša-⸢mu⸣-uš IM{ḪI.A}-uš",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      },
+      {
+       "witness": "3 A iii 11′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:11p",
+       "translit": "[...] [na-aš]-ta ḫu-u-ma-an pa-ra-a ú-da-aš",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      59
+     ],
+     "restored": true,
+     "restorations": [
+      "ḫal-k",
+      "a-ta-a",
+      "pí-nu-un"
+     ]
+    },
+    {
+     "n": "10′",
+     "refId": "TELI-WOH-4.3E.III:10p",
+     "translit": "[... -p]a-aš a-aš-ša-mu-u[š ḫe]-⸢e⸣-a-mu-uš a-aš-ša-mu-[uš ...]",
+     "cuneiform": "▒𒉺𒀸𒀀𒀸𒊭𒈬𒍑𒄭𒂊𒀀𒈬𒍑𒀀𒀸𒊭𒈬𒍑▒",
+     "witness_primary": "3 E iii 10′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1+2} Rs. III 3′/10′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 9′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:9p",
+       "translit": "[... UDUN-ia-a]z pa-ra-a ú-da-aš ḫal-ki-in {d}im-mar-ni-i[n]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      },
+      {
+       "witness": "3 A iii 10′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:10p",
+       "translit": "[a-aš-š]a-mu-uš ḫe-e-a-mu-uš a-aš-ša-⸢mu⸣-uš IM{ḪI.A}-uš",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      },
+      {
+       "witness": "3 A iii 11′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:11p",
+       "translit": "[...] [na-aš]-ta ḫu-u-ma-an pa-ra-a ú-da-aš",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      59
+     ],
+     "restored": true,
+     "restorations": [
+      "... -p",
+      "š ḫe",
+      "uš ..."
+     ]
+    },
+    {
+     "n": "11′",
+     "refId": "TELI-WOH-4.3E.III:11p",
+     "translit": "[ḫu-w]a-an-du-uš KUR-ni-aš [...]x ta-me-e-ta[...]",
+     "cuneiform": "𒄷𒉿𒀭𒁺𒍑𒆳𒉌𒀸▒▒𒋫𒈨𒂊𒋫▒",
+     "witness_primary": "3 E iii 11′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1+2} Rs. III 4′/11′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 9′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:9p",
+       "translit": "[... UDUN-ia-a]z pa-ra-a ú-da-aš ḫal-ki-in {d}im-mar-ni-i[n]",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      },
+      {
+       "witness": "3 A iii 10′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:10p",
+       "translit": "[a-aš-š]a-mu-uš ḫe-e-a-mu-uš a-aš-ša-⸢mu⸣-uš IM{ḪI.A}-uš",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      },
+      {
+       "witness": "3 A iii 11′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:11p",
+       "translit": "[...] [na-aš]-ta ḫu-u-ma-an pa-ra-a ú-da-aš",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        59
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      59
+     ],
+     "restored": true,
+     "restorations": [
+      "ḫu-w"
+     ],
+     "logograms": [
+      {
+       "form": "KUR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "12′",
+     "refId": "TELI-WOH-4.3E.III:12p",
+     "translit": "[n]a-aš-ta ḫu-u-ma-an [pa-ra-a] ú-da-[aš]",
+     "cuneiform": "𒈾𒀸𒋫𒄷𒌋𒈠𒀭𒉺𒊏𒀀𒌑𒁕𒀸",
+     "witness_primary": "3 E iii 12′ (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1+2} Rs. III 5′/12′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [
+      {
+       "witness": "3 A iii 11′ (KUB 33.9)",
+       "refId": "TELI-WOH-4.3A.III:11p",
+       "translit": "[...] [na-aš]-ta ḫu-u-ma-an pa-ra-a ú-da-aš",
+       "pairing": "the edition's clause numbers",
+       "sharedClauses": [
+        60
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      60
+     ],
+     "restored": true,
+     "restorations": [
+      "n",
+      "pa-ra-a",
+      "aš"
+     ],
+     "ruling_after": "single",
+     "flags": [
+      "TLHdig gap note on or after this line: 'Ende von Rs. III'."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-p10",
+   "label": "CTH 324.3, A iii 12′ – A iii 14′",
+   "editionPiece": "3",
+   "witness": "A",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "12′",
+     "refId": "TELI-WOH-4.3A.III:12p",
+     "translit": "[...]x tar-ra-nu-ud-du {GIŠ}ḪAŠḪUR-an-za ŠA {d}x[...]",
+     "cuneiform": "▒▒𒋻𒊏𒉡𒌓𒁺𒄑𒈢𒀭𒍝𒊭𒀭▒▒",
+     "witness_primary": "3 A iii 12′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 12′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      61,
+      62
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "ḪAŠḪUR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "13′",
+     "refId": "TELI-WOH-4.3A.III:13p",
+     "translit": "[...]x-⸢an {GIŠ}⸣ma-a-ar-ši-ig-ga-aš Š[A ...]",
+     "cuneiform": "▒▒𒀭𒄑𒈠𒀀𒅈𒅆𒅅𒂵𒀸𒊭▒",
+     "witness_primary": "3 A iii 13′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 13′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      63
+     ],
+     "restored": true,
+     "restorations": [
+      "A ..."
+     ],
+     "logograms": [
+      {
+       "form": "Š[A",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "14′",
+     "refId": "TELI-WOH-4.3A.III:14p",
+     "translit": "[...]x-du-uš x x ZI-ŠU x[...]",
+     "cuneiform": "▒▒𒁺𒍑▒▒𒍣𒋗▒▒",
+     "witness_primary": "3 A iii 14′ (KUB 33.9)",
+     "tlhdigLabel": "Rs. III 14′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      64
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "ZI",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠU",
+       "type": "akkadogram"
+      }
+     ],
+     "ruling_after": "single",
+     "flags": [
+      "TLHdig gap note on or after this line: 'Rs. III bricht ab'."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-p11",
+   "label": "CTH 324.3, C iv 1′ – C iv 8′",
+   "editionPiece": "3",
+   "witness": "C",
+   "preceding_lacuna": {
+    "type": "damage",
+    "text": "[An unknown number of lines is lost.]",
+    "approx_lines_missing": null,
+    "i18n": {
+     "en": "[An unknown number of lines is lost.]"
+    }
+   },
+   "lines": [
+    {
+     "n": "1′",
+     "refId": "TELI-WOH-4.3C.IV:1p",
+     "translit": "⸢{d}(?)⸣[te-li-pí-nu-uš ...]",
+     "cuneiform": "𒀭𒋼𒇷𒁉𒉡𒍑▒",
+     "witness_primary": "3 C iv 1′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 1′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      65
+     ],
+     "restored": true,
+     "restorations": [
+      "te-li-pí-nu-uš ..."
+     ]
+    },
+    {
+     "n": "2′",
+     "refId": "TELI-WOH-4.3C.IV:2p",
+     "translit": "an-da pa-it [...]",
+     "cuneiform": "𒀭𒁕𒉺𒀉▒▒",
+     "witness_primary": "3 C iv 2′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 2′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      65,
+      66
+     ],
+     "restored": false
+    },
+    {
+     "n": "3′",
+     "refId": "TELI-WOH-4.3C.IV:3p",
+     "translit": "É-er tú[ḫ-ḫu-iš ...]",
+     "cuneiform": "𒂍𒅕𒈭𒄷𒅖▒▒▒",
+     "witness_primary": "3 C iv 3′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 3′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      67,
+      68
+     ],
+     "restored": true,
+     "restorations": [
+      "ḫ-ḫu-iš ..."
+     ],
+     "logograms": [
+      {
+       "form": "É",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "4′",
+     "refId": "TELI-WOH-4.3C.IV:4p",
+     "translit": "{GIŠ}kal-mi-eš-ša-n[é-eš ...]",
+     "cuneiform": "𒄑𒆗𒈪𒌍𒊭𒉌𒌍▒",
+     "witness_primary": "3 C iv 4′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 4′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      68
+     ],
+     "restored": true,
+     "restorations": [
+      "é-eš ..."
+     ]
+    },
+    {
+     "n": "5′",
+     "refId": "TELI-WOH-4.3C.IV:5p",
+     "translit": "I-NA ŠÀ É.GU₄-k[án ...]",
+     "cuneiform": "𒄿𒈾𒊮𒂍𒄞𒃷▒",
+     "witness_primary": "3 C iv 5′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 5′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      69
+     ],
+     "restored": true,
+     "restorations": [
+      "án ..."
+     ],
+     "logograms": [
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "É.GU₄",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "6′",
+     "refId": "TELI-WOH-4.3C.IV:6p",
+     "translit": "I-NA ŠÀ TÙR-k[án ...]",
+     "cuneiform": "𒄿𒈾𒊮𒉣𒇬𒃷▒",
+     "witness_primary": "3 C iv 6′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 6′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      70
+     ],
+     "restored": true,
+     "restorations": [
+      "án ..."
+     ],
+     "logograms": [
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "ŠÀ",
+       "type": "sumerogram"
+      },
+      {
+       "form": "TÙR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "7′",
+     "refId": "TELI-WOH-4.3C.IV:7p",
+     "translit": "nu-za GU₄{ḪI.A} AMAR-[ŠU ...]",
+     "cuneiform": "𒉡𒍝𒄞𒄭𒀀𒀫𒋗▒",
+     "witness_primary": "3 C iv 7′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 7′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      71
+     ],
+     "restored": true,
+     "restorations": [
+      "ŠU ..."
+     ],
+     "logograms": [
+      {
+       "form": "GU₄",
+       "type": "sumerogram"
+      },
+      {
+       "form": "AMAR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "[ŠU",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "8′",
+     "refId": "TELI-WOH-4.3C.IV:8p",
+     "translit": "UDU{ḪI.A}-ma-za SILA₄-[SÚ ...]",
+     "cuneiform": "𒇻𒄭𒀀𒈠𒍝𒃢𒍪▒",
+     "witness_primary": "3 C iv 8′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 8′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      72
+     ],
+     "restored": true,
+     "restorations": [
+      "SÚ ..."
+     ],
+     "logograms": [
+      {
+       "form": "UDU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "SILA₄",
+       "type": "sumerogram"
+      },
+      {
+       "form": "[SÚ",
+       "type": "akkadogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p12",
+   "label": "CTH 324.3, C iv 9′ – C iv 11′",
+   "editionPiece": "3",
+   "witness": "C",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "9′",
+     "refId": "TELI-WOH-4.3C.IV:9p",
+     "translit": "{d}te-li-pí-nu-⸢uš⸣-š[a ...]",
+     "cuneiform": "𒀭𒋼𒇷𒁉𒉡𒍑𒊭▒",
+     "witness_primary": "3 C iv 9′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 9′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      73
+     ],
+     "restored": true,
+     "restorations": [
+      "a ..."
+     ]
+    },
+    {
+     "n": "10′",
+     "refId": "TELI-WOH-4.3C.IV:10p",
+     "translit": "Ù KUR {URU}ḪA-AT-TI [...] […]",
+     "cuneiform": "𒅇𒆳𒌷𒄩𒀜𒋾▒▒▒▒▒▒▒",
+     "witness_primary": "3 C iv 10′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 10′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      73,
+      74
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "Ù",
+       "type": "akkadogram"
+      },
+      {
+       "form": "KUR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ḪA-AT-TI",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "11′",
+     "refId": "TELI-WOH-4.3C.IV:11p",
+     "translit": "TI-an-ni in-na-ra-[u-wa-an-ni ...]",
+     "cuneiform": "𒋾𒀭𒉌𒅔𒈾𒊏𒌋𒉿𒀭𒉌▒",
+     "witness_primary": "3 C iv 11′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 11′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      74
+     ],
+     "restored": true,
+     "restorations": [
+      "u-wa-an-ni ..."
+     ],
+     "logograms": [
+      {
+       "form": "TI",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p13",
+   "label": "CTH 324.3, C iv 12′ – C iv 24′",
+   "editionPiece": "3",
+   "witness": "C",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "12′",
+     "refId": "TELI-WOH-4.3C.IV:12p",
+     "translit": "{D!}te-li-pí-nu-uš-za [...] A-NA {d}te-li-pí-n[u ...]",
+     "cuneiform": "𒀭𒋼𒇷𒁉𒉡𒍑𒍝▒▒𒀀𒈾𒀭𒋼𒇷𒁉𒉡▒",
+     "witness_primary": "3 C iv 12′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 12′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      75,
+      76
+     ],
+     "restored": true,
+     "restorations": [
+      "u ..."
+     ],
+     "logograms": [
+      {
+       "form": "A-NA",
+       "type": "akkadogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "23",
+       "afterText": "{D!}",
+       "text_de": "Auf dem Foto ist ein zusätzlicher Waagrechter zu erkennen."
+      }
+     ]
+    },
+    {
+     "n": "13′",
+     "refId": "TELI-WOH-4.3C.IV:13p",
+     "translit": "na-aš-ta {GIŠ}e-ia-a[z ...]",
+     "cuneiform": "𒈾𒀸𒋫𒄑𒂊𒅀𒊍▒",
+     "witness_primary": "3 C iv 13′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 13′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      77
+     ],
+     "restored": true,
+     "restorations": [
+      "z ..."
+     ]
+    },
+    {
+     "n": "14′",
+     "refId": "TELI-WOH-4.3C.IV:14p",
+     "translit": "⸢kán⸣-kán-za na-aš-ta [...]",
+     "cuneiform": "𒃷𒃷𒍝𒈾𒀸𒋫▒▒",
+     "witness_primary": "3 C iv 14′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 14′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      77,
+      78
+     ],
+     "restored": false
+    },
+    {
+     "n": "16′",
+     "refId": "TELI-WOH-4.3C.IV:16p",
+     "translit": "MU{KAM.ḪI.A} GÍD.DA k[i-it-ta] [...]",
+     "cuneiform": "𒈬𒄰𒄭𒀀𒁍𒁕𒆠𒀉𒋫▒▒",
+     "witness_primary": "3 C iv 16′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 16′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      78,
+      79
+     ],
+     "restored": true,
+     "restorations": [
+      "i-it-ta"
+     ],
+     "logograms": [
+      {
+       "form": "MU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GÍD.DA",
+       "type": "sumerogram"
+      }
+     ],
+     "flags": [
+      "TLHdig has no line 15′ in this column; its numbers are kept."
+     ]
+    },
+    {
+     "n": "17′",
+     "refId": "TELI-WOH-4.3C.IV:17p",
+     "translit": "⸢DUMU⸣{MEŠ}-tar DUMU.NITA{MEŠ} DU[MU.MUNUS{MEŠ} ...]",
+     "cuneiform": "𒌉𒈨𒌍𒋻𒌉𒍑𒈨𒌍𒌉𒊩𒈨𒌍▒",
+     "witness_primary": "3 C iv 17′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 17′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      79
+     ],
+     "restored": true,
+     "restorations": [
+      "MU.MUNUS{MEŠ} ..."
+     ],
+     "logograms": [
+      {
+       "form": "DUMU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "DUMU.NITA",
+       "type": "sumerogram"
+      },
+      {
+       "form": "DU[MU.MUNUS",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "18′",
+     "refId": "TELI-WOH-4.3C.IV:18p",
+     "translit": "[n]a-aš-ta ⸢an⸣-da da-[an-du-ke-eš-na-aš ...]",
+     "cuneiform": "𒈾𒀸𒋫𒀭𒁕𒁕𒀭𒁺𒆠𒌍𒈾𒀸▒",
+     "witness_primary": "3 C iv 18′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 18′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      80
+     ],
+     "restored": true,
+     "restorations": [
+      "n",
+      "an-du-ke-eš-na-aš ..."
+     ]
+    },
+    {
+     "n": "19′",
+     "refId": "TELI-WOH-4.3C.IV:19p",
+     "translit": "UDU{ḪI.A}-aš mi-ia-ta [...]",
+     "cuneiform": "𒇻𒄭𒀀𒀸𒈪𒅀𒋫▒▒▒▒",
+     "witness_primary": "3 C iv 19′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 19′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      80,
+      81
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "UDU",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "20′",
+     "refId": "TELI-WOH-4.3C.IV:20p",
+     "translit": "LÚ-na-tar tar-ḫu-u-i-l[i- ...]",
+     "cuneiform": "𒇽𒈾𒋻𒋻𒄷𒌋𒄿𒇷▒",
+     "witness_primary": "3 C iv 20′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 20′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      81
+     ],
+     "restored": true,
+     "restorations": [
+      "i- ..."
+     ],
+     "logograms": [
+      {
+       "form": "LÚ",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "21′",
+     "refId": "TELI-WOH-4.3C.IV:21p",
+     "translit": "na-aš-ta an-da uk-t[u-u-ri- ...]",
+     "cuneiform": "𒈾𒀸𒋫𒀭𒁕𒊌𒌅𒌋𒊑▒",
+     "witness_primary": "3 C iv 21′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 21′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      82
+     ],
+     "restored": true,
+     "restorations": [
+      "u-u-ri- ..."
+     ]
+    },
+    {
+     "n": "22′",
+     "refId": "TELI-WOH-4.3C.IV:22p",
+     "translit": "na-aš-ta an-da šal-ḫi-it-ti-i[š ...]",
+     "cuneiform": "𒈾𒀸𒋫𒀭𒁕𒊩𒄭𒀉𒋾𒅖▒",
+     "witness_primary": "3 C iv 22′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 22′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      83
+     ],
+     "restored": true,
+     "restorations": [
+      "š ..."
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "26",
+       "afterText": "an-da",
+       "text_de": "na-aš-ta an-da über Rasur."
+      }
+     ]
+    },
+    {
+     "n": "23′",
+     "refId": "TELI-WOH-4.3C.IV:23p",
+     "translit": "na-aš-ta an-da nu-ú-⸢uš⸣ [...]",
+     "cuneiform": "𒈾𒀸𒋫𒀭𒁕𒉡𒌑𒍑▒▒",
+     "witness_primary": "3 C iv 23′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 23′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      84
+     ],
+     "restored": false
+    },
+    {
+     "n": "24′",
+     "refId": "TELI-WOH-4.3C.IV:24p",
+     "translit": "na-aš-ta an-da [...]",
+     "cuneiform": "𒈾𒀸𒋫𒀭𒁕▒▒",
+     "witness_primary": "3 C iv 24′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 24′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      85
+     ],
+     "restored": false,
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "v3-p14",
+   "label": "CTH 324.3, C iv 25′ – C iv 27′",
+   "editionPiece": "3",
+   "witness": "C",
+   "preceding_lacuna": null,
+   "lines": [
+    {
+     "n": "25′",
+     "refId": "TELI-WOH-4.3C.IV:25p",
+     "translit": "na-an {d}te-li-pí-⸢nu⸣-u[š ...]",
+     "cuneiform": "𒈾𒀭𒀭𒋼𒇷𒁉𒉡𒍑▒",
+     "witness_primary": "3 C iv 25′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 25′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      86
+     ],
+     "restored": true,
+     "restorations": [
+      "š ..."
+     ]
+    },
+    {
+     "n": "26′",
+     "refId": "TELI-WOH-4.3C.IV:26p",
+     "translit": "[nu]-⸢uš⸣-ši ḫu-u-ma-⸢an⸣[...]",
+     "cuneiform": "𒉡𒍑𒅆𒄷𒌋𒈠𒀭▒",
+     "witness_primary": "3 C iv 26′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 26′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      87
+     ],
+     "restored": true,
+     "restorations": [
+      "nu"
+     ]
+    },
+    {
+     "n": "27′",
+     "refId": "TELI-WOH-4.3C.IV:27p",
+     "translit": "[… …]x x[...]",
+     "cuneiform": "▒▒▒▒▒▒▒▒▒",
+     "witness_primary": "3 C iv 27′ (KUB 33.12)",
+     "tlhdigLabel": "Rs. IV 27′",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      88
+     ],
+     "restored": false,
+     "flags": [
+      "TLHdig gap note on or after this line: 'Text bricht ab'."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "v3-p15",
+   "label": "CTH 324.3, E ii 1 – E ii 3",
+   "editionPiece": "3",
+   "witness": "E",
+   "preceding_lacuna": {
+    "type": "damage",
+    "text": "The place of the next lines, the top of column II of copy E, is unknown; the edition gives them last.",
+    "approx_lines_missing": null,
+    "i18n": {
+     "en": "[The place of the next three lines in the text is unknown.]"
+    }
+   },
+   "lines": [
+    {
+     "n": "1",
+     "refId": "TELI-WOH-4.3E.II:1",
+     "translit": "[...]DUḪ.LÀL [...]",
+     "cuneiform": "▒𒂃𒋭▒▒",
+     "witness_primary": "3 E ii 1 (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1} Vs. II 1",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      89
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "DUḪ.LÀL",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "2",
+     "refId": "TELI-WOH-4.3E.II:2",
+     "translit": "[...]⸢{d}(?)⸣IM-⸢an⸣[...]",
+     "cuneiform": "▒𒀭𒅎𒀭▒",
+     "witness_primary": "3 E ii 2 (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1} Vs. II 2",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionClauses": [
+      90
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "IM",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "3",
+     "refId": "TELI-WOH-4.3E.II:3",
+     "translit": "[...]x[...]",
+     "cuneiform": "▒▒▒",
+     "witness_primary": "3 E ii 3 (KBo 34.26 + KBo 34.28)",
+     "tlhdigLabel": "{€1} Vs. II 3",
+     "attestation_line": "primary",
+     "editionPiece": "CTH 324.3",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionClauses": [
+      91
+     ],
+     "restored": false,
+     "flags": [
+      "TLHdig gap note on or after this line: 'Vs. II bricht ab'."
+     ]
+    }
+   ]
+  }
+ ]
+}
