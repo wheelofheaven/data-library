@@ -12,11 +12,13 @@
 ## For the founder
 - F1. "the Sea" for the person, "the sea" for the water (Editor and both Reviewers: yes). Follow-up: the same change in the published Song of Ullikummi, where the speaking Sea has a small letter.
 - F2. *waršula*: "scent(?)" here, "calming" in the note; Ullikummi and Telipinu unchanged until a Hittitologist has checked the word (Editor and both Reviewers: yes).
-- F3. Sign-off of the translation. Publication waits for TLHdig's answer on 1 G and 8 A (founder, 2026-12-21).
+- F3. Sign-off of the translation. Publication was first held for TLHdig's answer on 1 G and 8 A; see the end.
 
 ## Open after sign-off
 - The two tablets; if they are released, about 7 and 27 lines are added and the text gets a short second pass.
 - Hittitologist: 1 B i 8′ (tarman), 1 D ii 13–15, 7 A 4′–8′, waršula-/waršiya- (also Ullikummi III iii 9′, Telipinu ii 7′), 4 A iv 18′–20′, 25 A 9′–10′. Photographs: 7 A 11′ "A[nu](?)".
 - Word meanings rest on TLHdig's word aid; no printed dictionary was consulted.
 
-**Signed off by the founder 2026-12-21: F1 and F2 as recommended (F1 also for Ullikummi); publication held.**
+**Signed off by the founder 2026-12-21: F1 and F2 as recommended (F1 also for Ullikummi).**
+
+**2026-12-21: the founder decided to publish now, with the places of copies 1 G and 8 A marked as gaps; they are added if TLHdig releases them.**
