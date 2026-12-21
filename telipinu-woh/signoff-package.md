@@ -9,7 +9,7 @@
 1. **F1, 2.IV:28, *kurša-*.** Recommended: "a sheepskin bag(?)", with "fleece" in the note. Alternative: "a sheep's fleece" (TLHdig's word list), with "bag" in the note.
 2. **F2, 2.IV:13, {d}UTU of the earth.** Recommended: "the Sun-goddess of the earth", here only. Alternative: "the Sun-god of the earth", as elsewhere in the text.
 3. **F3, NIN.TU and DINGIR.MAḪ.** Recommended: "the Mother-goddess(es)", as in Ullikummi; KAL and GÌR stay as signs with a note. Alternative: keep all as signs.
-4. **Separate from this book:** three published lines (Song of Emergence iv 26′; Ullikummi III iv 34′; Ullikummi fragment KBo 26.69 iii 5′) show "[…]" where TLHdig has an empty bracket: a damaged edge, no text marked as lost. Recommended: remove it there.
+4. **Separate from this book:** three published lines (Song of Emergence iv 35′ (KUB 33.120 iv 26′); Ullikummi III iv 34′; Ullikummi fragment KBo 26.69 iii 5′) show "[…]" where TLHdig has an empty bracket: a damaged edge, no text marked as lost. Recommended: remove it there.
 
 Open after release (Provisional): Hittitologist review, photo check, the overlay's points marked "to be checked".
 
