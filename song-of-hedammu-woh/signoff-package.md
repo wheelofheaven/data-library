@@ -1,4 +1,4 @@
-# Song of Hedammu: sign-off package (1.0.0-rc2)
+# Song of Hedammu: sign-off package (1.0.0)
 
 410 lines in 62 segments, four chapters; two Translators, one Editor (75 questions settled), two independent Reviewers (99 proposals: 89 applied, 4 adjusted, 6 merged; `work/reviews/merge-log.json`). Transliteration checked letter by letter against TLHdig Beta 0.4: 0 differences.
 
@@ -18,3 +18,5 @@
 - The two tablets; if they are released, about 7 and 27 lines are added and the text gets a short second pass.
 - Hittitologist: 1 B i 8′ (tarman), 1 D ii 13–15, 7 A 4′–8′, waršula-/waršiya- (also Ullikummi III iii 9′, Telipinu ii 7′), 4 A iv 18′–20′, 25 A 9′–10′. Photographs: 7 A 11′ "A[nu](?)".
 - Word meanings rest on TLHdig's word aid; no printed dictionary was consulted.
+
+**Signed off by the founder 2026-12-21: F1 and F2 as recommended (F1 also for Ullikummi); publication held.**
