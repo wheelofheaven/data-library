@@ -1,0 +1,5389 @@
+{
+ "schemaVersion": 2,
+ "bookCode": "ILLU-WOH",
+ "bookSlug": "illuyanka-woh",
+ "n": 1,
+ "title": "Illuyanka, columns I–II — The purulli of the Storm-god of Nerik; the serpent, Inara and Hupashiya; the hand of the king and Mount Zaliyanu",
+ "translation": {
+  "track": "translation",
+  "version": "1.0.0",
+  "status": "stable",
+  "sourceText": "Illuyanka (CTH 321), chapter 1: exemplar A (KBo 3.7) i 1–29 and ii 5′–30′, with B (KUB 17.5) i 4′–18′ and C (KUB 17.6) i 14′–27′ where A is lost; 84 lines in 20 segments of source-hit-1.json. Copies D, E, F, G and H are reported in duplicates[] and the notes. TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent).",
+  "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 321); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
+  "sourceUrl": "https://doi.org/10.5281/zenodo.24373727",
+  "sourceAccessedVia": "source-hit-1.json (built 2026-12-21 from the TLHdig Beta 0.4 Zenodo deposit, md5 a31a1ac9808ac77432466a910ed85969); TLHdig mrp lemma fields of KBo 3.7, KUB 17.5, KUB 17.6 and KBo 12.83 read as the lexical aid (2026-12-21); source file rebuilt 2026-12-21 with TLHdig's marks for further lost text",
+  "verificationStatus": "edition-dependent (sign values, breaks and restorations are TLHdig's); photo check pending; Hittitologist review required before sign-off",
+  "glossaryVersion": "6.5.0",
+  "overlayGlossaryVersion": "1.0.1",
+  "conventionsOverlay": "illuyanka-woh/_translation-glossary.json 1.0.1 (conventions derived from song-of-ullikummi-woh/_translation-glossary.json 1.5.0)",
+  "modelDrafts": [
+   "claude-opus-5-5 (Translator, chapter 1)"
+  ],
+  "reviewer": "zarazinsfuss",
+  "reviewedAt": "2026-12-21",
+  "briefRulings": [
+   "2026-12-01: oldest witness first — copy A (KBo 3.7) is the copy text",
+   "2026-12-21 (D1): the whole tablet is translated, ritual passages and colophon included",
+   "2026-12-21 (D2): two chapters, columns I–II and III–IV",
+   "2026-12-21 (D3): {MUŠ}illuyanka- is rendered 'the serpent'; the Hittite word in the notes; the book title stays Illuyanka"
+  ],
+  "conventions": "As the Song of Ullikummi, notation decisions (1)–(14): [word] = English on signs the edition restores, also when a duplicate preserves them; […] lost; … unread sign, lost-word placeholder; [(…)] TLHdig's (_); (?) doubtful (outside the bracket: the restoration; inside: the meaning); ( ) English supplied; italic Hittite for untranslated words and open word-beginnings. Tenses as written; nu 'and' also after a 'when' or 'if' clause.",
+  "translatorNote": "Translator draft of 2026-12-21. Every source field is kept; added: text (= translit), i18n.en, glossaryRefs, commentary (empty), notes.official (only where a reader needs it) and textual_note (the audit trail, on every line: the reader note where there is one, then the lexical basis). Meanings follow TLHdig's mrp glosses unless a note says otherwise; no Hittite dictionary and no published translation was consulted, and TLHdig's footnotes are cited as TLHdig gives them. A is translated as written; B and C stand where A is lost; where a line of A has lost words that another copy preserves, that copy's line stands beside it as its own line. The two tellings are not harmonised. No Wheel of Heaven vocabulary in the English or the notes.",
+  "glossaryNote": "Central glossary pinned at 6.5.0 (read only, not modified; it has no entry for illuyanka or purulli). Book overlay _translation-glossary.json 1.0.1 (created by the Editor on 2026-12-21, revised the same day after two reviews): 13 convention entries derived from the Ullikummi overlay 1.5.0 and 15 entries for the words of this tablet. Every glossaryRef resolves in the overlay.",
+  "bracketConvention": "As the Song of Ullikummi, decisions (1)–(14): overlay entry `restoration-notation-illuyanka`.",
+  "editor": "claude-opus-5-5 (Editor stage and revision after review, 2026-12-21)",
+  "editorNote": "44 of 44 editorial questions resolved in the overlay or listed as founder items in chapter-1-editor-report.md; editorial_questions[] is empty. Founder items: F1 (lines of another copy beside a damaged line of A). notes.official rewritten for a general reader (69 of 84 lines; the others need no note); commentary stays empty; textual_note keeps the Translator's working parse, with the Editor's additions marked. English changed on 6 lines, listed in the report. Segment labels are sense labels. No entry is speculative and no framework reading is in the text, the notes or the overlay. Revision rc2 (2026-12-21): both Reviewer reports answered in the editor report; TLHdig's restored loss marks shown as […]; English changed on 11 lines; former founder item F2 is dissolved, because B i 14′ has a break where the verb can have stood.",
+  "founderRulings": [
+   "2026-12-21 (D1–D3): whole tablet; two chapters; 'the serpent' for illuyanka-",
+   "2026-12-21 (F1): ten lines of copies B, C and D stay beside damaged lines of copy A",
+   "2026-12-21 (F3): colophon 'One tablet, finished,'"
+  ],
+  "signoffNote": "Signed off by the founder 2026-12-21 after rulings F1 and F3 (both as recommended). Published as Provisional: the Hittitologist review (ranked points in the editor reports) and a photo check remain open.",
+  "reviewerReport": {
+   "reviewers": [
+    "woh-reviewer A",
+    "woh-reviewer B"
+   ],
+   "date": "2026-12-21",
+   "files": [
+    "work/reviews/reviewer-A.md",
+    "work/reviews/reviewer-B.md"
+   ],
+   "counts": {
+    "woh-reviewer A": {
+     "approve": 141,
+     "revise": 25,
+     "flag_for_human": 1,
+     "lines_total": 167,
+     "lens_leakage": 0
+    },
+    "woh-reviewer B": {
+     "approve": 140,
+     "revise": 26,
+     "flag_for_human": 1,
+     "lines_total": 167,
+     "lens_leakage": 0
+    }
+   },
+   "note": "Counts cover both chapters. Decisions item by item: section on the reviews in chapter-1-editor-report.md and chapter-2-editor-report.md."
+  }
+ },
+ "segments": [
+  {
+   "id": "p1",
+   "label": "§ 1, A i 1 – A i 4 — the words of Kella about the purulli",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 1",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "1",
+     "refId": "ILLU-WOH-1.I:1",
+     "translit": "[U]M-MA {m}ki-il-l[a … (_)] ⸢{d}⸣10 {URU}ne-ri-ik",
+     "text": "[U]M-MA {m}ki-il-l[a … (_)] ⸢{d}⸣10 {URU}ne-ri-ik",
+     "i18n": {
+      "en": "[Thus] Kell[a … (…)] (of) the Storm-god of Nerik:"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "variant-name-spellings-illuyanka",
+      "storm-god-logogram-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "kella-closing-words-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The tablet opens with the Akkadian word UM-MA, 'thus', which introduces someone's words. The speaker's name is written ki-il-l[a] here and ke-el-la later; it is given as Kella throughout. The gap after it has room for one or two words, perhaps his title: the edition's note 1 says that the photograph shows space for 'anointed priest', which the colophon calls him.\n\n'(of)' is supplied; copy F writes it. The Storm-god's name is written with a sign that gives its meaning, not its sound. Nerik is a city. The translation follows copy A (KBo 3.7) in the text of TLHdig, the online edition of the Hittite tablets; other copies are named B to H."
+     },
+     "textual_note": "[U]M-MA is the Akkadian word 'thus', which opens reported words; no verb of speaking is written. The name is written ki-il-l[a] here and ke-el-la in column III and in the colophon, so it is given as Kella throughout. After the name the edition marks one lost word and room for a second; TLHdig's note 1 says that Güterbock restores only 'of', and that the photograph shows room for the title 'anointed priest' (LÚGUDU₁₂). The colophon (chapter 2) calls Kella by that title. '(of)' is supplied: A writes no word for it, but copy F has ŠA, 'of the Storm-god of Nerik'. 'The Storm-god' translates the logogram {d}10, here and wherever it or {d}IŠKUR stands. Nerik is a city. [U]M-MA (TLHdig 'folgendermaßen'): first sign partly restored, so bracketed (notation decision (5)). TLHdig gives no lemma for the name.",
+     "cuneiform": "𒌝𒈠𒁹𒆠𒅋𒆷▒▒▒▒▒𒀭𒌋𒌷𒉈𒊑𒅅",
+     "witness_primary": "A i 1 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 1",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 1 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:1",
+       "translit": "[...] ŠA ⸢{d}⸣10 {URU}⸢ne⸣-r[i-ik]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        1
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      1
+     ],
+     "restored": true,
+     "restorations": [
+      "U",
+      "a … (_)"
+     ],
+     "logograms": [
+      {
+       "form": "[U]M-MA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "10",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "1",
+       "afterText": "(_)",
+       "text_de": "Güterbock ergänzt nur [ŠA]; siehe zu den verschiedenen Ergänzungsvorschlägen zuletzt Hoffner 2007, 130. Nach Kollation am Foto dürfte für LÚGUDU12 ausreichend Platz sein."
+      }
+     ],
+     "flags": [
+      "(_) = TLHdig placeholder for a possible further lost word; kept as given."
+     ]
+    },
+    {
+     "n": "2",
+     "refId": "ILLU-WOH-1.I:2",
+     "translit": "ne-pí-ša-aš {d}I[ŠKUR-aš(?) ...]x",
+     "text": "ne-pí-ša-aš {d}I[ŠKUR-aš(?) ...]x",
+     "i18n": {
+      "en": "[of the Storm-god](?) of heaven […]…"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "storm-god-logogram-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "What stands after 'heaven' is uncertain. The edition restores 'Storm-god' with a question mark, and its note 2 says that the photograph does not settle the reading; earlier proposals include 'festival' and 'son'. The restored form can be 'of the Storm-god' or the subject, 'the Storm-god'."
+     },
+     "textual_note": "The reading after 'heaven' is uncertain. The edition restores 'Storm-god' with a question mark, and its note 2 says that the photograph does not settle what stands there (earlier proposals include 'festival' and 'son'). '(of)' is supplied; the restored form could also be the subject. nepišaš 'of heaven' (TLHdig nepi=š- 'Himmel' GEN.SG). {d}I[ŠKUR-aš(?)]: TLHdig DN.HITT.NOM.SG or GEN.SG. x: an unread sign. Editor, 2026-12-21 (rc2): English changed; 'of' renders the restored genitive ending, so it stands in the bracket (decision (3)); TLHdig marks lost text after Storm-god (loss mark restored to the source file on 2026-12-21).",
+     "cuneiform": "𒉈𒁉𒊭𒀸𒀭𒅎𒀸▒",
+     "witness_primary": "A i 2 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 2",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 2 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:2",
+       "translit": "[... pu-ru-ul-l]i-aš ut-tar kiš-ša-an t[ar-an-zi]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        2
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      2
+     ],
+     "restored": true,
+     "restorations": [
+      "ŠKUR-aš(?) ..."
+     ],
+     "logograms": [
+      {
+       "form": "I[ŠKUR",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "2",
+       "afterText": "]x",
+       "text_de": "Auch nach Kollation am Foto ist nicht klar, was gelesen werden muß. Friedrich: DI[M EZE]N?; Pecchioli & Polvani 1990: DI[M-u]n-[n]a oder DI[M-ḫ]u-[n]a. Nach Hoffner ergänzt Güterbock DI[M-aš DUMU]-aš?!, siehe Hoffner 2007, 130."
+      }
+     ]
+    },
+    {
+     "n": "3",
+     "refId": "ILLU-WOH-1.I:3",
+     "translit": "pu-ru-ul-li-ia-aš ut-tar nu ma-a-an",
+     "text": "pu-ru-ul-li-ia-aš ut-tar nu ma-a-an",
+     "i18n": {
+      "en": "the word of the purulli. And when"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The purulli is a festival; its Hittite name is kept. The word translated 'word' also means 'matter'. Copy F has a shorter text: 'the word of the [purul]li [they speak] thus'."
+     },
+     "textual_note": "The purulli is a festival; the Hittite name is kept (TLHdig glosses it only '(Fest)'). uttar is 'word' and also 'matter'. Copy F has here 'the word of the [purul]li they speak thus', without 'and when'. TLHdig purull=iya- '(Fest)' GEN.SG; utt=ar 'Wort; Sache'. F i 2: [pu-ru-ul-l]i-aš ut-tar kiš-ša-an t[ar-an-zi]. nu 'And', mān 'when' (TLHdig 'wenn').",
+     "cuneiform": "𒁍𒊒𒌌𒇷𒅀𒀸𒌓𒋻𒉡𒈠𒀀𒀭",
+     "witness_primary": "A i 3 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 3",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 2 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:2",
+       "translit": "[... pu-ru-ul-l]i-aš ut-tar kiš-ša-an t[ar-an-zi]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        2,
+        3
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      2,
+      3
+     ],
+     "restored": false
+    },
+    {
+     "n": "4",
+     "refId": "ILLU-WOH-1.I:4",
+     "translit": "ki-iš-ša-an ta-⸢ra⸣-an-zi",
+     "text": "ki-iš-ša-an ta-⸢ra⸣-an-zi",
+     "i18n": {
+      "en": "they speak thus:"
+     },
+     "glossaryRefs": [
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "taranzi 3PL.PRS (TLHdig 'sprechen'); kiššan 'thus' (TLHdig 'in dieser Weise'). The subject is not named.",
+     "cuneiform": "𒆠𒅖𒊭𒀭𒋫𒊏𒀭𒍣",
+     "witness_primary": "A i 4 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 4",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 2 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:2",
+       "translit": "[... pu-ru-ul-l]i-aš ut-tar kiš-ša-an t[ar-an-zi]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        3
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      3
+     ],
+     "restored": false,
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "p2",
+   "label": "§ 1, A i 5 – A i 8 — the festival is held when the land grows",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 1",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "5",
+     "refId": "ILLU-WOH-1.I:5",
+     "translit": "ut-né-wa ma-a-ú še-⸢eš⸣-du nu-wa ut-né-e",
+     "text": "ut-né-wa ma-a-ú še-⸢eš⸣-du nu-wa ut-né-e",
+     "i18n": {
+      "en": "“Let the land grow (and) thrive(?), and let the land"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'Thrive' is taken from the context, beside 'grow'. TLHdig gives only 'sleep' or 'press down' for the form, so the sense is not certain. Copy F has 'the lands'."
+     },
+     "textual_note": "'Thrive' is the translator's sense for šešdu; TLHdig glosses the form only as 'sleep, rest' or 'press down'. Copy F has 'the lands' for the first 'the land'. māu (TLHdig m=ae- 'wachsen' 3SG.IMP). šešdu: TLHdig šēš- 'schlafen' or š=ae- 'festdrücken' 3SG.IMP; a verb šešd- 'thrive' is Translator's knowledge. F i 3: K]UR.KUR-wa ma-a-ú še-eš-du. -wa marks quoted speech. Editor, 2026-12-21 (rc2): TLHdig's gloss is 'schlafen' ('sleep'); 'rest' above is not in TLHdig.",
+     "cuneiform": "𒌓𒉌𒉿𒈠𒀀𒌑𒊺𒌍𒁺𒉡𒉿𒌓𒉌𒂊",
+     "witness_primary": "A i 5 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 5",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 3 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:3",
+       "translit": "[…(?) K]UR.KUR-wa ma-a-ú še-eš-du",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        4
+       ]
+      },
+      {
+       "witness": "F i 4 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:4",
+       "translit": "[... e-eš-d]u nu ma-a-an ma-a-i še-eš-z[i]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        5
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      4,
+      5
+     ],
+     "restored": false
+    },
+    {
+     "n": "6",
+     "refId": "ILLU-WOH-1.I:6",
+     "translit": "pa-aḫ-ša-nu-wa-an e-eš-du nu ma-a-an",
+     "text": "pa-aḫ-ša-nu-wa-an e-eš-du nu ma-a-an",
+     "i18n": {
+      "en": "be protected!” And when"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "paḫšanuwan ēšdu (TLHdig paḫša=nu- 'beschützen' PTCP, eš- 'sein' 3SG.IMP). Quotation marks end here: the next clause has no -wa. nu mān 'And when'.",
+     "cuneiform": "𒉺𒄴𒊭𒉡𒉿𒀭𒂊𒌍𒁺𒉡𒈠𒀀𒀭",
+     "witness_primary": "A i 6 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 6",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 4 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:4",
+       "translit": "[... e-eš-d]u nu ma-a-an ma-a-i še-eš-z[i]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        5,
+        6
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      5,
+      6
+     ],
+     "restored": false
+    },
+    {
+     "n": "7",
+     "refId": "ILLU-WOH-1.I:7",
+     "translit": "ma-a-i še-eš-zi nu EZEN₄ ⸢pu-ru⸣-ul-li-ia-aš",
+     "text": "ma-a-i še-eš-zi nu EZEN₄ ⸢pu-ru⸣-ul-li-ia-aš",
+     "i18n": {
+      "en": "it grows (and) thrives(?), and the festival of the purulli"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "After a 'when' or 'if' clause Hittite often begins the main clause with nu, 'and'. The 'and' is kept wherever nu is written."
+     },
+     "textual_note": "māi, šešzi 3SG.PRS (see line 5 for šeš-). nu 'and' after the 'when' clause (house rule). EZEN₄ 'festival' (TLHdig 'kultisches Fest').",
+     "cuneiform": "𒈠𒀀𒄿𒊺𒌍𒍣𒉡(EZEN₄)𒁍𒊒𒌌𒇷𒅀𒀸",
+     "witness_primary": "A i 7 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 7",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 4 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:4",
+       "translit": "[... e-eš-d]u nu ma-a-an ma-a-i še-eš-z[i]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        6
+       ]
+      },
+      {
+       "witness": "F i 5 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:5",
+       "translit": "[... i-i]a-an-zi",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        7
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      6,
+      7
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "EZEN₄",
+       "type": "sumerogram"
+      }
+     ],
+     "flags": [
+      "cuneiform: TLHdig writes the sign EZEN₄ with a private-use character that ordinary fonts cannot show; the sign's name stands in its place."
+     ]
+    },
+    {
+     "n": "8",
+     "refId": "ILLU-WOH-1.I:8",
+     "translit": "i-ia-an-zi",
+     "text": "i-ia-an-zi",
+     "i18n": {
+      "en": "they hold."
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Literally 'they make'. Who 'they' are is not said."
+     },
+     "textual_note": "iyanzi, literally 'they make' (TLHdig iye/a- 'machen' 3PL.PRS), with EZEN₄ of line 7 as its object.",
+     "cuneiform": "𒄿𒅀𒀭𒍣",
+     "witness_primary": "A i 8 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 8",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 1",
+     "duplicates": [
+      {
+       "witness": "F i 5 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:5",
+       "translit": "[... i-i]a-an-zi",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        7
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      7
+     ],
+     "restored": false,
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "p3",
+   "label": "§ 2, A i 9 – A i 11 — the serpent defeats the Storm-god at Kishkilusha",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 2",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "9",
+     "refId": "ILLU-WOH-1.I:9",
+     "translit": "ma-a-an {d}IŠKUR-aš {MUŠ}il-⸢lu⸣-ia-an-ka-aš-ša",
+     "text": "ma-a-an {d}IŠKUR-aš {MUŠ}il-⸢lu⸣-ia-an-ka-aš-ša",
+     "i18n": {
+      "en": "When the Storm-god and the serpent"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "storm-god-logogram-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "illuyanka-serpent-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'The serpent' translates *illuyanka-*, the word that gives the text its modern title. In this text it is always written with the sign for 'snake' and is treated here as the ordinary word for a serpent, not as a name. Copy F spells it *illiunki-*."
+     },
+     "textual_note": "'The serpent' translates illuyanka-, always written with the sign for 'snake' ({MUŠ}). It is treated here as the ordinary word for a serpent, not as a name. Copy F spells the word illiunki-. Founder ruling D3 (2026-12-21). {MUŠ}il-lu-ia-an-ka-aš-ša: nominative with -a 'and'. TLHdig gives no lemma. F i 6–7.",
+     "cuneiform": "𒈠𒀀𒀭𒀭𒅎𒀸𒈲𒅋𒇻𒅀𒀭𒅗𒀸𒊭",
+     "witness_primary": "A i 9 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 9",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 2",
+     "duplicates": [
+      {
+       "witness": "E i 1′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:1p",
+       "translit": "[... ar-g]a(?)-⸢ti(?)⸣-[i-e-er]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        8
+       ]
+      },
+      {
+       "witness": "F i 6 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:6",
+       "translit": "[... {MUŠ}il-li-un-ki-iš-š]a(?) INA {URU}ki-i[š-ki-lu-uš-ša]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        8
+       ]
+      },
+      {
+       "witness": "F i 7 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:7",
+       "translit": "[...] [... {MUŠ}il-l]i-un-k[i-iš(?) ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        8
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      8
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "IŠKUR",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "10",
+     "refId": "ILLU-WOH-1.I:10",
+     "translit": "I-NA {URU}ki-iš-ki-lu-uš-ša ar-ga-ti-⸢i-e⸣-er",
+     "text": "I-NA {URU}ki-iš-ki-lu-uš-ša ar-ga-ti-⸢i-e⸣-er",
+     "i18n": {
+      "en": "fought in Kishkilusha,"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Kishkilusha is a town, written ki-iš-ki-lu-uš-ša. This translation writes š as 'sh'; with a plain s the name is Kiskilussa."
+     },
+     "textual_note": "Kishkilusha is a town; the tablet writes ki-iš-ki-lu-uš-ša. argatiyer (TLHdig argat=iye/a- 'handgemein werden' 3PL.PST), 'came to blows'. I-NA 'in'.",
+     "cuneiform": "𒄿𒈾𒌷𒆠𒅖𒆠𒇻𒍑𒊭𒅈𒂵𒋾𒄿𒂊𒅕",
+     "witness_primary": "A i 10 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 10",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 2",
+     "duplicates": [
+      {
+       "witness": "E i 1′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:1p",
+       "translit": "[... ar-g]a(?)-⸢ti(?)⸣-[i-e-er]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        8
+       ]
+      },
+      {
+       "witness": "F i 6 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:6",
+       "translit": "[... {MUŠ}il-li-un-ki-iš-š]a(?) INA {URU}ki-i[š-ki-lu-uš-ša]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        8
+       ]
+      },
+      {
+       "witness": "F i 7 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:7",
+       "translit": "[...] [... {MUŠ}il-l]i-un-k[i-iš(?) ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        8
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      8
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "11",
+     "refId": "ILLU-WOH-1.I:11",
+     "translit": "nu-za {MUŠ}il-lu-ia-an-ka-aš {d}IŠKUR-an [tar-u]ḫ-ta",
+     "text": "nu-za {MUŠ}il-lu-ia-an-ka-aš {d}IŠKUR-an [tar-u]ḫ-ta",
+     "i18n": {
+      "en": "and the serpent [defeated] the Storm-god."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "storm-god-logogram-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "illuyanka-serpent-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The beginning of 'defeated' is lost on A; copy E preserves part of it."
+     },
+     "textual_note": "taruḫta (TLHdig tarḫu- 'mächtig sein' 3SG.PST; with -za 'defeat', as in the Song of Emergence). First signs restored on A; E i 2′ preserves tar-u[ḫ]-t[a] in part, so the bracket stays.",
+     "cuneiform": "𒉡𒍝𒈲𒅋𒇻𒅀𒀭𒅗𒀸𒀭𒅎𒀭𒋻𒄴𒋫",
+     "witness_primary": "A i 11 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 11",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 2",
+     "duplicates": [
+      {
+       "witness": "E i 2′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:2p",
+       "translit": "[... {d}I]ŠKUR-an tar-u[ḫ]-t[a]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        9
+       ]
+      },
+      {
+       "witness": "F i 7 (KBo 12.83)",
+       "refId": "ILLU-WOH-1F.I:7",
+       "translit": "[...] [... {MUŠ}il-l]i-un-k[i-iš(?) ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        9
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      9
+     ],
+     "restored": true,
+     "restorations": [
+      "tar-u"
+     ],
+     "logograms": [
+      {
+       "form": "IŠKUR",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single",
+     "fills": [
+      {
+       "witness": "E i 2′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:2p",
+       "translit": "tar-u[ḫ]-t[a]",
+       "closes": "[tar-u]ḫ-ta (A): signs TLHdig restores on A are preserved on E as tar-u[ḫ]-t[a]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p4",
+   "label": "§ 3, A i 12 – A i 14 — the Storm-god entreats the gods; Inara holds a feast",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 3",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "12",
+     "refId": "ILLU-WOH-1.I:12",
+     "translit": "{d}IŠKUR«-aš»-ta-aš-ša DINGIR{MEŠ}-na-aš ḫu-u-ma-a[n-du-u]š",
+     "text": "{d}IŠKUR«-aš»-ta-aš-ša DINGIR{MEŠ}-na-aš ḫu-u-ma-a[n-du-u]š",
+     "i18n": {
+      "en": "And the Storm-god [all] the gods"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "storm-god-logogram-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "digir-sumerian-divine-lexeme-cross-corpus",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The English follows the lines of the tablet, so an object can stand before its verb: the Storm-god entreated all the gods."
+     },
+     "textual_note": "{d}IŠKUR«-aš»-ta-aš-ša: the edition deletes a superfluous -aš; nominative with -a 'and'. DINGIR{MEŠ}-na-aš 'gods', ḫūmanduš 'all' (TLHdig ACC.PL.C), middle signs restored on A; E i 3′ preserves the end [ḫu-u-ma-an-d]u-uš. Object before the verb, which is in line 13. Editor, 2026-12-21 (rc2): TLHdig gives DINGIR{MEŠ}-na-aš as genitive or dative plural only; it is read as the object with ḫūmanduš, an accusative.",
+     "cuneiform": "𒀭(IŠKUR)(aš)𒋫𒀸𒊭𒀭𒈨𒌍𒈾𒀸𒄷𒌋𒈠𒀭𒁺𒍑",
+     "witness_primary": "A i 12 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 12",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 3",
+     "duplicates": [
+      {
+       "witness": "E i 3′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:3p",
+       "translit": "[... ḫu-u-ma-an-d]u-uš mu-ga-⸢et⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        10
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      10
+     ],
+     "restored": true,
+     "restorations": [
+      "n-du-u"
+     ],
+     "logograms": [
+      {
+       "form": "IŠKUR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ],
+     "fills": [
+      {
+       "witness": "E i 3′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:3p",
+       "translit": "[ḫu-u-ma-an-d]u-uš",
+       "closes": "ḫu-u-ma-a[n-du-u]š (A): signs TLHdig restores on A are preserved on E as [ḫu-u-ma-an-d]u-uš"
+      }
+     ]
+    },
+    {
+     "n": "13",
+     "refId": "ILLU-WOH-1.I:13",
+     "translit": "mu-ú-ga-et an-da-ma-pa ti-i-ia-[a]t(?)-te-en",
+     "text": "mu-ú-ga-et an-da-ma-pa ti-i-ia-[a]t(?)-te-en",
+     "i18n": {
+      "en": "entreated: “[Step](?) in to me(?)!”"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The Storm-god's words are doubtful. The verb is partly restored, with a question mark, and 'to me' depends on how the small words before it are divided; 'but step in' is also possible."
+     },
+     "textual_note": "The Storm-god's words are doubtful. The verb is restored from its first sign and its ending ('step', a command to several people), and TLHdig's note 6 says that a sign of middling length would fill the space. 'To me' depends on how the small words before the verb are divided. mūgāet (TLHdig mug=ā(e)- 'beten' 3SG.PST). an-da-ma-pa: TLHdig anda 'in' + =ma=(a)pa (conjunction and particle) or + =mu=(a)pa ('me, to me' and particle). ti-i-ia-[a]t(?)-te-en: TLHdig tiye/a- 'treten' 2PL.IMP (or 2PL.PST), also dai- 'setzen' 2PL.PST. No -wa is written.",
+     "cuneiform": "𒈬𒌑𒂵𒀉𒀭𒁕𒈠𒉺𒋾𒄿𒅀𒀜𒋼𒂗",
+     "witness_primary": "A i 13 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 13",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 3",
+     "duplicates": [
+      {
+       "witness": "E i 3′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:3p",
+       "translit": "[... ḫu-u-ma-an-d]u-uš mu-ga-⸢et⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        10
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      10,
+      11
+     ],
+     "restored": true,
+     "restorations": [
+      "a"
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "6",
+       "afterText": "ti-i-ia-[a]t(?)",
+       "text_de": "Nach Foto dürfte ein mittellanges Zeichen den Platz füllen."
+      }
+     ]
+    },
+    {
+     "n": "14",
+     "refId": "ILLU-WOH-1.I:14",
+     "translit": "nu-za {d}i-na-ra-aš EZEN₄-an i-e-et",
+     "text": "nu-za {d}i-na-ra-aš EZEN₄-an i-e-et",
+     "i18n": {
+      "en": "And Inara held a feast."
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Inara is a goddess. 'Feast' here and 'festival' in line 7 translate the same word, and 'held' is literally 'made'."
+     },
+     "textual_note": "Inara is a goddess. 'Feast' and 'festival' (line 7) translate the same word, EZEN₄. 'Held' is literally 'made'. iet (TLHdig iye/a- 'machen' 3SG.PST); -za reflexive, not rendered. TLHdig's lemma is Inar(a)-. Editor, 2026-12-21: English changed from “And Inara held a feast,”; period: the section ends here.",
+     "cuneiform": "𒉡𒍝𒀭𒄿𒈾𒊏𒀸(EZEN₄)𒀭𒄿𒂊𒀉",
+     "witness_primary": "A i 14 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 14",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 3",
+     "duplicates": [
+      {
+       "witness": "E i 4′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:4p",
+       "translit": "[... {d}i-n]a-ra-aš",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        12
+       ]
+      },
+      {
+       "witness": "E i 5′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:5p",
+       "translit": "[...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        12
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      12
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "EZEN₄",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single",
+     "flags": [
+      "cuneiform: TLHdig writes the sign EZEN₄ with a private-use character that ordinary fonts cannot show; the sign's name stands in its place."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p5",
+   "label": "§ 4, A i 15 – A i 18 — Inara prepares the drinks",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 4",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "15",
+     "refId": "ILLU-WOH-1.I:15",
+     "translit": "nu ḫu-u-ma-an me-ek-ki ḫa-an-da-et",
+     "text": "nu ḫu-u-ma-an me-ek-ki ḫa-an-da-et",
+     "i18n": {
+      "en": "And she arranged everything in great quantity:"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "ḫūman 'everything' (TLHdig ḫumant- 'ganz' or adverb 'gänzlich'); mekki (TLHdig 'viel'), adjective or adverb; ḫandāet (TLHdig 'ordnen' 3SG.PST). TLHdig note 8: an extra -u- is clearly written. Editor, 2026-12-21: English changed from “and she arranged everything in great quantity:”; capital after the section break.",
+     "cuneiform": "𒉡𒄷𒌋𒈠𒀭𒈨𒅅𒆠𒄩𒀭𒁕𒀉",
+     "witness_primary": "A i 15 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 15",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 4",
+     "duplicates": [
+      {
+       "witness": "E i 6′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:6p",
+       "translit": "[...] [... GEŠT]IN(?)-⸢aš {DUG}⸣pal-ḫi",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        13
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      13
+     ],
+     "restored": false,
+     "tlhdigNotes": [
+      {
+       "n": "8",
+       "afterText": "ḫu-u",
+       "text_de": "Nach Kollation am Foto ist eindeutig ein zusätzliches -u- geschrieben."
+      }
+     ]
+    },
+    {
+     "n": "16",
+     "refId": "ILLU-WOH-1.I:16",
+     "translit": "⸢GEŠTIN⸣-aš {DUG}pal-ḫi mar-nu-wa-[a]n-da-aš {DUG}pal-ḫi",
+     "text": "⸢GEŠTIN⸣-aš {DUG}pal-ḫi mar-nu-wa-[a]n-da-aš {DUG}pal-ḫi",
+     "i18n": {
+      "en": "a cauldron of wine, a cauldron [of *marnuwan*],"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "*Marnuwan* is a drink; TLHdig calls it a kind of beer. The vessel is a large one (TLHdig 'Kessel', cauldron), and the form could also be plural, 'cauldrons'."
+     },
+     "textual_note": "*Marnuwan* is a drink, which TLHdig glosses 'a kind of beer'. palḫi- is a large vessel (TLHdig 'Kessel', cauldron). GEŠTIN-aš gen. 'of wine'. mar-nu-wa-[a]n-da-aš gen. (TLHdig 'eine Biersorte'): a middle sign partly restored, so the word is bracketed with its 'of' (decision (3)); stem form given. The numberless lines cited from copy D are KBo 34.33+: the edition and TLHdig join its two pieces; the Konkordanz records that J. L. Miller rejected the join (18.3.2010). Editor, 2026-12-21 (rc2): palḫi can also be nominative/accusative plural (TLHdig).",
+     "cuneiform": "𒃾𒀸𒂁𒁄𒄭𒈥𒉡𒉿𒀭𒁕𒀸𒂁𒁄𒄭",
+     "witness_primary": "A i 16 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 16",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 4",
+     "duplicates": [
+      {
+       "witness": "D 1′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:1p",
+       "translit": "[… … {DUG}p]al-[ḫi ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        14
+       ]
+      },
+      {
+       "witness": "D 2′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:2p",
+       "translit": "[wa-al-ḫ]i-aš {DUG}[pal-ḫi] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        14
+       ]
+      },
+      {
+       "witness": "E i 6′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:6p",
+       "translit": "[...] [... GEŠT]IN(?)-⸢aš {DUG}⸣pal-ḫi",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        14
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      14
+     ],
+     "restored": true,
+     "restorations": [
+      "a"
+     ],
+     "logograms": [
+      {
+       "form": "GEŠTIN",
+       "type": "sumerogram"
+      }
+     ]
+    },
+    {
+     "n": "17",
+     "refId": "ILLU-WOH-1.I:17",
+     "translit": "[wa-a]l-ḫi-ia-aš {DUG}pal-ḫi [nu {DU]G}⸢pal-ḫa⸣-aš",
+     "text": "[wa-a]l-ḫi-ia-aš {DUG}pal-ḫi [nu {DU]G}⸢pal-ḫa⸣-aš",
+     "i18n": {
+      "en": "a cauldron [of *walḫi*], [and] in the cauldrons"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "*Walḫi* is another drink, which TLHdig also counts as a beer."
+     },
+     "textual_note": "*Walḫi* is a drink, which TLHdig glosses 'walḫi beer'. [wa-a]l-ḫi-ia-aš gen., first signs restored on A; D 2′ preserves only the ending -i-aš. [nu {DU]G}: nu restored, '[and]'. palḫaš dat.-loc. pl. (TLHdig D/L.PL; also NOM.SG, GEN).",
+     "cuneiform": "𒉿𒀠𒄭𒅀𒀸𒂁𒁄𒄭𒉡𒂁𒁄𒄩𒀸",
+     "witness_primary": "A i 17 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 17",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 4",
+     "duplicates": [
+      {
+       "witness": "D 1′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:1p",
+       "translit": "[… … {DUG}p]al-[ḫi ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        14
+       ]
+      },
+      {
+       "witness": "D 2′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:2p",
+       "translit": "[wa-al-ḫ]i-aš {DUG}[pal-ḫi] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        14,
+        15
+       ]
+      },
+      {
+       "witness": "E i 6′ (KUB 36.54)",
+       "refId": "ILLU-WOH-1E.I:6p",
+       "translit": "[...] [... GEŠT]IN(?)-⸢aš {DUG}⸣pal-ḫi",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        14
+       ]
+      },
+      {
+       "witness": "D 3′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:3p",
+       "translit": "[an-d]a-an i-i[a-a-da ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        15
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      14,
+      15
+     ],
+     "restored": true,
+     "restorations": [
+      "wa-a",
+      "nu {DU"
+     ]
+    },
+    {
+     "n": "18",
+     "refId": "ILLU-WOH-1.I:18",
+     "translit": "a[n-d]a-an i-ia-a-da! ⸢i⸣-[e-et]",
+     "text": "a[n-d]a-an i-ia-a-da! ⸢i⸣-[e-et]",
+     "i18n": {
+      "en": "[inside] [she made] plenty."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The last sign of 'plenty' is corrected by the edition; the tablet's own sign is unclear."
+     },
+     "textual_note": "a[n-d]a-an (TLHdig andan 'drinnen'). iyada!: TLHdig iyat=ar 'Fülle' ACC.SG.N; the last sign is corrected (tablet '-šu?!', TLHdig note 10; Zimmern read i-ya-a-at). i-[e-et] 'made', ending restored on A, so the pronoun is inside the bracket (decision (9)); D 3′ has only i-i[a-a-da].",
+     "cuneiform": "𒀭𒁕𒀭𒄿𒅀𒀀𒁕𒄿𒂊𒀉",
+     "witness_primary": "A i 18 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 18",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 4",
+     "duplicates": [
+      {
+       "witness": "D 2′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:2p",
+       "translit": "[wa-al-ḫ]i-aš {DUG}[pal-ḫi] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        15
+       ]
+      },
+      {
+       "witness": "D 3′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:3p",
+       "translit": "[an-d]a-an i-i[a-a-da ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        15
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      15
+     ],
+     "restored": true,
+     "restorations": [
+      "n-d",
+      "e-et"
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "10",
+       "afterText": "i-ia-a-da!",
+       "text_de": "Text: -šu?!; nach Kollation am Foto sieht das Zeichen in etwa so aus wie in der Autographie. Zimmern: i-ya-a-at."
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "p6",
+   "label": "§ 5, A i 19 – A i 20 — Inara finds Hupashiya in Ziggaratta",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 5",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "19",
+     "refId": "ILLU-WOH-1.I:19",
+     "translit": "nu ⸢{d}⸣[i-na-ra-aš … (_) {URU}z]i-ig-ga-ra-at-ta pa-it",
+     "text": "nu ⸢{d}⸣[i-na-ra-aš … (_) {URU}z]i-ig-ga-ra-at-ta pa-it",
+     "i18n": {
+      "en": "And [Inara … (…)] went to [Z]iggaratta,"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Ziggaratta is a place. One word, or two, is lost before it. Inara's name is preserved on copy D."
+     },
+     "textual_note": "Ziggaratta is a place. The edition marks one lost word and room for a second before it. D 4′ preserves the name {d}i-na-ra-a[š], so the restoration is a fill. pait (TLHdig 'gehen' 3SG.PST). The goal has no case word.",
+     "cuneiform": "𒉡𒀭𒄿𒈾𒊏𒀸▒▒▒▒𒌷𒍣𒅅𒂵𒊏𒀜𒋫𒉺𒀉",
+     "witness_primary": "A i 19 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 19",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 5",
+     "duplicates": [
+      {
+       "witness": "D 4′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:4p",
+       "translit": "[…] {d}i-na-ra-a[š ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        16
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      16
+     ],
+     "restored": true,
+     "restorations": [
+      "i-na-ra-aš … (_) {URU}z"
+     ],
+     "flags": [
+      "(_) = TLHdig placeholder for a possible further lost word; kept as given."
+     ],
+     "fills": [
+      {
+       "witness": "D 4′ (KBo 34.33)",
+       "refId": "ILLU-WOH-1D.0a:4p",
+       "translit": "{d}i-na-ra-a[š]",
+       "closes": "⸢{d}⸣[i-na-ra-aš] (A): signs TLHdig restores on A are preserved on D as {d}i-na-ra-a[š]"
+      }
+     ]
+    },
+    {
+     "n": "20",
+     "refId": "ILLU-WOH-1.I:20",
+     "translit": "nu {m}ḫu-u-⸢pa-ši-ia⸣-an LÚ.U₁₉.LU ú-e-mi-et",
+     "text": "nu {m}ḫu-u-⸢pa-ši-ia⸣-an LÚ.U₁₉.LU ú-e-mi-et",
+     "i18n": {
+      "en": "and she found Hupashiya, a human being."
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Hupashiya is written ḫu-u-pa-ši-ia-; with a plain s the name is Hupasiya. The words after his name say only that he is a human being."
+     },
+     "textual_note": "LÚ.U₁₉.LU (TLHdig 'Mensch'). ú-e-mi-et (TLHdig 'finden' 3SG.PST).",
+     "cuneiform": "𒉡𒁹𒄷𒌋𒉺𒅆𒅀𒀭𒇽𒌷𒇻𒌑𒂊𒈪𒀉",
+     "witness_primary": "A i 20 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 20",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 5",
+     "duplicates": [
+      {
+       "witness": "D i 1′ (KUB 12.66 + KBo 34.33)",
+       "refId": "ILLU-WOH-1D.I:1p",
+       "translit": "⸢nu⸣ {m}ḫu-u-pa-š[i-ia-an ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        17
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      17
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "LÚ.U₁₉",
+       "type": "sumerogram"
+      },
+      {
+       "form": ".LU",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "p7",
+   "label": "§ 6, A i 21 – A i 23 — Inara asks Hupashiya to join her",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 6",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "21",
+     "refId": "ILLU-WOH-1.I:21",
+     "translit": "UM-MA {d}i-na-ar {m}ḫu-u-pa-ši-ia ka-a-ša-wa",
+     "text": "UM-MA {d}i-na-ar {m}ḫu-u-pa-ši-ia ka-a-ša-wa",
+     "i18n": {
+      "en": "Thus Inara to Hupashiya: “Look,"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The formula is 'Thus Inara to Hupashiya', without a verb of speaking. 'To' is not written here, as it is in line 24, so 'Thus Inara: “Hupashiya, look …”' is also possible."
+     },
+     "textual_note": "UM-MA 'thus' (no verb of speaking). {m}ḫu-u-pa-ši-ia dative. ka-a-ša-wa = kāša=wa (TLHdig REF1 + QUOT; no gloss), 'look, see here' (Translator's knowledge). Editor, 2026-12-21 (rc2): {m}ḫu-u-pa-ši-ia has no parse in TLHdig and no A-NA (contrast line 24); 'to' or a vocative. TLHdig's clause 19 begins at kāša, which favours 'to Hupashiya'.",
+     "cuneiform": "𒌝𒈠𒀭𒄿𒈾𒅈𒁹𒄷𒌋𒉺𒅆𒅀𒅗𒀀𒊭𒉿",
+     "witness_primary": "A i 21 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 21",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 6",
+     "duplicates": [
+      {
+       "witness": "D i 2′ (KUB 12.66 + KBo 34.33)",
+       "refId": "ILLU-WOH-1D.I:2p",
+       "translit": "UM-MA {d}i-n[a-ar ...] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        18,
+        19
+       ]
+      },
+      {
+       "witness": "D i 3′ (KUB 12.66 + KBo 34.33)",
+       "refId": "ILLU-WOH-1D.I:3p",
+       "translit": "ki-i-ia [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        19
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      18,
+      19
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "UM-MA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "22",
+     "refId": "ILLU-WOH-1.I:22",
+     "translit": "ki-i-ia ki-i-ia ut-tar i-ia-mi",
+     "text": "ki-i-ia ki-i-ia ut-tar i-ia-mi",
+     "i18n": {
+      "en": "such and such a thing I am doing,"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "ki-i-ia ki-i-ia, literally 'this and this' (TLHdig ka- 'dieser' + -ya). uttar 'thing' (TLHdig 'Wort; Sache'; 'word' in line 3). iyami 1SG.PRS.",
+     "cuneiform": "𒆠𒄿𒅀𒆠𒄿𒅀𒌓𒋻𒄿𒅀𒈪",
+     "witness_primary": "A i 22 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 22",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 6",
+     "duplicates": [
+      {
+       "witness": "D i 2′ (KUB 12.66 + KBo 34.33)",
+       "refId": "ILLU-WOH-1D.I:2p",
+       "translit": "UM-MA {d}i-n[a-ar ...] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        19
+       ]
+      },
+      {
+       "witness": "D i 3′ (KUB 12.66 + KBo 34.33)",
+       "refId": "ILLU-WOH-1D.I:3p",
+       "translit": "ki-i-ia [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        19
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      19
+     ],
+     "restored": false
+    },
+    {
+     "n": "23",
+     "refId": "ILLU-WOH-1.I:23",
+     "translit": "nu-wa-mu-uš-ša-an zi-ik-ka₄ ḫar-ap-ḫu-ut",
+     "text": "nu-wa-mu-uš-ša-an zi-ik-ka₄ ḫar-ap-ḫu-ut",
+     "i18n": {
+      "en": "and you too, join(?) me!”"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The sense 'join' is taken from the context and from the small words 'to me'. TLHdig gives 'set apart' for the verb, so it is not certain."
+     },
+     "textual_note": "'Join' is the translator's sense for the verb with the small word -ššan; TLHdig glosses the verb 'set apart'. nu-wa-mu-uš-ša-an = nu=wa=mu=ššan; zik=ka 'you too'. ḫarapḫut (TLHdig ḫarp- 'absondern' 2SG.IMP.MP).",
+     "cuneiform": "𒉡𒉿𒈬𒍑𒊭𒀭𒍣𒅅𒋡𒄯𒀊𒄷𒌓",
+     "witness_primary": "A i 23 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 23",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 6",
+     "duplicates": [
+      {
+       "witness": "D i 4′ (KUB 12.66 + KBo 34.33)",
+       "refId": "ILLU-WOH-1D.I:4p",
+       "translit": "nu-w[a-m]u-[uš-ša-an ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        20
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      20
+     ],
+     "restored": false,
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "p8",
+   "label": "§ 7, A i 24 – A i 26 — Hupashiya's condition",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 7",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "24",
+     "refId": "ILLU-WOH-1.I:24",
+     "translit": "UM-MA {m}ḫu-u-pa-ši-ia A-NA {d}i-na-ar",
+     "text": "UM-MA {m}ḫu-u-pa-ši-ia A-NA {d}i-na-ar",
+     "i18n": {
+      "en": "Thus Hupashiya to Inara:"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "UM-MA as line 21. A-NA 'to'.",
+     "cuneiform": "𒌝𒈠𒁹𒄷𒌋𒉺𒅆𒅀𒀀𒈾𒀭𒄿𒈾𒅈",
+     "witness_primary": "A i 24 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 24",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 7",
+     "duplicates": [
+      {
+       "witness": "D i 5′ (KUB 12.66)",
+       "refId": "ILLU-WOH-1D.I:5p",
+       "translit": "UM-[MA ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        21
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      21
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "UM-MA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "A-NA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "25",
+     "refId": "ILLU-WOH-1.I:25",
+     "translit": "ma-a-wa kat-ti-ti še-eš-m[i] [n]u-⸢wa⸣ ú-wa-mi",
+     "text": "ma-a-wa kat-ti-ti še-eš-m[i] [n]u-⸢wa⸣ ú-wa-mi",
+     "i18n": {
+      "en": "“If I sleep with you, [and] I will come,"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The Hittite has no 'and' between 'I will come' and 'I will do' in the next line, and TLHdig counts them as one clause. 'I will come' may therefore only lead up to the next verb."
+     },
+     "textual_note": "mān 'if' (TLHdig 'wenn'); katti=ti 'with you'; šēšm[i] (TLHdig 'schlafen' 1SG.PRS). [n]u-wa 'and' after the 'if' clause (house rule). uwami 1SG.PRS, future sense. B i 1′–2′ covers part. Editor, 2026-12-21 (rc2): uwami and iyami (line 26) stand in one TLHdig clause (23) without a connective.",
+     "cuneiform": "𒈠𒀀𒉿𒃰𒋾𒋾𒊺𒌍𒈪𒉡𒉿𒌑𒉿𒈪",
+     "witness_primary": "A i 25 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 25",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 7",
+     "duplicates": [
+      {
+       "witness": "D i 6′ (KUB 12.66)",
+       "refId": "ILLU-WOH-1D.I:6p",
+       "translit": "[m]a(?)-[a(?)-wa(?) ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        22
+       ]
+      },
+      {
+       "witness": "B i 1′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:1p",
+       "translit": "[...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        23
+       ]
+      },
+      {
+       "witness": "B i 2′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:2p",
+       "translit": "i-⸢ia⸣-[mi] [n]a-[aš] ⸢kat⸣-t[i-ši ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        23
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      22,
+      23
+     ],
+     "restored": true,
+     "restorations": [
+      "i",
+      "n"
+     ]
+    },
+    {
+     "n": "26",
+     "refId": "ILLU-WOH-1.I:26",
+     "translit": "kar-di-aš-ta-aš i-ia-mi [na-aš kat-t]i-ši še-eš-ta",
+     "text": "kar-di-aš-ta-aš i-ia-mi [na-aš kat-t]i-ši še-eš-ta",
+     "i18n": {
+      "en": "(the wish) of your heart I will do.” [And he] slept [with] her."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'Of your heart' stands alone in the Hittite; '(the wish)' is supplied. The verb and pronouns do not show who is a man and who a woman: 'he … with her' takes Hupashiya, who has just spoken, as the subject."
+     },
+     "textual_note": "'Of your heart' stands alone in the Hittite; '(the wish)' is supplied. The verb and the pronouns do not show gender: 'he … with her' takes Hupashiya, the last speaker, as the subject. kardiyaš=taš 'of your heart' (TLHdig ker- 'Herz' GEN.SG + POSS.2SG). iyami 1SG.PRS. [na-aš kat-t]i-ši: B i 2′ preserves ⸢kat⸣-t[i-ši] and part of [n]a-[aš]. Editor, 2026-12-21 (rc2): English changed; only katti 'with' is restored; -ši 'her' is preserved, and in a written group only the restored element is bracketed.",
+     "cuneiform": "𒋼𒀀𒁲𒀸𒋫𒀸𒄿𒅀𒈪𒈾𒀸𒃰𒋾𒅆𒊺𒌍𒋫",
+     "witness_primary": "A i 26 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 26",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 7",
+     "duplicates": [
+      {
+       "witness": "B i 1′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:1p",
+       "translit": "[...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        23
+       ]
+      },
+      {
+       "witness": "B i 2′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:2p",
+       "translit": "i-⸢ia⸣-[mi] [n]a-[aš] ⸢kat⸣-t[i-ši ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        23,
+        24
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      23,
+      24
+     ],
+     "restored": true,
+     "restorations": [
+      "na-aš kat-t"
+     ],
+     "ruling_after": "single",
+     "fills": [
+      {
+       "witness": "B i 2′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:2p",
+       "translit": "⸢kat⸣-t[i-ši]",
+       "closes": "[kat-t]i-ši (A): signs TLHdig restores on A are preserved on B as ⸢kat⸣-t[i-ši]"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p9",
+   "label": "§ 8, A i 27 – B i 8′ — Inara hides Hupashiya and calls the serpent to the feast",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 8",
+   "witness": "A+B",
+   "lines": [
+    {
+     "n": "27",
+     "refId": "ILLU-WOH-1.I:27",
+     "translit": "nu ⸢{d}i-na-ra⸣-aš {m}ḫu-⸢u⸣-p[a-ši-ia-an pé-e-ḫ]u-⸢te⸣-[e]t",
+     "text": "nu ⸢{d}i-na-ra⸣-aš {m}ḫu-⸢u⸣-p[a-ši-ia-an pé-e-ḫ]u-⸢te⸣-[e]t",
+     "i18n": {
+      "en": "And Inara [led off] Hup[ashiya],"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The lost signs of 'led off' and most of those of the name are preserved on copy B (i 3′)."
+     },
+     "textual_note": "pēḫutet (TLHdig 'hinschaffen' 3SG.PST), 'took there, led off'; first signs restored on A, preserved on B i 3′ ([p]é-e-ḫu-te-⸢et⸣), with the name ({m}ḫu-u-pa-š[i-ia-an]).",
+     "cuneiform": "𒉡𒀭𒄿𒈾𒊏𒀸𒁹𒄷𒌋𒉺𒅆𒅀𒀭𒁉𒂊𒄷𒋼𒀉",
+     "witness_primary": "A i 27 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 27",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 8",
+     "duplicates": [
+      {
+       "witness": "B i 3′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:3p",
+       "translit": "nu {d}i-⸢na⸣-ra-aš {m}ḫu-u-pa-š[i-ia-an p]é-e-ḫu-te-⸢et⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        25
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      25
+     ],
+     "restored": true,
+     "restorations": [
+      "a-ši-ia-an pé-e-ḫ",
+      "e"
+     ],
+     "fills": [
+      {
+       "witness": "B i 3′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:3p",
+       "translit": "{m}ḫu-u-pa-š[i-ia-an]",
+       "closes": "{m}ḫu-⸢u⸣-p[a-ši-ia-an] (A): signs TLHdig restores on A are preserved on B as {m}ḫu-u-pa-š[i-ia-an]"
+      },
+      {
+       "witness": "B i 3′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:3p",
+       "translit": "[p]é-e-ḫu-te-⸢et⸣",
+       "closes": "[pé-e-ḫ]u-⸢te⸣-[e]t (A): signs TLHdig restores on A are preserved on B as [p]é-e-ḫu-te-⸢et⸣"
+      }
+     ]
+    },
+    {
+     "n": "28",
+     "refId": "ILLU-WOH-1.I:28",
+     "translit": "⸢na⸣-[an mu-ú-un-n]a-⸢et⸣ [...]",
+     "text": "⸢na⸣-[an mu-ú-un-n]a-⸢et⸣ [...]",
+     "i18n": {
+      "en": "and she [hid him]. […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The end of the line is lost on A. The next line, from copy B, repeats these words and adds what is lost."
+     },
+     "textual_note": "na-[an mu-ú-un-n]a-et: -an 'him' and the stem of munnāet (TLHdig 'verbergen' 3SG.PST) restored; both preserved on B i 4′, the next line.",
+     "cuneiform": "𒈾𒀭𒈬𒌑𒌦𒈾𒀉▒▒",
+     "witness_primary": "A i 28 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 28",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 8",
+     "duplicates": [
+      {
+       "witness": "B i 4′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:4p",
+       "translit": "⸢na⸣-an mu-ú-un-na-a-et ⸢{d}i-na⸣-ra-aš-ša-⸢az⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        26,
+        27
+       ]
+      },
+      {
+       "witness": "B i 5′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:5p",
+       "translit": "ú-nu-ut-ta-at na-aš-ta {MUŠ}il-lu-ia-an-k[a-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        27
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      26,
+      27
+     ],
+     "restored": true,
+     "restorations": [
+      "an mu-ú-un-n"
+     ],
+     "fills": [
+      {
+       "witness": "B i 4′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:4p",
+       "translit": "⸢na⸣-an",
+       "closes": "⸢na⸣-[an] (A): signs TLHdig restores on A are preserved on B as ⸢na⸣-an"
+      }
+     ]
+    },
+    {
+     "n": "4′",
+     "refId": "ILLU-WOH-1B.I:4p",
+     "translit": "⸢na⸣-an mu-ú-un-na-a-et ⸢{d}i-na⸣-ra-aš-ša-⸢az⸣",
+     "text": "⸢na⸣-an mu-ú-un-na-a-et ⸢{d}i-na⸣-ra-aš-ša-⸢az⸣",
+     "i18n": {
+      "en": "And she hid him. And Inara"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "This line is from copy B, given because it preserves 'And Inara', lost on A. 'And she hid him' repeats the line before."
+     },
+     "textual_note": "This line is from copy B, because 'And Inara' is lost at the end of A i 28. Its first half repeats that line. n=an munnāet as A i 28. {d}i-na-ra-aš-ša-az: Inaraš + -a 'and' + reflexive -z; the subject of 'adorned herself' in the next line.",
+     "cuneiform": "𒈾𒀭𒈬𒌑𒌦𒈾𒀀𒀉𒀭𒄿𒈾𒊏𒀸𒊭𒊍",
+     "witness_primary": "B i 4′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 4′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 8",
+     "duplicates": [],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      26,
+      27
+     ],
+     "restored": false,
+     "flags": [
+      "Given as its own line for the subject of clause 27, 'Inara', lost at the end of A i 28; its first half repeats clause 26, which A i 28 also has."
+     ],
+     "inAGap": {
+      "clauseIds": [
+       26,
+       27
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "29",
+     "refId": "ILLU-WOH-1.I:29",
+     "translit": "⸢ú⸣-[nu-ut-ta-at]",
+     "text": "⸢ú⸣-[nu-ut-ta-at]",
+     "i18n": {
+      "en": "[adorned herself]."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The last line of column I on copy A. Inara, named in the line before, is the subject."
+     },
+     "textual_note": "The last line of column I on copy A, which breaks off here. The subject is Inara (line before). ⸢ú⸣-[nu-ut-ta-at]: TLHdig u=nu- 'schmücken'; read as a middle, 'adorned herself'. B i 5′ preserves the whole word. No pronoun, because the clause begins in a break (decision (12)).",
+     "cuneiform": "𒌑𒉡𒌓𒋫𒀜",
+     "witness_primary": "A i 29 (KBo 3.7)",
+     "tlhdigLabel": "Vs. I 29",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 8",
+     "duplicates": [
+      {
+       "witness": "B i 4′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:4p",
+       "translit": "⸢na⸣-an mu-ú-un-na-a-et ⸢{d}i-na⸣-ra-aš-ša-⸢az⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        27
+       ]
+      },
+      {
+       "witness": "B i 5′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:5p",
+       "translit": "ú-nu-ut-ta-at na-aš-ta {MUŠ}il-lu-ia-an-k[a-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        27
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      27
+     ],
+     "restored": true,
+     "restorations": [
+      "nu-ut-ta-at"
+     ],
+     "flags": [
+      "TLHdig gap note after this line: 'Vs. I bricht ab'."
+     ],
+     "fills": [
+      {
+       "witness": "B i 5′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:5p",
+       "translit": "ú-nu-ut-ta-at",
+       "closes": "⸢ú⸣-[nu-ut-ta-at] (A): signs TLHdig restores on A are preserved on B as ú-nu-ut-ta-at"
+      }
+     ]
+    },
+    {
+     "n": "5′",
+     "refId": "ILLU-WOH-1B.I:5p",
+     "translit": "ú-nu-ut-ta-at na-aš-ta {MUŠ}il-lu-ia-an-k[a-an]",
+     "text": "ú-nu-ut-ta-at na-aš-ta {MUŠ}il-lu-ia-an-k[a-an]",
+     "i18n": {
+      "en": "adorned herself. And the serpent"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "illuyanka-serpent-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "From here to B i 18′ copy A is lost and the text is that of copy B. 'Adorned herself' repeats the last words of A i 29."
+     },
+     "textual_note": "From here to line B i 18′ copy A is lost and the text is given from copy B. The first words repeat the last words of A i 29. ú-nu-ut-ta-at as A i 29; its subject, Inara, is in line B i 4′. na-aš-ta = n=ašta 'and'. {MUŠ}il-lu-ia-an-k[a-an] acc.: only the ending restored, no bracket (decision (8)).",
+     "cuneiform": "𒌑𒉡𒌓𒋫𒀜𒈾𒀸𒋫𒈲𒅋𒇻𒅀𒀭𒅗𒀭",
+     "witness_primary": "B i 5′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 5′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 8",
+     "duplicates": [
+      {
+       "witness": "C i 1′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:1p",
+       "translit": "ḫa-at-[te-eš-na-az ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        28
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      27,
+      28
+     ],
+     "restored": true,
+     "restorations": [
+      "a-an"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       28
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "6′",
+     "refId": "ILLU-WOH-1B.I:6p",
+     "translit": "⸢ḫa⸣-an-te-eš-na-az ša-ra-a kal-li-iš-ta",
+     "text": "⸢ḫa⸣-an-te-eš-na-az ša-ra-a kal-li-iš-ta",
+     "i18n": {
+      "en": "she called up from the hole:"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Inara calls the serpent up from its hole. Copy B spells 'hole' in an unusual way; copy C has the usual spelling."
+     },
+     "textual_note": "'Hole' is written with a slip or a reversed spelling on B (ḫa-an-te-eš-na-az); copy C has the usual ḫattešnaz. TLHdig 'Loch' ABL; note 12 on the spelling (HED: hypercorrect reverse writing). šarā 'up'. kallišta (TLHdig kal(l)e/iš(š)- 'rufen' 3SG.PST).",
+     "cuneiform": "𒄩𒀭𒋼𒌍𒈾𒊍𒊭𒊏𒀀𒆗𒇷𒅖𒋫",
+     "witness_primary": "B i 6′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 6′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 8",
+     "duplicates": [
+      {
+       "witness": "C i 1′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:1p",
+       "translit": "ḫa-at-[te-eš-na-az ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        28
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      28
+     ],
+     "restored": false,
+     "tlhdigNotes": [
+      {
+       "n": "12",
+       "afterText": "⸢ḫa⸣-an-te-eš-na-az",
+       "text_de": "Als Schreibung für ḫattešnaz nach HED ein Beispiel für „hypercorrect“ reverse writing, siehe HED 3, 251f."
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       28
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "7′",
+     "refId": "ILLU-WOH-1B.I:7p",
+     "translit": "ka-a-ša-wa EZEN₄-an i-ia-mi",
+     "text": "ka-a-ša-wa EZEN₄-an i-ia-mi",
+     "i18n": {
+      "en": "“Look, I am holding a feast,"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka",
+      "inara-and-hupashiya-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "kāša=wa as A i 21. EZEN₄-an iyami, literally 'I make'. C i 2′ adds the reflexive -za.",
+     "cuneiform": "𒅗𒀀𒊭𒉿(EZEN₄)𒀭𒄿𒅀𒈪",
+     "witness_primary": "B i 7′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 7′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 8",
+     "duplicates": [
+      {
+       "witness": "C i 2′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:2p",
+       "translit": "ka-a-[ša-w]a-za ⸢EZEN₄⸣-[an ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        29
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      29
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "EZEN₄",
+       "type": "sumerogram"
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       29
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     },
+     "flags": [
+      "cuneiform: TLHdig writes the sign EZEN₄ with a private-use character that ordinary fonts cannot show; the sign's name stands in its place."
+     ]
+    },
+    {
+     "n": "8′",
+     "refId": "ILLU-WOH-1B.I:8p",
+     "translit": "⸢nu-wa⸣ a-da-an-na a-ku-wa-an-na e-ḫu",
+     "text": "⸢nu-wa⸣ a-da-an-na a-ku-wa-an-na e-ḫu",
+     "i18n": {
+      "en": "and come to eat (and) to drink!”"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "adanna, akuwanna infinitives (TLHdig 'essen', 'trinken'). eḫu 'come!' (TLHdig 'auf!' / wē- 'kommen' 2SG.IMP).",
+     "cuneiform": "𒉡𒉿𒀀𒁕𒀭𒈾𒀀𒂉𒉿𒀭𒈾𒂊𒄷",
+     "witness_primary": "B i 8′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 8′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 8",
+     "duplicates": [
+      {
+       "witness": "C i 3′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:3p",
+       "translit": "nu-wa [a-d]a-an-na a-ku-w[a-an-na ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        30
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      30
+     ],
+     "restored": false,
+     "ruling_after": "single",
+     "inAGap": {
+      "clauseIds": [
+       30
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p10",
+   "label": "§ 9, B i 9′ – B i 12′ — the serpent and those with him drink",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 9",
+   "witness": "B",
+   "lines": [
+    {
+     "n": "9′",
+     "refId": "ILLU-WOH-1B.I:9p",
+     "translit": "na-aš-ta {MUŠ}il-lu-⸢ia⸣-an-ka-aš QA-DU [...]",
+     "text": "na-aš-ta {MUŠ}il-lu-⸢ia⸣-an-ka-aš QA-DU [...]",
+     "i18n": {
+      "en": "And the serpent, together with […],"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "illuyanka-serpent-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The word after 'together with' is lost on B, and copy C does not preserve it. The verb in the next line is plural."
+     },
+     "textual_note": "The word after 'together with' is lost on B, and copy C does not preserve it. QA-DU (TLHdig 'nebst'). C i 4′: {MUŠ}il-lu-i-i[a-an-ka-aš].",
+     "cuneiform": "𒈾𒀸𒋫𒈲𒅋𒇻𒅀𒀭𒅗𒀸𒋡𒁺▒▒",
+     "witness_primary": "B i 9′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 9′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 9",
+     "duplicates": [
+      {
+       "witness": "C i 4′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:4p",
+       "translit": "na-aš-[t]a {MUŠ}il-lu-i-i[a-an-ka-aš ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        31
+       ]
+      },
+      {
+       "witness": "C i 5′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:5p",
+       "translit": "ša-r[a]-a ú-e-er nu-za e-te-[er ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        31
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      31
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "QA-DU",
+       "type": "akkadogram"
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       31
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "10′",
+     "refId": "ILLU-WOH-1B.I:10p",
+     "translit": "⸢ša⸣-ra-a ú-e-er nu-za e-te-er e-ku-e[r]",
+     "text": "⸢ša⸣-ra-a ú-e-er nu-za e-te-er e-ku-e[r]",
+     "i18n": {
+      "en": "came up, and they ate (and) drank."
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "wēr 3PL.PST 'they came'; nu=za eter ekuer 'and they ate, they drank' (TLHdig 3PL.PST). e-ku-e[r]: last sign partly restored, no bracket. C i 5′ breaks off after 'ate'.",
+     "cuneiform": "𒊭𒊏𒀀𒌑𒂊𒅕𒉡𒍝𒂊𒋼𒅕𒂊𒂉𒅕",
+     "witness_primary": "B i 10′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 10′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 9",
+     "duplicates": [
+      {
+       "witness": "C i 4′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:4p",
+       "translit": "na-aš-[t]a {MUŠ}il-lu-i-i[a-an-ka-aš ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        31
+       ]
+      },
+      {
+       "witness": "C i 5′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:5p",
+       "translit": "ša-r[a]-a ú-e-er nu-za e-te-[er ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        31,
+        32
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      31,
+      32
+     ],
+     "restored": true,
+     "restorations": [
+      "r"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       31,
+       32
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "11′",
+     "refId": "ILLU-WOH-1B.I:11p",
+     "translit": "[n]a-aš-⸢ta {DUG}⸣pal-ḫa-an ḫu-u-ma-an-⸢da⸣-an e-k[u-er]",
+     "text": "[n]a-aš-⸢ta {DUG}⸣pal-ḫa-an ḫu-u-ma-an-⸢da⸣-an e-k[u-er]",
+     "i18n": {
+      "en": "[And] every cauldron [they drank],"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The word for 'every' can also mean 'whole'. Copy C has a plural, 'all the cauldrons', and breaks off before the verb."
+     },
+     "textual_note": "[n]a-aš-⸢ta: first sign partly restored, '[And]'. palḫan ḫūmandan acc. sg. (TLHdig 'jeder; ganz'), 'every cauldron' or 'the whole cauldron'. e-k[u-er]: ending restored. C i 6′ has {DUG}pal-ḫa ḫu-u-ma«-ma»-an-[da], a collective, 'all the cauldrons'.",
+     "cuneiform": "𒈾𒀸𒋫𒂁𒁄𒄩𒀭𒄷𒌋𒈠𒀭𒁕𒀭𒂊𒂉𒅕",
+     "witness_primary": "B i 11′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 11′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 9",
+     "duplicates": [
+      {
+       "witness": "C i 6′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:6p",
+       "translit": "na-aš-[t]a {DUG}pal-ḫa ḫu-u-ma«-ma»-an-[da ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        33
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      33
+     ],
+     "restored": true,
+     "restorations": [
+      "n",
+      "u-er"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       33
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "12′",
+     "refId": "ILLU-WOH-1B.I:12p",
+     "translit": "[n]e-za ⸢ni⸣-in-ke-e-er",
+     "text": "[n]e-za ⸢ni⸣-in-ke-e-er",
+     "i18n": {
+      "en": "[and they] quenched their thirst."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The verb means to quench one's thirst (TLHdig). The words restored here are preserved on copy C (i 7′)."
+     },
+     "textual_note": "[n]e-za = n=e=za 'and they' (one sign partly restored). ninkēr (TLHdig ni(n)k- 'seinen Durst stillen' 3PL.PST).",
+     "cuneiform": "𒉈𒍝𒉌𒅔𒆠𒂊𒅕",
+     "witness_primary": "B i 12′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 12′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 9",
+     "duplicates": [
+      {
+       "witness": "C i 7′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:7p",
+       "translit": "ne-za ni-in-ke-e-[er]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        34
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      34
+     ],
+     "restored": true,
+     "restorations": [
+      "n"
+     ],
+     "ruling_after": "single",
+     "inAGap": {
+      "clauseIds": [
+       34
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p11",
+   "label": "§ 10, B i 13′ – B i 16′ — Hupashiya binds the serpent",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 10",
+   "witness": "B",
+   "lines": [
+    {
+     "n": "13′",
+     "refId": "ILLU-WOH-1B.I:13p",
+     "translit": "[n]e nam-ma ḫa-at-te-eš-na-aš kat-ta-an-d[a(!?)]",
+     "text": "[n]e nam-ma ḫa-at-te-eš-na-aš kat-ta-an-d[a(!?)]",
+     "i18n": {
+      "en": "[And they] down(?) into the hole"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "In 'down(?)' the last sign is corrected and doubtful. The small word translated 'any longer' in the next line stands in this one. TLHdig gives 'still' and 'then' for it, so 'and then they do not want to go down into the hole' is also possible. 'And they' is preserved on copy C (i 8′)."
+     },
+     "textual_note": "[n]e 'and they'. namma with the negation of line 14: 'no longer' (as in the Song of Ullikummi); TLHdig also 'dann'. ḫattešnaš GEN.SG with kattanda 'down into' (TLHdig 'hinab zu'); the last sign d[a(!?)] is restored and doubtful, no bracket (decision (8)). Editor, 2026-12-21: English changed from “[And they] any more down(?) into the hole”; namma with a negation is 'any longer', moved to the next line (Ullikummi III i 11′–12′). Editor, 2026-12-21 (rc2): TLHdig's senses for namma are 'noch' and 'dann'.",
+     "cuneiform": "𒉈𒉆𒈠𒄩𒀜𒋼𒌍𒈾𒀸𒃰𒋫𒀭𒁕",
+     "witness_primary": "B i 13′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 13′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 10",
+     "duplicates": [
+      {
+       "witness": "C i 8′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:8p",
+       "translit": "ne nam-ma ḫa-at-te-⸢eš⸣-na-aš kat-ta-[an-da]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35
+       ]
+      },
+      {
+       "witness": "C i 9′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:9p",
+       "translit": "n[u]-u-ma-an pa-a-an-zi {m}ḫu-u-pa-ši-i[a-aš-ša]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35
+       ]
+      },
+      {
+       "witness": "H 1′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:1p",
+       "translit": "[... kat-t]a-⸢an⸣-[da]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35
+       ]
+      },
+      {
+       "witness": "H 2′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:2p",
+       "translit": "[...] [{m}ḫu-u-pa-ši-i]a-aš-ša ⸢ú-et⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      35
+     ],
+     "restored": true,
+     "restorations": [
+      "n",
+      "a(!?)"
+     ],
+     "flags": [
+      "(!?) = TLHdig corr c=\"!?\": a corrected sign that is itself doubtful; kept as given."
+     ],
+     "inAGap": {
+      "clauseIds": [
+       35
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "14′",
+     "refId": "ILLU-WOH-1B.I:14p",
+     "translit": "⸢nu⸣-u-ma-a-an pa-a-an-zi {m}ḫu-u-pa-ši-ia-aš-š[a ...]",
+     "text": "⸢nu⸣-u-ma-a-an pa-a-an-zi {m}ḫu-u-pa-ši-ia-aš-š[a ...]",
+     "i18n": {
+      "en": "do not want to go any longer. [And] Hupashiya […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "feast-and-drinks-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The end of the line is lost on copy B. Copies C (i 10′) and H (2′) have 'came': 'And Hupashiya came'."
+     },
+     "textual_note": "Copy B has no verb after 'Hupashiya'; copies C and H have 'came' ('And Hupashiya came, and …'). Nothing is supplied here. nūmān (TLHdig numan 'nicht (volitiv)'); pānzi 3PL.PRS. {m}ḫu-u-pa-ši-ia-aš-š[a]: the sign of -a 'and' partly restored, so '[And]' (decision (11)). TLHdig closes the line without a gap after the name. C i 9′–10′: … ⸢ú⸣-et nu; H 2′: ⸢ú-et⸣. Editor, 2026-12-21: English changed from “do not want to go. [And] Hupashiya”; namma moved here; the dash shows that B's clause has no verb (founder item F2). Editor, 2026-12-21 (rc2): English changed; TLHdig marks lost text after the last word (loss mark restored to the source file on 2026-12-21); the verb can have stood there. Editor, 2026-12-21 (rc2): the statements above that no text is lost after the name rested on a source file that had dropped TLHdig's loss mark, and are withdrawn; founder item F2 is dissolved.",
+     "cuneiform": "𒉡𒌋𒈠𒀀𒀭𒉺𒀀𒀭𒍣𒁹𒄷𒌋𒉺𒅆𒅀𒀸𒊭▒",
+     "witness_primary": "B i 14′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 14′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 10",
+     "duplicates": [
+      {
+       "witness": "C i 8′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:8p",
+       "translit": "ne nam-ma ḫa-at-te-⸢eš⸣-na-aš kat-ta-[an-da]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35
+       ]
+      },
+      {
+       "witness": "C i 9′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:9p",
+       "translit": "n[u]-u-ma-an pa-a-an-zi {m}ḫu-u-pa-ši-i[a-aš-ša]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35,
+        36
+       ]
+      },
+      {
+       "witness": "H 1′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:1p",
+       "translit": "[... kat-t]a-⸢an⸣-[da]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35
+       ]
+      },
+      {
+       "witness": "H 2′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:2p",
+       "translit": "[...] [{m}ḫu-u-pa-ši-i]a-aš-ša ⸢ú-et⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        35,
+        36
+       ]
+      },
+      {
+       "witness": "C i 10′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:10p",
+       "translit": "⸢ú⸣-et nu {MUŠ}il-lu-i-ia-an-ka-[an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        36
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      35,
+      36
+     ],
+     "restored": true,
+     "restorations": [
+      "a ..."
+     ],
+     "inAGap": {
+      "clauseIds": [
+       35,
+       36
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "15′",
+     "refId": "ILLU-WOH-1B.I:15p",
+     "translit": "nu {MUŠ}il-lu-ia-an-ka-an iš-ḫi-ma-a[n-ta]",
+     "text": "nu {MUŠ}il-lu-ia-an-ka-an iš-ḫi-ma-a[n-ta]",
+     "i18n": {
+      "en": "and the serpent [with a cord]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "illuyanka-serpent-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The object of 'bound' in the next line: Hupashiya bound the serpent. The ending of 'cord' is preserved on copy C."
+     },
+     "textual_note": "nu 'and'. {MUŠ}il-lu-ia-an-ka-an acc. iš-ḫi-ma-a[n-ta] (TLHdig išḫim=an- 'Schnur' INS): ending restored on B; C i 11′ preserves the word.",
+     "cuneiform": "𒉡𒈲𒅋𒇻𒅀𒀭𒅗𒀭𒅖𒄭𒈠𒀭𒋫",
+     "witness_primary": "B i 15′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 15′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 10",
+     "duplicates": [
+      {
+       "witness": "C i 10′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:10p",
+       "translit": "⸢ú⸣-et nu {MUŠ}il-lu-i-ia-an-ka-[an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      },
+      {
+       "witness": "C i 11′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:11p",
+       "translit": "⸢iš⸣-ḫi-ma-an-ta ka-le-e-li-e-[et]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      },
+      {
+       "witness": "H 3′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:3p",
+       "translit": "[... iš-ḫi-ma-a]n-ta",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      },
+      {
+       "witness": "H 4′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:4p",
+       "translit": "[...] [...] nu-kán {MUŠ}il-lu-ia-a[n(?)-ka-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      37
+     ],
+     "restored": true,
+     "restorations": [
+      "n-ta"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       37
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "16′",
+     "refId": "ILLU-WOH-1B.I:16p",
+     "translit": "ka-le-e-li-e-et",
+     "text": "ka-le-e-li-e-et",
+     "i18n": {
+      "en": "he bound."
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "kalēliyet (TLHdig kalel=iye/a- 'binden' 3SG.PST).",
+     "cuneiform": "𒅗𒇷𒂊𒇷𒂊𒀉",
+     "witness_primary": "B i 16′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 16′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 10",
+     "duplicates": [
+      {
+       "witness": "C i 10′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:10p",
+       "translit": "⸢ú⸣-et nu {MUŠ}il-lu-i-ia-an-ka-[an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      },
+      {
+       "witness": "C i 11′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:11p",
+       "translit": "⸢iš⸣-ḫi-ma-an-ta ka-le-e-li-e-[et]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      },
+      {
+       "witness": "H 3′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:3p",
+       "translit": "[... iš-ḫi-ma-a]n-ta",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      },
+      {
+       "witness": "H 4′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:4p",
+       "translit": "[...] [...] nu-kán {MUŠ}il-lu-ia-a[n(?)-ka-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        37
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      37
+     ],
+     "restored": false,
+     "ruling_after": "single",
+     "inAGap": {
+      "clauseIds": [
+       37
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p12",
+   "label": "§ 10, B i 17′ – B i 18′ — the Storm-god kills the serpent",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 10",
+   "witness": "B",
+   "lines": [
+    {
+     "n": "17′",
+     "refId": "ILLU-WOH-1B.I:17p",
+     "translit": "{d}IŠKUR-aš ú-⸢et⸣ nu-kán {MUŠ}il-lu-i[a-an-ka-an]",
+     "text": "{d}IŠKUR-aš ú-⸢et⸣ nu-kán {MUŠ}il-lu-i[a-an-ka-an]",
+     "i18n": {
+      "en": "The Storm-god came, and [the serpent]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "storm-god-logogram-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "illuyanka-serpent-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "uet (TLHdig 'kommen' 3SG.PST). {MUŠ}il-lu-i[a-an-ka-an]: restored beyond the last sign of the stem, so bracketed. nu-kan 'and'.",
+     "cuneiform": "𒀭𒅎𒀸𒌑𒀉𒉡𒃷𒈲𒅋𒇻𒅀𒀭𒅗𒀭",
+     "witness_primary": "B i 17′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 17′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 10",
+     "duplicates": [
+      {
+       "witness": "C i 12′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:12p",
+       "translit": "⸢{d}⸣IŠKUR-aš ú-et nu-kán {MUŠ}il-lu-⸢i⸣-[ia-an-ka-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        38,
+        39
+       ]
+      },
+      {
+       "witness": "H 4′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:4p",
+       "translit": "[...] [...] nu-kán {MUŠ}il-lu-ia-a[n(?)-ka-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        38,
+        39
+       ]
+      },
+      {
+       "witness": "C i 13′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:13p",
+       "translit": "⸢ku⸣-[e]n-ta DINGIR{MEŠ}-ša kat-ti-iš-ši ⸢e⸣-[še-er]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39
+       ]
+      },
+      {
+       "witness": "G 1′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:1p",
+       "translit": "[... {MUŠ}il-lu-ia-an-g]a-an ku-e[n-ta]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39
+       ]
+      },
+      {
+       "witness": "H 5′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:5p",
+       "translit": "[...] [... kat-ti-iš-š]i e-še-er",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      38,
+      39
+     ],
+     "restored": true,
+     "restorations": [
+      "a-an-ka-an"
+     ],
+     "logograms": [
+      {
+       "form": "IŠKUR",
+       "type": "sumerogram"
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       38,
+       39
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    },
+    {
+     "n": "18′",
+     "refId": "ILLU-WOH-1B.I:18p",
+     "translit": "ku-en-ta DINGIR{MEŠ}-ša kat-ti-iš-ši e-še-er",
+     "text": "ku-en-ta DINGIR{MEŠ}-ša kat-ti-iš-ši e-še-er",
+     "i18n": {
+      "en": "he killed. And the gods were with him."
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "digir-sumerian-divine-lexeme-cross-corpus",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "battle-and-entreaty-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The verb is literally 'struck'; with the small word before it, it is taken as 'killed'."
+     },
+     "textual_note": "kuenta (TLHdig kuen- 'schlagen' 3SG.PST; 'killed', with -kan, Translator's knowledge). DINGIR{MEŠ}-ša 'and the gods' (TLHdig -ma). kattišši (TLHdig 'bei' + POSS.3SG). ešer (TLHdig eš- 'sein' or 'sitzen' 3PL.PST).",
+     "cuneiform": "𒂉𒂗𒋫𒀭𒈨𒌍𒊭𒃰𒋾𒅖𒅆𒂊𒊺𒅕",
+     "witness_primary": "B i 18′ (KUB 17.5)",
+     "tlhdigLabel": "Vs. I 18′",
+     "attestation_line": "duplicate-B-in-A-gap",
+     "editionParagraph": "§ 10",
+     "duplicates": [
+      {
+       "witness": "C i 12′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:12p",
+       "translit": "⸢{d}⸣IŠKUR-aš ú-et nu-kán {MUŠ}il-lu-⸢i⸣-[ia-an-ka-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39
+       ]
+      },
+      {
+       "witness": "C i 13′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:13p",
+       "translit": "⸢ku⸣-[e]n-ta DINGIR{MEŠ}-ša kat-ti-iš-ši ⸢e⸣-[še-er]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39,
+        40
+       ]
+      },
+      {
+       "witness": "G 1′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:1p",
+       "translit": "[... {MUŠ}il-lu-ia-an-g]a-an ku-e[n-ta]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39
+       ]
+      },
+      {
+       "witness": "H 4′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:4p",
+       "translit": "[...] [...] nu-kán {MUŠ}il-lu-ia-a[n(?)-ka-an]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39
+       ]
+      },
+      {
+       "witness": "H 5′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:5p",
+       "translit": "[...] [... kat-ti-iš-š]i e-še-er",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        39,
+        40
+       ]
+      },
+      {
+       "witness": "G 2′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:2p",
+       "translit": "[...] ⸢e⸣-še-er",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        40
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      39,
+      40
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "DINGIR",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single",
+     "inAGap": {
+      "clauseIds": [
+       39,
+       40
+      ],
+      "basis": "A is lost here; the line is given from copy B"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p13",
+   "label": "§ 11, C i 14′ – C i 22′ — the house on the rock and Inara's warning",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 11",
+   "witness": "C",
+   "lines": [
+    {
+     "n": "14′",
+     "refId": "ILLU-WOH-1C.I:14p",
+     "translit": "nu-za-[an] {d}i-na-ra-aš {NA₄}pé-ru-ni [… …]",
+     "text": "nu-za-[an] {d}i-na-ra-aš {NA₄}pé-ru-ni [… …]",
+     "i18n": {
+      "en": "And Inara on a rock [… …]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "From here to C i 24′ the text is that of copy C; copy A is still lost. After 'rock' TLHdig notes an erasure and two lost words; copies G and H have 'on top' at this point, and G then has 'a house'. Where C names Inara, copy G writes a sign group, {d}KAL, which TLHdig explains as a stag-god."
+     },
+     "textual_note": "From here to line C i 24′ the text is given from copy C, because A is lost. After 'rock' TLHdig notes an erasure and two lost words. Copy G has 'on top' and 'a house' there. G writes the goddess's name with the logogram {d}KAL. nu-za-[an]: particles only. peruni (TLHdig perun=a- 'Stein' D/L.SG). G 3′: {N[A₄}pé-r]u-⸢ni še-er⸣ É-er; H 6′: še-er. Editor, 2026-12-21 (rc2): TLHdig gives {d}KAL as 'Hirschgott'.",
+     "cuneiform": "𒉡𒍝𒀭𒀭𒄿𒈾𒊏𒀸𒉌𒌓𒁉𒊒𒉌▒▒▒▒▒▒",
+     "witness_primary": "C i 14′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 14′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 19′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:19p",
+       "translit": "nu-za-an {d}i-na-ra-aš {NA₄}pé-ru-n[i ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "B i 20′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:20p",
+       "translit": "ú-e-te-et I-NA KUR {URU}ta-ru-u[k-ki]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "G 3′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:3p",
+       "translit": "[nu-z]a-an {d}KAL-aš {N[A₄}pé-r]u-⸢ni še-er⸣ É-er",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "G 4′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:4p",
+       "translit": "⸢ú⸣-e-te-et … ⸢I⸣-[NA {URU}t]a-ru-uk-ki",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "H 6′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:6p",
+       "translit": "[... {NA₄}pé-ru-n]i še-er",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "H 7′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:7p",
+       "translit": "[... {URU}t]a-a-<ru>-uk-ka ⸢nu⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      14
+     ],
+     "tlhdigClauseIds": [
+      41
+     ],
+     "restored": true,
+     "restorations": [
+      "an"
+     ],
+     "flags": [
+      "TLHdig gap note on this line, after {NA₄}pé-ru-ni: '(Rasur)'."
+     ],
+     "inAGap": {
+      "clauseIds": [
+       41
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "15′",
+     "refId": "ILLU-WOH-1C.I:15p",
+     "translit": "É-⸢er⸣ ú-e-te-et I-NA KUR {URU}ta-a-[ru-uk-ki]",
+     "text": "É-⸢er⸣ ú-e-te-et I-NA KUR {URU}ta-a-[ru-uk-ki]",
+     "i18n": {
+      "en": "built a house in the land of Ta[rukka]."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The place is written Tarukki in the case used here; its name is Tarukka (TLHdig Taruk(k)a). Its beginning survives on C and the rest on copies B and G."
+     },
+     "textual_note": "The place is written Tarukki in the dative; TLHdig's name form is Taruk(k)a. É-er 'house' (TLHdig ACC.SG.N). wetet (TLHdig 'bauen' 3SG.PST). I-NA KUR 'in the land of'. H 7′: [{URU}t]a-a-<ru>-uk-ka.",
+     "cuneiform": "𒂍𒅕𒌑𒂊𒋼𒀉𒄿𒈾𒆳𒌷𒋫𒀀𒊒𒊌𒆠",
+     "witness_primary": "C i 15′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 15′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 19′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:19p",
+       "translit": "nu-za-an {d}i-na-ra-aš {NA₄}pé-ru-n[i ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "B i 20′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:20p",
+       "translit": "ú-e-te-et I-NA KUR {URU}ta-ru-u[k-ki]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "G 3′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:3p",
+       "translit": "[nu-z]a-an {d}KAL-aš {N[A₄}pé-r]u-⸢ni še-er⸣ É-er",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "G 4′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:4p",
+       "translit": "⸢ú⸣-e-te-et … ⸢I⸣-[NA {URU}t]a-ru-uk-ki",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "H 6′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:6p",
+       "translit": "[... {NA₄}pé-ru-n]i še-er",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      },
+      {
+       "witness": "H 7′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:7p",
+       "translit": "[... {URU}t]a-a-<ru>-uk-ka ⸢nu⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        41
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      14
+     ],
+     "tlhdigClauseIds": [
+      41
+     ],
+     "restored": true,
+     "restorations": [
+      "ru-uk-ki"
+     ],
+     "logograms": [
+      {
+       "form": "É",
+       "type": "sumerogram"
+      },
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "KUR",
+       "type": "sumerogram"
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       41
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "16′",
+     "refId": "ILLU-WOH-1C.I:16p",
+     "translit": "nu {m}ḫu-⸢u⸣-pa-ši-ia-an an-da-an É-[ri]",
+     "text": "nu {m}ḫu-⸢u⸣-pa-ši-ia-an an-da-an É-[ri]",
+     "i18n": {
+      "en": "And Hupashiya inside, [in] the house,"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'In the house' is preserved on copy G (5′)."
+     },
+     "textual_note": "andan 'inside'. É-[ri]: ending restored, so only 'in' is bracketed (decision (3)); G 5′ preserves ⸢É⸣-ri.",
+     "cuneiform": "𒉡𒁹𒄷𒌋𒉺𒅆𒅀𒀭𒀭𒁕𒀭𒂍𒊑",
+     "witness_primary": "C i 16′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 16′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 21′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:21p",
+       "translit": "[…] {m}ḫu-u-pa-ši-ia-an an-da-an x[...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      },
+      {
+       "witness": "G 5′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:5p",
+       "translit": "[n]u {m}ḫu-u-pa-ši-an [… … …] ⸢É⸣-ri a-ša-aš-t[a]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      },
+      {
+       "witness": "H 7′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:7p",
+       "translit": "[... {URU}t]a-a-<ru>-uk-ka ⸢nu⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      },
+      {
+       "witness": "H 8′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:8p",
+       "translit": "[... É]-⸢ri a⸣-š[a-aš-ta]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      15
+     ],
+     "tlhdigClauseIds": [
+      42
+     ],
+     "restored": true,
+     "restorations": [
+      "ri"
+     ],
+     "logograms": [
+      {
+       "form": "É",
+       "type": "sumerogram"
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       42
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "17′",
+     "refId": "ILLU-WOH-1C.I:17p",
+     "translit": "a-ša-aš-ta na-an {d}i-na-ra-aš",
+     "text": "a-ša-aš-ta na-an {d}i-na-ra-aš",
+     "i18n": {
+      "en": "she settled. And Inara him"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "ašašta (TLHdig ašaš- '(hin)setzen' 3SG.PST), 'settled, made to live'. n=an 'and him'. TLHdig note 13: -aš written over an erasure.",
+     "cuneiform": "𒀀𒊭𒀸𒋫𒈾𒀭𒀭𒄿𒈾𒊏𒀸",
+     "witness_primary": "C i 17′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 17′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 21′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:21p",
+       "translit": "[…] {m}ḫu-u-pa-ši-ia-an an-da-an x[...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      },
+      {
+       "witness": "G 5′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:5p",
+       "translit": "[n]u {m}ḫu-u-pa-ši-an [… … …] ⸢É⸣-ri a-ša-aš-t[a]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      },
+      {
+       "witness": "H 7′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:7p",
+       "translit": "[... {URU}t]a-a-<ru>-uk-ka ⸢nu⸣",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      },
+      {
+       "witness": "H 8′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:8p",
+       "translit": "[... É]-⸢ri a⸣-š[a-aš-ta]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        42
+       ]
+      },
+      {
+       "witness": "B i 22′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:22p",
+       "translit": "[n]a-an {d}i-na-ra-aš wa-tar-n[a-aḫ-ḫi-iš-ke-ez-zi]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        43
+       ]
+      },
+      {
+       "witness": "G 6′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:6p",
+       "translit": "[n]a-an {d}KAL-aš w[a-tar-na-aḫ-ḫe-e]š-ke-ez-zi",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        43
+       ]
+      },
+      {
+       "witness": "H 9′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:9p",
+       "translit": "[... wa-tar-na-aḫ]-⸢ḫi-iš⸣-ke-e[z-zi]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        43
+       ]
+      }
+     ],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [
+      15,
+      16
+     ],
+     "tlhdigClauseIds": [
+      42,
+      43
+     ],
+     "restored": false,
+     "tlhdigNotes": [
+      {
+       "n": "13",
+       "afterText": "{d}i-na-ra-aš",
+       "text_de": "-aš über Rasur."
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       42,
+       43
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "18′",
+     "refId": "ILLU-WOH-1C.I:18p",
+     "translit": "wa-tar-na-aḫ-ḫi-iš-ke-ez-zi ma-a-wa gi-i[m-ra]",
+     "text": "wa-tar-na-aḫ-ḫi-iš-ke-ez-zi ma-a-wa gi-i[m-ra]",
+     "i18n": {
+      "en": "keeps instructing: “If I [to the open country]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The present tense is the tablet's. The form marks repeated action. 'To the open country' is preserved on copy B (i 23′)."
+     },
+     "textual_note": "watarnaḫḫiškezzi (TLHdig 'befehlen' 3SG.PRS.IMPF), present, as written. mān 'if' or 'when'. gi-i[m-ra] (TLHdig gimr- 'Feld' ALL): ending restored on C; B i 23′ preserves gi-im-ra.",
+     "cuneiform": "𒉿𒋻𒈾𒄴𒄭𒅖𒆠𒄑𒍣𒈠𒀀𒉿𒄀𒅎𒊏",
+     "witness_primary": "C i 18′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 18′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 22′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:22p",
+       "translit": "[n]a-an {d}i-na-ra-aš wa-tar-n[a-aḫ-ḫi-iš-ke-ez-zi]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        43
+       ]
+      },
+      {
+       "witness": "G 6′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:6p",
+       "translit": "[n]a-an {d}KAL-aš w[a-tar-na-aḫ-ḫe-e]š-ke-ez-zi",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        43
+       ]
+      },
+      {
+       "witness": "H 9′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:9p",
+       "translit": "[... wa-tar-na-aḫ]-⸢ḫi-iš⸣-ke-e[z-zi]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        43
+       ]
+      },
+      {
+       "witness": "B i 23′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:23p",
+       "translit": "[ma]-⸢a⸣-wa gi-im-ra pa-a-⸢i⸣-[mi] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        44
+       ]
+      },
+      {
+       "witness": "G 7′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:7p",
+       "translit": "[ma]-⸢a-an-wa⸣ gi-im-r[a pa-i-m]i zi-ik-ka₄-wa-r[a-aš-ta]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        44
+       ]
+      },
+      {
+       "witness": "H 10′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:10p",
+       "translit": "[...] [z]i-⸢ig-ga⸣-w[a]-r[a-aš-ta",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        44
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      16,
+      17
+     ],
+     "tlhdigClauseIds": [
+      43,
+      44
+     ],
+     "restored": true,
+     "restorations": [
+      "m-ra"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       43,
+       44
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "19′",
+     "refId": "ILLU-WOH-1C.I:19p",
+     "translit": "pa-i-mi zi-ig-ga-wa-ra-aš-ta {GIŠ}lu-ut-ta-⸢an⸣-[za]",
+     "text": "pa-i-mi zi-ig-ga-wa-ra-aš-ta {GIŠ}lu-ut-ta-⸢an⸣-[za]",
+     "i18n": {
+      "en": "go, you, [from the window],"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'You' is stressed in the Hittite, 'you, for your part'; the same form is 'you too' in line 23. 'From the window' is preserved on copy B (i 24′)."
+     },
+     "textual_note": "pāimi 1SG.PRS. zig=a=war=ašta 'and you' / 'you, for your part'. {GIŠ}lu-ut-ta-⸢an⸣-[za]: ending restored on C; B i 24′ preserves [{GIŠ}l]u-ut-ta-an-za. Read as an ablative (TLHdig no parse). Editor, 2026-12-21 (rc2): zi-ig-ga = zi-ik-ka₄ of A i 23 (G 7′ writes zi-ik-ka₄); stressed 'you'.",
+     "cuneiform": "𒉺𒄿𒈪𒍣𒅅𒂵𒉿𒊏𒀸𒋫𒄑𒇻𒌓𒋫𒀭𒍝",
+     "witness_primary": "C i 19′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 19′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 23′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:23p",
+       "translit": "[ma]-⸢a⸣-wa gi-im-ra pa-a-⸢i⸣-[mi] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        44,
+        45
+       ]
+      },
+      {
+       "witness": "G 7′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:7p",
+       "translit": "[ma]-⸢a-an-wa⸣ gi-im-r[a pa-i-m]i zi-ik-ka₄-wa-r[a-aš-ta]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        44,
+        45
+       ]
+      },
+      {
+       "witness": "H 10′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:10p",
+       "translit": "[...] [z]i-⸢ig-ga⸣-w[a]-r[a-aš-ta",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        44,
+        45
+       ]
+      },
+      {
+       "witness": "B i 24′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:24p",
+       "translit": "[{GIŠ}l]u-ut-ta-an-za ar-ḫ[a ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      },
+      {
+       "witness": "G 8′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:8p",
+       "translit": "[... a]r(?)-⸢ha(?)⸣ [...] ⸢a⸣-ut-ti",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      },
+      {
+       "witness": "H 11′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:11p",
+       "translit": "[... a]r-⸢ḫa le-e⸣ [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      17,
+      18
+     ],
+     "tlhdigClauseIds": [
+      44,
+      45
+     ],
+     "restored": true,
+     "restorations": [
+      "za"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       44,
+       45
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "20′",
+     "refId": "ILLU-WOH-1C.I:20p",
+     "translit": "ar-ḫa le-e a-ut-t[i]",
+     "text": "ar-ḫa le-e a-ut-t[i]",
+     "i18n": {
+      "en": "do not look out!"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "arḫa 'away, out'; lē 'not!' (TLHdig 'nicht!'); autt[i] 2SG.PRS (TLHdig 'sehen').",
+     "cuneiform": "𒅈𒄩𒇷𒂊𒀀𒌓𒋾",
+     "witness_primary": "C i 20′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 20′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 23′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:23p",
+       "translit": "[ma]-⸢a⸣-wa gi-im-ra pa-a-⸢i⸣-[mi] [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      },
+      {
+       "witness": "B i 24′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:24p",
+       "translit": "[{GIŠ}l]u-ut-ta-an-za ar-ḫ[a ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      },
+      {
+       "witness": "G 7′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:7p",
+       "translit": "[ma]-⸢a-an-wa⸣ gi-im-r[a pa-i-m]i zi-ik-ka₄-wa-r[a-aš-ta]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      },
+      {
+       "witness": "G 8′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:8p",
+       "translit": "[... a]r(?)-⸢ha(?)⸣ [...] ⸢a⸣-ut-ti",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      },
+      {
+       "witness": "H 10′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:10p",
+       "translit": "[...] [z]i-⸢ig-ga⸣-w[a]-r[a-aš-ta",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      },
+      {
+       "witness": "H 11′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:11p",
+       "translit": "[... a]r-⸢ḫa le-e⸣ [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        45
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      18
+     ],
+     "tlhdigClauseIds": [
+      45
+     ],
+     "restored": true,
+     "restorations": [
+      "i"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       45
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "21′",
+     "refId": "ILLU-WOH-1C.I:21p",
+     "translit": "ma-a-wa-ra-aš-ta ar-ḫa-ma a-ut-t[i",
+     "text": "ma-a-wa-ra-aš-ta ar-ḫa-ma a-ut-t[i",
+     "i18n": {
+      "en": "But if you do look out,"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "mān=war=ašta arḫa=ma autt[i]: -ma 'but'. The source leaves the bracket of a-ut-t[i open.",
+     "cuneiform": "𒈠𒀀𒉿𒊏𒀸𒋫𒅈𒄩𒈠𒀀𒌓𒋾",
+     "witness_primary": "C i 21′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 21′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [
+      {
+       "witness": "B i 25′ (KUB 17.5)",
+       "refId": "ILLU-WOH-1B.I:25p",
+       "translit": "[ma-a-wa]-ra-⸢aš-ta⸣ [...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        46
+       ]
+      },
+      {
+       "witness": "G 9′ (KBo 12.84)",
+       "refId": "ILLU-WOH-1G.0:9p",
+       "translit": "[... a-ut-t]i",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        46
+       ]
+      },
+      {
+       "witness": "H 12′ (KBo 22.99)",
+       "refId": "ILLU-WOH-1H.0:12p",
+       "translit": "[... ar-ḫa-m]a ⸢a-ut⸣-[ti]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        46
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      19
+     ],
+     "tlhdigClauseIds": [
+      46
+     ],
+     "restored": true,
+     "restorations": [
+      "i"
+     ],
+     "inAGap": {
+      "clauseIds": [
+       46
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     },
+     "flags": [
+      "The bracket opened in a-ut-t[i is not closed in TLHdig; kept as given."
+     ]
+    },
+    {
+     "n": "22′",
+     "refId": "ILLU-WOH-1C.I:22p",
+     "translit": "nu-wa-za DAM-KA DUMU⸢{MEŠ}⸣-KA a-ut-t[i]",
+     "text": "nu-wa-za DAM-KA DUMU⸢{MEŠ}⸣-KA a-ut-t[i]",
+     "i18n": {
+      "en": "and your wife (and) your children you will see.”"
+     },
+     "glossaryRefs": [
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Inara is still speaking: the line has the marker of quoted speech, and the section ends after it."
+     },
+     "textual_note": "Inara is still speaking: the line has the marker of quoted speech, and the section ends after it. nu-wa-za; DAM-KA 'your wife', DUMU⸢{MEŠ}⸣-KA 'your children'. autt[i] 2SG.PRS, future sense.",
+     "cuneiform": "𒉡𒉿𒍝𒁮𒅗𒌉𒈨𒌍𒅗𒀀𒌓𒋾",
+     "witness_primary": "C i 22′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 22′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 11",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      20
+     ],
+     "tlhdigClauseIds": [
+      47
+     ],
+     "restored": true,
+     "restorations": [
+      "i"
+     ],
+     "logograms": [
+      {
+       "form": "DAM",
+       "type": "sumerogram"
+      },
+      {
+       "form": "KA",
+       "type": "akkadogram"
+      },
+      {
+       "form": "DUMU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "KA",
+       "type": "akkadogram"
+      }
+     ],
+     "ruling_after": "single",
+     "inAGap": {
+      "clauseIds": [
+       47
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p14",
+   "label": "§ 12, C i 23′ – C i 24′ — Hupashiya looks out of the window",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 12",
+   "witness": "C",
+   "lines": [
+    {
+     "n": "23′",
+     "refId": "ILLU-WOH-1C.I:23p",
+     "translit": "ma-a-an UD 20{KAM} pa-it a-pa-a-⸢ša {GIŠ}⸣lu-u[t-ta-an-za]",
+     "text": "ma-a-an UD 20{KAM} pa-it a-pa-a-⸢ša {GIŠ}⸣lu-u[t-ta-an-za]",
+     "i18n": {
+      "en": "When the twentieth day went by, he [from the window]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'The twentieth day went by' could also be 'twenty days went by'. A small word meaning 'but' stands with 'he' and is not translated."
+     },
+     "textual_note": "UD 20{KAM} (TLHdig 'Tag', '20'), the ordinal or 'twenty days'. pait 'went'. apāš=a 'and/but he'. {GIŠ}lu-u[t-ta-an-za] restored by the edition from C i 19′ (note 15). Editor, 2026-12-21 (rc2): apāš=a: TLHdig + -ma 'but', not rendered.",
+     "cuneiform": "𒈠𒀀𒀭𒌓𒌋𒌋𒄰𒉺𒀉𒀀𒉺𒀀𒊭𒄑𒇻𒌓𒋫𒀭𒍝",
+     "witness_primary": "C i 23′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 23′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 12",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [
+      21,
+      22
+     ],
+     "tlhdigClauseIds": [
+      48,
+      49
+     ],
+     "restored": true,
+     "restorations": [
+      "t-ta-an-za"
+     ],
+     "logograms": [
+      {
+       "form": "UD",
+       "type": "sumerogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "15",
+       "afterText": "{GIŠ}⸣lu-u[t-ta-an-za",
+       "text_de": "Vgl. zur Ergänzung KUB 17.6 (Text C) Vs. I 19'."
+      }
+     ],
+     "inAGap": {
+      "clauseIds": [
+       48,
+       49
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "24′",
+     "refId": "ILLU-WOH-1C.I:24p",
+     "translit": "ar-ḫa šu-wa-i-et nu DAM-SÚ! DUMU{MEŠ}-[ŠU ...]",
+     "text": "ar-ḫa šu-wa-i-et nu DAM-SÚ! DUMU{MEŠ}-[ŠU ...]",
+     "i18n": {
+      "en": "looked out, and his wife (and) [his] children […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The end of the line, with the verb, is lost, and no other copy preserves it. Inara's warning in line 22′ has 'you will see'. The tablet has 'your wife' here, which the edition corrects to 'his wife'."
+     },
+     "textual_note": "The verb of the last clause is not preserved on any copy, and none is supplied. The tablet has 'your wife'; the edition corrects it to 'his wife'. šuwāyet (TLHdig šuw=aye/a- '(an)schauen' 3SG.PST). DAM-SÚ!: TLHdig note 17, 'Text: -KA'. DUMU{MEŠ}-[ŠU]: '[his]'. Editor, 2026-12-21 (rc2): English changed; TLHdig marks lost text after the last word (loss mark restored to the source file on 2026-12-21).",
+     "cuneiform": "𒅈𒄩𒋗𒉿𒄿𒀉𒉡𒁮𒍪𒌉𒈨𒌍𒋗▒",
+     "witness_primary": "C i 24′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 24′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 12",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      22,
+      23
+     ],
+     "tlhdigClauseIds": [
+      49,
+      50
+     ],
+     "restored": true,
+     "restorations": [
+      "ŠU ..."
+     ],
+     "logograms": [
+      {
+       "form": "DAM",
+       "type": "sumerogram"
+      },
+      {
+       "form": "SÚ",
+       "type": "akkadogram"
+      },
+      {
+       "form": "DUMU",
+       "type": "sumerogram"
+      },
+      {
+       "form": "[ŠU",
+       "type": "akkadogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "17",
+       "afterText": "DAM-SÚ!",
+       "text_de": "Text: -KA."
+      }
+     ],
+     "ruling_after": "single",
+     "inAGap": {
+      "clauseIds": [
+       49
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p15",
+   "label": "§ 12, A ii 5′ — his wife (copy A resumes)",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 12",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "5′",
+     "refId": "ILLU-WOH-1.II:5p",
+     "translit": "⸢DAM(!?)⸣-[SÚ(?) ...]",
+     "text": "⸢DAM(!?)⸣-[SÚ(?) ...]",
+     "i18n": {
+      "en": "[his](?) wife(?) […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Copy A begins again here, in its second column, and repeats 'his wife' from the line before; the rest of the line is lost. The sign read 'wife' is doubtful: the edition's note 16 says that on the photograph it is not a clear DAM, the sign for 'wife'."
+     },
+     "textual_note": "Copy A begins again here, in its second column. The word overlaps with 'his wife' in the line before (copy C). The sign read 'wife' is doubtful: TLHdig's note 16 says that on the photograph it is not a clear DAM. ⸢DAM(!?)⸣-[SÚ(?)]: one sign, corrected with doubt; possessive restored with (?). Open check in the source plan: R. Marineau, NABU 2019/3 no. 66 re-reads the sign; not consulted. Editor, 2026-12-21 (rc2): English changed; TLHdig marks lost text after the last word (loss mark restored to the source file on 2026-12-21).",
+     "cuneiform": "𒁮𒍪▒",
+     "witness_primary": "A ii 5′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 5′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 12",
+     "duplicates": [
+      {
+       "witness": "C i 24′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:24p",
+       "translit": "ar-ḫa šu-wa-i-et nu DAM-SÚ! DUMU{MEŠ}-[ŠU ...]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        50
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      50
+     ],
+     "restored": true,
+     "restorations": [
+      "SÚ(?) ..."
+     ],
+     "logograms": [
+      {
+       "form": "DAM",
+       "type": "sumerogram"
+      },
+      {
+       "form": "[SÚ",
+       "type": "akkadogram"
+      }
+     ],
+     "tlhdigNotes": [
+      {
+       "n": "16",
+       "afterText": "⸢DAM(!?)",
+       "text_de": "Das Zeichen sieht nach Kollation am Foto zwar anders aus als in der Autographie, ist aber kein einwandfreies DAM."
+      }
+     ],
+     "ruling_after": "single",
+     "flags": [
+      "(!?) = TLHdig corr c=\"!?\": a corrected sign that is itself doubtful; kept as given."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p16",
+   "label": "§ 13, A ii 6′ – C i 27′ — Inara returns; Hupashiya asks to go home",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 13",
+   "witness": "A+C",
+   "lines": [
+    {
+     "n": "6′",
+     "refId": "ILLU-WOH-1.II:6p",
+     "translit": "[m]a-a-an [...]",
+     "text": "[m]a-a-an [...]",
+     "i18n": {
+      "en": "[When] […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The rest of the line is lost on A. The next line gives it from copy C."
+     },
+     "textual_note": "[m]a-a-an: first sign partly restored. The rest of the clause is on C i 25′, the next line.",
+     "cuneiform": "𒈠𒀀𒀭▒▒",
+     "witness_primary": "A ii 6′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 6′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 13",
+     "duplicates": [
+      {
+       "witness": "C i 25′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:25p",
+       "translit": "[m]a-a-an {d}i-na-ra-aš-ša gi-im-ra-az EGIR-[pa]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        51
+       ]
+      },
+      {
+       "witness": "C i 26′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:26p",
+       "translit": "[ú]-et a-pa-aš-ša ú-e-eš-ga-u-an da-a-iš",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        51
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      51
+     ],
+     "restored": true,
+     "restorations": [
+      "m"
+     ]
+    },
+    {
+     "n": "25′",
+     "refId": "ILLU-WOH-1C.I:25p",
+     "translit": "[m]a-a-an {d}i-na-ra-aš-ša gi-im-ra-az EGIR-[pa]",
+     "text": "[m]a-a-an {d}i-na-ra-aš-ša gi-im-ra-az EGIR-[pa]",
+     "i18n": {
+      "en": "And [when] Inara back from the open country"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "This line is from copy C, given because A ii 6′ keeps only 'When'. The verb is in the next line."
+     },
+     "textual_note": "This line is from copy C, because A ii 6′ keeps only 'When'. Its verb, 'came', is in the next line. [m]a-a-an: first sign partly restored. {d}i-na-ra-aš-ša: -a 'and' (also 'too'). gimraz (TLHdig gimr- 'Feld' ABL). EGIR-[pa]: only the phonetic complement restored, no bracket.",
+     "cuneiform": "𒈠𒀀𒀭𒀭𒄿𒈾𒊏𒀸𒊭𒄀𒅎𒊏𒊍𒂕𒉺",
+     "witness_primary": "C i 25′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 25′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 13",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      24
+     ],
+     "tlhdigClauseIds": [
+      51
+     ],
+     "restored": true,
+     "restorations": [
+      "m",
+      "pa"
+     ],
+     "logograms": [
+      {
+       "form": "EGIR",
+       "type": "sumerogram"
+      }
+     ],
+     "flags": [
+      "Given as its own line for clause 51, of which A ii 6′ keeps only the first word."
+     ],
+     "inAGap": {
+      "clauseIds": [
+       51
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "7′",
+     "refId": "ILLU-WOH-1.II:7p",
+     "translit": "[EG]IR-pa ú-e[t]",
+     "text": "[EG]IR-pa ú-e[t]",
+     "i18n": {
+      "en": "came [back],"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The subject is Inara, named in the line before."
+     },
+     "textual_note": "[EG]IR-pa (TLHdig 'wieder', 'zurück'): first sign partly restored; C i 25′ preserves EGIR-[pa]. ú-e[t] 'came'. No pronoun, because the clause begins in a break (decision (12)).",
+     "cuneiform": "𒂕𒉺𒌑𒀉",
+     "witness_primary": "A ii 7′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 7′",
+     "attestation_line": "primary-with-fills",
+     "editionParagraph": "§ 13",
+     "duplicates": [
+      {
+       "witness": "C i 25′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:25p",
+       "translit": "[m]a-a-an {d}i-na-ra-aš-ša gi-im-ra-az EGIR-[pa]",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        51
+       ]
+      },
+      {
+       "witness": "C i 26′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:26p",
+       "translit": "[ú]-et a-pa-aš-ša ú-e-eš-ga-u-an da-a-iš",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        51
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      51
+     ],
+     "restored": true,
+     "restorations": [
+      "EG",
+      "t"
+     ],
+     "logograms": [
+      {
+       "form": "EG]IR",
+       "type": "sumerogram"
+      }
+     ],
+     "fills": [
+      {
+       "witness": "C i 25′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:25p",
+       "translit": "EGIR-[pa]",
+       "closes": "[EG]IR-pa (A): signs TLHdig restores on A are preserved on C as EGIR-[pa]"
+      },
+      {
+       "witness": "C i 26′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:26p",
+       "translit": "[ú]-et",
+       "closes": "ú-e[t] (A): signs TLHdig restores on A are preserved on C as [ú]-et"
+      }
+     ]
+    },
+    {
+     "n": "26′",
+     "refId": "ILLU-WOH-1C.I:26p",
+     "translit": "[ú]-et a-pa-aš-ša ú-e-eš-ga-u-an da-a-iš",
+     "text": "[ú]-et a-pa-aš-ša ú-e-eš-ga-u-an da-a-iš",
+     "i18n": {
+      "en": "[came], and he began to cry out:"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "This line is from copy C, given because 'and he began to cry out' is lost at the end of A ii 7′. '[Came]' repeats the line before. 'He' is taken to be Hupashiya, because the Hittite uses a separate pronoun here after a sentence about Inara; its form can also mean 'she'."
+     },
+     "textual_note": "This line is from copy C, because the clause 'and he began to cry out' is lost at the broken end of A ii 7′. Its first word repeats the last word of A ii 7′. [ú]-et 'came'. apāš=a 'and he'. wēškiuwan dāiš (TLHdig w=išk- 'schreien' SUP, dai- 'setzen' 3SG.PST): 'began to' with the supine, house formula. a-pa-aš-ša could also be 'she' in form; the sense takes Hupashiya. Editor, 2026-12-21 (rc2): the separate pronoun apāš=a after a clause about Inara marks a change of subject. TLHdig's only sense is 'schreien'.",
+     "cuneiform": "𒌑𒀉𒀀𒉺𒀸𒊭𒌑𒂊𒌍𒂵𒌋𒀭𒁕𒀀𒅖",
+     "witness_primary": "C i 26′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 26′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 13",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      24,
+      25
+     ],
+     "tlhdigClauseIds": [
+      51,
+      52
+     ],
+     "restored": true,
+     "restorations": [
+      "ú"
+     ],
+     "flags": [
+      "Given as its own line for clause 52, which stood in the broken end of A ii 7′ and survives only here. Its first word ends clause 51, which A ii 7′ also has."
+     ],
+     "inAGap": {
+      "clauseIds": [
+       52
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    },
+    {
+     "n": "8′",
+     "refId": "ILLU-WOH-1.II:8p",
+     "translit": "[a]-ap-pa-wa-mu [...]",
+     "text": "[a]-ap-pa-wa-mu [...]",
+     "i18n": {
+      "en": "[Back] me […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The rest of the line is lost on A. The next line gives the plea from copy C."
+     },
+     "textual_note": "[a]-ap-pa-wa-mu = āppa=wa=mu. No quotation marks, because the end of the speech is lost on A; the whole plea is on C i 27′, the next line.",
+     "cuneiform": "𒀀𒀊𒉺𒉿𒈬▒▒",
+     "witness_primary": "A ii 8′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 8′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 13",
+     "duplicates": [
+      {
+       "witness": "C i 27′ (KUB 17.6)",
+       "refId": "ILLU-WOH-1C.I:27p",
+       "translit": "[a-a]p-pa-wa-mu É-na tar-na",
+       "pairing": "TLHdig clause id",
+       "sharedClauseIds": [
+        53
+       ]
+      }
+     ],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      53
+     ],
+     "restored": true,
+     "restorations": [
+      "a"
+     ],
+     "ruling_after": "single"
+    },
+    {
+     "n": "27′",
+     "refId": "ILLU-WOH-1C.I:27p",
+     "translit": "[a-a]p-pa-wa-mu É-na tar-na",
+     "text": "[a-a]p-pa-wa-mu É-na tar-na",
+     "i18n": {
+      "en": "“[Back] to the house let me (go)!”"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "copy-text-and-copies-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "This line is from copy C, given because A ii 8′ keeps only 'Back … me'. '(Go)' is supplied. Column I of copy C ends here."
+     },
+     "textual_note": "This line is from copy C, because A ii 8′ keeps only 'Back … me'. '(Go)' is supplied. Column I of copy C ends here. [a-a]p-pa-wa-mu = āppa=wa=mu: first signs restored on C, but A ii 8′ preserves all but its first sign. É-na 'to the house' (TLHdig É ALL). tarna (TLHdig tarn=a- 'lassen' 2SG.IMP). The whole plea is on this line, so quotation marks.",
+     "cuneiform": "𒀀𒀊𒉺𒉿𒈬𒂍𒈾𒋻𒈾",
+     "witness_primary": "C i 27′ (KUB 17.6)",
+     "tlhdigLabel": "Vs. I 27′",
+     "attestation_line": "duplicate-C-in-A-gap",
+     "editionParagraph": "§ 13",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [
+      26
+     ],
+     "tlhdigClauseIds": [
+      53
+     ],
+     "restored": true,
+     "restorations": [
+      "a-a"
+     ],
+     "logograms": [
+      {
+       "form": "É",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "double",
+     "flags": [
+      "TLHdig gap note after this line: 'Ende von Vs. I.'.",
+      "Given as its own line for clause 53, of which A ii 8′ keeps only the first word group."
+     ],
+     "inAGap": {
+      "clauseIds": [
+       53
+      ],
+      "basis": "A is lost here; the line is given from copy C"
+     }
+    }
+   ]
+  },
+  {
+   "id": "p17",
+   "label": "§ 14, A ii 9′ – A ii 14′ — Inara's answer, mostly lost",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 14",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "9′",
+     "refId": "ILLU-WOH-1.II:9p",
+     "translit": "[UM]-MA {d}i-n[a-ar ...]",
+     "text": "[UM]-MA {d}i-n[a-ar ...]",
+     "i18n": {
+      "en": "[Thus] In[ara] […]:"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "speech-quotation-marks-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The end of the line is lost, and with it perhaps 'to Hupashiya'. Lines 9′–14′ survive only on copy A, and only at their beginnings. What Inara answered and what became of Hupashiya are not preserved."
+     },
+     "textual_note": "Lines ii 9′–14′ survive only on copy A, and only at their beginnings. What Inara said, and what happened to Hupashiya, is not preserved. [UM]-MA {d}i-n[a-ar]. Editor, 2026-12-21 (rc2): English changed; TLHdig marks lost text after the last word (loss mark restored to the source file on 2026-12-21); the colon follows the loss, where an addressee can have stood.",
+     "cuneiform": "𒌝𒈠𒀭𒄿𒈾𒅈▒",
+     "witness_primary": "A ii 9′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 9′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 14",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      54
+     ],
+     "restored": true,
+     "restorations": [
+      "UM",
+      "a-ar ..."
+     ],
+     "logograms": [
+      {
+       "form": "[UM]-MA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "10′",
+     "refId": "ILLU-WOH-1.II:10p",
+     "translit": "⸢ar⸣-ḫa(-)wa(-)x[...]",
+     "text": "⸢ar⸣-ḫa(-)wa(-)x[...]",
+     "i18n": {
+      "en": "Away … […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "⸢ar⸣-ḫa(-)wa(-)x[...]: arḫa 'away', then perhaps the quotative -wa and an unread sign; the edition leaves the word division open, TLHdig gives no parse.",
+     "cuneiform": "𒅈𒄩𒉿▒▒",
+     "witness_primary": "A ii 10′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 10′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 14",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      55
+     ],
+     "restored": false
+    },
+    {
+     "n": "11′",
+     "refId": "ILLU-WOH-1.II:11p",
+     "translit": "šu-ú-⸢e⸣-[...]",
+     "text": "šu-ú-⸢e⸣-[...]",
+     "i18n": {
+      "en": "*šue*-… […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The beginning of a word that has not been identified."
+     },
+     "textual_note": "šu-ú-⸢e⸣-[...]: a word-beginning without parse (TLHdig note 18: probably to be read so on the photograph). It may belong to šuwa- (Translator's knowledge; not taken into the English).",
+     "cuneiform": "𒋗𒌑𒂊▒",
+     "witness_primary": "A ii 11′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 11′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 14",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      56
+     ],
+     "restored": false,
+     "tlhdigNotes": [
+      {
+       "n": "18",
+       "afterText": "šu-ú-⸢e⸣",
+       "text_de": "Nach Kollation am Foto ist wohl so zu lesen."
+      }
+     ]
+    },
+    {
+     "n": "12′",
+     "refId": "ILLU-WOH-1.II:12p",
+     "translit": "ḫa-ra-an-n[e-e]t(?)[...]",
+     "text": "ḫa-ra-an-n[e-e]t(?)[...]",
+     "i18n": {
+      "en": "[with offence](?) […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The word is partly restored, with a question mark. TLHdig gives 'offence, annoyance'."
+     },
+     "textual_note": "The word is partly restored, with a question mark. TLHdig glosses it 'Ärgernis' (offence, annoyance). ḫa-ra-an-n[e-e]t(?): TLHdig ḫar=atar INS.",
+     "cuneiform": "𒄩𒊏𒀭𒉈𒀉▒",
+     "witness_primary": "A ii 12′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 12′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 14",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      57
+     ],
+     "restored": true,
+     "restorations": [
+      "e-e"
+     ]
+    },
+    {
+     "n": "13′",
+     "refId": "ILLU-WOH-1.II:13p",
+     "translit": "{d}IŠKUR-aš Ú.[SA]L-LI x[...]",
+     "text": "{d}IŠKUR-aš Ú.[SA]L-LI x[...]",
+     "i18n": {
+      "en": "The Storm-god in the meadow(?) …[…]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "storm-god-logogram-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "house-on-the-rock-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The word read as 'meadow' is a logogram, Ú.SAL, which TLHdig does not explain here, so the sense is not certain."
+     },
+     "textual_note": "Ú.[SA]L-LI: Ú.SAL 'meadow' (Translator's knowledge; TLHdig no parse), one sign of the logogram partly restored; -LI taken as a dative-locative complement. x[...] unread. Editor, 2026-12-21 (rc2): English changed; SAL is the partly restored last element of the logogram Ú.SAL and does not bracket it (decision (8)). Editor, 2026-12-21 (rc2): -LI is an Akkadian phonetic complement (TLHdig prints it in capitals), not a Hittite case ending; 'in' is taken from the context.",
+     "cuneiform": "𒀭𒅎𒀸𒌑𒊩𒇷▒▒",
+     "witness_primary": "A ii 13′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 13′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 14",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      58
+     ],
+     "restored": true,
+     "restorations": [
+      "SA"
+     ],
+     "logograms": [
+      {
+       "form": "IŠKUR",
+       "type": "sumerogram"
+      },
+      {
+       "form": "Ú.[SA]L",
+       "type": "sumerogram"
+      },
+      {
+       "form": "LI",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "14′",
+     "refId": "ILLU-WOH-1.II:14p",
+     "translit": "a-pa-a-aš na-an na-ak-[...]",
+     "text": "a-pa-a-aš na-an na-ak-[...]",
+     "i18n": {
+      "en": "he. And him *nak*-… […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'He' stands at the end of its sentence, where a verb is usual; TLHdig also lists a verb, 'was finished', for the same writing. 'Him' could also be 'it'. *nak*- is the beginning of an unidentified word."
+     },
+     "textual_note": "apāš 'he' (TLHdig apa- NOM.SG.C) closes the clause of line 13. n=an 'and him/it'. na-ak-[...]: word-beginning, no parse. Editor, 2026-12-21 (rc2): apāš closes TLHdig clause 58; TLHdig also lists ap- 'fertig sein' 3SG.PST for the writing. The pronoun is kept, since the verb can have stood in the break of line 13′.",
+     "cuneiform": "𒀀𒉺𒀀𒀸𒈾𒀭𒈾𒀝▒",
+     "witness_primary": "A ii 14′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 14′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 14",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      58,
+      59
+     ],
+     "restored": false,
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "p18",
+   "label": "§ 15, A ii 15′ – A ii 20′ — Inara, the hand of the king and the first purulli",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 15",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "15′",
+     "refId": "ILLU-WOH-1.II:15p",
+     "translit": "⸢{d}⸣i-na-ra-aš I-NA {URU}⸢ki⸣-iš-ki-l[u-uš-ša]",
+     "text": "⸢{d}⸣i-na-ra-aš I-NA {URU}⸢ki⸣-iš-ki-l[u-uš-ša]",
+     "i18n": {
+      "en": "Inara in Kishkil[usha]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "hand-of-the-king-and-flood-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Here the text turns from the story to the festival and the cult. Lines 15′–30′ survive only on copy A. 'In' could also be 'to': the verb is lost."
+     },
+     "textual_note": "This section and the next two pass from the story to the festival and the cult. They survive only on copy A. I-NA 'in' or 'to'. {URU}⸢ki⸣-iš-ki-l[u-uš-ša].",
+     "cuneiform": "𒀭𒄿𒈾𒊏𒀸𒄿𒈾𒌷𒆠𒅖𒆠𒇻𒍑𒊭",
+     "witness_primary": "A ii 15′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 15′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 15",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      60
+     ],
+     "restored": true,
+     "restorations": [
+      "u-uš-ša"
+     ],
+     "logograms": [
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "16′",
+     "refId": "ILLU-WOH-1.II:16p",
+     "translit": "[… …] ⸢É⸣-ŠU ḫu-un-ḫu-wa-na-aš-š[a ...]",
+     "text": "[… …] ⸢É⸣-ŠU ḫu-un-ḫu-wa-na-aš-š[a ...]",
+     "i18n": {
+      "en": "[… …] her(?) house, [and] of the flood […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "hand-of-the-king-and-flood-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'Her' could also be 'his'. The word that 'of the flood' belongs to is lost, perhaps at the end of this line; in line 20′ the same form stands before 'the river(?)'."
+     },
+     "textual_note": "The possessive can be 'her' or 'his'. 'Flood' is TLHdig's gloss for ḫunḫuwana-. É-ŠU. ḫunḫuwanaš=a (TLHdig 'Flut' GEN.SG or D/L.PL + -ya 'and'): the last sign partly restored carries 'and' (decision (11)). The noun that 'of the flood' depends on is lost, or is the river(?) of line 20′. Editor, 2026-12-21 (rc2): English changed; TLHdig marks lost text after the last word (loss mark restored to the source file on 2026-12-21). Editor, 2026-12-21 (rc2): the noun on which 'of the flood' depends can have stood in the break at the line end.",
+     "cuneiform": "▒▒▒▒▒▒𒂍𒋗𒄷𒌦𒄷𒉿𒈾𒀸𒊭▒",
+     "witness_primary": "A ii 16′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 16′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 15",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      60,
+      61
+     ],
+     "restored": true,
+     "restorations": [
+      "a ..."
+     ],
+     "logograms": [
+      {
+       "form": "É",
+       "type": "sumerogram"
+      },
+      {
+       "form": "ŠU",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "17′",
+     "refId": "ILLU-WOH-1.II:17p",
+     "translit": "[… …] QA-TI LUGAL ma-a-an da!-a-i[š]",
+     "text": "[… …] QA-TI LUGAL ma-a-an da!-a-i[š]",
+     "i18n": {
+      "en": "[… …] the hand of the king when she set,"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "hand-of-the-king-and-flood-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Lines 16′–17′ are one sentence: when, or how, she set her house and something 'of the flood' in relation to the hand of the king. The words before 'the hand' are lost, so 'in the hand' or 'into the hand' cannot be confirmed. Inara is taken to be the subject. The first sign of 'set' is corrected by the edition."
+     },
+     "textual_note": "The relation of 'hand' to the lost words is unknown; it may be 'in the hand of the king'. '(It)' is supplied, and the subject of 'set' is taken to be Inara. QA-TI LUGAL (TLHdig QĀTU 'Hand'; the form could also be QATÛ 'vollendet', not taken). After LUGAL an erasure. da!-a-i[š]: first sign corrected; TLHdig dai- 'setzen' 3SG.PST. mān 'when', also 'how'. TLHdig puts the whole line in clause 61. Editor, 2026-12-21: English changed from “[… …] the hand of the king. When she set (it),”; one clause from 'her house' in line 16′ to 'set' (TLHdig clause 61), so no sentence break and no supplied '(it)'. Editor, 2026-12-21 (rc2): mān stands after its noun and could also be 'like', as at iv 10′.",
+     "cuneiform": "▒▒▒▒▒▒𒋡𒋾𒈗𒈠𒀀𒀭𒁕𒀀𒅖",
+     "witness_primary": "A ii 17′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 17′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 15",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      61
+     ],
+     "restored": true,
+     "restorations": [
+      "š"
+     ],
+     "logograms": [
+      {
+       "form": "QA-TI",
+       "type": "akkadogram"
+      },
+      {
+       "form": "LUGAL",
+       "type": "sumerogram"
+      }
+     ],
+     "flags": [
+      "TLHdig gap note on this line, after LUGAL: '(Rasur)'."
+     ]
+    },
+    {
+     "n": "18′",
+     "refId": "ILLU-WOH-1.II:18p",
+     "translit": "ḫa-[an-t]e-ez-zi-ia-an pu-ru-ul-l[i-ia-an(?)]",
+     "text": "ḫa-[an-t]e-ez-zi-ia-an pu-ru-ul-l[i-ia-an(?)]",
+     "i18n": {
+      "en": "the [first] purulli(?)"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka",
+      "hand-of-the-king-and-flood-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The end of 'purulli' is restored with a question mark."
+     },
+     "textual_note": "ḫa-[an-t]e-ez-zi-ia-an (TLHdig 'vorderster' ACC.SG.C), middle sign restored. pu-ru-ul-l[i-ia-an(?)]: the ending restored with (?), so (?) without bracket (decision (8)).",
+     "cuneiform": "𒄩𒀭𒋼𒄑𒍣𒅀𒀭𒁍𒊒𒌌𒇷𒅀𒀭",
+     "witness_primary": "A ii 18′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 18′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 15",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      62
+     ],
+     "restored": true,
+     "restorations": [
+      "an-t",
+      "i-ia-an(?)"
+     ]
+    },
+    {
+     "n": "19′",
+     "refId": "ILLU-WOH-1.II:19p",
+     "translit": "ku-⸢it⸣ i-ia-u-e-ni Ù QA-AT [...]",
+     "text": "ku-⸢it⸣ i-ia-u-e-ni Ù QA-AT [...]",
+     "i18n": {
+      "en": "because we hold, and the hand […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "purulli-festival-and-growth-vocabulary-illuyanka",
+      "hand-of-the-king-and-flood-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Literally 'because we make (it)', with the purulli as the object. The word translated 'because' could also be 'which'. Who 'we' are is not said."
+     },
+     "textual_note": "The word translated 'because' (kuit) can also mean 'which' ('the first purulli, which we hold'). The object of 'hold' is the purulli of line 18′. 'Hold' is literally 'make'. The speakers ('we') are not named. kuit: TLHdig REL.ACC.SG.N or 'weil' CNJ; purulliyan (line 18′) is parsed as common gender, so the neuter kuit does not agree with it, and the conjunction 'because' is drafted. iyaweni 1PL.PRS. Ù 'and'; QA-AT 'hand (of)'.",
+     "cuneiform": "𒂉𒀉𒄿𒅀𒌋𒂊𒉌𒅇𒋡𒀜▒▒",
+     "witness_primary": "A ii 19′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 19′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 15",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      62,
+      63
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "Ù",
+       "type": "akkadogram"
+      },
+      {
+       "form": "QA-AT",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "20′",
+     "refId": "ILLU-WOH-1.II:20p",
+     "translit": "{d}i-na-⸢ra⸣-aš ḫu-un-ḫu-wa-na-aš-⸢ša ÍD(?)⸣ [...]",
+     "text": "{d}i-na-⸢ra⸣-aš ḫu-un-ḫu-wa-na-aš-⸢ša ÍD(?)⸣ [...]",
+     "i18n": {
+      "en": "Inara, and of the flood the river(?) […]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "names-romanisation-illuyanka",
+      "dingir-prefix-prose-drop-convention",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "hand-of-the-king-and-flood-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'Inara' could also be 'of Inara', after 'the hand' in line 19′. The sign read 'river' is doubtful."
+     },
+     "textual_note": "{d}i-na-ra-aš nominative or genitive ('of Inara', after 'hand' in line 19′). ḫunḫuwanaš=a 'and of the flood'. ⸢ÍD(?)⸣ (TLHdig 'Fluss'): the reading is doubtful.",
+     "cuneiform": "𒀭𒄿𒈾𒊏𒀸𒄷𒌦𒄷𒉿𒈾𒀸𒊭𒀀𒇉▒▒",
+     "witness_primary": "A ii 20′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 20′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 15",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      63
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "ÍD",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single"
+    }
+   ]
+  },
+  {
+   "id": "p19",
+   "label": "§ 16, A ii 21′ – A ii 24′ — Mount Zaliyanu and the rain of Nerik",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 16",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "21′",
+     "refId": "ILLU-WOH-1.II:21p",
+     "translit": "{ḪUR.SAG}za-⸢li⸣-ia-nu-ú ḫu-u-ma-an-da-aš ḫa-a[n-te-ez-zi-iš(?)]",
+     "text": "{ḪUR.SAG}za-⸢li⸣-ia-nu-ú ḫu-u-ma-an-da-aš ḫa-a[n-te-ez-zi-iš(?)]",
+     "i18n": {
+      "en": "Mount Zaliyanu (is) [the first](?) of all."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "names-romanisation-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "variant-name-spellings-illuyanka",
+      "zaliyanu-and-rain-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'(is)' is supplied. 'Of all' could also be 'for all'."
+     },
+     "textual_note": "Zaliyanu is a mountain. A sentence without a verb: '(is)' is supplied. 'Of all' can also be 'for all'. {ḪUR.SAG} 'Mount' (house rule). ḫūmandaš (TLHdig GEN.SG, GEN.PL or D/L.PL). ḫa-a[n-te-ez-zi-iš(?)] nom., restored with (?). Word order of the Hittite: Mount Zaliyanu, of all, first.",
+     "cuneiform": "𒄯𒊕𒍝𒇷𒅀𒉡𒌑𒄷𒌋𒈠𒀭𒁕𒀸𒄩𒀭𒋼𒄑𒍣𒅖",
+     "witness_primary": "A ii 21′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 21′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 16",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      64
+     ],
+     "restored": true,
+     "restorations": [
+      "n-te-ez-zi-iš(?)"
+     ]
+    },
+    {
+     "n": "22′",
+     "refId": "ILLU-WOH-1.II:22p",
+     "translit": "ma-a-an I-NA {URU}ne-ri-ik ḫé-u-uš",
+     "text": "ma-a-an I-NA {URU}ne-ri-ik ḫé-u-uš",
+     "i18n": {
+      "en": "When in Nerik rain"
+     },
+     "glossaryRefs": [
+      "names-romanisation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "zaliyanu-and-rain-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": ""
+     },
+     "textual_note": "ḫēuš (TLHdig ḫeu- 'Regen' ACC.PL.C or NOM), literally 'rains', object of the verb in line 23′.",
+     "cuneiform": "𒈠𒀀𒀭𒄿𒈾𒌷𒉈𒊑𒅅𒃶𒌋𒍑",
+     "witness_primary": "A ii 22′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 22′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 16",
+     "duplicates": [],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      65
+     ],
+     "restored": false,
+     "logograms": [
+      {
+       "form": "I-NA",
+       "type": "akkadogram"
+      }
+     ]
+    },
+    {
+     "n": "23′",
+     "refId": "ILLU-WOH-1.II:23p",
+     "translit": "ḫi-ni-ik-ta nu {URU}ne-ri-ik-ka₄-az",
+     "text": "ḫi-ni-ik-ta nu {URU}ne-ri-ik-ka₄-az",
+     "i18n": {
+      "en": "he allotted(?), and from Nerik"
+     },
+     "glossaryRefs": [
+      "names-romanisation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "zaliyanu-and-rain-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The subject is not named; it is taken to be Mount Zaliyanu. 'Allotted' is not certain: TLHdig gives 'hand over', 'bow' and 'make wet' for the form. 'Rain' could also be the subject."
+     },
+     "textual_note": "The subject is not named; it is taken to be Mount Zaliyanu. 'Allotted' is one of several possible analyses of ḫinikta: TLHdig also gives 'hand over', 'bow' and 'make wet'. ḫi-ni-ik-ta: TLHdig ḫink- 'übergeben' 3SG.PST; ḫaink- 'sich verneigen' 3SG.PST; ḫinik- 'nässen' 3SG.PRS.MP. {URU}ne-ri-ik-ka₄-az ABL. nu 'and' after the 'when' clause. Editor, 2026-12-21 (rc2): ḫēuš can also be nominative singular (TLHdig).",
+     "cuneiform": "𒄭𒉌𒅅𒋫𒉡𒌷𒉈𒊑𒅅𒋡𒊍",
+     "witness_primary": "A ii 23′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 23′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 16",
+     "duplicates": [],
+     "broken": false,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      65,
+      66
+     ],
+     "restored": false
+    },
+    {
+     "n": "24′",
+     "refId": "ILLU-WOH-1.II:24p",
+     "translit": "[L]Ú˽{GIŠ}GIDRU {NINDA}ḫar-ši-⸢in⸣ pé-e-da-a-i",
+     "text": "[L]Ú˽{GIŠ}GIDRU {NINDA}ḫar-ši-⸢in⸣ pé-e-da-a-i",
+     "i18n": {
+      "en": "[the staff-bearer] brings a loaf of bread."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "zaliyanu-and-rain-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "The staff-bearer, literally 'man of the staff', is an official. The Hittite name of the bread is *ḫarši*."
+     },
+     "textual_note": "The staff-bearer (LÚ GIŠGIDRU, 'man of the staff') is an official. The bread is called ḫarši in Hittite. [L]Ú˽{GIŠ}GIDRU (TLHdig 'Stabträger'): first sign partly restored. {NINDA}ḫaršin (TLHdig 'Brotlaib' ACC.SG.C). pēdāi (TLHdig 'hinschaffen' 3SG.PRS), 'takes there, brings'.",
+     "cuneiform": "𒇽𒄑𒉺𒃻𒄯𒅆𒅔𒁉𒂊𒁕𒀀𒄿",
+     "witness_primary": "A ii 24′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 24′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 16",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      66
+     ],
+     "restored": true,
+     "restorations": [
+      "L"
+     ],
+     "logograms": [
+      {
+       "form": "L]Ú",
+       "type": "sumerogram"
+      },
+      {
+       "form": "GIDRU",
+       "type": "sumerogram"
+      }
+     ],
+     "ruling_after": "single",
+     "flags": [
+      "˽ = TLHdig's joining mark between two Akkadograms written as one unit; kept as given."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "p20",
+   "label": "§ 17, A ii 25′ – A ii 30′ — the request for rain, mostly lost",
+   "preceding_lacuna": null,
+   "editionParagraph": "§ 17",
+   "witness": "A",
+   "lines": [
+    {
+     "n": "25′",
+     "refId": "ILLU-WOH-1.II:25p",
+     "translit": "nu {ḪUR.SAG}za-[li-nu]-⸢ú ḫé⸣-i-ú-un ú-e-ek-ta",
+     "text": "nu {ḪUR.SAG}za-[li-nu]-⸢ú ḫé⸣-i-ú-un ú-e-ek-ta",
+     "i18n": {
+      "en": "And (from) Mount Za[liyanu] he requested rain,"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "names-romanisation-illuyanka",
+      "line-tense-and-word-order-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "variant-name-spellings-illuyanka",
+      "zaliyanu-and-rain-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'(From)' is supplied, because the mountain's name shows no case; 'Mount Zaliyanu requested rain' is also possible. The one who asks is not named and may be the staff-bearer. The name is written in a shorter form here, za-[li-nu]-ú."
+     },
+     "textual_note": "The mountain's name is partly restored and is written here in a shorter form, za-[li-nu]-ú; it is given as Zaliyanu throughout. The one who asks is not named; it may be the staff-bearer. {ḪUR.SAG}za-[li-nu]-⸢ú: no parse. ḫēun ACC.SG. wēkta (TLHdig 'wünschen' 3SG.PST), taken with two objects, the one asked and the thing asked for. Past tense, between presents, as written. Editor, 2026-12-21: English changed from “And Mount Za[liyanu] he asked for rain,”; one English word for wek- in both chapters; '(from)' supplied, since the name shows no case. Editor, 2026-12-21 (rc2): against '(from)': the ending -nu-ú is that of the subject in ii 21′, and in column III the persons asked are in the dative (-šmaš, iii 11′, 13′).",
+     "cuneiform": "𒉡𒄯𒊕𒍝𒇷𒉡𒌑𒃶𒄿𒌑𒌦𒌑𒂊𒅅𒋫",
+     "witness_primary": "A ii 25′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 25′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 17",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      67
+     ],
+     "restored": true,
+     "restorations": [
+      "li-nu"
+     ]
+    },
+    {
+     "n": "26′",
+     "refId": "ILLU-WOH-1.II:26p",
+     "translit": "na-an-ši ⸢{NINDA}⸣[ḫar-ši-in(?)] x pé-e-da-i",
+     "text": "na-an-ši ⸢{NINDA}⸣[ḫar-ši-in(?)] x pé-e-da-i",
+     "i18n": {
+      "en": "and it to him, [the loaf of bread](?), … he brings."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "line-tense-and-word-order-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "zaliyanu-and-rain-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'It' is the loaf of bread. 'Him' is not named; it may be the mountain."
+     },
+     "textual_note": "n=an=ši (TLHdig 'and it … to him'). ⸢{NINDA}⸣[ḫar-ši-in(?)] restored with (?). x: an unread sign. pēdai 3SG.PRS.",
+     "cuneiform": "𒈾𒀭𒅆𒃻𒄯𒅆𒅔▒𒁉𒂊𒁕𒄿",
+     "witness_primary": "A ii 26′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 26′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 17",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      68
+     ],
+     "restored": true,
+     "restorations": [
+      "ḫar-ši-in(?)"
+     ]
+    },
+    {
+     "n": "27′",
+     "refId": "ILLU-WOH-1.II:27p",
+     "translit": "na-aš-ša-[an ...]x da-a-i",
+     "text": "na-aš-ša-[an ...]x da-a-i",
+     "i18n": {
+      "en": "And them(?) […]… he sets(?)."
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "line-tense-and-word-order-illuyanka",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka",
+      "zaliyanu-and-rain-vocabulary-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'Them' could also be 'he' or 'it', and 'sets' could be 'takes'."
+     },
+     "textual_note": "na-aš-ša-[an]: TLHdig n=aš=ššan ('and them', or 'and he') or n=an=ššan ('and it'); the restored sign carries no English. x unread. da-a-i: TLHdig dai- 'setzen' or dā- 'nehmen' 3SG.PRS. Editor, 2026-12-21 (rc2): English changed; the loss before the unread sign is now marked in the source file.",
+     "cuneiform": "𒈾𒀸𒊭𒀭▒𒁕𒀀𒄿",
+     "witness_primary": "A ii 27′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 27′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 17",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      69
+     ],
+     "restored": true,
+     "restorations": [
+      "an ..."
+     ]
+    },
+    {
+     "n": "28′",
+     "refId": "ILLU-WOH-1.II:28p",
+     "translit": "[n]a-an š[i(?)- ...]-⸢a(?)⸣-na-i",
+     "text": "[n]a-an š[i(?)- ...]-⸢a(?)⸣-na-i",
+     "i18n": {
+      "en": "[And] it *š[i](?)*-[…]-*a(?)-na-i*"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Only the first signs and the end of a word remain; it has not been identified."
+     },
+     "textual_note": "[n]a-an 'and it/him': first sign partly restored. A word-beginning (restored with doubt) and the end of a word; no parse; printed as written. Editor, 2026-12-21 (rc2): English changed; the loss inside the word is now marked in the source file; the preserved end is in italics like the beginning.",
+     "cuneiform": "𒈾𒀭𒅆𒀀𒈾𒄿",
+     "witness_primary": "A ii 28′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 28′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 17",
+     "duplicates": [],
+     "broken": true,
+     "damaged": true,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      70
+     ],
+     "restored": true,
+     "restorations": [
+      "n",
+      "i(?)- ..."
+     ]
+    },
+    {
+     "n": "29′",
+     "refId": "ILLU-WOH-1.II:29p",
+     "translit": "[n]a-aš a[n- ... -z]i(?)",
+     "text": "[n]a-aš a[n- ... -z]i(?)",
+     "i18n": {
+      "en": "[And] he(?) *a[n]*-[…]-*[z]i(?)*"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "'He' could also be 'them'. Only the first and last signs of the verb remain."
+     },
+     "textual_note": "[n]a-aš 'and he', or 'and them'. The verb is lost but for its first and last signs. Editor, 2026-12-21 (rc2): English changed; the loss inside the word is now marked in the source file; the preserved end is in italics like the beginning.",
+     "cuneiform": "𒈾𒀸𒀭𒍣",
+     "witness_primary": "A ii 29′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 29′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 17",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      71
+     ],
+     "restored": true,
+     "restorations": [
+      "n",
+      "n- ... -z"
+     ]
+    },
+    {
+     "n": "30′",
+     "refId": "ILLU-WOH-1.II:30p",
+     "translit": "[…]x x[...]",
+     "text": "[…]x x[...]",
+     "i18n": {
+      "en": "[…]… …[…]"
+     },
+     "glossaryRefs": [
+      "restoration-notation-illuyanka",
+      "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
+      "cruxes-kept-visible-illuyanka",
+      "lexical-basis-pending-hittitologist-review-illuyanka"
+     ],
+     "commentary": "",
+     "notes": {
+      "official": "Column II of copy A breaks off here. TLHdig counts about 40 lines lost in every copy before the text resumes in column III (chapter 2)."
+     },
+     "textual_note": "Column II of copy A breaks off here. TLHdig counts about 40 lines lost in every copy before the text resumes in column III (chapter 2). Two unread signs.",
+     "cuneiform": "▒▒▒▒▒▒",
+     "witness_primary": "A ii 30′ (KBo 3.7)",
+     "tlhdigLabel": "Vs. II 30′",
+     "attestation_line": "primary",
+     "editionParagraph": "§ 17",
+     "duplicates": [],
+     "broken": true,
+     "damaged": false,
+     "editionLines": [],
+     "tlhdigClauseIds": [
+      72
+     ],
+     "restored": false,
+     "flags": [
+      "TLHdig gap note after this line: 'Vs. II bricht ab'.",
+      "TLHdig gap note after this line: 'Etwa 40 Zeilen fehlen zwischen Exemplar A Vs. II und Expl. D Rs. III'."
+     ]
+    }
+   ]
+  }
+ ],
+ "editorial_questions": []
+}
