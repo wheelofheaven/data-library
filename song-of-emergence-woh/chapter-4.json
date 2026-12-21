@@ -6,7 +6,7 @@
   "title": "Song of Emergence, Column IV — the months counted, the earth bore two children, and the scribe's colophon",
   "translation": {
     "track": "translation",
-    "version": "1.0.1",
+    "version": "1.0.2",
     "status": "stable",
     "sourceText": "Song of Emergence (Kingship in Heaven), CTH 344, tablet A (KBo 52.10+ = KUB 33.120+), reverse column IV with the scribe's colophon, 35 lines on up to three joined pieces (KUB 33.119, CHDS 6.157, KUB 33.120, KBo 52.10, KUB 48.97), plus tablet B (KUB 36.1) left column, 4 line remnants; TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent); see source-hit-4.json",
     "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 344); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
@@ -625,6 +625,11 @@
         "version": "1.0.1",
         "date": "2026-12-21",
         "note": "Marks for lost text restored in the transliteration (a parser fault had dropped TLHdig's mark for further lost text) and shown as […] in the English; notes that called lost words 'not written' corrected; stray '?°?' in the cuneiform replaced. No reading changed. Checked against the edition's pages; two independent reviews; approved by the founder 2026-12-21."
+      },
+      {
+        "version": "1.0.2",
+        "date": "2026-12-21",
+        "note": "Empty bracket of TLHdig (a damaged edge, no text marked as lost) shown as [ ] in the transliteration and no longer as […] in the English: EMRG-WOH-IV:35p. No reading changed. Approved by the founder 2026-12-21."
       }
     ]
   },
@@ -2383,11 +2388,11 @@
         {
           "n": "35′",
           "refId": "EMRG-WOH-IV:35p",
-          "translit": "PA-NI {m}LÚ IŠ-ṬUR [...]",
-          "text": "PA-NI {m}LÚ IŠ-ṬUR [...]",
+          "translit": "PA-NI {m}LÚ IŠ-ṬUR [ ]",
+          "text": "PA-NI {m}LÚ IŠ-ṬUR [ ]",
           "cuneiform": "𒉺𒉌𒁹𒇽𒅖𒄙",
           "i18n": {
-            "en": "wrote it before Ziti. […]"
+            "en": "wrote it before Ziti."
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -2399,9 +2404,9 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "PANI {m}LÚ 'before Ziti' (PANI 'before, in the presence of', as at ii 39; LÚ read Ziti by TLHdig, as in iv 32′). IŠṬUR 'wrote' (Akkadian *šaṭāru* 'write', TLHdig 3rd singular past). The Akkadogram is in the 3rd person although the subject is 'I' (iv 34′); the English needs no mark for this. 'It' comes from *n=at* in iv 34′.\n\n*Tablet.* After IŠ-ṬUR the line is broken, and it is not known whether more was written. TLHdig labels this line only by KUB 33.120's own number (iv 26′) and notes 'Ende Rs. IV' (end of reverse column IV) after it; its column number 35′ is derived (see the flag)."
+            "official": "PANI {m}LÚ 'before Ziti' (PANI 'before, in the presence of', as at ii 39; LÚ read Ziti by TLHdig, as in iv 32′). IŠṬUR 'wrote' (Akkadian *šaṭāru* 'write', TLHdig 3rd singular past). The Akkadogram is in the 3rd person although the subject is 'I' (iv 34′); the English needs no mark for this. 'It' comes from *n=at* in iv 34′.\n\n*Tablet.* After IŠ-ṬUR the edge is damaged; the edition marks no lost text there. TLHdig labels this line only by KUB 33.120's own number (iv 26′) and notes 'Ende Rs. IV' (end of reverse column IV) after it; its column number 35′ is derived (see the flag)."
           },
-          "textual_note": "PA-NI {m}LÚ: 'before Ziti' (TLHdig mrp LÚ= 'Ziti', D/L with PANI 'vor'). IŠ-ṬUR: 'wrote' (TLHdig mrp ŠAṬĀRU 'schreiben' 3SG.PST); 'it' from iv 34′ n=at. [...]. TLHdig: 'Ende Rs. IV'; a clause marker (nr 297) follows the paragraph ruling with no text.",
+          "textual_note": "PA-NI {m}LÚ: 'before Ziti' (TLHdig mrp LÚ= 'Ziti', D/L with PANI 'vor'). IŠ-ṬUR: 'wrote' (TLHdig mrp ŠAṬĀRU 'schreiben' 3SG.PST); 'it' from iv 34′ n=at. [ ]. TLHdig: 'Ende Rs. IV'; a clause marker (nr 297) follows the paragraph ruling with no text.",
           "witness_primary": "A iv 35′ = KUB 33.120 iv 26′",
           "tlhdigLabel": "{€1} Rs. IV 26′",
           "attestation_line": "primary",

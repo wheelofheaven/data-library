@@ -1,10 +1,12 @@
 # Telipinu (CTH 324.1) — sign-off package
 
-- **Chapters:** chapter-1.json (columns I–II, 105 lines, 24 segments) and chapter-2.json (columns III–IV, 79 lines, 17 segments); awaiting-human, 1.0.0-rc2; overlay 1.0.1 (32 entries: 12 direct, 20 inferred, 0 speculative).
+- **Chapters:** chapter-1.json (columns I–II, 105 lines, 24 segments) and chapter-2.json (columns III–IV, 79 lines, 17 segments); signed off 2026-12-21, 1.0.0; overlay 1.0.1 (32 entries: 12 direct, 20 inferred, 0 speculative).
 - **Source:** source-hit-1/2.json, TLHdig Beta 0.4 (CC BY 4.0). Copy A (KUB 17.10 + KBo 55.8) 176 lines; copy B 8 lines where A is lost. Checked against the raw XML (184 lines, 0 differences) and, for brackets and loss marks, against the edition's pages (181 lines by script, 3 by eye).
 - **Pipeline:** two Translators (109 questions) → Editor → Reviewer A (170 approve, 12 revise, 2 flag) and B (153, 25, 6) → revision pass: 69 changes proposed; 65 applied, 2 of B's on lines where A's wording was taken, 2 of A's not applied because they rest on memory alone (scent as a sense of *waršula-*, 1.II:7p; *tūmantiyaš*, 2.IV:33). English changed on 21 lines, one of them (1.I:16p) by our own source check. No lens leakage; nothing filled from the other versions.
 
 ## Items requiring decision
+
+**Decided 2026-12-21: all four as recommended.**
 
 1. **F1, 2.IV:28, *kurša-*.** Recommended: "a sheepskin bag(?)", with "fleece" in the note. Alternative: "a sheep's fleece" (TLHdig's word list), with "bag" in the note.
 2. **F2, 2.IV:13, {d}UTU of the earth.** Recommended: "the Sun-goddess of the earth", here only. Alternative: "the Sun-god of the earth", as elsewhere in the text.
