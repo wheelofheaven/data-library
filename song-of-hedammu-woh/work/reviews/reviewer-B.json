@@ -1,0 +1,598 @@
+{
+  "reviewer": "claude-opus-5-5 acting as woh-reviewer (Reviewer B: brackets, copies, readability)",
+  "reviewedAt": "2026-12-21",
+  "verdicts": {
+    "approve": 356,
+    "revise": 50,
+    "flag-for-human": 4
+  },
+  "lineVerdicts": {
+    "revise": [
+      "HEDA-WOH-1.26A.III:4p",
+      "HEDA-WOH-1.26A.III:8p",
+      "HEDA-WOH-1.27A:17p",
+      "HEDA-WOH-1.27A:7p",
+      "HEDA-WOH-1.6A:1p",
+      "HEDA-WOH-1.6A:2p",
+      "HEDA-WOH-1.6B.I:15",
+      "HEDA-WOH-1.6B.I:2",
+      "HEDA-WOH-1.6B.I:4",
+      "HEDA-WOH-1.6B.I:9",
+      "HEDA-WOH-2.1B.I:16p",
+      "HEDA-WOH-2.1B.I:7p",
+      "HEDA-WOH-2.2A:10p",
+      "HEDA-WOH-2.2A:11p",
+      "HEDA-WOH-2.2A:6p",
+      "HEDA-WOH-2.5A:6p",
+      "HEDA-WOH-2.5A:9p",
+      "HEDA-WOH-3.1A.II:2p",
+      "HEDA-WOH-3.1A.II:3p",
+      "HEDA-WOH-3.1A.II:5p",
+      "HEDA-WOH-3.1B.II:3p",
+      "HEDA-WOH-3.1D.II:15",
+      "HEDA-WOH-3.1D.II:2",
+      "HEDA-WOH-3.1D.II:3",
+      "HEDA-WOH-3.1D.III:2p",
+      "HEDA-WOH-3.1D.III:5p",
+      "HEDA-WOH-3.1F.II:2p",
+      "HEDA-WOH-3.1F.II:5p",
+      "HEDA-WOH-3.1F.II:7p",
+      "HEDA-WOH-3.20A:10p",
+      "HEDA-WOH-3.20A:8p",
+      "HEDA-WOH-3.20A:9p",
+      "HEDA-WOH-4.12A.III:12p",
+      "HEDA-WOH-4.12A.III:3p",
+      "HEDA-WOH-4.16A:3p",
+      "HEDA-WOH-4.16A:4p",
+      "HEDA-WOH-4.4A.IV:11p",
+      "HEDA-WOH-4.4A.IV:19p",
+      "HEDA-WOH-4.4A.IV:21p",
+      "HEDA-WOH-4.4A.IV:24p",
+      "HEDA-WOH-4.4A.IV:26p",
+      "HEDA-WOH-4.4A.IV:27p",
+      "HEDA-WOH-4.4A.IV:6p",
+      "HEDA-WOH-4.8B.II:2p",
+      "HEDA-WOH-4.9A:11p",
+      "HEDA-WOH-4.9A:12p",
+      "HEDA-WOH-4.9A:13p",
+      "HEDA-WOH-4.9A:14p",
+      "HEDA-WOH-4.9A:3p",
+      "HEDA-WOH-4.9A:9p"
+    ],
+    "flag-for-human": [
+      "HEDA-WOH-1.26A.II:7p",
+      "HEDA-WOH-3.1A.II:6p",
+      "HEDA-WOH-4.4A.IV:7p",
+      "HEDA-WOH-4.4A.IV:8p"
+    ],
+    "approve": "all other lines"
+  },
+  "proposals": [
+    {
+      "refId": "HEDA-WOH-1.6B.IV:1pp (segment colophon, preceding_lacuna.i18n.en and .text)",
+      "field": "label",
+      "current": "[An unknown number of lines is lost.]",
+      "proposed": "[About three lines are lost.]",
+      "reason": "Contradiction: the note one line above (6 B iv 8′) says about three lines are lost, and its textual note quotes the edition ('Lücke von etwa 3 Zeilen'). The gap text says the number is unknown. If the source file must stay untouched, correct it in the chapter only.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-3.1A.II:1p (segment kumarbi-and-the-sea-feast, preceding_lacuna.i18n.en)",
+      "field": "label",
+      "current": "[About seven lines, the Sea’s way to Kumarbi and the feast, are not given here.]",
+      "proposed": "[About seven lines, the Sea’s way to Kumarbi and the feast, are not given here: the tablet that has them is not in the open source.]",
+      "reason": "The source file gives the reason; the reader is not told it and may think the lines were cut or lost.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.8B.III:1p (segment hedammu-sees-ishtar, preceding_lacuna.i18n.en)",
+      "field": "label",
+      "current": "[An unknown number of lines is lost.]",
+      "proposed": "[An unknown number of lines is lost; five broken lines are not given here, because the tablet that has them is not in the open source.]",
+      "reason": "The source file says five broken lines exist on copy 8 A. 'Lost' alone is not true of them.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.11A.II:1p (segment i-will-eat-you, preceding_lacuna.i18n.en)",
+      "field": "label",
+      "current": "[The rest of the meeting of Ishtar and Hedammu, about 22 lines, is not given here.]",
+      "proposed": "[The rest of the meeting of Ishtar and Hedammu, about 22 lines, is not given here: the tablet that has it is not in the open source.]",
+      "reason": "As for the feast in chapter 3: say why it is missing.",
+      "severity": "should"
+    },
+    {
+      "refId": "chapter 1 title",
+      "field": "label",
+      "current": "Song of Hedammu 1 — Kumarbi's orders and the pact with the Sea",
+      "proposed": "Song of Hedammu 1 — Kumarbi's orders and the Sea's daughter",
+      "reason": "No pact is preserved. The Sea invites Kumarbi to his house and names his daughter; the verbs are lost.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-1.6B.I:1 (segment the-sea-promises)",
+      "field": "label",
+      "current": "No. 6, B i 1 – B i 15 — The Sea offers his daughter to Kumarbi",
+      "proposed": "No. 6, B i 1 – B i 15 — The Sea tells Kumarbi of his daughter",
+      "reason": "The verb that goes with the daughter is lost in line 6 and again in line 8, so 'offers' is a guess in a title.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-2.1B.I:15p (segment ishtar-sees-hedammu)",
+      "field": "label",
+      "current": "No. 1, B i 15′ – B i 27′ — Ishtar goes to the sea",
+      "proposed": "No. 1, B i 15′ – B i 27′ — Ishtar, the sea and Hedammu",
+      "reason": "The verb in B i 23′ is lost and the note says so; 'goes' is not preserved.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-1.6B.I:15",
+      "field": "i18n.en",
+      "current": "And on the seventh day the Sea kept looking out for [Kumarbi].",
+      "proposed": "And on the seventh day the [Sea] kept looking out for [Kumarbi].",
+      "reason": "The last sign of the Hittite word is wholly restored (a-ru-na-[aš). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Piece 26 A iii 11′ already has \"the great [Sea]\".",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-2.1B.I:7p",
+      "field": "i18n.en",
+      "current": "[…] and drinks nothing.",
+      "proposed": "[…] and does not drink [anything].",
+      "reason": "The last sign of the Hittite word is wholly restored (ku-it-[ki]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Only the negation and kuit- are preserved.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-3.1A.II:5p",
+      "field": "i18n.en",
+      "current": "[But throw] the bolts! […]",
+      "proposed": "[But throw the bolts]! […]",
+      "reason": "The last sign of the Hittite word is wholly restored (za-ak-k[i-uš-ma). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. The full word stands on copy H.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-3.1A.II:5p",
+      "field": "notes.official",
+      "current": "To throw the bolts is to lock the door.",
+      "proposed": "To throw the bolts is to lock the door. Copy H has the word 'bolts' complete and the beginning of 'throw'.",
+      "reason": "Names the copy that carries the bracketed words, as the brief asks.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1D.II:15",
+      "field": "i18n.en",
+      "current": "[…]… you keep putting the understanding of all(?) behind(?) […]",
+      "proposed": "[…]… you keep putting the understanding [of all(?)] behind(?) […]",
+      "reason": "The last sign of the Hittite word is wholly restored (ḫu-u-ma-an-ta-[aš]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Copy C has the ending.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-3.1D.III:2p",
+      "field": "i18n.en",
+      "current": "[…] …-zi. But for us the heats(?) of the Storm-god and of Ishtar",
+      "proposed": "[…] …-zi. But for us the [heats(?)] of the Storm-god and of Ishtar",
+      "reason": "The last sign of the Hittite word is wholly restored (wa-an-ti-m[u-uš]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-3.1B.II:3p",
+      "field": "i18n.en",
+      "current": "forth […]",
+      "proposed": "[forth] […]",
+      "reason": "The last sign of the Hittite word is wholly restored (pa-ra-[a). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Compare le-[e 'must not' at 1 F iii 6′, which is bracketed.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-3.20A:9p",
+      "field": "i18n.en",
+      "current": "set off up. Kumarbi […]",
+      "proposed": "set off [up]. Kumarbi […]",
+      "reason": "[š]a-ra-a: the first sign is broken. The same word with the same break is bracketed at 1 B i 9′ ('[up] to Ellil').",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.8B.II:2p",
+      "field": "i18n.en",
+      "current": "[…] …-[t]a we go",
+      "proposed": "[…] …-[t]a [we go]",
+      "reason": "The last sign of the Hittite word is wholly restored (pa-a-u-e-[ni]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. The restored sign carries the 'we'.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:11p",
+      "field": "i18n.en",
+      "current": "[But love] […] run after [her] like puppies.",
+      "proposed": "[But love] […] [run] after [her] like puppies.",
+      "reason": "The last sign of the Hittite word is wholly restored (ḫu-wa-ia-an-d[a-ri]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Copy B has the ending.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:11p",
+      "field": "notes.official",
+      "current": "'But love' and 'her' come from copy B. The verb is plural, so a second subject beside 'love' is probably lost.",
+      "proposed": "'But love', 'her' and the end of 'run' come from copy B. The verb is plural, so a second subject beside 'love' is probably lost.",
+      "reason": "Follows from the bracket.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.12A.III:3p",
+      "field": "i18n.en",
+      "current": "[…] …-[a]n eternal(?)",
+      "proposed": "[…] …-[a]n [eternal(?)]",
+      "reason": "The last sign of the Hittite word is wholly restored (uk-tu-u-[ri]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.12A.III:12p",
+      "field": "i18n.en",
+      "current": "[…] did not make (it) [likewise].",
+      "proposed": "[…] did not [do] (it) [likewise].",
+      "reason": "The last sign of the Hittite word is wholly restored (i-e-[er]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Also: iya- is 'make' or 'do'; with 'likewise' and no object, English needs 'do'.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.16A:4p",
+      "field": "i18n.en",
+      "current": "[…] springs",
+      "proposed": "[…] [springs]",
+      "reason": "The last sign of the Hittite word is wholly restored (wa-at-ku-uz-[zi]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.16A:3p",
+      "field": "i18n.en",
+      "current": "[…] ten thousand(?) does not release [(…)]",
+      "proposed": "[…] does not release ten thousand(?) [(…)]",
+      "reason": "As it stands, 'ten thousand(?)' is the subject of a singular verb. The number stands where Hittite puts an object, before the verb; the subject is lost. The note keeps the doubt.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:11p",
+      "field": "i18n.en",
+      "current": "[…] began to speak [to Hedammu]: “Come up again! […] [From the mighty] waters",
+      "proposed": "[… Ishtar] began to speak [to Hedammu]: “[Come] up again! […] [And from the mighty] waters",
+      "reason": "The last sign of the Hittite word is wholly restored (e-[ḫu]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Copy B has the end of e-[ḫ]u, and also nu-kán 'and' before 'from the mighty'. Ishtar's name: copy B preserves its last sign, the edition restores the rest, and other words are taken from copies on the same evidence (1 E iii 7″ 'saw', 1 H 5′ pušpušiš).",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:11p",
+      "field": "notes.official",
+      "current": "'To Hedammu' and 'from the mighty' come from copy B. The speaker is Ishtar: copy B has the end of her name.",
+      "proposed": "'To Hedammu', the end of 'come' and 'and from the mighty' come from copy B. Copy B also has the last sign of the speaker's name, which the edition restores as Ishtar.",
+      "reason": "Follows from the line above and states what copy B really has.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:19p",
+      "field": "i18n.en",
+      "current": "[…] …-[k]án heaped up(?) heaps of heads.",
+      "proposed": "[…] …-[k]án [heaped up](?) heaps of heads.",
+      "reason": "[ḫ]ar-pí-ia-a[t(?)]: the first sign is broken and the (?) of the edition is on the restored ending, so the bracket is needed and (?) stands outside it.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:21p",
+      "field": "i18n.en",
+      "current": "[…] arrived beside [Hedam]mu. And before him(?) goes Ishtar of Nineveh […]",
+      "proposed": "[…] arrived beside [Hedam]mu. And before him(?) goes Ishtar [of] Ninev[eh] […]",
+      "reason": "The last sign of the Hittite word is wholly restored (ne-nu-w[a-aš). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets. Same form as 5 A 2′ and 7′ in chapter 2, where the genitive is bracketed.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:24p",
+      "field": "i18n.en",
+      "current": "[…]…-ša-an-zi. And Hedammu, the strong, came down from the throne, from the sea, [(…)]",
+      "proposed": "[…]…-ša-an-zi. And Hedammu, the [strong], came down from the throne, from the sea, [(…)]",
+      "reason": "The last sign of the Hittite word is wholly restored (tar-ḫu-i-l[i-iš]). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:26p",
+      "field": "i18n.en",
+      "current": "[Hedamm]u to Ishtar […] [began]: “Young woman, if love for you [(…)]",
+      "proposed": "[Hedamm]u to Ishtar […] [began]: “Young woman, if [love] for you [(…)]",
+      "reason": "The last sign of the Hittite word is wholly restored (a-aš-ši-i[a-tar). By restoration-notation-hedammu, and the practice of Ullikummi (1C.II:20, II:29), the English word goes in brackets.",
+      "severity": "must"
+    },
+    {
+      "refId": "HEDA-WOH-1.6A:1p",
+      "field": "i18n.en",
+      "current": "[…]… [away] […]",
+      "proposed": "[…]… away […]",
+      "reason": "ar-ḫ[a: every sign is at least partly preserved. 20 A 2′ has the same signs and prints 'away' without brackets.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-2.2A:11p",
+      "field": "i18n.en",
+      "current": "[…] [they keep giving]; but the kid and the lamb which",
+      "proposed": "[…] they [keep giving]; but the kid and the lamb which",
+      "reason": "pé]-eš-kán-zi: only the first sign is restored and the ending is on the tablet, so 'they' stands outside the bracket (Ullikummi 1C.II:28, founder ruling F8 of 2026-12-20).",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-1.27A:17p",
+      "field": "i18n.en",
+      "current": "“When [you sent](?) me, and [I carried out] everything […]",
+      "proposed": "“When [you sent(?)] me, and [I carried out] everything […]",
+      "reason": "The edition has no (?) on this restoration. The doubt is about the meaning (the textual note says so), and by the book's own notation it belongs inside the bracket.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-1.27A:7p",
+      "field": "i18n.en",
+      "current": "[…] …-[e]r(?) [forth … … (…)] but(?) *azupankuš*(?) with [wooden] […]",
+      "proposed": "[…] …-[e]r(?) [forth … … (…) but](?) *azupankuš*(?) with [wooden] […]",
+      "reason": "-m]a(?) is itself broken and doubtful; 'but(?)' now stands outside the bracket as if it were preserved.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-1.26A.III:8p",
+      "field": "i18n.en",
+      "current": "[…] [and] they shall shut them.",
+      "proposed": "[…] [and] let them shut them.",
+      "reason": "ištappandu is the same imperative form as 'let them deck' (5 A 3′) and as 'let them set / bring / call' throughout Ullikummi. 'They shall' occurs nowhere else.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-2.5A:6p",
+      "field": "i18n.en",
+      "current": "[…] decked, and she did not [reach] out. […]",
+      "proposed": "[…] decked, and she did not [reach] forth. […]",
+      "reason": "Same formula, same words, as Ullikummi 1.IV:53 'he did not [reach] forth'. The chair and the lip lines already agree.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1A.II:3p",
+      "field": "i18n.en",
+      "current": "Kumarb[i] [began to speak]: “[(Hold your) ear forth to the words] […]",
+      "proposed": "Kumarb[i] [began to speak]: “[(Hold your) ear inclined forth for me to the words] […]",
+      "reason": "Copy H has nu-mu 'for me' and the beginning of lagān 'inclined'; both are left out. Ullikummi 1.III:39 has the same formula: 'to the words hold (your) ear inclined [forth] for me'.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1F.II:2p",
+      "field": "i18n.en",
+      "current": "[…] through the earth, below, […]",
+      "proposed": "[…] through the earth below, […]",
+      "reason": "'Through the earth, below' reads as two directions that conflict with 'come up' and 'up'. Without the comma, 'through the earth below' is natural English and still renders both words. Change all three lines and the glossary together.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1F.II:5p",
+      "field": "i18n.en",
+      "current": "[…] [through the earth], below, come up!",
+      "proposed": "[…] [through the earth] below, come up!",
+      "reason": "'Through the earth, below' reads as two directions that conflict with 'come up' and 'up'. Without the comma, 'through the earth below' is natural English and still renders both words. Change all three lines and the glossary together.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1F.II:7p",
+      "field": "i18n.en",
+      "current": "[…] [And he], by the river, through the earth, below, away",
+      "proposed": "[…] [And he], by the river, through the earth below, away",
+      "reason": "'Through the earth, below' reads as two directions that conflict with 'come up' and 'up'. Without the comma, 'through the earth below' is natural English and still renders both words. Change all three lines and the glossary together.",
+      "severity": "should"
+    },
+    {
+      "refId": "journey-to-the-sea-and-message-hedammu (wohChoice)",
+      "field": "glossary",
+      "current": "The ablatives are the way: 'by the river, through the earth, below'. uttar liliwan 'the matter (is) urgent'; zakki- 'bolt'; ḫaluka- 'message'; 'the dark earth'; ḫalzeššai 'calls'.",
+      "proposed": "The ablatives are the way: 'by the river, through the earth below'. uttar liliwan 'the matter (is) urgent'; zakki- 'bolt'; ḫaluka- 'message'; 'the dark earth'; ḫalzeššai 'calls'.",
+      "reason": "'Through the earth, below' reads as two directions that conflict with 'come up' and 'up'. Without the comma, 'through the earth below' is natural English and still renders both words. Change all three lines and the glossary together.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-2.2A:6p",
+      "field": "i18n.en",
+      "current": "[…] they keep raising [against].",
+      "proposed": "[… against], they keep raising.",
+      "reason": "'They keep raising [against].' does not read as English. The one loss of the line stands before 'against' and holds what he is raised against; this order shows it, and joins 'But Hedammu' in the line before.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:6p",
+      "field": "i18n.en",
+      "current": "[…] [and love], *šaḫi* and [*parnulli*], in the mighty waters",
+      "proposed": "[… *malaet*, and love], *šaḫi* and [*parnulli*], in the mighty waters",
+      "reason": "Copy B 3 preserves the verb of the 'when' clause, ma-la-a-et, just before 'and love'. It is mentioned only in the textual note of iv 5′, so the reader sees a sentence without its verb.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:6p",
+      "field": "notes.official",
+      "current": "Ishtar puts a love charm into the water. *Šaḫi* and *parnulli* are fragrant plants or woods burned as incense. 'And' before 'love' comes from copy B.",
+      "proposed": "Ishtar puts a love charm into the water. *Šaḫi* and *parnulli* are fragrant plants or woods burned as incense. 'And' and the verb *malaet* before it, which tells what Ishtar did, come from copy B; its meaning is not certain, perhaps 'approved'.",
+      "reason": "Goes with the line above. Reviewer A should confirm the sense from the grammar.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:14p",
+      "field": "i18n.en",
+      "current": "[…] [with the *arkammi* … strike](?)! But on the [left](?) strike the tambourine(?)! […] [to kingship]",
+      "proposed": "[…] [with the *arkammi* …] [strike](?)! But on the [left] strike the tambourine(?)! […] [to kingship]",
+      "reason": "(?) belongs only to 'strike' (wa(?)-a]l-aḫ-tén); arkammi-i[t] is certain. 'Left' is clear on copy C (GÙB-la-az-m[a]), so its (?) can go.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:14p",
+      "field": "notes.official",
+      "current": "The words about the *arkammi*, a musical instrument, and 'to kingship' come from copy C.",
+      "proposed": "The words about the *arkammi*, a musical instrument, and 'to kingship' come from copy C, which also has 'left' clearly.",
+      "reason": "Follows from the line above.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:9p",
+      "field": "i18n.en",
+      "current": "[…] went [in] [to wash], and she washed herself.",
+      "proposed": "[…] went [in to wash], and she washed herself.",
+      "reason": "Two brackets side by side for one phrase of copy B.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-1.6B.I:4",
+      "field": "i18n.en",
+      "current": "(began) [to speak] [the words] back to Kumarbi […]:",
+      "proposed": "(began) [to speak the words] back to Kumarbi […]:",
+      "reason": "Two brackets side by side; one reads better and marks the same words.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-3.20A:10p",
+      "field": "notes.official",
+      "current": "Who set his foot up, and on what, is not preserved.",
+      "proposed": "Who set his foot up, and on what, is not preserved. In copies B and C the name of a city follows the Storm-god; the edition restores it as Kummiya.",
+      "reason": "Copies B 8′ and C 9′ go on with {URU}[kum-mi-ia-aš; the reader is not told.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-3.1D.II:3",
+      "field": "notes.official",
+      "current": "The words can also be a plain statement, 'they do not give offerings'. The question is chosen because the next line warns that offerings will stop. Copy C has 'to' before 'the gods'.",
+      "proposed": "The words can also be a plain statement, 'they do not give offerings'. The question is chosen because the next line warns that offerings will stop. Copy C has 'to' before 'the gods' and the verb translated 'burn'; it also has the end of the word that the edition restores as 'humankind'.",
+      "reason": "'Burn' rests on copy C 11′, and the subject that the English lacks is on C 10′ in part.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-1.6B.I:2",
+      "field": "notes.official",
+      "current": "Perhaps a footstool, as in other meal scenes of these songs; only the sign for a wooden object is left. Copy A has a different, broken beginning.",
+      "proposed": "Perhaps a footstool; only the sign for a wooden object is left. The verb is lost; copy A has its last sign.",
+      "reason": "Copy A 7′ ([...]-at nu-kán a-ru-ni) begins with the end of this clause, not with another beginning of the line. 'As in other meal scenes of these songs' is not borne out: no such line stands in Ullikummi or Emergence.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-1.6A:2p",
+      "field": "notes.official",
+      "current": "Several people did the eating; who they are and who was eaten is not preserved. 'Him' can also be 'her' or 'it', and the reading of the verb is doubtful.",
+      "proposed": "A small word in the Hittite marks this as quoted speech. Several people did the eating; who they are and who was eaten is not preserved. 'Him' can also be 'her' or 'it', and the reading of the verb is doubtful.",
+      "reason": "-w]a-ra-an is the mark of speech. Elsewhere (1 F ii 4′, piece 25) the reader is told so; here only the textual note says it.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1D.II:2",
+      "field": "notes.official",
+      "current": "Ea is speaking to the gods; 'you' is plural. The word for 'humankind' is the ordinary word for a human being.",
+      "proposed": "The speaker's name is lost at the end of the line before; it is most probably Ea, who speaks to the gods. 'You' is plural. The word for 'humankind' is the ordinary word for a human being.",
+      "reason": "Line ii 1 ends with {d}x[...], the name of whoever 'began to speak'. The note states as fact what is an inference.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1A.II:2p",
+      "field": "notes.official",
+      "current": "The feast for the Sea is still going on.",
+      "proposed": "Only the first sign of the verb is preserved; the edition restores the rest. It probably belongs to the feast for the Sea.",
+      "reason": "'The feast for the Sea is still going on' is stated as fact, but it rests on a restored verb and on a tablet not given here.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.1D.III:5p",
+      "field": "notes.official",
+      "current": "The speakers describe their fear in three comparisons.",
+      "proposed": "The speakers describe their fear: their knees tremble and their head turns. Another comparison, with a young goat, follows.",
+      "reason": "'Three comparisons' is not true of what is preserved: only the head and the kid are compared with something.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:3p",
+      "field": "notes.official",
+      "current": "The scribe left out a sign in Hedammu's name. The speaker is probably Ishtar.",
+      "proposed": "The scribe left out a sign in Hedammu's name. Who is speaking is not preserved.",
+      "reason": "The note on 7′ says that the one who finished speaking may be another person, because 'But Ishtar' follows. The two notes contradict each other.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-2.2A:10p",
+      "field": "notes.official",
+      "current": "The list of Hedammu's food begins; 'him' must be Hedammu. The numbers are the tablet's.",
+      "proposed": "The list of Hedammu's food begins; 'him' must be Hedammu.",
+      "reason": "Says nothing to a general reader.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-2.1B.I:16p",
+      "field": "notes.official",
+      "current": "",
+      "proposed": "The verb means 'make' or 'do'; what it means together with 'away' is not clear here.",
+      "reason": "'Makes [away(?)]' is not English and has no note.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-1.6B.I:9",
+      "field": "notes.official",
+      "current": "",
+      "proposed": "As in the other songs of Kumarbi, 'and' stands where English would begin the main clause without it.",
+      "reason": "'When … heard …, and' looks like a mistake; the first place in this book where the rule shows. The explanation comes only in chapter 3.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-3.20A:8p",
+      "field": "i18n.en",
+      "current": "he does not speak [against] (him). And Kumarb[i], [from the sea], […]",
+      "proposed": "he does not speak [in reply]. And Kumarb[i], [from the sea], […]",
+      "reason": "'Speak against him' means the opposite of the intended sense; the note has to correct it. IGI-anda is 'facing, towards'.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-3.20A:8p",
+      "field": "notes.official",
+      "current": "That is, he gives no answer. 'From the sea' comes from copies B and C.",
+      "proposed": "Literally: he does not speak 'facing' (him). 'From the sea' comes from copies B and C.",
+      "reason": "Goes with the line above.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-2.5A:9p",
+      "field": "i18n.en",
+      "current": "[…] do you not drink, my lord …[…]",
+      "proposed": "[…] do you not drink, my lord? …[…]",
+      "reason": "The question opened with 'Why' in the line before; it needs its question mark.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-1.26A.III:4p",
+      "field": "i18n.en",
+      "current": "“[…] go into the [temples].",
+      "proposed": "“[…] go into the [temples]!",
+      "reason": "The other orders of this speech carry an exclamation mark.",
+      "severity": "could"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:12p",
+      "field": "i18n.en",
+      "current": "[…] [K]ulitta, began to speak: …[…]",
+      "proposed": "[…] [K]ulitta, began to speak: “…[…]",
+      "reason": "The speech begins after 'began to speak'; its first sign, unread, stands in this line. The mark opens one line too late.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.9A:13p",
+      "field": "i18n.en",
+      "current": "“[…] Take hold of the [tambourine(?)]! And at the [edge] of the sea […]",
+      "proposed": "[…] Take hold of the [tambourine(?)]! And at the [edge] of the sea […]",
+      "reason": "Goes with 12′: the mark has moved up.",
+      "severity": "should"
+    },
+    {
+      "refId": "HEDA-WOH-4.4A.IV:27p",
+      "field": "i18n.en",
+      "current": "[(…)] […] … love […] … give(?)! And come! Of the mighty […]”",
+      "proposed": "[(…)] […]… love […]… give(?)! And come! Of the mighty […]”",
+      "reason": "No space where the transliteration has none ([...]x), as in all other lines.",
+      "severity": "could"
+    }
+  ],
+  "founder": [
+    {
+      "id": "F1",
+      "view": "Option 1: 'the Sea' for the person, 'the sea' for the water. It is applied consistently in this book. But Ullikummi has the same person ('And the sea said', 1C.II:22; 'the house of the sea', II:21), so the founder should decide in the same step whether Ullikummi follows. I recommend that it does; otherwise one figure has two spellings in one cycle. The F1 text should not say that the Sea 'makes a pact with Kumarbi': no pact is preserved."
+    },
+    {
+      "id": "F2",
+      "view": "Option 1: 'scent(?)' with 'calming' in the note. In 4 A iv 7′–8′ fragrant woods stand beside it and the word is something tasted, so 'calming' does not make sense there. The (?) must stay, and the difference from Ullikummi and Telipinu should be on the Hittitologist's list."
+    },
+    {
+      "id": "new",
+      "view": "No new founder question. The gap texts for the two tablets outside the open source should say why the lines are missing; this follows the founder's earlier decision and needs no new ruling."
+    }
+  ]
+}
