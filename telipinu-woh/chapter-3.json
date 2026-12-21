@@ -6,8 +6,8 @@
  "title": "Telipinu, second version — the search, the eagle and the bee; the ritual; the iron vats",
  "translation": {
   "track": "translation",
-  "version": "1.0.0-rc2",
-  "status": "awaiting-human",
+  "version": "1.0.0",
+  "status": "stable",
   "sourceText": "Telipinu, second version (CTH 324.2), chapter 3: 79 lines in 22 segments of source-hit-3.json, from copies B (IBoT 3.141), C (KUB 33.6 (+) KUB 33.7) and D (KUB 33.5), all in Middle Hittite script, with copy A (KUB 33.4, Late New Hittite script) for the first six lines only. The other copies are reported in duplicates[] and the notes. TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent).",
   "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 324.2–.8); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
   "sourceUrl": "https://doi.org/10.5281/zenodo.24373727",
@@ -18,7 +18,7 @@
    "claude-opus-5-5 (Translator, chapter 3)"
   ],
   "translatorNote": "Translator draft of 2026-12-21. Every source field is kept. Formulas shared with chapters 1–2 have the published English. Words lost in a line and preserved on a copy of the second version are in [ ], with the copy named in the notes; nothing is filled from another version. Meanings follow TLHdig's mrp glosses; 'Translator's knowledge' marks the exceptions. No Hittite dictionary and no published translation was consulted; dictionaries are cited only as TLHdig's footnotes give them.",
-  "overlayGlossaryVersion": "1.1.0",
+  "overlayGlossaryVersion": "1.1.1",
   "conventionsOverlay": "telipinu-woh/_translation-glossary.json 1.1.0",
   "briefRulings": [
    "2026-12-01: oldest witness first — the older copies are the text; later copies only where these are lost",
@@ -27,7 +27,40 @@
   "conventions": "As Illuyanka and the Song of Ullikummi, notation decisions (1)–(14): [word] = English on signs the edition restores, also when a duplicate preserves them; […] lost; … unread sign, lost-word placeholder; [(…)] TLHdig's (_); (?) doubtful (outside the bracket: the restoration; inside: the meaning); ( ) English supplied; italic Hittite for untranslated words and open word-beginnings. Tenses as written; nu 'and' also after a 'when' or 'if' clause. Every loss '[...]' shows as […] in the English. No pronoun where a clause begins in a break. In chapters 3–6 a word lost on the copy translated but preserved on another copy of the same version is in [ ], with the copy named in the note.",
   "glossaryNote": "Central glossary pinned at 6.5.0 (read only, not modified). Book overlay _translation-glossary.json 1.1.0: 48 entries, 16 of them new for chapters 3–6. Every glossaryRef resolves in the overlay.",
   "editor": "claude-opus-5-5 (Editor stage, 2026-12-21)",
-  "editorNote": "26 of 26 editorial questions resolved in the overlay or listed as founder items in chapter-3-editor-report.md; editorial_questions[] is empty. notes.official written for a general reader (64 of 79 lines); commentary is empty; textual_note keeps the Translator's working parse, with the Editor's additions marked. No entry is speculative and no framework reading is in the text, the notes or the overlay."
+  "editorNote": "26 of 26 editorial questions resolved in the overlay or listed as founder items in chapter-3-editor-report.md; editorial_questions[] is empty. notes.official written for a general reader (64 of 79 lines); commentary is empty; textual_note keeps the Translator's working parse, with the Editor's additions marked. No entry is speculative and no framework reading is in the text, the notes or the overlay.",
+  "reviewer": "zarazinsfuss",
+  "reviewedAt": "2026-12-22",
+  "founderRulings": [
+   "2026-12-21 (D1–D3): versions 2–4 and the fragment groups 324.7 and 324.8 as chapters 3–6; 324.5, .6, .9 named, not translated; the fourth version as its own chapter with a note that every line is broken",
+   "2026-12-22 (F1): 1.II:30p corrected to 'your bed(?)'",
+   "2026-12-22 (F2): eight small changes to chapters 1–2 accepted",
+   "2026-12-22 (F3): patalḫa- 'evil fetter(?)'"
+  ],
+  "reviewerReport": {
+   "reviewers": [
+    "woh-reviewer A (chapters 3, 5)",
+    "woh-reviewer B (chapters 4, 6)"
+   ],
+   "date": "2026-12-21",
+   "files": [
+    "work/reviews/reviewer-A-versions.md",
+    "work/reviews/reviewer-B-versions.md"
+   ],
+   "counts": {
+    "woh-reviewer A": {
+     "approve": 118,
+     "revise": 8,
+     "flag-for-human": 0
+    },
+    "woh-reviewer B": {
+     "approve": 150,
+     "revise": 10,
+     "flag-for-human": 2
+    }
+   },
+   "note": "41 proposals: 39 applied, 2 duplicates; see work/reviews/merge-log-versions.json."
+  },
+  "signoffNote": "Signed off by the founder 2026-12-22. Provisional: the Hittitologist review and a photo check remain open."
  },
  "segments": [
   {
@@ -3785,7 +3818,7 @@
      "translit": "[...] ar-ši-ia-an-zi {d}te-li-p[í-nu-wa-aš-ša ...]",
      "text": "[...] ar-ši-ia-an-zi {d}te-li-p[í-nu-wa-aš-ša ...]",
      "i18n": {
-      "en": "[…] flow(?), [so also] Telip[inu's] […]"
+      "en": "[…] flow, [so also] Telip[inu's] […]"
      },
      "glossaryRefs": [
       "restoration-notation-telipinu",
@@ -3949,7 +3982,7 @@
      "translit": "[mi-i]a-an-ti-ia-at A.ŠÀ-ni {GIŠ}KIRI₆ {GIŠ}TIR an-d[a ...]",
      "text": "[mi-i]a-an-ti-ia-at A.ŠÀ-ni {GIŠ}KIRI₆ {GIŠ}TIR an-d[a ...]",
      "i18n": {
-      "en": "And into the [thriving(?)] field, garden, forest it […]"
+      "en": "And into the [thriving] field, garden, forest it […]"
      },
      "glossaryRefs": [
       "restoration-notation-telipinu",

@@ -688,3 +688,5 @@ Open after release: Hittitologist review, photo check, the points marked "to be 
 - 6.8B.Rs:14p — [… …]…-na-ša-kán *an(?)*-…[…]
 - 6.8B.Rs:15p — [… … (…)]… …[…]  
   *The back of copy B breaks off here.*
+
+**Signed off by the founder 2026-12-22: F1, F2 and F3 as recommended; publish as chapters 3–6, Provisional.**

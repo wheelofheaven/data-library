@@ -136,7 +136,7 @@ SOURCE_LICENSES = [
                "doi:10.5281/zenodo.24373727, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); "
                "text from E. Rieken et al., Mythen der Hethiter (hethiter.net, CTH 348.I). "
                "Changes made: markup converted to the house notation."},
-    # Telipinu (CTH 324.1): same source, its own composition number in the credit.
+    # Telipinu (CTH 324.1-.4, .7, .8): same source, its own composition numbers in the credit.
     {"match": ("TLHdig", "CC BY 4.0", "CTH 324.1"), "spdx": "cc-by-4.0",
      "kaggle": "Attribution 4.0 International (CC BY 4.0)",
      "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/",
@@ -144,7 +144,7 @@ SOURCE_LICENSES = [
      "credit": "Transliteration and cuneiform reading aid from TLHdig Beta 0.4: G. Müller, D. Prechel, "
                "E. Rieken, D. Schwemer (2026), Thesaurus Linguarum Hethaeorum digitalis, Zenodo, "
                "doi:10.5281/zenodo.24373727, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); "
-               "text from E. Rieken et al., Mythen der Hethiter (hethiter.net, CTH 324.1). "
+               "text from E. Rieken et al., Mythen der Hethiter (hethiter.net, CTH 324.1–.4, .7, .8). "
                "Changes made: markup converted to the house notation."},
     # Illuyanka (CTH 321): same source, its own composition number in the credit.
     {"match": ("TLHdig", "CC BY 4.0", "CTH 321"), "spdx": "cc-by-4.0",
