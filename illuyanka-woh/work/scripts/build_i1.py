@@ -282,6 +282,7 @@ OVERLAP = {  # A's line has lost words that this copy preserves; it stands besid
     "ILLU-WOH-1C.I:26p": "Given as its own line for clause 52, which stood in the broken end of A ii 7′ and survives only here. Its first word ends clause 51, which A ii 7′ also has.",
     "ILLU-WOH-2D.IV:7p": "Given as its own line for the end of clause 107, lost on A. A iv 1′–3′ are the remains of the same clause (A iv 2′ keeps '[n]e-ri-ik').",
 }
+SEG_IDS = {1: ["kella-purulli", "festival-prayer", "serpent-defeats-storm-god", "inara-feast", "the-cauldrons", "hupashiya-found", "inara-asks", "hupashiya-condition", "calling-the-serpent", "the-drinking", "the-binding", "the-killing", "house-on-the-rock", "the-window", "his-wife", "going-home", "inara-answer", "hand-of-the-king", "mount-zaliyanu", "rain-request"], 2: ["second-telling-start", "the-heart-taken", "marriage-and-son", "storm-god-instructs", "heart-and-eyes", "battle-at-the-sea", "father-kills-son", "kella-resumes", "first-and-last-gods", "zaliyanu-zashhapuna", "zaliyanu-zashhapuna-copy-a", "gods-ask-for-seats", "the-lot-and-the-chair", "gods-come-in", "tanipiya", "kings-field", "kellas-end", "colophon"]}
 LOST_LINES = {"About 40": 40, "About 15": 15}
 A_IDS = {i for L in A for i in ids_of(L)}
 print("clauses in no line of the text:", sorted({i for Ls in DUPS.values() for L in Ls for i in ids_of(L)} - {i for c in CH.values() for _, p in c for _, L in p for i in ids_of(L)}))
@@ -295,7 +296,7 @@ for ch, parts in CH.items():
         for j, (sig, L) in enumerate(seq):
             if cur is None:
                 k += 1
-                cur = {"id": f"p{k}", "label": "", "preceding_lacuna": None, "lines": []}
+                cur = {"id": SEG_IDS[ch][k - 1], "label": "", "preceding_lacuna": None, "lines": []}
                 if lac and j == 0:
                     n = next((v for s, v in LOST_LINES.items() if lac.startswith(s)), None)
                     cur["preceding_lacuna"] = {"type": "damage", "text": lac, "approx_lines_missing": n,
