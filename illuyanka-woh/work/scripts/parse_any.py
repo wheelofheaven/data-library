@@ -160,11 +160,18 @@ for L in lines:
     s = re.sub(r"\[\s*\]", "[...]", s)
     # A bracket edge standing apart from its word (<w>aš-š<del_in/>a</w> <w><del_fin/></w>) is TLHdig's mark for
     # further lost text; the edition's pages print "..." there. Earlier versions of this script dropped it.
-    s = re.sub(r"\[\s+(?=…)", "[", s)
-    s = re.sub(r"(?:(?<=…)|(?<=\(_\)))\s+\]", "]", s)
+    # "[ (_) ]" and "[ …? ]" are one mark each in the edition, not a loss beside a possible word.
+    s = re.sub(r"\[\s+(?=…|\(_\)|_|\[)", "[", s)
+    s = re.sub(r"(?:(?<=…)|(?<=…\(\?\))|(?<=\(_\))|(?<=_)|(?<=_\(\?\)))\s+\]", "]", s)
     s = re.sub(r"\[\s+", "[... ", s)
     s = re.sub(r"\s+\]", " ...]", s)
     s = re.sub(r"(?<=\w-) (?=-\w)", " ... ", s)
+    # a word left open by its hyphen ("UR.S[AG- ḫal-z]e-", "{U[ZU} -ma-m]u") has lost signs next to it
+    s = re.sub(r"(?<=[^\W\d_]-) (?=[^\W\d_{])", lambda m: " ... " if m.string.rfind("[", 0, m.start()) > m.string.rfind("]", 0, m.start()) else " ", s)
+    s = re.sub(r"(?<=[\w}]) (?=-[^\W\d_])", " ... ", s)
+    # a break still open at the line's end: nothing closes it, the rest of the line is lost
+    if s.rfind("[") > s.rfind("]"):
+        s = s + "...]" if s.endswith("[") else s if s.endswith("…") else s + " ...]"
     s = re.sub(r"\s+", " ", s).strip()
     L["translit"] = s
     # restorations: text inside [ ] other than ..., …, x, spaces, damage marks

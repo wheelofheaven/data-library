@@ -25,7 +25,7 @@ body = raw[raw.index("<AO:Manuscripts>"):raw.rindex("</text>")]
 body = body.replace("AO:", "AO_")
 root = ET.fromstring("<root>" + body + "</root>")
 
-MARK = {"del_in": "[", "del_fin": "]", "laes_in": "⸢", "laes_fin": "⸣"}
+MARK = {"del_in": "[", "del_fin": "]", "laes_in": "⸢", "laes_fin": "⸣", "ras_in": "*", "ras_fin": "*"}  # *x* = TLH Rasur brackets (written over an erasure)
 
 
 def strip_note(c):
@@ -56,6 +56,10 @@ def render_inner(el, logos, notes, s=""):
             s += "!" if c == "!" else "(?)" if c == "?" else "(" + c + ")"
         elif t == "space":
             s += "(space)"
+        elif t == "c":  # <c type="sign">X</c>: a sign named inside TLHdig's angle brackets
+            s = render_inner(ch, logos, notes, s + (ch.text or ""))
+        elif t == "surpl":  # superfluous sign, given in c
+            s += "<<" + (ch.get("c") or "") + ">>"
         elif t == "note":
             notes.append({"after": s, "n": ch.get("n"), "text": strip_note(ch.get("c", ""))})
         else:
@@ -80,6 +84,8 @@ last_id = None
 events = list(root)
 for el in events:
     t = el.tag
+    if t == "lb" and el.get("lnr") is None:  # bare <lb/> (KBo 26.61+ after iii 28): no line, ignore
+        continue
     if t == "lb":
         lnr = el.get("lnr").strip()
         m = re.match(r"(?:\{€([\d+]+)\}\s+)?(.*)$", lnr)
@@ -87,19 +93,26 @@ for el in events:
         own = lab
         if "/" in lab:  # "1′/Rs. III 63″": fragment's own line / column line
             own, lab = lab.split("/", 1)
-        mm = re.match(r"(.*?)\s*(\d+[′″]*)$", lab)
-        colname, ln = mm.group(1).strip(), mm.group(2)
+            if not re.match(r"\D", lab.strip()) and re.match(r"\D", own.strip()):
+                # "Vs. II 12/1′" (KBo 26.61+): column line / fragment's own line
+                own, lab = lab, own
+        mm = re.match(r"(.*?)\s*(\d+[a-z]?[′″]*)$", lab)
+        unnumbered = mm is None  # e.g. "{€4} lk. Rd." (KBo 26.64+): a one-line edge with no number
+        colname, ln = (lab.strip(), "1") if unnumbered else (mm.group(1).strip(), mm.group(2))
         in_col = colname == col
         if in_col:
             cur = {"lnr": lnr, "frag": ("€" + frag) if frag else "", "line": ln, "ownLine": own.strip(), "cu": el.get("cu"),
                    "words": [], "logograms": [], "notes": [], "clauses": [],
-                   "continues_clause": last_clause, "continues_clause_id": last_id, "clause_ids": [], "ruling_after": None, "gap_after": None, "gaps_after": []}
+                   "continues_clause": last_clause, "unnumbered": unnumbered, "continues_clause_id": last_id, "clause_ids": [], "ruling_after": None, "gap_after": None, "gaps_after": []}
             lines.append(cur)
         else:
             cur = None
     elif not in_col or cur is None:
         continue
     elif t == "clb":
+        if el.get("id") is None:  # KBo 3.7 Rs. III: a clause break without an id; the clause runs on
+            cur.setdefault("clb_without_id", []).append(len(cur["words"]))
+            continue
         cid = int(el.get("id"))
         cur["clause_ids"].append([cid, len(cur["words"])])
         last_id = cid
@@ -121,6 +134,12 @@ for el in events:
         cur["gaps_after"].append({"t": el.get("t"), "c": el.get("c"), "at_head": not cur["words"], "after_word": len(cur["words"])})
     elif t == "note":
         cur["notes"].append({"after": " ".join(cur["words"]), "n": el.get("n"), "text": strip_note(el.get("c", ""))})
+    elif t in ("join", "format", "annotation"):
+        continue
+    elif t == "AO_ParagrNr":  # e.g. c="Kolophon": the edition's paragraph label
+        if cur is not None:
+            cur.setdefault("paragraph_labels", []).append(el.get("c"))
+        continue
     elif t in ("space",):
         cur["words"].append("(space)")
     else:
@@ -139,8 +158,20 @@ for L in lines:
     s = re.sub("[\u232a\u3009]", ">", s)
     # an empty break region -> [...]; tidy spaces inside brackets
     s = re.sub(r"\[\s*\]", "[...]", s)
-    s = re.sub(r"\[\s+", "[", s)
-    s = re.sub(r"\s+\]", "]", s)
+    # A bracket edge standing apart from its word (<w>aš-š<del_in/>a</w> <w><del_fin/></w>) is TLHdig's mark for
+    # further lost text; the edition's pages print "..." there. Earlier versions of this script dropped it.
+    # "[ (_) ]" and "[ …? ]" are one mark each in the edition, not a loss beside a possible word.
+    s = re.sub(r"\[\s+(?=…|\(_\)|_|\[)", "[", s)
+    s = re.sub(r"(?:(?<=…)|(?<=…\(\?\))|(?<=\(_\))|(?<=_)|(?<=_\(\?\)))\s+\]", "]", s)
+    s = re.sub(r"\[\s+", "[... ", s)
+    s = re.sub(r"\s+\]", " ...]", s)
+    s = re.sub(r"(?<=\w-) (?=-\w)", " ... ", s)
+    # a word left open by its hyphen ("UR.S[AG- ḫal-z]e-", "{U[ZU} -ma-m]u") has lost signs next to it
+    s = re.sub(r"(?<=[^\W\d_]-) (?=[^\W\d_{])", lambda m: " ... " if m.string.rfind("[", 0, m.start()) > m.string.rfind("]", 0, m.start()) else " ", s)
+    s = re.sub(r"(?<=[\w}]) (?=-[^\W\d_])", " ... ", s)
+    # a break still open at the line's end: nothing closes it, the rest of the line is lost
+    if s.rfind("[") > s.rfind("]"):
+        s = s + "...]" if s.endswith("[") else s if s.endswith("…") else s + " ...]"
     s = re.sub(r"\s+", " ", s).strip()
     L["translit"] = s
     # restorations: text inside [ ] other than ..., …, x, spaces, damage marks

@@ -6,7 +6,7 @@
   "title": "Song of Ullikummi — seven small fragments of the song that the edition does not place (CTH 345.I.4–I.10)",
   "translation": {
     "track": "translation",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "stable",
     "sourceText": "Song of Ullikummi, the seven small fragments that the edition gives separately (CTH 345.I.4–I.10): KBo 26.62, 26.96, 26.97, 26.98, 26.99, 26.66 and 26.63. 65 lines in 9 segments, each fragment unplaced and unpaired. TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent).",
     "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 345.I.4–I.10); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
@@ -14,7 +14,7 @@
     "sourceAccessedVia": "source-hit-4.json (built from the TLHdig Beta 0.4 Zenodo deposit, md5 a31a1ac9808ac77432466a910ed85969), the authority for brackets and damage marks; TLHdig's per-word parses for the same 65 lines read as the lexical aid from work/aids/tlhdig-mrp-fragments.txt (extracted 2026-12-20). The TLHdig XML files themselves were not consulted for this draft.",
     "verificationStatus": "edition-dependent (sign values, breaks and restorations are TLHdig's); photo check pending; Hittitologist review required before sign-off",
     "glossaryVersion": "6.5.0",
-    "overlayGlossaryVersion": "1.5.0",
+    "overlayGlossaryVersion": "1.5.1",
     "conventionsOverlay": "song-of-ullikummi-woh/_translation-glossary.json 1.5.0",
     "modelDrafts": [
       "claude-opus-5-5 (Translator, chapter 4: fragments I.4–I.10)",
@@ -258,6 +258,13 @@
     "founderRulings": [
       "2026-12-20 (F1): five published lines of Tablets II and III aligned with the bracket rule and notation decision (14): Tablet II iv 12′ (1.0.2); Tablet III ii 37, ii 53′, ii 61′, iv 45′ (1.0.1); Tablet III iii 16′ '[against]' stays",
       "2026-12-20 (F2): a short word-beginning the edition restores with (?) stays in Hittite, the likely word in the note (I.9 7′, I.10 4′); notation decision (14)"
+    ],
+    "revisions": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-21",
+        "note": "Marks for lost text restored in the transliteration (a parser fault had dropped TLHdig's mark for further lost text) and shown as […] in the English; notes that called lost words 'not written' corrected; stray '?°?' in the cuneiform replaced. No reading changed. Checked against the edition's pages; two independent reviews; approved by the founder 2026-12-21."
+      }
     ]
   },
   "segments": [
@@ -278,8 +285,8 @@
         {
           "n": "1′",
           "refId": "ULLI-WOH-4.I4:1p",
-          "translit": "[-r]i(?) a[n(?)-]",
-          "text": "[-r]i(?) a[n(?)-]",
+          "translit": "[... -r]i(?) a[n(?)- ...]",
+          "text": "[... -r]i(?) a[n(?)- ...]",
           "i18n": {
             "en": "…-[r]i(?) *a[n](?)*-…"
           },
@@ -292,7 +299,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "[-r]i(?): the end of a word whose beginning is lost, the sign partly restored and doubtful; printed as written. a[n(?)-]: the beginning of a word, its second sign partly restored with the edition's (?), kept in Hittite. TLHdig gives no word parse for either."
+            "official": "[... -r]i(?): the end of a word whose beginning is lost, the sign partly restored and doubtful; printed as written. a[n(?)-]: the beginning of a word, its second sign partly restored with the edition's (?), kept in Hittite. TLHdig gives no word parse for either."
           },
           "textual_note": "[-r]i(?): the end of a word whose stem is lost, printed as written; the sign ri is partly restored and doubtful. a[n(?)-]: the beginning of a word, its second sign partly restored with the edition's (?). TLHdig gives no word parse.",
           "cuneiform": "▒𒊑𒀭▒",
@@ -309,16 +316,16 @@
           ],
           "restored": true,
           "restorations": [
-            "-r",
-            "n(?)-"
+            "... -r",
+            "n(?)- ..."
           ],
           "placement": "CTH 345.I.4: unplaced; not paired with any tablet."
         },
         {
           "n": "2′",
           "refId": "ULLI-WOH-4.I4:2p",
-          "translit": "[-d]u(?) na-[a]t x[...]",
-          "text": "[-d]u(?) na-[a]t x[...]",
+          "translit": "[... -d]u(?) na-[a]t x[...]",
+          "text": "[... -d]u(?) na-[a]t x[...]",
           "i18n": {
             "en": "…-[d]u(?), and [it] …[…]"
           },
@@ -330,7 +337,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "[-d]u(?): a word end, the sign partly restored and doubtful; printed as written. na-[a]t = n=at 'and it' (TLHdig -at: neuter singular, nominative or accusative; also 'they' or 'them'). The enclitic's only sign is partly restored, so '[it]' is bracketed and 'and' is not. x: an unread sign."
+            "official": "[... -d]u(?): a word end, the sign partly restored and doubtful; printed as written. na-[a]t = n=at 'and it' (TLHdig -at: neuter singular, nominative or accusative; also 'they' or 'them'). The enclitic's only sign is partly restored, so '[it]' is bracketed and 'and' is not. x: an unread sign."
           },
           "textual_note": "[-d]u(?): a word end, the sign partly restored and doubtful, printed as written (a 3rd-person imperative ending -du is possible, but the stem is lost). na-[a]t = n=at (TLHdig nu + -at: 'it', nominative or accusative neuter singular; also 'they', 'them'): the enclitic's only sign is partly restored, so '[it]' is bracketed (decision (11)) and 'and' is not. x = an unread sign.",
           "cuneiform": "▒𒁺𒈾𒀜▒▒",
@@ -348,7 +355,7 @@
           ],
           "restored": true,
           "restorations": [
-            "-d",
+            "... -d",
             "a"
           ],
           "placement": "CTH 345.I.4: unplaced; not paired with any tablet."
@@ -392,10 +399,10 @@
         {
           "n": "4′",
           "refId": "ULLI-WOH-4.I4:4p",
-          "translit": "[{GIŠ}BALA]G(?).⸢DI(?)⸣ gal-gal-tu-⸢ú(?)⸣-[ri]",
-          "text": "[{GIŠ}BALA]G(?).⸢DI(?)⸣ gal-gal-tu-⸢ú(?)⸣-[ri]",
+          "translit": "[... {GIŠ}BALA]G(?).⸢DI(?)⸣ gal-gal-tu-⸢ú(?)⸣-[ri ...]",
+          "text": "[... {GIŠ}BALA]G(?).⸢DI(?)⸣ gal-gal-tu-⸢ú(?)⸣-[ri ...]",
           "i18n": {
-            "en": "the [BALAG.DI](?), the [tambourine(?)]"
+            "en": "[…] the [BALAG.DI](?), the [tambourine(?)] […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -423,8 +430,8 @@
           ],
           "restored": true,
           "restorations": [
-            "{GIŠ}BALA",
-            "ri"
+            "... {GIŠ}BALA",
+            "ri ..."
           ],
           "logograms": [
             {
@@ -441,10 +448,10 @@
         {
           "n": "5′",
           "refId": "ULLI-WOH-4.I4:5p",
-          "translit": "[...]x na-aš-kán {URU}n[e-nu-wa-za(?)]",
-          "text": "[...]x na-aš-kán {URU}n[e-nu-wa-za(?)]",
+          "translit": "[...]x na-aš-kán {URU}n[e-nu-wa-za(?) ...]",
+          "text": "[...]x na-aš-kán {URU}n[e-nu-wa-za(?) ...]",
           "i18n": {
-            "en": "[…]… And he [from](?) N[ineveh](?)"
+            "en": "[…]… And he [from](?) N[ineveh](?) […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -474,17 +481,17 @@
           ],
           "restored": true,
           "restorations": [
-            "e-nu-wa-za(?)"
+            "e-nu-wa-za(?) ..."
           ],
           "placement": "CTH 345.I.4: unplaced; not paired with any tablet."
         },
         {
           "n": "6′",
           "refId": "ULLI-WOH-4.I4:6p",
-          "translit": "[...]x a-ru-ni pa-ra-[a]",
-          "text": "[...]x a-ru-ni pa-ra-[a]",
+          "translit": "[...]x a-ru-ni pa-ra-[a ...]",
+          "text": "[...]x a-ru-ni pa-ra-[a ...]",
           "i18n": {
-            "en": "[…]… at the sea [forth]"
+            "en": "[…]… at the sea [forth] […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -512,7 +519,7 @@
           ],
           "restored": true,
           "restorations": [
-            "a"
+            "a ..."
           ],
           "ruling_after": "single",
           "placement": "CTH 345.I.4: unplaced; not paired with any tablet."
@@ -529,10 +536,10 @@
         {
           "n": "7′",
           "refId": "ULLI-WOH-4.I4:7p",
-          "translit": "[a-ru-ni(?) p]a-ra-a a-ar-aš[…(?)]",
-          "text": "[a-ru-ni(?) p]a-ra-a a-ar-aš[…(?)]",
+          "translit": "[... a-ru-ni(?) p]a-ra-a a-ar-aš[…(?)]",
+          "text": "[... a-ru-ni(?) p]a-ra-a a-ar-aš[…(?)]",
           "i18n": {
-            "en": "arrived [forth] [at the sea](?) [(…)]"
+            "en": "[…] arrived [forth] [at the sea](?) [(…)]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -561,7 +568,7 @@
           ],
           "restored": true,
           "restorations": [
-            "a-ru-ni(?) p"
+            "... a-ru-ni(?) p"
           ],
           "flags": [
             "…(?) = TLHdig's lost-word placeholder with a '?' correction: a possible lost word; kept as given."
@@ -698,10 +705,10 @@
         {
           "n": "2′",
           "refId": "ULLI-WOH-4.I5:2p",
-          "translit": "[me-mi-iš]-ki-u-an da-i[š]",
-          "text": "[me-mi-iš]-ki-u-an da-i[š]",
+          "translit": "[... me-mi-iš]-ki-u-an da-i[š]",
+          "text": "[... me-mi-iš]-ki-u-an da-i[š]",
           "i18n": {
-            "en": "began [to speak]:"
+            "en": "[…] began [to speak]:"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -729,7 +736,7 @@
           ],
           "restored": true,
           "restorations": [
-            "me-mi-iš",
+            "... me-mi-iš",
             "š"
           ],
           "placement": "CTH 345.I.5: unplaced; not paired with any tablet. The Konkordanz lists KBo 26.96 as an indirect join to KBo 26.65+, copy A of Tablet III; the edition gives it separately as CTH 345.I.5. Its text does not match the parts of A that TLHdig's header attributes to it."
@@ -737,10 +744,10 @@
         {
           "n": "3′",
           "refId": "ULLI-WOH-4.I5:3p",
-          "translit": "[ne-p]í-ši ša-ra-a pa-it",
-          "text": "[ne-p]í-ši ša-ra-a pa-it",
+          "translit": "[... ne-p]í-ši ša-ra-a pa-it",
+          "text": "[... ne-p]í-ši ša-ra-a pa-it",
           "i18n": {
-            "en": "went up [to heaven]"
+            "en": "[…] went up [to heaven]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -767,7 +774,7 @@
           ],
           "restored": true,
           "restorations": [
-            "ne-p"
+            "... ne-p"
           ],
           "placement": "CTH 345.I.5: unplaced; not paired with any tablet. The Konkordanz lists KBo 26.96 as an indirect join to KBo 26.65+, copy A of Tablet III; the edition gives it separately as CTH 345.I.5. Its text does not match the parts of A that TLHdig's header attributes to it."
         },
@@ -808,8 +815,8 @@
         {
           "n": "5′",
           "refId": "ULLI-WOH-4.I5:5p",
-          "translit": "[-w]a-kán ku-iš pa-iz-zi",
-          "text": "[-w]a-kán ku-iš pa-iz-zi",
+          "translit": "[... -w]a-kán ku-iš pa-iz-zi",
+          "text": "[... -w]a-kán ku-iš pa-iz-zi",
           "i18n": {
             "en": "…-[w]a-kán who goes"
           },
@@ -823,7 +830,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "[-w]a-kán: the end of a word group, its beginning lost; -wa may be the particle of quoted speech and -kan has no separate English. Printed as written. ku-iš pa-iz-zi: 'who goes' (TLHdig kui- relative 'welcher' or interrogative 'wer?'; pai- 'gehen', present). The question 'who goes?' is equally possible. No quotation marks, because neither end of a speech is preserved."
+            "official": "[... -w]a-kán: the end of a word group, its beginning lost; -wa may be the particle of quoted speech and -kan has no separate English. Printed as written. ku-iš pa-iz-zi: 'who goes' (TLHdig kui- relative 'welcher' or interrogative 'wer?'; pai- 'gehen', present). The question 'who goes?' is equally possible. No quotation marks, because neither end of a speech is preserved."
           },
           "textual_note": "[-w]a-kán: the end of a group with the quotative -wa (first sign partly restored) and the particle -kan, its host word lost; if -wa is the quotative the line belongs to a speech, of which neither beginning nor end is marked, so no quotation marks. ku-iš = kuiš 'who' (TLHdig relative 'welcher' first; also interrogative 'wer?'). pa-iz-zi = paizzi 'goes' (TLHdig pai- 'gehen' 3SG.PRS). No question mark is printed, since the relative is equally possible.",
           "cuneiform": "▒𒉿𒃷𒂉𒅖𒉺𒄑𒍣",
@@ -840,7 +847,7 @@
           ],
           "restored": true,
           "restorations": [
-            "-w"
+            "... -w"
           ],
           "placement": "CTH 345.I.5: unplaced; not paired with any tablet. The Konkordanz lists KBo 26.96 as an indirect join to KBo 26.65+, copy A of Tablet III; the edition gives it separately as CTH 345.I.5. Its text does not match the parts of A that TLHdig's header attributes to it."
         },
@@ -891,10 +898,10 @@
         {
           "n": "7′",
           "refId": "ULLI-WOH-4.I5:7p",
-          "translit": "[Ú]-UL ku-iš-ki me-ma-i",
-          "text": "[Ú]-UL ku-iš-ki me-ma-i",
+          "translit": "[... Ú]-UL ku-iš-ki me-ma-i",
+          "text": "[... Ú]-UL ku-iš-ki me-ma-i",
           "i18n": {
-            "en": "[no] one speaks"
+            "en": "[…] [no] one speaks"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -923,7 +930,7 @@
           ],
           "restored": true,
           "restorations": [
-            "Ú"
+            "... Ú"
           ],
           "logograms": [
             {
@@ -1209,7 +1216,7 @@
             "official": "x{MEŠ}: an unread noun with the plural marker. :tar-ša-x: a word marked by the scribe with the gloss wedge, its third sign unread and its meaning unknown; the wedge is not shown in the English, as in Tablets II–III. [(…)]: a possible further lost word."
           },
           "textual_note": "x{MEŠ}: an unread noun with the plural marker, which carries no English of its own here. :tar-ša-x: a word marked by the scribe's gloss wedge (':'), not rendered as in Tablets II–III, its third sign unread and its meaning unknown; TLHdig gives no word parse. (_) = a possible further lost word, '[(…)]'.",
-          "cuneiform": "▒▒▒?°?▒𒈨𒌍?°?𒊭▒▒▒▒",
+          "cuneiform": "▒▒▒▒▒𒈨𒌍▒𒊭▒▒▒▒",
           "witness_primary": "I.6 3′ (KBo 26.97)",
           "tlhdigLabel": "3′",
           "attestation_line": "unplaced-fragment",
@@ -1395,8 +1402,8 @@
         {
           "n": "8′",
           "refId": "ULLI-WOH-4.I6:8p",
-          "translit": "iš-tar-na-ma-ká[n] [...]",
-          "text": "iš-tar-na-ma-ká[n] [...]",
+          "translit": "iš-tar-na-ma-ká[n ...] [...]",
+          "text": "iš-tar-na-ma-ká[n ...] [...]",
           "i18n": {
             "en": "But in the midst […]"
           },
@@ -1426,15 +1433,15 @@
           ],
           "restored": true,
           "restorations": [
-            "n"
+            "n ..."
           ],
           "placement": "CTH 345.I.6: unplaced; not paired with any tablet."
         },
         {
           "n": "9′",
           "refId": "ULLI-WOH-4.I6:9p",
-          "translit": "[n]am-ma ša-k[u-]",
-          "text": "[n]am-ma ša-k[u-]",
+          "translit": "[n]am-ma ša-k[u- ...]",
+          "text": "[n]am-ma ša-k[u- ...]",
           "i18n": {
             "en": "[then] *šak[u]*-…"
           },
@@ -1465,7 +1472,7 @@
           "restored": true,
           "restorations": [
             "n",
-            "u-"
+            "u- ..."
           ],
           "placement": "CTH 345.I.6: unplaced; not paired with any tablet."
         },
@@ -1521,7 +1528,7 @@
             "official": "Lost words (TLHdig's placeholders) and two unread signs. Nothing can be translated. The text breaks off here."
           },
           "textual_note": "Lost words (TLHdig's placeholders) and two unread signs. Nothing can be translated. TLHdig: the text breaks off here.",
-          "cuneiform": "▒▒▒▒▒▒?°?▒▒▒",
+          "cuneiform": "▒▒▒▒▒▒▒▒▒▒",
           "witness_primary": "I.6 11′ (KBo 26.97)",
           "tlhdigLabel": "11′",
           "attestation_line": "unplaced-fragment",
@@ -1703,8 +1710,8 @@
         {
           "n": "5′",
           "refId": "ULLI-WOH-4.I7:5p",
-          "translit": "pa-ra-a šu-u[n-]",
-          "text": "pa-ra-a šu-u[n-]",
+          "translit": "pa-ra-a šu-u[n- ...]",
+          "text": "pa-ra-a šu-u[n- ...]",
           "i18n": {
             "en": "forth *šu[n]*-…"
           },
@@ -1733,7 +1740,7 @@
           ],
           "restored": true,
           "restorations": [
-            "n-"
+            "n- ..."
           ],
           "placement": "CTH 345.I.7: unplaced; not paired with any tablet."
         },
@@ -1796,7 +1803,7 @@
             "official": "A possible lost word, then x-du(-)wa, printed as written. The edition's (-) leaves open whether wa begins a new word. TLHdig gives no parse."
           },
           "textual_note": "Printed as written: the edition's (-) leaves open whether wa begins a new word or is an enclitic (the quotative -wa is possible; Translator's knowledge). TLHdig gives no word parse.",
-          "cuneiform": "▒▒▒?°?▒𒁺𒉿▒",
+          "cuneiform": "▒▒▒▒▒𒁺𒉿▒",
           "witness_primary": "I.7 7′ (KBo 26.98)",
           "tlhdigLabel": "7′",
           "attestation_line": "unplaced-fragment",
@@ -1832,7 +1839,7 @@
             "official": "Lost words (TLHdig's placeholders) and two unread signs. Nothing can be translated. The text breaks off here."
           },
           "textual_note": "Lost words (TLHdig's placeholders) and two unread signs. Nothing can be translated. TLHdig: the text breaks off here.",
-          "cuneiform": "▒▒▒▒▒▒?°?▒▒▒",
+          "cuneiform": "▒▒▒▒▒▒▒▒▒▒",
           "witness_primary": "I.7 8′ (KBo 26.98)",
           "tlhdigLabel": "8′",
           "attestation_line": "unplaced-fragment",
@@ -1870,8 +1877,8 @@
         {
           "n": "1′",
           "refId": "ULLI-WOH-4.I8:1p",
-          "translit": "[r]i(?)-⸢iš(?)⸣ {d}10-an x-[...]",
-          "text": "[r]i(?)-⸢iš(?)⸣ {d}10-an x-[...]",
+          "translit": "[... r]i(?)-⸢iš(?)⸣ {d}10-an x-[...]",
+          "text": "[... r]i(?)-⸢iš(?)⸣ {d}10-an x-[...]",
           "i18n": {
             "en": "…-[r]i(?)-iš(?) the Storm-god …[…]"
           },
@@ -1885,7 +1892,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "[r]i(?)-⸢iš(?)⸣: the end of a word, both signs doubtful and the first partly restored; printed as written. {d}10-an 'the Storm-god' is accusative by TLHdig's first parse, so he is the object, which the English cannot show. x-: an unread sign."
+            "official": "[... r]i(?)-⸢iš(?)⸣: the end of a word, both signs doubtful and the first partly restored; printed as written. {d}10-an 'the Storm-god' is accusative by TLHdig's first parse, so he is the object, which the English cannot show. x-: an unread sign."
           },
           "textual_note": "[r]i(?)-⸢iš(?)⸣: the end of a word, both signs doubtful and the first partly restored, printed as written (TLHdig marks the parse '???'); a nominative in -iš is possible. {d}10-an = 'the Storm-god', accusative (TLHdig 'Wettergott' ACC.SG): he is an object here, which the English word order cannot show. x- = an unread sign beginning the next word.",
           "cuneiform": "▒𒊑𒅖𒀭𒌋𒀭▒▒",
@@ -1904,7 +1911,7 @@
           ],
           "restored": true,
           "restorations": [
-            "r"
+            "... r"
           ],
           "logograms": [
             {
@@ -1917,10 +1924,10 @@
         {
           "n": "2′",
           "refId": "ULLI-WOH-4.I8:2p",
-          "translit": "[...]⸢{d}⸣im-pa-al-lu-u-r[i]",
-          "text": "[...]⸢{d}⸣im-pa-al-lu-u-r[i]",
+          "translit": "[...]⸢{d}⸣im-pa-al-lu-u-r[i ...]",
+          "text": "[...]⸢{d}⸣im-pa-al-lu-u-r[i ...]",
           "i18n": {
-            "en": "[…] Impalur[i]"
+            "en": "[…] Impalur[i] […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -1951,17 +1958,17 @@
           ],
           "restored": true,
           "restorations": [
-            "i"
+            "i ..."
           ],
           "placement": "CTH 345.I.8: unplaced; not paired with any tablet."
         },
         {
           "n": "3′",
           "refId": "ULLI-WOH-4.I8:3p",
-          "translit": "[-a]n(?) da-a-iš šu-me-e[š]",
-          "text": "[-a]n(?) da-a-iš šu-me-e[š]",
+          "translit": "[... -a]n(?) da-a-iš šu-me-e[š ...]",
+          "text": "[... -a]n(?) da-a-iš šu-me-e[š ...]",
           "i18n": {
-            "en": "…-[a]n(?) set(?). You"
+            "en": "…-[a]n(?) set(?). You […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -1973,7 +1980,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "[-a]n(?): a word end, the sign partly restored and doubtful. da-a-iš 'set' (TLHdig 'setzen', 3rd person singular past). The same form means 'began' after a verbal noun in -wan ('began to speak'); the edition restores none, so 'set' is kept with (?). No pronoun is printed, because the clause begins in a break. šu-me-e[š] 'you', plural, its last sign partly restored (TLHdig: subject, or object 'you, to you'). A 'you' points to speech, but no beginning or end is preserved, so no quotation marks.\n\n*For the Hittitologist.* 'Set', or the end of '[…] began [to …]'?"
+            "official": "[... -a]n(?): a word end, the sign partly restored and doubtful. da-a-iš 'set' (TLHdig 'setzen', 3rd person singular past). The same form means 'began' after a verbal noun in -wan ('began to speak'); the edition restores none, so 'set' is kept with (?). No pronoun is printed, because the clause begins in a break. šu-me-e[š] 'you', plural, its last sign partly restored (TLHdig: subject, or object 'you, to you'). A 'you' points to speech, but no beginning or end is preserved, so no quotation marks.\n\n*For the Hittitologist.* 'Set', or the end of '[…] began [to …]'?"
           },
           "textual_note": "[-a]n(?): a word end, the sign partly restored and doubtful. da-a-iš = dāiš 'set' (TLHdig dai- 'setzen' 3SG.PST). If [-a]n(?) were the end of a supine, the clause would be '… began to …' (the formula of I.5 2′), but the edition restores no supine, so 'set(?)' is printed: 'set' as the overlay gives for dāiš without a supine, with (?) because 'began' is possible. No pronoun is printed, because the clause begins in a break (decision (12)). šu-me-e[š] = šumeš 'you', plural (TLHdig 'ihr' nominative, or dative/accusative; also a cereal name), the last sign partly restored. A 2nd-person pronoun points to speech, but no speech formula is preserved, so no quotation marks.",
           "cuneiform": "▒𒀭𒁕𒀀𒅖𒋗𒈨𒌍▒",
@@ -1994,8 +2001,8 @@
           ],
           "restored": true,
           "restorations": [
-            "-a",
-            "š"
+            "... -a",
+            "š ..."
           ],
           "placement": "CTH 345.I.8: unplaced; not paired with any tablet."
         },
@@ -2124,10 +2131,10 @@
         {
           "n": "7′",
           "refId": "ULLI-WOH-4.I8:7p",
-          "translit": "[...]{d}im-pa-a[l-lu-u-ri]",
-          "text": "[...]{d}im-pa-a[l-lu-u-ri]",
+          "translit": "[...]{d}im-pa-a[l-lu-u-ri ...]",
+          "text": "[...]{d}im-pa-a[l-lu-u-ri ...]",
           "i18n": {
-            "en": "[…] Impa[luri]"
+            "en": "[…] Impa[luri] […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2158,7 +2165,7 @@
           ],
           "restored": true,
           "restorations": [
-            "l-lu-u-ri"
+            "l-lu-u-ri ..."
           ],
           "placement": "CTH 345.I.8: unplaced; not paired with any tablet."
         },
@@ -2254,10 +2261,10 @@
         {
           "n": "1′",
           "refId": "ULLI-WOH-4.I9:1p",
-          "translit": "pa-r[a-a]",
-          "text": "pa-r[a-a]",
+          "translit": "pa-r[a-a ...]",
+          "text": "pa-r[a-a ...]",
           "i18n": {
-            "en": "[forth]"
+            "en": "[forth] […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2285,7 +2292,7 @@
           ],
           "restored": true,
           "restorations": [
-            "a-a"
+            "a-a ..."
           ],
           "placement": "CTH 345.I.9: unplaced; not paired with any tablet. The Konkordanz lists 252/w (KBo 26.66) among the pieces of KBo 26.65+, copy A of Tablet III, and notes that the edition gives it separately as CTH 345.I.9.A; no line of A in TLHdig carries it."
         },
@@ -2326,10 +2333,10 @@
         {
           "n": "3′",
           "refId": "ULLI-WOH-4.I9:3p",
-          "translit": "ḪUR.SAG[(-)]",
-          "text": "ḪUR.SAG[(-)]",
+          "translit": "ḪUR.SAG[(-) ...]",
+          "text": "ḪUR.SAG[(-) ...]",
           "i18n": {
-            "en": "mountain [(…)]"
+            "en": "mountain […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2401,10 +2408,10 @@
         {
           "n": "5′",
           "refId": "ULLI-WOH-4.I9:5p",
-          "translit": "{GIŠ}ti-i[a-ri-ta(-)]",
-          "text": "{GIŠ}ti-i[a-ri-ta(-)]",
+          "translit": "{GIŠ}ti-i[a-ri-ta(-) ...]",
+          "text": "{GIŠ}ti-i[a-ri-ta(-) ...]",
           "i18n": {
-            "en": "the *ti[yarit]*"
+            "en": "the *ti[yarit]* […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2432,7 +2439,7 @@
           ],
           "restored": true,
           "restorations": [
-            "a-ri-ta(-)"
+            "a-ri-ta(-) ..."
           ],
           "placement": "CTH 345.I.9: unplaced; not paired with any tablet. The Konkordanz lists 252/w (KBo 26.66) among the pieces of KBo 26.65+, copy A of Tablet III, and notes that the edition gives it separately as CTH 345.I.9.A; no line of A in TLHdig carries it."
         },
@@ -2479,8 +2486,8 @@
         {
           "n": "7′",
           "refId": "ULLI-WOH-4.I9:7p",
-          "translit": "nu ne-[pí(?)-] [...]",
-          "text": "nu ne-[pí(?)-] [...]",
+          "translit": "nu ne-[pí(?)- ...] [...]",
+          "text": "nu ne-[pí(?)- ...] [...]",
           "i18n": {
             "en": "And *ne[pi](?)*-… […]"
           },
@@ -2511,7 +2518,7 @@
           ],
           "restored": true,
           "restorations": [
-            "pí(?)-"
+            "pí(?)- ..."
           ],
           "placement": "CTH 345.I.9: unplaced; not paired with any tablet. The Konkordanz lists 252/w (KBo 26.66) among the pieces of KBo 26.65+, copy A of Tablet III, and notes that the edition gives it separately as CTH 345.I.9.A; no line of A in TLHdig carries it."
         },
@@ -2552,10 +2559,10 @@
         {
           "n": "9′",
           "refId": "ULLI-WOH-4.I9:9p",
-          "translit": "nu-k[án(?)]",
-          "text": "nu-k[án(?)]",
+          "translit": "nu-k[án(?) ...]",
+          "text": "nu-k[án(?) ...]",
           "i18n": {
-            "en": "And"
+            "en": "And […]"
           },
           "glossaryRefs": [
             "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2582,15 +2589,15 @@
           ],
           "restored": true,
           "restorations": [
-            "án(?)"
+            "án(?) ..."
           ],
           "placement": "CTH 345.I.9: unplaced; not paired with any tablet. The Konkordanz lists 252/w (KBo 26.66) among the pieces of KBo 26.65+, copy A of Tablet III, and notes that the edition gives it separately as CTH 345.I.9.A; no line of A in TLHdig carries it."
         },
         {
           "n": "10′",
           "refId": "ULLI-WOH-4.I9:10p",
-          "translit": "x[",
-          "text": "x[",
+          "translit": "x[...]",
+          "text": "x[...]",
           "i18n": {
             "en": "…[…]"
           },
@@ -2685,8 +2692,8 @@
         {
           "n": "2′",
           "refId": "ULLI-WOH-4.I10:2p",
-          "translit": "[-t]a-aš ar-kam-mi-[...]",
-          "text": "[-t]a-aš ar-kam-mi-[...]",
+          "translit": "[... -t]a-aš ar-kam-mi-[...]",
+          "text": "[... -t]a-aš ar-kam-mi-[...]",
           "i18n": {
             "en": "…-[t]a-aš *arkammi*-…"
           },
@@ -2698,7 +2705,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "[-t]a-aš: a word end, its first sign partly restored. ar-kam-mi-: the beginning of a word, kept in Hittite; TLHdig gives no parse.\n\n*For the Hittitologist.* arkammi-, a musical instrument, or arkamman- 'tribute' (Translator's knowledge)?"
+            "official": "[... -t]a-aš: a word end, its first sign partly restored. ar-kam-mi-: the beginning of a word, kept in Hittite; TLHdig gives no parse.\n\n*For the Hittitologist.* arkammi-, a musical instrument, or arkamman- 'tribute' (Translator's knowledge)?"
           },
           "textual_note": "[-t]a-aš: a word end, its first sign partly restored. ar-kam-mi-[...]: the beginning of a word; TLHdig gives no parse. Two words come into question (Translator's knowledge): arkamman- 'tribute' and arkammi-, a musical instrument; the written -mi- fits the second directly. Kept in Hittite.",
           "cuneiform": "▒𒋫𒀸𒅈𒄰𒈪▒",
@@ -2715,7 +2722,7 @@
           ],
           "restored": true,
           "restorations": [
-            "-t"
+            "... -t"
           ],
           "placement": "CTH 345.I.10: unplaced; not paired with any tablet."
         },
@@ -2765,8 +2772,8 @@
         {
           "n": "4′",
           "refId": "ULLI-WOH-4.I10:4p",
-          "translit": "[...]ar-ḫa ne-[ia(?)-]",
-          "text": "[...]ar-ḫa ne-[ia(?)-]",
+          "translit": "[...]ar-ḫa ne-[ia(?)- ...]",
+          "text": "[...]ar-ḫa ne-[ia(?)- ...]",
           "i18n": {
             "en": "[…] away *ne[ya](?)*-…"
           },
@@ -2795,7 +2802,7 @@
           ],
           "restored": true,
           "restorations": [
-            "ia(?)-"
+            "ia(?)- ..."
           ],
           "placement": "CTH 345.I.10: unplaced; not paired with any tablet."
         },

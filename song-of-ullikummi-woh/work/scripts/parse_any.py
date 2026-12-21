@@ -110,6 +110,9 @@ for el in events:
     elif not in_col or cur is None:
         continue
     elif t == "clb":
+        if el.get("id") is None:  # KBo 3.7 Rs. III: a clause break without an id; the clause runs on
+            cur.setdefault("clb_without_id", []).append(len(cur["words"]))
+            continue
         cid = int(el.get("id"))
         cur["clause_ids"].append([cid, len(cur["words"])])
         last_id = cid
@@ -155,8 +158,20 @@ for L in lines:
     s = re.sub("[\u232a\u3009]", ">", s)
     # an empty break region -> [...]; tidy spaces inside brackets
     s = re.sub(r"\[\s*\]", "[...]", s)
-    s = re.sub(r"\[\s+", "[", s)
-    s = re.sub(r"\s+\]", "]", s)
+    # A bracket edge standing apart from its word (<w>aš-š<del_in/>a</w> <w><del_fin/></w>) is TLHdig's mark for
+    # further lost text; the edition's pages print "..." there. Earlier versions of this script dropped it.
+    # "[ (_) ]" and "[ …? ]" are one mark each in the edition, not a loss beside a possible word.
+    s = re.sub(r"\[\s+(?=…|\(_\)|_|\[)", "[", s)
+    s = re.sub(r"(?:(?<=…)|(?<=…\(\?\))|(?<=\(_\))|(?<=_)|(?<=_\(\?\)))\s+\]", "]", s)
+    s = re.sub(r"\[\s+", "[... ", s)
+    s = re.sub(r"\s+\]", " ...]", s)
+    s = re.sub(r"(?<=\w-) (?=-\w)", " ... ", s)
+    # a word left open by its hyphen ("UR.S[AG- ḫal-z]e-", "{U[ZU} -ma-m]u") has lost signs next to it
+    s = re.sub(r"(?<=[^\W\d_]-) (?=[^\W\d_{])", lambda m: " ... " if m.string.rfind("[", 0, m.start()) > m.string.rfind("]", 0, m.start()) else " ", s)
+    s = re.sub(r"(?<=[\w}]) (?=-[^\W\d_])", " ... ", s)
+    # a break still open at the line's end: nothing closes it, the rest of the line is lost
+    if s.rfind("[") > s.rfind("]"):
+        s = s + "...]" if s.endswith("[") else s if s.endswith("…") else s + " ...]"
     s = re.sub(r"\s+", " ", s).strip()
     L["translit"] = s
     # restorations: text inside [ ] other than ..., …, x, spaces, damage marks

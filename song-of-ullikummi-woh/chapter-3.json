@@ -6,7 +6,7 @@
  "title": "Song of Ullikummi, Tablet III — Ashtabi and the seventy gods at the sea, the basalt(?) at Kummiya and Hepat's messages to Takiti, the journey of Tashmishu and the Storm-god to Ea in Abzuwa, Ea before Ellil, Upelluri and the former gods, and the Storm-god's fight with the basalt(?)",
  "translation": {
   "track": "translation",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "status": "stable",
   "sourceText": "Song of Ullikummi (CTH 345.I.3.1), Tablet III: copy A (KBo 26.65+) columns I–IV, with the lines of copy F (F i 1′–11′, clauses 150–160) and copy B (KBo 26.67, 7′–8′, clauses 237–238) where A is lost; copies B, C (KBo 26.68), D and E (KUB 36.15) reported in the notes; and, at the end, the unplaced fragment CTH 345.I.3.2 (KBo 26.69 + KUB 33.101), columns I–III. 235 lines in 40 segments. TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent).",
   "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 345.I.3.1 and CTH 345.I.3.2); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
@@ -14,7 +14,7 @@
   "sourceAccessedVia": "source-hit-3.json (built 2026-12-19/20 from the TLHdig Beta 0.4 Zenodo deposit, md5 a31a1ac9808ac77432466a910ed85969); TLHdig mrp lemma fields of CTH 345_XML_MYTH (A: KBo 26.65+, all columns; B: KBo 26.67; C: KBo 26.68; D; E: KUB 36.15; F; the fragment KBo 26.69 + KUB 33.101) read as the lexical aid, with their footnotes, by the three Translators (2026-12-20); the Editor re-read the mrp fields of the contested forms (te-et-ḫe-eš-na-an-za, me-mi-ia-an-na-, a!-pí-iz, ḫu-u-ḫa-da-al-la, da-da-al-la, ge-en-zu, ú-e-eš-ki-u-an, ḫu-ul-ḫu-li-ia-at, a-ra-a-iš, tu-e-da-za, pal-wa-et, e-eš-ša, ḫar-ku-un, ta-ki-ti, UR.SAG{ḪI.A}-uš, UR.SAG-iš, an-na-al-la, šu-up-pa, ša[r-re-er], ti-ia-ri-ta, NÍG.GIG, ḫa-aḫ-ri-, ÉLLAG.GÙN.A) on 2026-12-20; after the two reviews the Editor re-read the mrp fields of [{GIŠ}a-r]a-ša-aš-ma-aš, [ma]-an / ma-na-aš-kán, {URUDU}ar-da-a-la, ú-e-eḫ-ta, ú-e-er-ma … ku-wa-pí, te-ká[n-n]a, a-aš-ma-an, ḫu-ul-la-nu-un, za-aḫ-ḫe-eš-ke-, ḫar-ni-ik-ta, šu-up-pa, {NA₄}NUNUZ-an and the line end of A i 33′ (2026-12-20).",
   "verificationStatus": "edition-dependent (sign values, breaks and restorations are TLHdig's); photo check pending; Hittitologist review required before sign-off",
   "glossaryVersion": "6.5.0",
-  "overlayGlossaryVersion": "1.5.0",
+  "overlayGlossaryVersion": "1.5.1",
   "conventionsOverlay": "song-of-ullikummi-woh/_translation-glossary.json 1.4.2",
   "modelDrafts": [
    "claude-opus-5-5 (Translator, part a: A i 1′–40′, A ii 1–39, 44′–67′)",
@@ -410,6 +410,11 @@
     "version": "1.0.1",
     "date": "2026-12-20",
     "note": "Aligned with ruling F1 of the fragments (chapter 4): 4 lines (A ii 37, ii 53′, ii 61′ [forth], iv 45′), English and note; no reading of the signs changed."
+   },
+   {
+    "version": "1.0.2",
+    "date": "2026-12-21",
+    "note": "Marks for lost text restored in the transliteration (a parser fault had dropped TLHdig's mark for further lost text) and shown as […] in the English (decision (12) on pronouns after a break applied to the lines concerned); notes that called lost words 'not written' corrected; stray '?°?' in the cuneiform replaced. No reading changed. Checked against the edition's pages; two independent reviews; approved by the founder 2026-12-21."
    }
   ]
  },
@@ -622,8 +627,8 @@
     {
      "n": "5′",
      "refId": "ULLI-WOH-3.I:5p",
-     "translit": "⸢wa⸣-at-ku-ut na-aš-kán {GIŠ}MAR.GÍD.D[A] [...]",
-     "text": "⸢wa⸣-at-ku-ut na-aš-kán {GIŠ}MAR.GÍD.D[A] [...]",
+     "translit": "⸢wa⸣-at-ku-ut na-aš-kán {GIŠ}MAR.GÍD.D[A ...] [...]",
+     "text": "⸢wa⸣-at-ku-ut na-aš-kán {GIŠ}MAR.GÍD.D[A ...] [...]",
      "i18n": {
       "en": "sprang. And he the wagon […]"
      },
@@ -661,7 +666,7 @@
      ],
      "restored": true,
      "restorations": [
-      "A"
+      "A ..."
      ],
      "logograms": [
       {
@@ -723,8 +728,8 @@
     {
      "n": "7′",
      "refId": "ULLI-WOH-3.I:7p",
-     "translit": "nu te-et-ḫe-eš-ke-ez-zi {d}aš-d[a-bi-iš] [...]",
-     "text": "nu te-et-ḫe-eš-ke-ez-zi {d}aš-d[a-bi-iš] [...]",
+     "translit": "nu te-et-ḫe-eš-ke-ez-zi {d}aš-d[a-bi-iš ...] [...]",
+     "text": "nu te-et-ḫe-eš-ke-ez-zi {d}aš-d[a-bi-iš ...] [...]",
      "i18n": {
       "en": "And Ash[tabi] keeps thundering […]"
      },
@@ -760,14 +765,14 @@
      ],
      "restored": true,
      "restorations": [
-      "a-bi-iš"
+      "a-bi-iš ..."
      ]
     },
     {
      "n": "8′",
      "refId": "ULLI-WOH-3.I:8p",
-     "translit": "⸢nu⸣-kán te-et-ḫe-eš-na-an-za {d}a[š-ta-bi-] [...]",
-     "text": "⸢nu⸣-kán te-et-ḫe-eš-na-an-za {d}a[š-ta-bi-] [...]",
+     "translit": "⸢nu⸣-kán te-et-ḫe-eš-na-an-za {d}a[š-ta-bi- ...] [...]",
+     "text": "⸢nu⸣-kán te-et-ḫe-eš-na-an-za {d}a[š-ta-bi- ...] [...]",
      "i18n": {
       "en": "And with thunder(?) A[shtabi] […]"
      },
@@ -805,7 +810,7 @@
      ],
      "restored": true,
      "restorations": [
-      "š-ta-bi-"
+      "š-ta-bi- ..."
      ]
     },
     {
@@ -901,10 +906,10 @@
     {
      "n": "11′",
      "refId": "ULLI-WOH-3.I:11p",
-     "translit": "70 DINGIR{MEŠ} e-ep-pé-er nu nam-[ma]",
-     "text": "70 DINGIR{MEŠ} e-ep-pé-er nu nam-[ma]",
+     "translit": "70 DINGIR{MEŠ} e-ep-pé-er nu nam-[ma ...]",
+     "text": "70 DINGIR{MEŠ} e-ep-pé-er nu nam-[ma ...]",
      "i18n": {
-      "en": "seventy gods seized. And"
+      "en": "seventy gods seized. And […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -918,7 +923,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "70 DINGIR{MEŠ} 'seventy gods' (TLHdig DINGIR 'Gott'). e-ep-pé-er = eppēr 'they seized' (TLHdig ēp(p)- 'fassen' 3PL.PST; 'seize' as the overlay); the seventy gods are taken as the subject; no object is written. nu 'And'. nam-[ma] = namma (TLHdig 'noch' / 'dann'); its last sign is wholly restored. With the negation Ú-UL at the head of A i 12′, namma is rendered 'any longer' and moved, with its bracket, to the end of that clause (overlay `journey-rock-staff-and-shoes-vocabulary-song-of-ullikummi`, Tablet III: namma with a negation 'no longer', as A i 23′ and iv 15′)."
+      "official": "70 DINGIR{MEŠ} 'seventy gods' (TLHdig DINGIR 'Gott'). e-ep-pé-er = eppēr 'they seized' (TLHdig ēp(p)- 'fassen' 3PL.PST; 'seize' as the overlay); the seventy gods are taken as the subject; no object is written. nu 'And'. nam-[ma] = namma (TLHdig 'noch' / 'dann'); its last sign is wholly restored. Text is lost after it. With the negation Ú-UL at the head of A i 12′, which TLHdig puts in the same clause, namma is rendered 'any longer' and moved, with its bracket, to the end of that clause (overlay `journey-rock-staff-and-shoes-vocabulary-song-of-ullikummi`, Tablet III: namma with a negation 'no longer', as A i 23′ and iv 15′)."
      },
      "textual_note": "70 DINGIR{MEŠ} 'seventy gods' (TLHdig DINGIR 'Gott'). e-ep-pé-er = eppēr 'they seized' (TLHdig ēp(p)- 'fassen' 3PL.PST; 'seize' as the overlay); the seventy gods are taken as the subject; no object is written. nu 'and'. nam-[ma] = namma (TLHdig 'noch' / 'dann'), last sign wholly restored, so bracketed; 'then' at the head of the next step, the overlay's rule; with Ú-UL in the next line it may mean 'no longer' or 'still not' (editorial question).",
      "cuneiform": " 70 𒀭𒈨𒌍𒂊𒅁𒁉𒅕𒉡𒉆𒈠▒",
@@ -939,7 +944,7 @@
      ],
      "restored": true,
      "restorations": [
-      "ma"
+      "ma ..."
      ],
      "logograms": [
       {
@@ -951,8 +956,8 @@
     {
      "n": "12′",
      "refId": "ULLI-WOH-3.I:12p",
-     "translit": "Ú-UL tar-uḫ-⸢ta⸣ nu-kán {d}a[š!-ta-bi-iš(?)] [...]",
-     "text": "Ú-UL tar-uḫ-⸢ta⸣ nu-kán {d}a[š!-ta-bi-iš(?)] [...]",
+     "translit": "Ú-UL tar-uḫ-⸢ta⸣ nu-kán {d}a[š!-ta-bi-iš(?) ...] [...]",
+     "text": "Ú-UL tar-uḫ-⸢ta⸣ nu-kán {d}a[š!-ta-bi-iš(?) ...] [...]",
      "i18n": {
       "en": "he did not prevail [any longer]. And A[shtabi](?) […]"
      },
@@ -994,7 +999,7 @@
      ],
      "restored": true,
      "restorations": [
-      "š!-ta-bi-iš(?)"
+      "š!-ta-bi-iš(?) ..."
      ],
      "logograms": [
       {
@@ -1013,8 +1018,8 @@
     {
      "n": "13′",
      "refId": "ULLI-WOH-3.I:13p",
-     "translit": "70 DINGIR{MEŠ}-ia-kán ⸢a⸣-ru-ni GAM-a[n-da] [...]",
-     "text": "70 DINGIR{MEŠ}-ia-kán ⸢a⸣-ru-ni GAM-a[n-da] [...]",
+     "translit": "70 DINGIR{MEŠ}-ia-kán ⸢a⸣-ru-ni GAM-a[n-da ...] [...]",
+     "text": "70 DINGIR{MEŠ}-ia-kán ⸢a⸣-ru-ni GAM-a[n-da ...] [...]",
      "i18n": {
       "en": "And the seventy gods down to the sea […]"
      },
@@ -1050,7 +1055,7 @@
      ],
      "restored": true,
      "restorations": [
-      "n-da"
+      "n-da ..."
      ],
      "logograms": [
       {
@@ -1066,10 +1071,10 @@
     {
      "n": "14′",
      "refId": "ULLI-WOH-3.I:14p",
-     "translit": "{NA₄}ŠU.U-zi-iš NÍ.TE{MEŠ}-š[i(?)]x-zi [...]",
-     "text": "{NA₄}ŠU.U-zi-iš NÍ.TE{MEŠ}-š[i(?)]x-zi [...]",
+     "translit": "{NA₄}ŠU.U-zi-iš NÍ.TE{MEŠ}-š[i(?) ...]x-zi [...]",
+     "text": "{NA₄}ŠU.U-zi-iš NÍ.TE{MEŠ}-š[i(?) ...]x-zi [...]",
      "i18n": {
-      "en": "The basalt(?), [his](?) body …-zi […]"
+      "en": "The basalt(?), [his](?) body […] …-zi […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -1104,7 +1109,7 @@
      ],
      "restored": true,
      "restorations": [
-      "i(?)"
+      "i(?) ..."
      ],
      "logograms": [
       {
@@ -1138,7 +1143,7 @@
       "official": "[n]u: first sign restored, '[And]'. ne-pí-iš = nepiš 'heaven', acc. (TLHdig nepi=š- 'Himmel'). kat-kat-ti-nu-u[t] = katkattinut 'he made tremble' (TLHdig katkatti=nu- 'zittern lassen' 3SG.PST); the last sign is partly restored, so no bracket, and the clause begins on the tablet, so bare 'he' (decision (10)). [… … (_) ú]-⸢e!⸣-eḫ-ta: two lost words and TLHdig's placeholder for a possible further word, then weḫta 'turned' (TLHdig wēḫ- 'sich drehen' 3SG.PST); the first sign is restored and the ending preserved, so the verb is bracketed; e! is a corrected sign. ne-pí-iš-⸢ša(?)-an(?)⸣ = nepiš=šan 'heaven' with the particle -šan (not rendered), its last two signs doubtful (TLHdig note 4: after collation of the photo the place looks as in the hand copy).\n\n*Founder ruling F2 (2026-12-20).* The clause begins in a break, where a subject may stand, so no pronoun is printed before the verb (as Tablet II iv 9′ '[stepped]'; notation decision (12))."
      },
      "textual_note": "[n]u: first sign restored, '[And]'. ne-pí-iš = nepiš 'heaven', acc. (TLHdig nepi=š- 'Himmel'). kat-kat-ti-nu-u[t] = katkattinut 'he made tremble' (TLHdig katkatti=nu- 'zittern lassen' 3SG.PST); last sign partly restored, so no bracket, and the pronoun is outside (F8). [… … (_) ú]-⸢e!⸣-eḫ-ta: two lost words and TLHdig's possible further word, then weḫta 'he turned' (TLHdig wēḫ- 'sich drehen' 3SG.PST); first sign restored, ending preserved, so 'he [turned]' (F8, F9); e! is a corrected sign. ne-pí-iš-⸢ša(?)-an(?)⸣ = nepiš=šan 'heaven' with the particle -šan (not rendered), its last two signs doubtful (TLHdig note 4: after collation of the photo the place looks as in the hand copy).",
-     "cuneiform": "𒉡𒉈𒁉𒅖𒃰𒃰𒋾𒉡𒌓▒▒▒▒▒▒?°?𒌑𒂊𒄴𒋫𒉈𒁉𒅖𒊭𒀭▒▒",
+     "cuneiform": "𒉡𒉈𒁉𒅖𒃰𒃰𒋾𒉡𒌓▒▒▒▒▒▒▒𒌑𒂊𒄴𒋫𒉈𒁉𒅖𒊭𒀭▒▒",
      "witness_primary": "A i 15′ (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Vs. I 15′",
      "attestation_line": "primary",
@@ -1258,7 +1263,7 @@
       "official": "[… _-š]i(?): a lost word, TLHdig's placeholder, and a word ending in -ši (the š restored, the reading doubtful), printed as written after '…-'. pár-ki-iš-[ta(?)] = parkišta 'grew high' (TLHdig park=eš- 'hoch werden' 3SG.PST; park- 'grow high' as the overlay), ending restored with (?); its subject is the basalt(?) of line 16′, so no pronoun. ⸢nu⸣-uš-ši = nu=šši 'and for him' (TLHdig also n=uš=šši). pár-ga-tar = parkatar 'height' (TLHdig parg=atar 'Höhe'). pé-ra-an = peran 'in front' (TLHdig 'vor'). 1 LI-IM 9 ME-ia = 1 LĪM 9 MĒ-ya 'one thousand and nine hundred' (TLHdig LĪM 'tausend', MĒ 'hundert', -ya 'and'). DANN[A] kept as the logogram (TLHdig 'Meile'; overlay), last sign partly restored. '(was)' supplied for the nominal sentence of measure, as in A i 20′–21′ (narrative, so the past)."
      },
      "textual_note": "[… _-š]i(?): a lost word, TLHdig's placeholder, and a word ending in -ši (the š restored, the reading doubtful), printed as written after '…-'. pár-ki-iš-[ta(?)] = parkišta 'grew high' (TLHdig park=eš- 'hoch werden' 3SG.PST; park- 'grow high' as the overlay), ending restored with (?); its subject is the basalt(?) of line 16′, so no pronoun. ⸢nu⸣-uš-ši = nu=šši 'and for him' (TLHdig also n=uš=šši). pár-ga-tar = parkatar 'height' (TLHdig parg=atar 'Höhe'). pé-ra-an = peran 'in front' (TLHdig 'vor'). 1 LI-IM 9 ME-ia = 1 LĪM 9 MĒ-ya 'one thousand and nine hundred' (TLHdig LĪM 'tausend', MĒ 'hundert', -ya 'and'). DANN[A] kept as the logogram (TLHdig 'Meile'; overlay), last sign partly restored. '(was)' supplied for the nominal sentence (editorial question, with i 20′–21′).",
-     "cuneiform": "▒▒▒?°?𒅆𒁇𒆠𒅖𒋫𒉡𒍑𒅆𒁇𒂵𒋻𒁉𒊏𒀭𒁹𒇷𒅎𒑆𒈨𒅀𒆜𒁍▒▒",
+     "cuneiform": "▒▒▒▒𒅆𒁇𒆠𒅖𒋫𒉡𒍑𒅆𒁇𒂵𒋻𒁉𒊏𒀭𒁹𒇷𒅎𒑆𒈨𒅀𒆜𒁍▒▒",
      "witness_primary": "A i 17′ (KBo 26.65+, TLHdig piece €2+€1)",
      "tlhdigLabel": "{€2+1} Vs. I 17′",
      "attestation_line": "primary",
@@ -1321,7 +1326,7 @@
       "official": "[DA]NNA(?): first sign restored, reading doubtful. x[… (_)]x: an unread sign, a break with TLHdig's placeholder, an unread sign (TLHdig note 6 suggests [nu-ká]n?). ta-an-ku-i da-ga-an-zi-pí = dankui daganzipi 'on the dark earth', dat.-loc. (TLHdig danku=i- 'dunkel', taganzip=a- 'Erde'; 'the dark earth' as the overlay). kat-ta 'down' (TLHdig katta 'unten'). ar-ta-ri = artari 'stands' (TLHdig ar=- 'stehen' 3SG.PRS.MP); the subject is presumably the basalt(?) of A i 16′ and 19′. ma-[al-t]a-⸢ni⸣-š[a-aš] (TLHdig maldan=(i)- '(Tier?)', nom. sg., the ending restored) is kept in italics in the stem form *ma[lt]ani*, with the edition's bracket inside the word (TLHdig note 7: traces of ša visible on the photo); the same word as *maltaneš* at A iii 36′, and probably as *ma[ldani]*-… in Tablet II ii 1′ (`cruxes-kept-visible-song-of-ullikummi`). 'Like' is maḫḫan of A i 19′, a postposition after this noun, moved up for English order.\n\n*Founder ruling F2 (2026-12-20).* The clause begins in a break, where a subject may stand, so no pronoun is printed before the verb (as Tablet II iv 9′ '[stepped]'; notation decision (12))."
      },
      "textual_note": "[DA]NNA(?): first sign restored, reading doubtful. x[… (_)]x: an unread sign, a break with TLHdig's placeholder, an unread sign (TLHdig note 6 suggests [nu-ká]n?). ta-an-ku-i da-ga-an-zi-pí = dankui daganzipi 'on the dark earth', dat.-loc. (TLHdig danku=i- 'dunkel', taganzip=a- 'Erde'; 'the dark earth' as the overlay). kat-ta 'down' (TLHdig katta 'unten'). ar-ta-ri = artari 'he stands' (TLHdig ar=- 'stehen' 3SG.PRS.MP); bare 'he' (F9). ma-[al-t]a-⸢ni⸣-š[a-aš] = maldaniš=aš(?) (TLHdig maldan=(i)- '(Tier?)', nom. sg.), kept in italics as Tablet II's *ma[ldani]*-…, with the brackets inside the word where the edition's are (TLHdig note 7: traces of ša visible on the photo). 'Like' is moved up from line 19′ (maḫḫan, after this noun; editorial question).",
-     "cuneiform": "𒆜𒁍▒▒▒▒?°?▒𒋫𒀭𒂉𒄿𒁕𒂵𒀭𒍣𒁉𒃰𒋫𒅈𒋫𒊑𒈠𒀠𒋫𒉌𒊭𒀸",
+     "cuneiform": "𒆜𒁍▒▒▒▒▒▒𒋫𒀭𒂉𒄿𒁕𒂵𒀭𒍣𒁉𒃰𒋫𒅈𒋫𒊑𒈠𒀠𒋫𒉌𒊭𒀸",
      "witness_primary": "A i 18′ (KBo 26.65+, TLHdig piece €2+€1)",
      "tlhdigLabel": "{€2+1} Vs. I 18′",
      "attestation_line": "primary",
@@ -2000,7 +2005,7 @@
       "official": "am-me-el = ammel 'my' (TLHdig uk 'ich' gen.). LÚ-an 'man', acc. (TLHdig LÚ 'Mann'). na-ak-ki-in 'important' (as line 26′). x[… … (_)]x-an: an unread sign, two lost words and TLHdig's placeholder for a possible further word, then an unread sign and -an, printed as written. TLHdig gap note at the line's end: '(Rasur)', an erasure (not rendered). End of the paragraph and of Hepat's first speech.\n\nThe speech (A i 25′–29′) takes quotation marks: its first word is restored and its last word stands on the tablet, if unread, before the paragraph ruling (speech entry)."
      },
      "textual_note": "am-me-el = ammel 'my' (TLHdig uk 'ich' gen.). LÚ-an 'man', acc. (TLHdig LÚ 'Mann'). na-ak-ki-in 'important' (as line 26′). x[… … (_)]x-an: an unread sign, two lost words and TLHdig's placeholder for a possible further word, then an unread sign and -an, printed as written. TLHdig gap note at the line's end: '(Rasur)', an erasure (not rendered). End of the paragraph and of Hepat's first speech.",
-     "cuneiform": "𒄠𒈨𒂖𒇽𒀭𒈾𒀝𒆠𒅔▒▒▒▒▒▒▒?°?▒𒀭",
+     "cuneiform": "𒄠𒈨𒂖𒇽𒀭𒈾𒀝𒆠𒅔▒▒▒▒▒▒▒▒▒𒀭",
      "witness_primary": "A i 29′ (KBo 26.65+, TLHdig piece €2+€1)",
      "tlhdigLabel": "{€2+1} Vs. I 29′",
      "attestation_line": "primary",
@@ -2195,10 +2200,10 @@
     {
      "n": "32′",
      "refId": "ULLI-WOH-3.I:32p",
-     "translit": "[(_) I]M{MEŠ}-uš š[ar-ku-i] [nu(-)]x i-it [ku-e]n-ta-wa-ra-an-kán ku-w[a-at-ka₄]",
-     "text": "[(_) I]M{MEŠ}-uš š[ar-ku-i] [nu(-)]x i-it [ku-e]n-ta-wa-ra-an-kán ku-w[a-at-ka₄]",
+     "translit": "[(_) I]M{MEŠ}-uš š[ar-ku-i] [nu(-) ...]x i-it [ku-e]n-ta-wa-ra-an-kán ku-w[a-at-ka₄]",
+     "text": "[(_) I]M{MEŠ}-uš š[ar-ku-i] [nu(-) ...]x i-it [ku-e]n-ta-wa-ra-an-kán ku-w[a-at-ka₄]",
      "i18n": {
-      "en": "[(…)] the [winds] [put on]! [And] … go! He [struck] him [somehow] —"
+      "en": "[(…)] the [winds] [put on]! [And] […] … go! He [struck] him [somehow] —"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2212,10 +2217,10 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[(_) I]M{MEŠ}-uš: TLHdig's placeholder for a possible further word at the line's start (TLHdig note 13: after collation of the photo there seems to be room for one more sign), then IM 'winds' (TLHdig IM 'Wind', overlay), one sign partly restored, so bracketed. š[ar-ku-i] = šarkui 'put on!' (TLHdig šarkuwiye/a- 'Schuhwerk anziehen' 2SG.IMP), restored after the first sign; as Tablet I iii 41 '[put on]'. [nu(-)]x 'and' plus an unread sign. i-it = it 'go!' (TLHdig pai- 'gehen' 2SG.IMP). [ku-e]n-ta-wa-ra-an-kán = kuenta=war=an=kan (TLHdig kuen- 'schlagen' 3SG.PST): first signs restored, ending preserved, so 'He [struck]' (Tablet II F8); -an 'him'; -wa, -kan not rendered. kuen- also means 'kill' (Translator's knowledge). ku-w[a-at-ka₄] 'somehow', restored from the second sign, so bracketed."
+      "official": "[(_) I]M{MEŠ}-uš: TLHdig's placeholder for a possible further word at the line's start (TLHdig note 13: after collation of the photo there seems to be room for one more sign), then IM 'winds' (TLHdig IM 'Wind', overlay), one sign partly restored, so bracketed. š[ar-ku-i] = šarkui 'put on!' (TLHdig šarkuwiye/a- 'Schuhwerk anziehen' 2SG.IMP), restored after the first sign; as Tablet I iii 41 '[put on]'. [nu(-) ...]x 'and', lost text and an unread sign. i-it = it 'go!' (TLHdig pai- 'gehen' 2SG.IMP). [ku-e]n-ta-wa-ra-an-kán = kuenta=war=an=kan (TLHdig kuen- 'schlagen' 3SG.PST): first signs restored, ending preserved, so 'He [struck]' (Tablet II F8); -an 'him'; -wa, -kan not rendered. kuen- also means 'kill' (Translator's knowledge). ku-w[a-at-ka₄] 'somehow', restored from the second sign, so bracketed."
      },
      "textual_note": "[(_) I]M{MEŠ}-uš: TLHdig's placeholder for a possible further word at the line's start (TLHdig note 13: after collation of the photo there seems to be room for one more sign), then IM 'winds' (TLHdig IM 'Wind', overlay), one sign partly restored, so bracketed. š[ar-ku-i] = šarkui 'put on!' (TLHdig šarkuwiye/a- 'Schuhwerk anziehen' 2SG.IMP), restored after the first sign; as Tablet I iii 41 '[put on]'. [nu(-)]x 'and' plus an unread sign. i-it = it 'go!' (TLHdig pai- 'gehen' 2SG.IMP). [ku-e]n-ta-wa-ra-an-kán = kuenta=war=an=kan (TLHdig kuen- 'schlagen' 3SG.PST): first signs restored, ending preserved, so 'He [struck]' (F8); -an 'him'; -wa, -kan not rendered. kuen- also means 'kill' (Translator's knowledge; editorial question). ku-w[a-at-ka₄] 'somehow', restored from the second sign, so bracketed.",
-     "cuneiform": "▒?°?𒅎𒈨𒌍𒍑𒊬𒂉𒄿𒉡▒𒄿𒀉𒂉𒂗𒋫𒉿𒊏𒀭𒃷𒂉𒉿𒀜𒋡",
+     "cuneiform": "▒▒𒅎𒈨𒌍𒍑𒊬𒂉𒄿𒉡▒𒄿𒀉𒂉𒂗𒋫𒉿𒊏𒀭𒃷𒂉𒉿𒀜𒋡",
      "witness_primary": "A i 32′ (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Vs. I 32′",
      "attestation_line": "primary",
@@ -2235,9 +2240,9 @@
      ],
      "restored": true,
      "restorations": [
-      "(_) I",
+      "... (_) I",
       "ar-ku-i",
-      "nu(-)",
+      "nu(-) ...",
       "ku-e",
       "a-at-ka₄"
      ],
@@ -2261,10 +2266,10 @@
     {
      "n": "33′",
      "refId": "ULLI-WOH-3.I:33p",
-     "translit": "[{NA₄}ku]-⸢un-ku⸣-n[u-zi-iš am-me-el LÚ-an {d}10-an na-ak-k]i-in LUGAL-un nu-wa-mu me-[mi-an]",
-     "text": "[{NA₄}ku]-⸢un-ku⸣-n[u-zi-iš am-me-el LÚ-an {d}10-an na-ak-k]i-in LUGAL-un nu-wa-mu me-[mi-an]",
+     "translit": "[{NA₄}ku]-⸢un-ku⸣-n[u-zi-iš am-me-el LÚ-an {d}10-an na-ak-k]i-in LUGAL-un nu-wa-mu me-[mi-an ...]",
+     "text": "[{NA₄}ku]-⸢un-ku⸣-n[u-zi-iš am-me-el LÚ-an {d}10-an na-ak-k]i-in LUGAL-un nu-wa-mu me-[mi-an ...]",
      "i18n": {
-      "en": "the [basalt(?)], [my man, the Storm-god, the important] king. And to me [the word]"
+      "en": "the [basalt(?)], [my man, the Storm-god, the important] king. And to me [the word] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2280,7 +2285,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[{NA₄}ku]-⸢un-ku⸣-n[u-zi-iš] 'the basalt(?)', nom., the subject of 'struck' in line 32′; first sign restored, so bracketed. [am-me-el LÚ-an {d}10-an na-ak-k]i-in, all restored as line 29′ and line 33′'s preserved -in: 'my man, the Storm-god, the important'. LUGAL-un 'king', acc. (TLHdig LUGAL 'König'). nu-wa-mu = nu=wa=mu 'and to me' (TLHdig CONNn=QUOT=PPRO.1SG). me-[mi-an] 'the word', restored after the first sign. No verb is written or restored after it, and none is supplied. The end of the line is in the break (TLHdig closes the break after me-[mi-an] at the line's end), and the verb that nu=wa=mu memian 'and to me the word' expects, such as an imperative, may be lost there. So the speech of i 30′–33′ takes no quotation marks and the English no closing punctuation (speech entry; Reviewer A, 2026-12-20). The paragraph ruling follows."
+      "official": "[{NA₄}ku]-⸢un-ku⸣-n[u-zi-iš] 'the basalt(?)', nom., the subject of 'struck' in line 32′; first sign restored, so bracketed. [am-me-el LÚ-an {d}10-an na-ak-k]i-in, all restored as line 29′ and line 33′'s preserved -in: 'my man, the Storm-god, the important'. LUGAL-un 'king', acc. (TLHdig LUGAL 'König'). nu-wa-mu = nu=wa=mu 'and to me' (TLHdig CONNn=QUOT=PPRO.1SG). me-[mi-an] 'the word', restored after the first sign. No verb is preserved or restored after it, and none is supplied. The edition marks lost text after me-[mi-an], and the verb that nu=wa=mu memian 'and to me the word' expects, such as an imperative, may be lost there. So the speech of i 30′–33′ takes no quotation marks and the English no closing punctuation (speech entry; Reviewer A, 2026-12-20). The paragraph ruling follows."
      },
      "textual_note": "[{NA₄}ku]-⸢un-ku⸣-n[u-zi-iš] 'the basalt(?)', nom., the subject of 'struck' in line 32′; first sign restored, so bracketed. [am-me-el LÚ-an {d}10-an na-ak-k]i-in, all restored as line 29′ and line 33′'s preserved -in: 'my man, the Storm-god, the important'. LUGAL-un 'king', acc. (TLHdig LUGAL 'König'). nu-wa-mu = nu=wa=mu 'and to me' (TLHdig CONNn=QUOT=PPRO.1SG). me-[mi-an] 'the word', restored after the first sign. No verb is written or restored after it, and none is supplied; the paragraph ends here, so the speech closes (editorial question on the quotation marks).",
      "cuneiform": "𒉌𒌓𒂉𒌦𒂉𒉡𒍣𒅖𒄠𒈨𒂖𒇽𒀭𒀭𒌋𒀭𒈾𒀝𒆠𒅔𒈗𒌦𒉡𒉿𒈬𒈨𒈪𒀭▒",
@@ -2303,7 +2308,7 @@
      "restorations": [
       "{NA₄}ku",
       "u-zi-iš am-me-el LÚ-an {d}10-an na-ak-k",
-      "mi-an"
+      "mi-an ..."
      ],
      "logograms": [
       {
@@ -2332,10 +2337,10 @@
     {
      "n": "34′",
      "refId": "ULLI-WOH-3.I:34p",
-     "translit": "[iš-ta-ma-aš-t]a nu nu-un-tar-nu-ut li-l[i-wa-aḫ-ta]",
-     "text": "[iš-ta-ma-aš-t]a nu nu-un-tar-nu-ut li-l[i-wa-aḫ-ta]",
+     "translit": "[... iš-ta-ma-aš-t]a nu nu-un-tar-nu-ut li-l[i-wa-aḫ-ta]",
+     "text": "[... iš-ta-ma-aš-t]a nu nu-un-tar-nu-ut li-l[i-wa-aḫ-ta]",
      "i18n": {
-      "en": "[She heard], and she hurried, [she hastened(?)]."
+      "en": "[…] [heard], and she hurried, [she hastened(?)]."
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2349,7 +2354,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[iš-ta-ma-aš-t]a = ištamašta 'heard' (TLHdig ištamaš- 'hören' 3SG.PST), the ending restored, so '[She heard]' (Tablet II F8). Takiti, the one addressed, is taken as the subject and as female (Translator's knowledge). nu 'and'. nu-un-tar-nu-ut = nuntarnut 'she hurried' (TLHdig nuntar=nu- 'antreiben'; 'hurry' by Tablet II founder ruling F4). li-l[i-wa-aḫ-ta] = liliwaḫta 'hastened(?)' (TLHdig liliu=aḫḫ- 'eilen(?)'; 'hastened(?)' by Tablet II F4), ending restored, pronoun inside (Tablet II F8); the pair as Tablet II iii 15′–16′."
+      "official": "[iš-ta-ma-aš-t]a = ištamašta 'heard' (TLHdig ištamaš- 'hören' 3SG.PST), the ending restored: '[heard]'; no pronoun is printed, because the clause begins in a break (notation decision (12)). Takiti, the one addressed, is taken as the subject and as female (Translator's knowledge). nu 'and'. nu-un-tar-nu-ut = nuntarnut 'she hurried' (TLHdig nuntar=nu- 'antreiben'; 'hurry' by Tablet II founder ruling F4). li-l[i-wa-aḫ-ta] = liliwaḫta 'hastened(?)' (TLHdig liliu=aḫḫ- 'eilen(?)'; 'hastened(?)' by Tablet II F4), ending restored, pronoun inside (Tablet II F8); the pair as Tablet II iii 15′–16′."
      },
      "textual_note": "[iš-ta-ma-aš-t]a = ištamašta 'heard' (TLHdig ištamaš- 'hören' 3SG.PST), the ending restored, so '[She heard]' (F8). Takiti, the one addressed, is taken as the subject and as female (Translator's knowledge; editorial question). nu 'and'. nu-un-tar-nu-ut = nuntarnut 'she hurried' (TLHdig nuntar=nu- 'antreiben'; 'hurry' by founder ruling F4). li-l[i-wa-aḫ-ta] = liliwaḫta 'hastened(?)' (TLHdig liliu=aḫḫ- 'eilen(?)'; 'hastened(?)' by F4), ending restored, pronoun inside (F8); the pair as Tablet II iii 15′–16′.",
      "cuneiform": "▒𒅖𒋫𒈠𒀸𒋫𒉡𒉡𒌦𒋻𒉡𒌓𒇷𒇷𒉿𒄴𒋫",
@@ -2370,15 +2375,15 @@
      ],
      "restored": true,
      "restorations": [
-      "iš-ta-ma-aš-t",
+      "... iš-ta-ma-aš-t",
       "i-wa-aḫ-ta"
      ]
     },
     {
      "n": "35′",
      "refId": "ULLI-WOH-3.I:35p",
-     "translit": "[...]x pa-ra-a ḫu-u-it-ti-ia-a[n-]",
-     "text": "[...]x pa-ra-a ḫu-u-it-ti-ia-a[n-]",
+     "translit": "[...]x pa-ra-a ḫu-u-it-ti-ia-a[n- ...]",
+     "text": "[...]x pa-ra-a ḫu-u-it-ti-ia-a[n- ...]",
      "i18n": {
       "en": "[…]… forth pull…"
      },
@@ -2410,16 +2415,16 @@
      ],
      "restored": true,
      "restorations": [
-      "n-"
+      "n- ..."
      ]
     },
     {
      "n": "36′",
      "refId": "ULLI-WOH-3.I:36p",
-     "translit": "[p]a-iz-zi nu KASKAL-aš-pát NU.⸢GÁL⸣(!?) [[...]",
-     "text": "[p]a-iz-zi nu KASKAL-aš-pát NU.⸢GÁL⸣(!?) [[...]",
+     "translit": "[... p]a-iz-zi nu KASKAL-aš-pát NU.⸢GÁL⸣(!?) [[...]",
+     "text": "[... p]a-iz-zi nu KASKAL-aš-pát NU.⸢GÁL⸣(!?) [[...]",
      "i18n": {
-      "en": "she [goes]. And there is no(?) road […]"
+      "en": "[…] [goes]. And there is no(?) road […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2432,7 +2437,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[p]a-iz-zi = paizzi 'goes' (TLHdig pai- 'gehen' 3SG.PRS), first sign restored, ending preserved, so 'she' outside (Tablet II F8, F9; Takiti, as line 34′). nu 'and'. KASKAL-aš-pát = KASKAL-aš=pat 'road' (TLHdig KASKAL 'Weg'), with the emphatic particle -pat ('just, indeed'), not rendered. NU.⸢GÁL⸣(!?) 'there is no' (TLHdig 'ist nicht vorhanden'; overlay), the second sign corrected with doubt, so (?). The source's '[[...]' is a lost stretch."
+      "official": "[p]a-iz-zi = paizzi 'goes' (TLHdig pai- 'gehen' 3SG.PRS), first sign restored; no pronoun is printed, because the clause begins in a break (notation decision (12)). The subject is probably Takiti, as line 34′. nu 'and'. KASKAL-aš-pát = KASKAL-aš=pat 'road' (TLHdig KASKAL 'Weg'), with the emphatic particle -pat ('just, indeed'), not rendered. NU.⸢GÁL⸣(!?) 'there is no' (TLHdig 'ist nicht vorhanden'; overlay), the second sign corrected with doubt, so (?). The source's '[[...]' is a lost stretch."
      },
      "textual_note": "[p]a-iz-zi = paizzi 'goes' (TLHdig pai- 'gehen' 3SG.PRS), first sign restored, ending preserved, so 'she' outside (F8, F9; Takiti, as line 34′). nu 'and'. KASKAL-aš-pát = KASKAL-aš=pat 'road' (TLHdig KASKAL 'Weg'), with the emphatic particle -pat ('just, indeed'), not rendered (editorial question). NU.⸢GÁL⸣(!?) 'there is no' (TLHdig 'ist nicht vorhanden'; overlay), the second sign corrected with doubt, so (?). The source's '[[...]' is a lost stretch.",
      "cuneiform": "▒𒉺𒄑𒍣𒉡𒆜𒀸𒁁𒉡𒅅▒▒▒",
@@ -2455,7 +2460,7 @@
      ],
      "restored": true,
      "restorations": [
-      "p"
+      "... p"
      ],
      "logograms": [
       {
@@ -2474,10 +2479,10 @@
     {
      "n": "37′",
      "refId": "ULLI-WOH-3.I:37p",
-     "translit": "[-t]a nu A-NA {d}ḫé-bad-d[u]",
-     "text": "[-t]a nu A-NA {d}ḫé-bad-d[u]",
+     "translit": "[... -t]a nu A-NA {d}ḫé-bad-d[u ...]",
+     "text": "[... -t]a nu A-NA {d}ḫé-bad-d[u ...]",
      "i18n": {
-      "en": "…-[t]a, and to Hepat"
+      "en": "…-[t]a, and to Hepat […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2492,7 +2497,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[-t]a: the end of a word whose stem is lost, the t restored, printed as written after '…-'. nu 'and'. A-NA {d}ḫé-bad-d[u] 'to Hepat': the restored u is a vowel the English name does not carry, so no bracket."
+      "official": "[... -t]a: the end of a word whose stem is lost, the t restored, printed as written after '…-'. nu 'and'. A-NA {d}ḫé-bad-d[u] 'to Hepat': the restored u is a vowel the English name does not carry, so no bracket."
      },
      "textual_note": "[-t]a: the end of a word whose stem is lost, the t restored, printed as written after '…-'. nu 'and'. A-NA {d}ḫé-bad-d[u] 'to Hepat': the restored u is a vowel the English name does not carry, so no bracket.",
      "cuneiform": "▒𒋫𒉡𒀀𒈾𒀭𒃶𒁁𒁺▒",
@@ -2513,8 +2518,8 @@
      ],
      "restored": true,
      "restorations": [
-      "-t",
-      "u"
+      "... -t",
+      "u ..."
      ],
      "logograms": [
       {
@@ -2535,10 +2540,10 @@
     {
      "n": "38′",
      "refId": "ULLI-WOH-3.I:38p",
-     "translit": "[da]-⸢a-iš⸣ GAŠAN-IA-m[u]",
-     "text": "[da]-⸢a-iš⸣ GAŠAN-IA-m[u]",
+     "translit": "[... da]-⸢a-iš⸣ GAŠAN-IA-m[u ...]",
+     "text": "[... da]-⸢a-iš⸣ GAŠAN-IA-m[u ...]",
      "i18n": {
-      "en": "she [set(?)]. My lady, [to me]"
+      "en": "[…] [set(?)]. My lady, [to me] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2551,7 +2556,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[da]-⸢a-iš⸣ = daiš (TLHdig dai- 'setzen' 3SG.PST), first sign restored, ending preserved: 'she [set(?)]' with 'she' outside (Tablet II F8); the (?) stands inside the bracket because the doubt is the sense of daiš here, and TLHdig marks no doubt on the restoration (notation decision (13)). TLHdig makes it a clause of its own; in this text daiš is otherwise the auxiliary of memiškiwan daiš 'began to speak', and no memiškiwan is written in line 37′. GAŠAN-IA 'my lady' (GAŠAN 'lady', Translator's knowledge: TLHdig '???'), the beginning of a speech. -m[u] 'to me', one sign partly restored, so bracketed (notation decision (11)). No quotation marks: the end of the speech is lost.\n\n*For the Hittitologist.* daiš with no written supine: 'set' (TLHdig) or the formula 'began (to speak)'."
+      "official": "[da]-⸢a-iš⸣ = daiš (TLHdig dai- 'setzen' 3SG.PST), first sign restored, ending preserved: '[set(?)]'; no pronoun is printed, because the clause begins in a break (notation decision (12)); the (?) stands inside the bracket because the doubt is the sense of daiš here, and TLHdig marks no doubt on the restoration (notation decision (13)). TLHdig makes it a clause of its own; in this text daiš is otherwise the auxiliary of memiškiwan daiš 'began to speak', and no memiškiwan is preserved; it may have stood in the lost text at the end of line 37′ or before [da]-⸢a-iš⸣. GAŠAN-IA 'my lady' (GAŠAN 'lady', Translator's knowledge: TLHdig '???'), the beginning of a speech. -m[u] 'to me', one sign partly restored, so bracketed (notation decision (11)). No quotation marks: the end of the speech is lost.\n\n*For the Hittitologist.* daiš with no preserved supine: 'set' (TLHdig) or the formula 'began (to speak)'."
      },
      "textual_note": "[da]-⸢a-iš⸣ = daiš (TLHdig dai- 'setzen' 3SG.PST), first sign restored, ending preserved: 'she [set](?)' with 'she' outside (F8). TLHdig makes it a clause of its own; in this text daiš is otherwise the auxiliary of memiškiwan daiš 'began to speak', and no memiškiwan is written in line 37′ (editorial question). GAŠAN-IA 'my lady' (GAŠAN 'lady', Translator's knowledge: TLHdig '???'), the beginning of a speech. -m[u] 'to me', one sign partly restored, so bracketed. No quotation marks: the end of the speech is lost.",
      "cuneiform": "▒𒁕𒀀𒅖𒃽𒅀𒈬▒",
@@ -2572,8 +2577,8 @@
      ],
      "restored": true,
      "restorations": [
-      "da",
-      "u"
+      "... da",
+      "u ..."
      ],
      "logograms": [
       {
@@ -2589,10 +2594,10 @@
     {
      "n": "39′",
      "refId": "ULLI-WOH-3.I:39p",
-     "translit": "[...] [...]x x x-ši-i[a]",
-     "text": "[...] [...]x x x-ši-i[a]",
+     "translit": "[...] [...]x x x-ši-i[a ...]",
+     "text": "[...] [...]x x x-ši-i[a ...]",
      "i18n": {
-      "en": "[…] […]… … …-ši-i[a]"
+      "en": "[…] […]… … …-ši-i[a] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2624,7 +2629,7 @@
      ],
      "restored": true,
      "restorations": [
-      "a"
+      "a ..."
      ]
     },
     {
@@ -2907,10 +2912,10 @@
     {
      "n": "5",
      "refId": "ULLI-WOH-3.II:5",
-     "translit": "A-NA {d}ḫé-pát me-na-aḫ-ḫa-an-da e-ep-ta te-pa!-u-e-wa-mu pé-di ⸢pa-u⸣-[wa-an-zi]",
-     "text": "A-NA {d}ḫé-pát me-na-aḫ-ḫa-an-da e-ep-ta te-pa!-u-e-wa-mu pé-di ⸢pa-u⸣-[wa-an-zi]",
+     "translit": "A-NA {d}ḫé-pát me-na-aḫ-ḫa-an-da e-ep-ta te-pa!-u-e-wa-mu pé-di ⸢pa-u⸣-[wa-an-zi ...]",
+     "text": "A-NA {d}ḫé-pát me-na-aḫ-ḫa-an-da e-ep-ta te-pa!-u-e-wa-mu pé-di ⸢pa-u⸣-[wa-an-zi ...]",
      "i18n": {
-      "en": "Facing Hepat he took hold(?). “To a small place for me [to go]"
+      "en": "Facing Hepat he took hold(?). “To a small place for me [to go] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -2950,7 +2955,7 @@
      ],
      "restored": true,
      "restorations": [
-      "wa-an-zi"
+      "wa-an-zi ..."
      ],
      "logograms": [
       {
@@ -3232,7 +3237,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "me-mi-ia-u-wa-an-zi = memiyawanzi 'to speak' (TLHdig mem=a- 'sprechen' INF). zi-in-né-et = zinnet 'finished' (TLHdig zinn=a- 'beendigen' 3SG.PST; overlay 'finish'); 'finished speaking' for memian memiyawanzi zinnet (the past as written). na-aš-kán 'and he' (Tablet II F5). a-ú-ri-ia-za kat-ta 'down from the tower' (TLHdig aur=i- 'Turm' abl.). i-ia-an-né-eš = iyanneš 'set off' (TLHdig '???'; overlay 'set off', Tablet II ii 30′). Copy E rev. 1′ has [...]⸢i⸣-i[a-an]-⸢né⸣-e[š] [n]a-[aš], the same wording."
+      "official": "me-mi-ia-u-wa-an-zi = memiyawanzi 'to speak' (TLHdig mem=a- 'sprechen' INF). zi-in-né-et = zinnet 'finished' (TLHdig zinn=a- 'beendigen' 3SG.PST; overlay 'finish'); 'finished speaking' for memian memiyawanzi zinnet (the past as written). na-aš-kán 'and he' (Tablet II F5). a-ú-ri-ia-za kat-ta 'down from the tower' (TLHdig aur=i- 'Turm' abl.). i-ia-an-né-eš = iyanneš 'set off' (TLHdig '???'; overlay 'set off', Tablet II ii 30′). Copy E rev. 1′ has [...]⸢i⸣-i[a-an]-⸢né⸣-e[š] [n]a-[aš ...], the same wording."
      },
      "textual_note": "me-mi-ia-u-wa-an-zi = memiyawanzi 'to speak' (TLHdig mem=a- 'sprechen' INF). zi-in-né-et = zinnet 'finished' (TLHdig zinn=a- 'beendigen' 3SG.PST; overlay 'finish'); 'finished speaking' for memian memiyawanzi zinnet (the past as written). na-aš-kán 'and he' (F5). a-ú-ri-ia-za kat-ta 'down from the tower' (TLHdig aur=i- 'Turm' abl.). i-ia-an-né-eš = iyanneš 'set off' (TLHdig '???'; overlay 'set off', Tablet II ii 30′). Copy E rev. 1′ has [...]⸢i⸣-i[a-an]-⸢né⸣-e[š] [n]a-[aš], the same wording.",
      "cuneiform": "𒈨𒈪𒅀𒌋𒉿𒀭𒍣𒍣𒅔𒉌𒀉𒈾𒀸𒃷𒀀𒌑𒊑𒅀𒍝𒃰𒋫𒄿𒅀𒀭𒉌𒌍",
@@ -3244,7 +3249,7 @@
       {
        "witness": "E rev. 1′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:1p",
-       "translit": "[...]⸢i⸣-i[a-an]-⸢né⸣-e[š] [n]a-[aš]",
+       "translit": "[...]⸢i⸣-i[a-an]-⸢né⸣-e[š] [n]a-[aš ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         78
@@ -3296,7 +3301,7 @@
       {
        "witness": "E rev. 1′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:1p",
-       "translit": "[...]⸢i⸣-i[a-an]-⸢né⸣-e[š] [n]a-[aš]",
+       "translit": "[...]⸢i⸣-i[a-an]-⸢né⸣-e[š] [n]a-[aš ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         79
@@ -3305,7 +3310,7 @@
       {
        "witness": "E rev. 2′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:2p",
-       "translit": "[{d}tàš-mi-šu-u]š {d}10-ni EGIR-pa me-⸢mi⸣-i[š-ki-u-an]",
+       "translit": "[{d}tàš-mi-šu-u]š {d}10-ni EGIR-pa me-⸢mi⸣-i[š-ki-u-an ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         80
@@ -3360,7 +3365,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[k]u-wa-pí-kán = kuwapi=kan 'when' (TLHdig kuwapi 'sobald als' / 'wo' / 'irgendwo'; 'when' rendered, 'where' possible); its first sign is partly restored (the k), so the word is bracketed, '[When]' (decision 5); -kan not rendered. an-⸢da⸣-an = andan 'inside' (TLHdig 'drinnen'). I-NA {ḪUR.SAG}kán-dur-na = 'on Mount Kandurna' (TLHdig no parse; romanised Kandurna, as written on A). še-er 'up' (TLHdig šer 'oben'). e-šu-wa-aš-ta-ti = ešuwaštati 'we sat' (TLHdig eš- 'sitzen' 1PL.PRS.MP or PST.MP; the past taken for the ending -waštati). Copy E rev. 3′ has nu-wa-an-na-aš-kán I-NA {ḪUR.SAG}⸢ga-an⸣-[dur-na] 'and (quot.) us … on Mount Gandurna' where A has kuwapi=kan andan (a difference in sense).\n\n*Copies.* E's wording differs in sense here, given in the note only (founder ruling F2 of Tablet II)."
+      "official": "[k]u-wa-pí-kán = kuwapi=kan 'when' (TLHdig kuwapi 'sobald als' / 'wo' / 'irgendwo'; 'when' rendered, 'where' possible); its first sign is partly restored (the k), so the word is bracketed, '[When]' (decision 5); -kan not rendered. an-⸢da⸣-an = andan 'inside' (TLHdig 'drinnen'). I-NA {ḪUR.SAG}kán-dur-na = 'on Mount Kandurna' (TLHdig no parse; romanised Kandurna, as written on A). še-er 'up' (TLHdig šer 'oben'). e-šu-wa-aš-ta-ti = ešuwaštati 'we sat' (TLHdig eš- 'sitzen' 1PL.PRS.MP or PST.MP; the past taken for the ending -waštati). Copy E rev. 3′ has nu-wa-an-na-aš-kán I-NA {ḪUR.SAG}⸢ga-an⸣-[dur-na ...] 'and (quot.) us … on Mount Gandurna […]' where A has kuwapi=kan andan (a difference in sense).\n\n*Copies.* E's wording differs in sense here, given in the note only (founder ruling F2 of Tablet II)."
      },
      "textual_note": "[k]u-wa-pí-kán = kuwapi=kan 'when' (TLHdig kuwapi 'sobald als' / 'wo' / 'irgendwo'; 'when' drafted, 'where' possible, editorial question); its first sign is partly restored (the k), so the word is bracketed, '[When]' (decision 5); -kan not rendered. an-⸢da⸣-an = andan 'inside' (TLHdig 'drinnen'). I-NA {ḪUR.SAG}kán-dur-na = 'on Mount Kandurna' (TLHdig no parse; romanised Kandurna, as written on A; editorial question). še-er 'up' (TLHdig šer 'oben'). e-šu-wa-aš-ta-ti = ešuwaštati 'we sat' (TLHdig eš- 'sitzen' 1PL.PRS.MP or PST.MP; the past taken for the ending -waštati). Copy E rev. 3′ has nu-wa-an-na-aš-kán I-NA {ḪUR.SAG}⸢ga-an⸣-[dur-na] 'and (quot.) us … on Mount Gandurna' where A has kuwapi=kan andan (a difference in sense; editorial question).",
      "cuneiform": "𒂉𒉿𒁉𒃷𒀭𒁕𒀭𒄿𒈾𒄯𒊕𒃷𒄙𒈾𒊺𒅕𒂊𒋗𒉿𒀸𒋫𒋾",
@@ -3372,7 +3377,7 @@
       {
        "witness": "E rev. 3′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:3p",
-       "translit": "nu-wa-an-na-aš-kán I-NA {ḪUR.SAG}⸢ga-an⸣-[dur-na]",
+       "translit": "nu-wa-an-na-aš-kán I-NA {ḪUR.SAG}⸢ga-an⸣-[dur-na ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         81
@@ -3433,7 +3438,7 @@
       {
        "witness": "E rev. 4′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:4p",
-       "translit": "[I-N]A {ḪUR.SAG}ku-un-du-ur-ra še-er e-š[u-wa-aš-ta-ti]",
+       "translit": "[... I-N]A {ḪUR.SAG}ku-un-du-ur-ra še-er e-š[u-wa-aš-ta-ti]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         82
@@ -3494,7 +3499,7 @@
       {
        "witness": "E rev. 5′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:5p",
-       "translit": "[-ká]n(?) I-NA {ḪUR.SAG}la-al-la-pa-du-wa še-e[r]",
+       "translit": "[... -ká]n(?) I-NA {ḪUR.SAG}la-al-la-pa-du-wa še-e[r ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         83
@@ -3539,7 +3544,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[… … k]u-wa-pí-pát = kuwapi=pat 'just when' (TLHdig kuwapi; -pat 'just'), two lost words and the first sign restored, so bracketed with them. an-da-an = andan 'inside'. ar-nu-um-me-ni = arnummeni 'we carry' (TLHdig ar=nu- 'fortbringen' 1PL.PRS; 'carry' as Tablet II iii 7′ 'let them carry inside'); no object is written. nu-wa-kán 'and' (-wa, -kan not rendered). ne-pí-ši še-er 'up in heaven' (TLHdig nepi=š- 'Himmel' dat.-loc.). LUGAL-uš NU.GÁL 'there is no king' (NU.GÁL as the overlay). End of Tashmishu's first speech (A ii 13–16). *Copies.* E rev. 6′ has [an-d]a-an ar-nu-um-mé-e-ni nu-wa-kán n[e-pí-ši], the same wording.\n\n*Not in A.* The edition notes 'Kolon fehlt in A' at this line: clause 86 stands in copy E only. E rev. 7′: [...] ⸢e(?)⸣-ša-ri, TLHdig eš- 'sitzen' 3SG.PRS.MP (or ešara- 'band', dat.-loc.). E's wording in English: '[…] sits(?)'. TLHdig assigns no line of E to clauses 87–90 (A ii 17–19: Tashmishu's second introduction, 'Storm-god, my lord, the words …', and 'hold [inclined]'); after clause 86 E goes straight on with e-ḫu-wa pa-a-i-u-e-ni 'Come! We go' (clause 91 = A ii 19). Nothing of E is carried into A's English (`copy-text-duplicates-and-fills-song-of-ullikummi`)."
+      "official": "[… … k]u-wa-pí-pát = kuwapi=pat 'just when' (TLHdig kuwapi; -pat 'just'), two lost words and the first sign restored, so bracketed with them. an-da-an = andan 'inside'. ar-nu-um-me-ni = arnummeni 'we carry' (TLHdig ar=nu- 'fortbringen' 1PL.PRS; 'carry' as Tablet II iii 7′ 'let them carry inside'); no object is written. nu-wa-kán 'and' (-wa, -kan not rendered). ne-pí-ši še-er 'up in heaven' (TLHdig nepi=š- 'Himmel' dat.-loc.). LUGAL-uš NU.GÁL 'there is no king' (NU.GÁL as the overlay). End of Tashmishu's first speech (A ii 13–16). *Copies.* E rev. 6′ has [... an-d]a-an ar-nu-um-mé-e-ni nu-wa-kán n[e-pí-ši ...], the same wording.\n\n*Not in A.* The edition notes 'Kolon fehlt in A' at this line: clause 86 stands in copy E only. E rev. 7′: [...] ⸢e(?)⸣-ša-ri, TLHdig eš- 'sitzen' 3SG.PRS.MP (or ešara- 'band', dat.-loc.). E's wording in English: '[…] sits(?)'. TLHdig assigns no line of E to clauses 87–90 (A ii 17–19: Tashmishu's second introduction, 'Storm-god, my lord, the words …', and 'hold [inclined]'); after clause 86 E goes straight on with e-ḫu-wa pa-a-i-u-e-ni 'Come! We go' (clause 91 = A ii 19). Nothing of E is carried into A's English (`copy-text-duplicates-and-fills-song-of-ullikummi`)."
      },
      "textual_note": "[… … k]u-wa-pí-pát = kuwapi=pat 'just when' (TLHdig kuwapi; -pat 'just'), two lost words and the first sign restored, so bracketed with them. an-da-an = andan 'inside'. ar-nu-um-me-ni = arnummeni 'we carry' (TLHdig ar=nu- 'fortbringen' 1PL.PRS; 'carry' as Tablet II iii 7′ 'let them carry inside'); no object is written. nu-wa-kán 'and' (-wa, -kan not rendered). ne-pí-ši še-er 'up in heaven' (TLHdig nepi=š- 'Himmel' dat.-loc.). LUGAL-uš NU.GÁL 'there is no king' (NU.GÁL as the overlay). Copy E rev. 6′ has [an-d]a-an ar-nu-um-mé-e-ni nu-wa-kán n[e-pí-ši], the same. Variant: clause 86 is not in A (the edition's note 'Kolon fehlt in A' at this line); copy E rev. 7′ has it: [...] ⸢e(?)⸣-ša-ri, TLHdig eš- 'sitzen' 3SG.PRS.MP (or ešara- 'band', dat.-loc.). Proposed English of E's clause, not in A's text: '[…] sits(?)'. E then goes on with e-ḫu-wa pa-a-i-u-e-ni 'Come! We go' (clause 91 = A ii 19), so E lacks clauses 87–90 (A ii 17–19: Tashmishu's second speech-introduction and 'hold [inclined]'); editorial question.",
      "cuneiform": "▒▒▒▒▒▒𒂉𒉿𒁉𒁁𒀭𒁕𒀭𒅈𒉡𒌝𒈨𒉌𒉡𒉿𒃷𒉈𒁉𒅆𒊺𒅕𒈗𒍑𒉡𒅅",
@@ -3551,7 +3556,7 @@
       {
        "witness": "E rev. 6′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:6p",
-       "translit": "[an-d]a-an ar-nu-um-mé-e-ni nu-wa-kán n[e-pí-ši]",
+       "translit": "[... an-d]a-an ar-nu-um-mé-e-ni nu-wa-kán n[e-pí-ši ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         84,
@@ -3715,10 +3720,10 @@
     {
      "n": "19",
      "refId": "ULLI-WOH-3.II:19",
-     "translit": "[l]a-ga-a-an ⸢ḫar-ak⸣ e-ḫu pa-a-i-u-e-ni I-NA {URU}ab-zu-wa MA-ḪAR {d}É-A",
-     "text": "[l]a-ga-a-an ⸢ḫar-ak⸣ e-ḫu pa-a-i-u-e-ni I-NA {URU}ab-zu-wa MA-ḪAR {d}É-A",
+     "translit": "[... l]a-ga-a-an ⸢ḫar-ak⸣ e-ḫu pa-a-i-u-e-ni I-NA {URU}ab-zu-wa MA-ḪAR {d}É-A",
+     "text": "[... l]a-ga-a-an ⸢ḫar-ak⸣ e-ḫu pa-a-i-u-e-ni I-NA {URU}ab-zu-wa MA-ḪAR {d}É-A",
      "i18n": {
-      "en": "hold [inclined]! Come! We go to Abzuwa, before Ea."
+      "en": "[…] hold [inclined]! Come! We go to Abzuwa, before Ea."
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -3735,7 +3740,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[l]a-ga-a-an = lagān 'inclined' (TLHdig lag=an- 'Neigung'), first sign restored. ⸢ḫar-ak⸣ = ḫark 'hold!' (TLHdig ḫar(k)- 'haben' 2SG.IMP). Tablet I iii 39 writes GEŠTU-an (pa-ra-a) 'the ear (forth)' in this formula; A here writes neither, and nothing is supplied. e-ḫu = eḫu 'come!' (TLHdig 'auf!' / wē- 'kommen' 2SG.IMP). pa-a-i-u-e-ni = paiweni 'we go' (TLHdig pai- 'gehen' 1PL.PRS; the 1pl present also serves as the 1pl imperative 'let us go', Translator's knowledge). I-NA {URU}ab-zu-wa 'to Abzuwa' (TLHdig apzuw=a- 'Abzu'; romanised as written, as Kummiya). MA-ḪAR {d}É-A 'before Ea' (TLHdig EA 'Ea'). Copy E rev. 7′–8′: e-ḫu-wa pa-a-i-u-e-ni … A-NA {d}A-⸢A⸣ GAM-an A-⸢NA {URU}ab!-zu!⸣-wa 'Come! We go … down to Ea, to Abzuwa': E has GAM-an 'down' where A has MA-ḪAR 'before'.\n\nThe 1pl presents of A ii 19–23 are rendered as presents, as written (line-tense entry); 'let us go' is in this note. Abzuwa is given as written with its city determinative; TLHdig's lemma is 'Abzu', and the central entry for Sumerian abzu is not applied to a Hittite city name (`abzuwa-kandurna-lalapaduwa-place-names-song-of-ullikummi`)."
+      "official": "[l]a-ga-a-an = lagān 'inclined' (TLHdig lag=an- 'Neigung'), first sign restored. ⸢ḫar-ak⸣ = ḫark 'hold!' (TLHdig ḫar(k)- 'haben' 2SG.IMP). Tablet I iii 39 writes GEŠTU-an (pa-ra-a) 'the ear (forth)' in this formula; here text is lost before the word, so the ear may have been named there; nothing is supplied. e-ḫu = eḫu 'come!' (TLHdig 'auf!' / wē- 'kommen' 2SG.IMP). pa-a-i-u-e-ni = paiweni 'we go' (TLHdig pai- 'gehen' 1PL.PRS; the 1pl present also serves as the 1pl imperative 'let us go', Translator's knowledge). I-NA {URU}ab-zu-wa 'to Abzuwa' (TLHdig apzuw=a- 'Abzu'; romanised as written, as Kummiya). MA-ḪAR {d}É-A 'before Ea' (TLHdig EA 'Ea'). Copy E rev. 7′–8′: e-ḫu-wa pa-a-i-u-e-ni … A-NA {d}A-⸢A⸣ GAM-an A-⸢NA {URU}ab!-zu!⸣-wa 'Come! We go … down to Ea, to Abzuwa': E has GAM-an 'down' where A has MA-ḪAR 'before'.\n\nThe 1pl presents of A ii 19–23 are rendered as presents, as written (line-tense entry); 'let us go' is in this note. Abzuwa is given as written with its city determinative; TLHdig's lemma is 'Abzu', and the central entry for Sumerian abzu is not applied to a Hittite city name (`abzuwa-kandurna-lalapaduwa-place-names-song-of-ullikummi`)."
      },
      "textual_note": "[l]a-ga-a-an = lagān 'inclined' (TLHdig lag=an- 'Neigung'), first sign restored. ⸢ḫar-ak⸣ = ḫark 'hold!' (TLHdig ḫar(k)- 'haben' 2SG.IMP). Tablet I iii 39 writes GEŠTU-an (pa-ra-a) 'the ear (forth)' in this formula; A here writes neither, and nothing is supplied (editorial question). e-ḫu = eḫu 'come!' (TLHdig 'auf!' / wē- 'kommen' 2SG.IMP). pa-a-i-u-e-ni = paiweni 'we go' (TLHdig pai- 'gehen' 1PL.PRS; the 1pl present also serves as the 1pl imperative 'let us go', Translator's knowledge; editorial question). I-NA {URU}ab-zu-wa 'to Abzuwa' (TLHdig apzuw=a- 'Abzu'; romanised as written, as Kummiya; editorial question). MA-ḪAR {d}É-A 'before Ea' (TLHdig EA 'Ea'). Copy E rev. 7′–8′: e-ḫu-wa pa-a-i-u-e-ni … A-NA {d}A-⸢A⸣ GAM-an A-⸢NA {URU}ab!-zu!⸣-wa 'Come! We go … down to Ea, to Abzuwa': E has GAM-an 'down' where A has MA-ḪAR 'before'.",
      "cuneiform": "▒𒆷𒂵𒀀𒀭𒄯𒀝𒂊𒄷𒉺𒀀𒄿𒌋𒂊𒉌𒄿𒈾𒌷𒀊𒍪𒉿𒈠𒄯𒀭𒂍𒀀",
@@ -3775,7 +3780,7 @@
      ],
      "restored": true,
      "restorations": [
-      "l"
+      "... l"
      ],
      "logograms": [
       {
@@ -3814,7 +3819,7 @@
       "official": "Two lost words and TLHdig's placeholder for a possible further word. [a]n-na-al-la-aš = annallaš 'earlier' (TLHdig annall=a- 'früherer'; 'earlier' for annalla-, kept apart from karuili- 'former', as A ii 25 and iii 50′), first sign restored, so bracketed. INIM{MEŠ}-na-aš 'of the words' (gen. pl.; TLHdig parses INIM acc. sg., which does not fit -naš). tup-pí-ia-aš = tuppiyaš 'of the tablets' (TLHdig tupp=i- 'Tontafel' gen. pl.). EGIR-pa pu-nu-uš-šu-u-e-ni = appa punuššueni 'we ask back' (TLHdig punušš- 'fragen' 1PL.PRS; EGIR-pa 'back' as Tablets I–II). The genitives depend on the verb ('ask about'); 'of' is kept literal."
      },
      "textual_note": "Two lost words and TLHdig's placeholder for a possible further word. [a]n-na-al-la-aš = annallaš 'former' (TLHdig annall=a- 'früherer'), first sign restored, so bracketed. INIM{MEŠ}-na-aš 'of the words' (gen. pl.; TLHdig parses INIM acc. sg., which does not fit -naš). tup-pí-ia-aš = tuppiyaš 'of the tablets' (TLHdig tupp=i- 'Tontafel' gen. pl.). EGIR-pa pu-nu-uš-šu-u-e-ni = appa punuššueni 'we ask back' (TLHdig punušš- 'fragen' 1PL.PRS; EGIR-pa 'back' as Tablets I–II). The genitives depend on the verb ('ask about'); 'of' is kept literal.",
-     "cuneiform": "▒▒▒▒▒▒?°?𒀭𒈾𒀠𒆷𒀸𒅗𒈨𒌍𒈾𒀸𒁾𒁉𒅀𒀸𒂕𒉺𒁍𒉡𒍑𒋗𒌋𒂊𒉌",
+     "cuneiform": "▒▒▒▒▒▒▒𒀭𒈾𒀠𒆷𒀸𒅗𒈨𒌍𒈾𒀸𒁾𒁉𒅀𒀸𒂕𒉺𒁍𒉡𒍑𒋗𒌋𒂊𒉌",
      "witness_primary": "A ii 20 (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Vs. II 20",
      "attestation_line": "primary",
@@ -3859,10 +3864,10 @@
     {
      "n": "21",
      "refId": "ULLI-WOH-3.II:21",
-     "translit": "[A-N]A KÁ É {d}É-A pé-⸢ra⸣-an e-ru-u-e-ni nu {d}É-A-aš {GIŠ}IG-aš",
-     "text": "[A-N]A KÁ É {d}É-A pé-⸢ra⸣-an e-ru-u-e-ni nu {d}É-A-aš {GIŠ}IG-aš",
+     "translit": "[... A-N]A KÁ É {d}É-A pé-⸢ra⸣-an e-ru-u-e-ni nu {d}É-A-aš {GIŠ}IG-aš",
+     "text": "[... A-N]A KÁ É {d}É-A pé-⸢ra⸣-an e-ru-u-e-ni nu {d}É-A-aš {GIŠ}IG-aš",
      "i18n": {
-      "en": "In front [of] the door of the house of Ea we arrive; and of Ea's door"
+      "en": "[…] in front [of] the door of the house of Ea we arrive; and of Ea's door"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -3918,7 +3923,7 @@
      ],
      "restored": true,
      "restorations": [
-      "A-N"
+      "... A-N"
      ],
      "logograms": [
       {
@@ -4018,10 +4023,10 @@
     {
      "n": "23",
      "refId": "ULLI-WOH-3.II:23",
-     "translit": "[{d}]⸢É⸣-A e-ru-e-ni nu A-NA {d}É-A 15-ŠU ḫi-in-ku-e-ni",
-     "text": "[{d}]⸢É⸣-A e-ru-e-ni nu A-NA {d}É-A 15-ŠU ḫi-in-ku-e-ni",
+     "translit": "[... {d}]⸢É⸣-A e-ru-e-ni nu A-NA {d}É-A 15-ŠU ḫi-in-ku-e-ni",
+     "text": "[... {d}]⸢É⸣-A e-ru-e-ni nu A-NA {d}É-A 15-ŠU ḫi-in-ku-e-ni",
      "i18n": {
-      "en": "(At) Ea we arrive, and to Ea fifteen times we bow."
+      "en": "[…] (at) Ea we arrive, and to Ea fifteen times we bow."
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4035,7 +4040,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[{d}]⸢É⸣-A: only the determinative is restored (not rendered, no bracket). e-ru-e-ni 'we arrive'; '(At)' supplied for the bare name of the goal (TLHdig note 17: Güterbock, JCS 6, 1952, 22 restores at the line's start [ma-a-an-ma(?) MA-HAR D]É-A 'but when before Ea'). nu A-NA {d}É-A 15-ŠU ḫi-in-ku-e-ni 'and to Ea fifteen times we bow' (TLHdig 15-ŠU '15mal'). Copy E rev. 10′: [nu-wa-aš-š]i-kán an-da er-u-e-ni nu-wa-aš-ši ⸢15⸣-[ŠU] 'and we arrive in to him, and to him fifteen [times]', the same sense with pronouns for Ea."
+      "official": "[{d}]⸢É⸣-A: only the determinative is restored (not rendered, no bracket). e-ru-e-ni 'we arrive'; '(at)' supplied, because the text before the name of the goal is lost (TLHdig note 17: Güterbock, JCS 6, 1952, 22 restores at the line's start [ma-a-an-ma(?) MA-HAR D]É-A 'but when before Ea'). nu A-NA {d}É-A 15-ŠU ḫi-in-ku-e-ni 'and to Ea fifteen times we bow' (TLHdig 15-ŠU '15mal'). Copy E rev. 10′: [nu-wa-aš-š]i-kán an-da er-u-e-ni nu-wa-aš-ši ⸢15⸣-[ŠU ...] 'and we arrive in to him, and to him fifteen [times] […]', the same sense with pronouns for Ea."
      },
      "textual_note": "[{d}]⸢É⸣-A: only the determinative is restored (not rendered, no bracket). e-ru-e-ni 'we arrive'; '(At)' supplied for the bare name of the goal (TLHdig note 17: Güterbock, JCS 6, 1952, 22 restores at the line's start [ma-a-an-ma(?) MA-HAR D]É-A 'but when before Ea'). nu A-NA {d}É-A 15-ŠU ḫi-in-ku-e-ni 'and to Ea fifteen times we bow' (TLHdig 15-ŠU '15mal'). Copy E rev. 10′: [nu-wa-aš-š]i-kán an-da er-u-e-ni nu-wa-aš-ši ⸢15⸣-[ŠU] 'and we arrive in to him, and to him fifteen [times]', the same sense with pronouns for Ea.",
      "cuneiform": "▒𒀭𒂍𒀀𒂊𒊒𒂊𒉌𒉡𒀀𒈾𒀭𒂍𒀀 15 𒋗𒄭𒅔𒂉𒂊𒉌",
@@ -4047,7 +4052,7 @@
       {
        "witness": "E rev. 10′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:10p",
-       "translit": "[nu-wa-aš-š]i-kán an-da er-u-e-ni nu-wa-aš-ši ⸢15⸣-[ŠU]",
+       "translit": "[nu-wa-aš-š]i-kán an-da er-u-e-ni nu-wa-aš-ši ⸢15⸣-[ŠU ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         96,
@@ -4067,7 +4072,7 @@
      ],
      "restored": true,
      "restorations": [
-      "{d}"
+      "... {d}"
      ],
      "logograms": [
       {
@@ -4098,10 +4103,10 @@
     {
      "n": "24",
      "refId": "ULLI-WOH-3.II:24",
-     "translit": "[{d}]A.A ku-wa-at-ka₄ 𒀹wa-aš-du-ma-ti nu {d}É-A-aš ku-wa-at-ka₄",
-     "text": "[{d}]A.A ku-wa-at-ka₄ 𒀹wa-aš-du-ma-ti nu {d}É-A-aš ku-wa-at-ka₄",
+     "translit": "[... {d}]A.A ku-wa-at-ka₄ 𒀹wa-aš-du-ma-ti nu {d}É-A-aš ku-wa-at-ka₄",
+     "text": "[... {d}]A.A ku-wa-at-ka₄ 𒀹wa-aš-du-ma-ti nu {d}É-A-aš ku-wa-at-ka₄",
      "i18n": {
-      "en": "Ea somehow *wašdumati*, and Ea somehow"
+      "en": "[…] Ea somehow *wašdumati*, and Ea somehow"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4116,7 +4121,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[{d}]A.A = Ea (overlay 'Ea' for {d}A.A; TLHdig '???'), the determinative restored, not rendered. ku-wa-at-ka₄ 'somehow' (TLHdig 'irgendwie'; TLHdig note 20: wa-at over an erasure on the photo). 𒀹wa-aš-du-ma-ti: marked with the gloss wedge (TLHdig note 19: over an erasure); TLHdig gives no parse ('???'); kept in italics. The ending -dumati looks like a 2nd plural middle, and the stem may be wašta- 'sin' (Translator's knowledge). nu 'and'. {d}É-A-aš 'Ea' (erg./nom.). ku-wa-at-ka₄ 'somehow'. Copy E rev. 11′ has [ar-ḫ]a-wa-aš-ši-kán ku-wa-at-ka₄ 𒀹wa-aš!-du(?)-[ma-ti(?)], with arḫa 'away' and -šši 'to him' where A has Ea's name (a difference in wording).\n\n*For the Hittitologist.* wašdumati (TLHdig no analysis; a 2PL middle of wašta- 'sin'?)."
+      "official": "[{d}]A.A = Ea (overlay 'Ea' for {d}A.A; TLHdig '???'), the determinative restored, not rendered. ku-wa-at-ka₄ 'somehow' (TLHdig 'irgendwie'; TLHdig note 20: wa-at over an erasure on the photo). 𒀹wa-aš-du-ma-ti: marked with the gloss wedge (TLHdig note 19: over an erasure); TLHdig gives no parse ('???'); kept in italics. The ending -dumati looks like a 2nd plural middle, and the stem may be wašta- 'sin' (Translator's knowledge). nu 'and'. {d}É-A-aš 'Ea' (erg./nom.). ku-wa-at-ka₄ 'somehow'. Copy E rev. 11′ has [ar-ḫ]a-wa-aš-ši-kán ku-wa-at-ka₄ 𒀹wa-aš!-du(?)-[ma-ti(?)], with arḫa 'away' and -šši 'to him' where A, after lost text, has Ea's name (a difference in wording).\n\n*For the Hittitologist.* wašdumati (TLHdig no analysis; a 2PL middle of wašta- 'sin'?)."
      },
      "textual_note": "[{d}]A.A = Ea (overlay 'Ea' for {d}A.A; TLHdig '???'), the determinative restored, not rendered. ku-wa-at-ka₄ 'somehow' (TLHdig 'irgendwie'; TLHdig note 20: wa-at over an erasure on the photo). 𒀹wa-aš-du-ma-ti: marked with the gloss wedge (TLHdig note 19: over an erasure); TLHdig gives no parse ('???'); kept in italics. The ending -dumati looks like a 2nd plural middle, and the stem may be wašta- 'sin' (Translator's knowledge; editorial question). nu 'and'. {d}É-A-aš 'Ea' (erg./nom.). ku-wa-at-ka₄ 'somehow'. Copy E rev. 11′ has [ar-ḫ]a-wa-aš-ši-kán ku-wa-at-ka₄ 𒀹wa-aš!-du(?)-[ma-ti(?)], with arḫa 'away' and -šši 'to him' where A has Ea's name (a difference in wording; editorial question).",
      "cuneiform": "▒𒀭𒀀𒀀𒂉𒉿𒀜𒋡𒀹𒉿𒀸𒁺𒈠𒋾𒉡𒀭𒂍𒀀𒀸𒂉𒉿𒀜𒋡",
@@ -4137,7 +4142,7 @@
       {
        "witness": "E rev. 12′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:12p",
-       "translit": "[...] [da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?)]",
+       "translit": "[...] [... da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?) ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         99
@@ -4156,7 +4161,7 @@
      ],
      "restored": true,
      "restorations": [
-      "{d}"
+      "... {d}"
      ],
      "logograms": [
       {
@@ -4200,7 +4205,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[...] lost. [nu-un(?)-n]a-aš = nu=nnaš 'and for us' (TLHdig nu): nu restored with (?), so '[and](?)'; -nnaš 'us', its first signs restored, so '[for us]'. Fill: copy E rev. 12′ preserves these signs as nu-⸢un-na-aš⸣; the brackets stay. ge-en-zu da-a-i = genzu dāi (TLHdig genz=u- 'Schoß', dā- 'nehmen' or dai- 'setzen' 3SG.PRS): literally 'takes (the) lap'; rendered 'takes pity(?)' as an idiom of genzu with dā-/dai- (Translator's knowledge); bare 'he' (Tablet II F9), Ea. nu-un-na-aš 'and for us'. an-na-al-la-an = annallan 'earlier' (as A ii 20) (TLHdig acc. sg. c. or nom./acc. sg. n.). Copy E rev. 12′: [da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?)], the same.\n\n*Copies.* The fill is checked against E rev. 12′: E has nu-⸢un-na-aš⸣ damaged but read, so it preserves the whole stretch A restores, including the nu that A restores with (?).\n\n*For the Hittitologist.* genzu dāi 'take pity' (literally 'take the lap')."
+      "official": "[...] lost. [nu-un(?)-n]a-aš = nu=nnaš 'and for us' (TLHdig nu): nu restored with (?), so '[and](?)'; -nnaš 'us', its first signs restored, so '[for us]'. Fill: copy E rev. 12′ preserves these signs as nu-⸢un-na-aš⸣; the brackets stay. ge-en-zu da-a-i = genzu dāi (TLHdig genz=u- 'Schoß', dā- 'nehmen' or dai- 'setzen' 3SG.PRS): literally 'takes (the) lap'; rendered 'takes pity(?)' as an idiom of genzu with dā-/dai- (Translator's knowledge); bare 'he' (Tablet II F9), Ea. nu-un-na-aš 'and for us'. an-na-al-la-an = annallan 'earlier' (as A ii 20) (TLHdig acc. sg. c. or nom./acc. sg. n.). Copy E rev. 12′: [... da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?) ...], the same.\n\n*Copies.* The fill is checked against E rev. 12′: E has nu-⸢un-na-aš⸣ damaged but read, so it preserves the whole stretch A restores, including the nu that A restores with (?).\n\n*For the Hittitologist.* genzu dāi 'take pity' (literally 'take the lap')."
      },
      "textual_note": "[...] lost. [nu-un(?)-n]a-aš = nu=nnaš 'and for us' (TLHdig nu): nu restored with (?), so '[and](?)'; -nnaš 'us', its first signs restored, so '[for us]'. Fill: copy E rev. 12′ preserves these signs as nu-⸢un-na-aš⸣; the brackets stay. ge-en-zu da-a-i = genzu dāi (TLHdig genz=u- 'Schoß', dā- 'nehmen' or dai- 'setzen' 3SG.PRS): literally 'takes (the) lap'; rendered 'takes pity(?)' as an idiom of genzu with dā-/dai- (Translator's knowledge; editorial question); bare 'he' (F9), Ea. nu-un-na-aš 'and for us'. an-na-al-la-an = annallan 'former' (TLHdig acc. sg. c. or nom./acc. sg. n.). Copy E rev. 12′: [da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?)], the same.",
      "cuneiform": "▒▒𒉡𒌦𒈾𒀸𒄀𒂗𒍪𒁕𒀀𒄿𒉡𒌦𒈾𒀸𒀭𒈾𒀠𒆷𒀭",
@@ -4212,7 +4217,7 @@
       {
        "witness": "E rev. 12′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:12p",
-       "translit": "[...] [da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?)]",
+       "translit": "[...] [... da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?) ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         99,
@@ -4286,7 +4291,7 @@
       {
        "witness": "E rev. 12′ (KUB 36.15)",
        "refId": "ULLI-WOH-3E.R:12p",
-       "translit": "[...] [da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?)]",
+       "translit": "[...] [... da]-⸢a⸣-i nu-⸢un-na-aš an!-na!-la(?)⸣-a[n(?) ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         101
@@ -4324,10 +4329,10 @@
     {
      "n": "27",
      "refId": "ULLI-WOH-3.II:27",
-     "translit": "[{d}tàš-mi-š]u ⸢ud⸣-da-a-ar iš-ta-ma-aš-ta nu nu-un-tar-nu-ut-ta",
-     "text": "[{d}tàš-mi-š]u ⸢ud⸣-da-a-ar iš-ta-ma-aš-ta nu nu-un-tar-nu-ut-ta",
+     "translit": "[... {d}tàš-mi-š]u ⸢ud⸣-da-a-ar iš-ta-ma-aš-ta nu nu-un-tar-nu-ut-ta",
+     "text": "[... {d}tàš-mi-š]u ⸢ud⸣-da-a-ar iš-ta-ma-aš-ta nu nu-un-tar-nu-ut-ta",
      "i18n": {
-      "en": "[Tashmish]u's words he heard, and he hurried."
+      "en": "[…] heard [Tashmish]u's words, and he hurried."
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4342,7 +4347,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[{d}tàš-mi-š]u = Tashmishu without the nominative -š (TLHdig tašmiš=u-, uninflected nom./acc./gen.); read as genitive 'Tashmishu's' because Tashmishu has just spoken and the hearer is the one addressed, the Storm-god, who rises in line 28. ⸢ud⸣-da-a-ar 'the words'. iš-ta-ma-aš-ta 'he heard' (3SG.PST); bare 'he' (Tablet II F9). nu nu-un-tar-nu-ut-ta = nuntarnutta 'and he hurried' (TLHdig nuntar=nu- 'antreiben' 3SG.PST; 'hurry' by Tablet II F4).\n\n*Founder ruling F4 (2026-12-20): the genitive.* Read as the genitive, the Storm-god is the one who hears and hurries; read as a nominative without its -š, Tashmishu would be the subject (not adopted)."
+      "official": "[{d}tàš-mi-š]u = Tashmishu without the nominative -š (TLHdig tašmiš=u-, uninflected nom./acc./gen.); read as genitive 'Tashmishu's' because Tashmishu has just spoken and the hearer is the one addressed, the Storm-god, who rises in line 28. ⸢ud⸣-da-a-ar 'the words'. iš-ta-ma-aš-ta 'heard' (3SG.PST); no pronoun is printed, because the clause begins in a break (notation decision (12)). nu nu-un-tar-nu-ut-ta = nuntarnutta 'and he hurried' (TLHdig nuntar=nu- 'antreiben' 3SG.PST; 'hurry' by Tablet II F4).\n\n*Founder ruling F4 (2026-12-20): the genitive.* Read as the genitive, the Storm-god is the one who hears and hurries; read as a nominative without its -š, Tashmishu would be the subject (not adopted)."
      },
      "textual_note": "[{d}tàš-mi-š]u = Tashmishu without the nominative -š (TLHdig tašmiš=u-, uninflected nom./acc./gen.); read as genitive 'Tashmishu's' because Tashmishu has just spoken and the hearer is the one addressed, the Storm-god, who rises in line 28 (editorial question). ⸢ud⸣-da-a-ar 'the words'. iš-ta-ma-aš-ta 'he heard' (3SG.PST); bare 'he' (F9). nu nu-un-tar-nu-ut-ta = nuntarnutta 'and he hurried' (TLHdig nuntar=nu- 'antreiben' 3SG.PST; 'hurry' by F4).",
      "cuneiform": "▒𒀭𒀾𒈪𒋗𒌓𒁕𒀀𒅈𒅖𒋫𒈠𒀸𒋫𒉡𒉡𒌦𒋻𒉡𒌓𒋫",
@@ -4363,7 +4368,7 @@
      ],
      "restored": true,
      "restorations": [
-      "{d}tàš-mi-š"
+      "... {d}tàš-mi-š"
      ]
     },
     {
@@ -4419,10 +4424,10 @@
     {
      "n": "29",
      "refId": "ULLI-WOH-3.II:29",
-     "translit": "[{d}tàš-mi-šu-uš]-ša ŠU-za ap-pa-an-ta-at na-at 1-an-ki ša[r-re-er] [n]a-at I-NA {URU}ab-zu-u-wa",
-     "text": "[{d}tàš-mi-šu-uš]-ša ŠU-za ap-pa-an-ta-at na-at 1-an-ki ša[r-re-er] [n]a-at I-NA {URU}ab-zu-u-wa",
+     "translit": "[... {d}tàš-mi-šu-uš]-ša ŠU-za ap-pa-an-ta-at na-at 1-an-ki ša[r-re-er] [n]a-at I-NA {URU}ab-zu-u-wa",
+     "text": "[... {d}tàš-mi-šu-uš]-ša ŠU-za ap-pa-an-ta-at na-at 1-an-ki ša[r-re-er] [n]a-at I-NA {URU}ab-zu-u-wa",
      "i18n": {
-      "en": "And [Tashmishu] with (the) hand held on; and they at once [divided(?)]; [and] they to Abzuwa"
+      "en": "[…] and [Tashmishu] with (the) hand held on; and they at once [divided(?)]; [and] they to Abzuwa"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4439,7 +4444,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[{d}tàš-mi-šu-uš]-ša = Tashmishu (restored) with -a 'and' (preserved), so 'And [Tashmishu]'. ŠU-za ap-pa-an-ta-at = appantat 'held on' (TLHdig app=a- 'fassen' 3PL.PST.MP; overlay 'held on', as Tablet II i 15′–16′); its plural subject is the god of line 28 and Tashmishu. na-at = n=at 'and they'. 1-an-ki 'at once' (overlay). ša[r-re-er] = šarrer 'divided' (TLHdig šarr=a- 'teilen' 3PL.PST; 'they divided' as the note to Tablet I C iii 16, B's šar-re-er), restored after the first sign; the pronoun is written in n=at. What 'divided' means here is open, so the English carries (?), inside the bracket, because TLHdig marks no doubt on the restoration (notation decision (13)). šarra- also means 'cross (a river, a boundary); transgress' (CHD Š s.v. šarra-, cited from the Reviewers' knowledge, not checked), and 'they at once crossed (the distance)' would suit the journey; TLHdig gives only 'teilen'. [n]a-at = n=at '[and] they', nu's sign restored. I-NA {URU}ab-zu-u-wa 'to Abzuwa' (spelled with -u-u-).\n\n*For the Hittitologist.* šarr- after 1-anki: 'divide' or 'cross'."
+      "official": "[{d}tàš-mi-šu-uš]-ša = Tashmishu (restored) with -a 'and' (preserved), so 'and [Tashmishu]'. ŠU-za ap-pa-an-ta-at = appantat 'held on' (TLHdig app=a- 'fassen' 3PL.PST.MP; overlay 'held on', as Tablet II i 15′–16′); its plural subject is the god of line 28 and Tashmishu. na-at = n=at 'and they'. 1-an-ki 'at once' (overlay). ša[r-re-er] = šarrer 'divided' (TLHdig šarr=a- 'teilen' 3PL.PST; 'they divided' as the note to Tablet I C iii 16, B's šar-re-er), restored after the first sign; the pronoun is written in n=at. What 'divided' means here is open, so the English carries (?), inside the bracket, because TLHdig marks no doubt on the restoration (notation decision (13)). šarra- also means 'cross (a river, a boundary); transgress' (CHD Š s.v. šarra-, cited from the Reviewers' knowledge, not checked), and 'they at once crossed (the distance)' would suit the journey; TLHdig gives only 'teilen'. [n]a-at = n=at '[and] they', nu's sign restored. I-NA {URU}ab-zu-u-wa 'to Abzuwa' (spelled with -u-u-).\n\n*For the Hittitologist.* šarr- after 1-anki: 'divide' or 'cross'."
      },
      "textual_note": "[{d}tàš-mi-šu-uš]-ša = Tashmishu (restored) with -a 'and' (preserved), so 'And [Tashmishu]'. ŠU-za ap-pa-an-ta-at = appantat 'held on' (TLHdig app=a- 'fassen' 3PL.PST.MP; overlay 'held on', as Tablet II i 15′–16′); its plural subject is the god of line 28 and Tashmishu. na-at = n=at 'and they'. 1-an-ki 'at once' (overlay). ša[r-re-er] = šarrer 'divided' (TLHdig šarr=a- 'teilen' 3PL.PST; 'they divided' as the note to Tablet I C iii 16, B's šar-re-er), restored after the first sign; the pronoun is written in n=at. What 'divided' means here (perhaps 'crossed' a distance) is open (editorial question). [n]a-at = n=at '[and] they', nu's sign restored. I-NA {URU}ab-zu-u-wa 'to Abzuwa' (spelled with -u-u-).",
      "cuneiform": "▒𒀭𒀾𒈪𒋗𒍑𒊭𒋗𒍝𒀊𒉺𒀭𒋫𒀜𒈾𒀜𒁹𒀭𒆠𒊬𒊑𒅕𒈾𒀜𒄿𒈾𒌷𒀊𒍪𒌋𒉿",
@@ -4462,7 +4467,7 @@
      ],
      "restored": true,
      "restorations": [
-      "{d}tàš-mi-šu-uš",
+      "... {d}tàš-mi-šu-uš",
       "r-re-er",
       "n"
      ],
@@ -4480,10 +4485,10 @@
     {
      "n": "30",
      "refId": "ULLI-WOH-3.II:30",
-     "translit": "[e-re-er] [...] ⸢É⸣ {d}A.A pa-it na-aš ḫa-an-te-ez-z[i-ia-aš(?)]",
-     "text": "[e-re-er] [...] ⸢É⸣ {d}A.A pa-it na-aš ḫa-an-te-ez-z[i-ia-aš(?)]",
+     "translit": "[e-re-er] [...] ⸢É⸣ {d}A.A pa-it na-aš ḫa-an-te-ez-z[i-ia-aš(?) ...]",
+     "text": "[e-re-er] [...] ⸢É⸣ {d}A.A pa-it na-aš ḫa-an-te-ez-z[i-ia-aš(?) ...]",
      "i18n": {
-      "en": "[arrived]. […] went (to) the house of Ea, and he [first](?)"
+      "en": "[arrived]. […] went (to) the house of Ea, and he [first](?) […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4523,7 +4528,7 @@
      "restored": true,
      "restorations": [
       "e-re-er",
-      "i-ia-aš(?)"
+      "i-ia-aš(?) ..."
      ],
      "logograms": [
       {
@@ -4539,10 +4544,10 @@
     {
      "n": "31",
      "refId": "ULLI-WOH-3.II:31",
-     "translit": "[… … … …] [{GIŠ}a-r]a-ša-aš-ma-aš 5-⸢ŠU⸣ ḫi-in-ik-⸢ta⸣ [MA]-⸢ḪAR⸣ {d}!A.A e-re-er",
-     "text": "[… … … …] [{GIŠ}a-r]a-ša-aš-ma-aš 5-⸢ŠU⸣ ḫi-in-ik-⸢ta⸣ [MA]-⸢ḪAR⸣ {d}!A.A e-re-er",
+     "translit": "[… … … …] [{GIŠ}a-r]a-ša-aš-ma-aš 5-⸢ŠU⸣ ḫi-in-ik-⸢ta⸣ [... MA]-⸢ḪAR⸣ {d}!A.A e-re-er",
+     "text": "[… … … …] [{GIŠ}a-r]a-ša-aš-ma-aš 5-⸢ŠU⸣ ḫi-in-ik-⸢ta⸣ [... MA]-⸢ḪAR⸣ {d}!A.A e-re-er",
      "i18n": {
-      "en": "[… … … …] But [at the inner doors] five times he bowed. [Before] Ea they arrived;"
+      "en": "[… … … …] But [at the inner doors] five times he bowed. […] arrived [before] Ea;"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4556,7 +4561,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "Four lost words (TLHdig's placeholders). [{GIŠ}a-r]a-ša-aš-ma-aš = araša(š)=ma=aš, TLHdig's first analysis (no selection made): araš=a- 'Innentür' (D/L.PL among the forms listed) + =ma=aš CNJctr=PPRO.3SG.C.NOM, 'but he'. TLHdig's other analyses take -maš 'my' or -šmaš 'to them / to you'. 'At the inner doors' as at ii 22 ({GIŠ}a-ra-ši-ia-aš); E rev. 9′ writes the same clause with -ma (a-ra-ša-aš-ma-wa-aš-ši). The first sign is restored, so '[at the inner doors]'; -ma 'But' and -aš 'he' are on the tablet. TLHdig gap note after 5-ŠU: '(Rasur)', an erasure. 5-⸢ŠU⸣ 'five times'. ḫi-in-ik-⸢ta⸣ = ḫinikta 'bowed' (TLHdig ḫaink- 'sich verneigen' 3SG.PST); 'he' is the written -aš. [MA]-⸢ḪAR⸣ 'before', first sign restored. {d}!A.A = Ea (TLHdig note 21: after collation of the photo DA.A is only somewhat squeezed). e-re-er 'they arrived'. TLHdig note 22: given as line 30 in the hand copy."
+      "official": "Four lost words (TLHdig's placeholders). [{GIŠ}a-r]a-ša-aš-ma-aš = araša(š)=ma=aš, TLHdig's first analysis (no selection made): araš=a- 'Innentür' (D/L.PL among the forms listed) + =ma=aš CNJctr=PPRO.3SG.C.NOM, 'but he'. TLHdig's other analyses take -maš 'my' or -šmaš 'to them / to you'. 'At the inner doors' as at ii 22 ({GIŠ}a-ra-ši-ia-aš); E rev. 9′ writes the same clause with -ma (a-ra-ša-aš-ma-wa-aš-ši). The first sign is restored, so '[at the inner doors]'; -ma 'But' and -aš 'he' are on the tablet. TLHdig gap note after 5-ŠU: '(Rasur)', an erasure. 5-⸢ŠU⸣ 'five times'. ḫi-in-ik-⸢ta⸣ = ḫinikta 'bowed' (TLHdig ḫaink- 'sich verneigen' 3SG.PST); 'he' is the written -aš. [MA]-⸢ḪAR⸣ 'before', first sign restored. {d}!A.A = Ea (TLHdig note 21: after collation of the photo DA.A is only somewhat squeezed). e-re-er 'arrived' (3PL.PST); no pronoun is printed, because the clause begins in a break (notation decision (12)). TLHdig note 22: given as line 30 in the hand copy."
      },
      "textual_note": "Four lost words (TLHdig's placeholders). [{GIŠ}a-r]a-ša-aš-ma-aš = araša=šmaš (TLHdig araš=a- 'Innentür'; -šmaš 'to them' kept literal, as the overlay's -šmaš): first sign restored, so '[the inner door]'. TLHdig gap note after 5-ŠU: '(Rasur)', an erasure. 5-⸢ŠU⸣ 'five times'. ḫi-in-ik-⸢ta⸣ = ḫinikta 'he bowed' (TLHdig ḫaink- 'sich verneigen' 3SG.PST); bare 'he' (F9). [MA]-⸢ḪAR⸣ 'before', first sign restored. {d}!A.A = Ea (TLHdig note 21: after collation of the photo DA.A is only somewhat squeezed). e-re-er 'they arrived'. TLHdig note 22: given as line 30 in the hand copy.",
      "cuneiform": "▒▒▒▒▒▒▒▒▒▒▒▒𒄑𒀀𒊏𒊭𒀸𒈠𒀸𒐊𒋗𒄭𒅔𒅅𒋫▒𒈠𒄯𒀭𒀀𒀀𒂊𒊑𒅕",
@@ -4580,7 +4585,7 @@
      "restored": true,
      "restorations": [
       "{GIŠ}a-r",
-      "MA"
+      "... MA"
      ],
      "logograms": [
       {
@@ -4615,10 +4620,10 @@
     {
      "n": "32",
      "refId": "ULLI-WOH-3.II:32",
-     "translit": "[1]5-ŠU ḫi-in-i[k-ta]",
-     "text": "[1]5-ŠU ḫi-in-i[k-ta]",
+     "translit": "[... 1]5-ŠU ḫi-in-i[k-ta]",
+     "text": "[... 1]5-ŠU ḫi-in-i[k-ta]",
      "i18n": {
-      "en": "[fifteen] times [he bowed]."
+      "en": "[…] [fifteen] times [bowed]."
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4630,7 +4635,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[1]5-ŠU 'fifteen times' (TLHdig 15-ŠU '15mal'): the first numeral sign restored, so '[fifteen]'; ŠU 'times' preserved. ḫi-in-i[k-ta] = ḫinikta 'he bowed', ending restored, so the pronoun is inside (Tablet II F8)."
+      "official": "[1]5-ŠU 'fifteen times' (TLHdig 15-ŠU '15mal'): the first numeral sign restored, so '[fifteen]'; ŠU 'times' preserved. ḫi-in-i[k-ta] = ḫinikta 'bowed', ending restored; no pronoun is printed, because the clause begins in a break (notation decision (12))."
      },
      "textual_note": "[1]5-ŠU 'fifteen times' (TLHdig 15-ŠU '15mal'): the first numeral sign restored, so '[fifteen]'; ŠU 'times' preserved. ḫi-in-i[k-ta] = ḫinikta 'he bowed', ending restored, so the pronoun is inside (F8).",
      "cuneiform": "▒ 15 𒋗𒄭𒅔𒅅𒋫",
@@ -4649,7 +4654,7 @@
      ],
      "restored": true,
      "restorations": [
-      "1",
+      "... 1",
       "k-ta"
      ],
      "logograms": [
@@ -4671,10 +4676,10 @@
     {
      "n": "33",
      "refId": "ULLI-WOH-3.II:33",
-     "translit": "[š]a-ra-a ti-[ia-at] [...]",
-     "text": "[š]a-ra-a ti-[ia-at] [...]",
+     "translit": "[... š]a-ra-a ti-[ia-at] [...]",
+     "text": "[... š]a-ra-a ti-[ia-at] [...]",
      "i18n": {
-      "en": "[He stepped] [up] […]"
+      "en": "[…] [stepped] [up] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4687,7 +4692,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[š]a-ra-a 'up', first sign restored. ti-[ia-at] = tiyat 'stepped' (overlay), ending restored, so '[He stepped]' (Tablet II F8); 'stepped up' = rose. Presumably Ea, who is named in line 35. English order: verb first."
+      "official": "[š]a-ra-a 'up', first sign restored. ti-[ia-at] = tiyat 'stepped' (overlay), ending restored: '[stepped]'; no pronoun is printed, because the clause begins in a break (notation decision (12)); 'stepped up' = rose. Presumably Ea, who is named in line 35. English order: verb first."
      },
      "textual_note": "[š]a-ra-a 'up', first sign restored. ti-[ia-at] = tiyat 'stepped' (overlay), ending restored, so '[He stepped]' (F8); 'stepped up' = rose. Presumably Ea, who is named in line 35. English order: verb first.",
      "cuneiform": "▒𒊭𒊏𒀀𒋾𒅀𒀜▒▒",
@@ -4708,7 +4713,7 @@
      ],
      "restored": true,
      "restorations": [
-      "š",
+      "... š",
       "ia-at"
      ]
     },
@@ -4733,7 +4738,7 @@
       "official": "Two lost words and TLHdig's placeholder for a possible further word. [me-mi-iš-ki-u-a]n 'to speak', restored but for the last sign, so bracketed. da-a-i[š 'began', last sign partly restored. The source's '[[...]' is a lost stretch."
      },
      "textual_note": "Two lost words and TLHdig's placeholder for a possible further word. [me-mi-iš-ki-u-a]n 'to speak', restored but for the last sign, so bracketed. da-a-i[š 'began', last sign partly restored. The source's '[[...]' is a lost stretch.",
-     "cuneiform": "▒▒▒▒▒▒?°?𒈨𒈪𒅖𒆠𒌋𒀭𒁕𒀀𒅖▒▒",
+     "cuneiform": "▒▒▒▒▒▒▒𒈨𒈪𒅖𒆠𒌋𒀭𒁕𒀀𒅖▒▒",
      "witness_primary": "A ii 34 (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Vs. II 34",
      "attestation_line": "primary",
@@ -4761,10 +4766,10 @@
     {
      "n": "35",
      "refId": "ULLI-WOH-3.II:35",
-     "translit": "[{d}]É-A-aš x[...]",
-     "text": "[{d}]É-A-aš x[...]",
+     "translit": "[... {d}]É-A-aš x[...]",
+     "text": "[... {d}]É-A-aš x[...]",
      "i18n": {
-      "en": "Ea …[…]"
+      "en": "[…] Ea …[…]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4796,7 +4801,7 @@
      ],
      "restored": true,
      "restorations": [
-      "{d}"
+      "... {d}"
      ],
      "logograms": [
       {
@@ -4808,10 +4813,10 @@
     {
      "n": "36",
      "refId": "ULLI-WOH-3.II:36",
-     "translit": "[...]x-ši Ú-U[L]",
-     "text": "[...]x-ši Ú-U[L]",
+     "translit": "[...]x-ši Ú-U[L ...]",
+     "text": "[...]x-ši Ú-U[L ...]",
      "i18n": {
-      "en": "[…]…-ši not"
+      "en": "[…]…-ši not […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -4841,7 +4846,7 @@
      ],
      "restored": true,
      "restorations": [
-      "L"
+      "L ..."
      ],
      "logograms": [
       {
@@ -5209,8 +5214,8 @@
     {
      "n": "49′",
      "refId": "ULLI-WOH-3.II:49p",
-     "translit": "pé-⸢ra⸣-an ša-ra-a ar-ta-ru nu me-m[i-]",
-     "text": "pé-⸢ra⸣-an ša-ra-a ar-ta-ru nu me-m[i-]",
+     "translit": "pé-⸢ra⸣-an ša-ra-a ar-ta-ru nu me-m[i- ...]",
+     "text": "pé-⸢ra⸣-an ša-ra-a ar-ta-ru nu me-m[i- ...]",
      "i18n": {
       "en": "let him stand up in front! And speak…"
      },
@@ -5245,7 +5250,7 @@
      ],
      "restored": true,
      "restorations": [
-      "i-"
+      "i- ..."
      ],
      "ruling_after": "single"
     }
@@ -5260,8 +5265,8 @@
     {
      "n": "50′",
      "refId": "ULLI-WOH-3.II:50p",
-     "translit": "nu ma-aḫ-ḫa-an {d}tàš-mi-šu-uš ud-da-a-a[r] [...]",
-     "text": "nu ma-aḫ-ḫa-an {d}tàš-mi-šu-uš ud-da-a-a[r] [...]",
+     "translit": "nu ma-aḫ-ḫa-an {d}tàš-mi-šu-uš ud-da-a-a[r ...] [...]",
+     "text": "nu ma-aḫ-ḫa-an {d}tàš-mi-šu-uš ud-da-a-a[r ...] [...]",
      "i18n": {
       "en": "And when Tashmishu the words […]"
      },
@@ -5297,16 +5302,16 @@
      ],
      "restored": true,
      "restorations": [
-      "r"
+      "r ..."
      ]
     },
     {
      "n": "51′",
      "refId": "ULLI-WOH-3.II:51p",
-     "translit": "pa-ra-a píd-da-a-et na-an gi-nu-wa 3-Š[U]",
-     "text": "pa-ra-a píd-da-a-et na-an gi-nu-wa 3-Š[U]",
+     "translit": "pa-ra-a píd-da-a-et na-an gi-nu-wa 3-Š[U ...]",
+     "text": "pa-ra-a píd-da-a-et na-an gi-nu-wa 3-Š[U ...]",
      "i18n": {
-      "en": "he ran forth; and him (on) the lap three times"
+      "en": "he ran forth; and him (on) the lap three times […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -5318,7 +5323,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "pa-ra-a = parā 'forth'. píd-da-a-et = piddaet 'he ran' (TLHdig pidd=ae- 'laufen' or pidd=ā(e)- 'bringen' 3SG.PST; 'ran' taken because no object is written); bare 'he' (Tablet II F9). na-an 'and him'. gi-nu-wa = ginuwa 'lap' (TLHdig ginuw=a- 'Knietuch', ALL or STF; overlay 'lap', TLHdig's selection in Tablet I iv 7; 'knees' is the candidate genu- 'knee'); '(on)' supplied for the part named after the whole. 3-Š[U] 'three times', last sign partly restored. The verb is not written in this clause; it may be kuwašta of line 52′.\n\n*For the Hittitologist.* ginuwa 'lap' (overlay, TLHdig 'Knietuch') or genu- 'knee'; piddae- 'run' or 'bring'."
+      "official": "pa-ra-a = parā 'forth'. píd-da-a-et = piddaet 'he ran' (TLHdig pidd=ae- 'laufen' or pidd=ā(e)- 'bringen' 3SG.PST; 'ran' taken because no object is written); bare 'he' (Tablet II F9). na-an 'and him'. gi-nu-wa = ginuwa 'lap' (TLHdig ginuw=a- 'Knietuch', ALL or STF; overlay 'lap', TLHdig's selection in Tablet I iv 7; 'knees' is the candidate genu- 'knee'); '(on)' supplied for the part named after the whole. 3-Š[U] 'three times', last sign partly restored. No verb is preserved in this clause: text is lost after 3-Š[U], and the verb may have stood there, or be kuwašta of line 52′.\n\n*For the Hittitologist.* ginuwa 'lap' (overlay, TLHdig 'Knietuch') or genu- 'knee'; piddae- 'run' or 'bring'."
      },
      "textual_note": "pa-ra-a = parā 'forth'. píd-da-a-et = piddaet 'he ran' (TLHdig pidd=ae- 'laufen' or pidd=ā(e)- 'bringen' 3SG.PST; 'ran' taken because no object is written; editorial question); bare 'he' (F9). na-an 'and him'. gi-nu-wa = ginuwa 'lap' (TLHdig ginuw=a- 'Knietuch', ALL or STF; overlay 'lap', TLHdig's selection in Tablet I iv 7; 'knees' is the candidate genu- 'knee', editorial question); '(on)' supplied for the part named after the whole. 3-Š[U] 'three times', last sign partly restored. The verb is not written in this clause; it may be kuwašta of line 52′.",
      "cuneiform": "𒉺𒊏𒀀𒁁𒁕𒀀𒀉𒈾𒀭𒄀𒉡𒉿𒐈𒋗▒",
@@ -5339,7 +5344,7 @@
      ],
      "restored": true,
      "restorations": [
-      "U"
+      "U ..."
      ],
      "logograms": [
       {
@@ -5397,8 +5402,8 @@
     {
      "n": "53′",
      "refId": "ULLI-WOH-3.II:53p",
-     "translit": "ḫu-ul-ḫu-li-ia-at nu-uš-ši-kán w[a-]",
-     "text": "ḫu-ul-ḫu-li-ia-at nu-uš-ši-kán w[a-]",
+     "translit": "ḫu-ul-ḫu-li-ia-at nu-uš-ši-kán w[a- ...]",
+     "text": "ḫu-ul-ḫu-li-ia-at nu-uš-ši-kán w[a- ...]",
      "i18n": {
       "en": "struck down(?); and to him *w[a]*-…"
      },
@@ -5434,14 +5439,14 @@
      ],
      "restored": true,
      "restorations": [
-      "a-"
+      "a- ..."
      ]
     },
     {
      "n": "54′",
      "refId": "ULLI-WOH-3.II:54p",
-     "translit": "nu-uš-ši-kán ku-it-ma-an an-da 𒀹k[u(?)-] [...]",
-     "text": "nu-uš-ši-kán ku-it-ma-an an-da 𒀹k[u(?)-] [...]",
+     "translit": "nu-uš-ši-kán ku-it-ma-an an-da 𒀹k[u(?)- ...] [...]",
+     "text": "nu-uš-ši-kán ku-it-ma-an an-da 𒀹k[u(?)- ...] [...]",
      "i18n": {
       "en": "And to him, while, inside, *k[u](?)*-… […]"
      },
@@ -5476,16 +5481,16 @@
      ],
      "restored": true,
      "restorations": [
-      "u(?)-"
+      "u(?)- ..."
      ]
     },
     {
      "n": "55′",
      "refId": "ULLI-WOH-3.II:55p",
-     "translit": "{NA₄}ku-un-ku-nu-zi ag-ga!-tar ZAG-ni {U[ZU}ZAG.UDU-ni(?)]",
-     "text": "{NA₄}ku-un-ku-nu-zi ag-ga!-tar ZAG-ni {U[ZU}ZAG.UDU-ni(?)]",
+     "translit": "{NA₄}ku-un-ku-nu-zi ag-ga!-tar ZAG-ni {U[ZU}ZAG.UDU-ni(?) ...]",
+     "text": "{NA₄}ku-un-ku-nu-zi ag-ga!-tar ZAG-ni {U[ZU}ZAG.UDU-ni(?) ...]",
      "i18n": {
-      "en": "to the basalt(?) death, on the right [shoulder](?)"
+      "en": "to the basalt(?) death, on the right [shoulder](?) […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -5518,7 +5523,7 @@
      ],
      "restored": true,
      "restorations": [
-      "ZU}ZAG.UDU-ni(?)"
+      "ZU}ZAG.UDU-ni(?) ..."
      ],
      "logograms": [
       {
@@ -5543,10 +5548,10 @@
     {
      "n": "56′",
      "refId": "ULLI-WOH-3.II:56p",
-     "translit": "{d}A.A-aš A-NA {d}tàš-mi-šu EGIR-pa me-[mi-iš-ki-u-an(?)]",
-     "text": "{d}A.A-aš A-NA {d}tàš-mi-šu EGIR-pa me-[mi-iš-ki-u-an(?)]",
+     "translit": "{d}A.A-aš A-NA {d}tàš-mi-šu EGIR-pa me-[mi-iš-ki-u-an(?) ...]",
+     "text": "{d}A.A-aš A-NA {d}tàš-mi-šu EGIR-pa me-[mi-iš-ki-u-an(?) ...]",
      "i18n": {
-      "en": "Ea back to Tashmishu [to speak](?)"
+      "en": "Ea back to Tashmishu [to speak](?) […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -5561,7 +5566,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "{d}A.A-aš = Ea (TLHdig '???'; overlay). A-NA {d}tàš-mi-šu 'to Tashmishu'. EGIR-pa 'back'. me-[mi-iš-ki-u-an(?)] 'to speak', restored after the first sign with (?), so bracketed. 'began' (dāiš) is not written on the line and is not supplied; no verb of speaking survives, so the following lines take no quotation marks.\n\nThe words of § 12‴ have no quotation marks: no verb of speaking survives, and the speech's beginning and end are not secured."
+      "official": "{d}A.A-aš = Ea (TLHdig '???'; overlay). A-NA {d}tàš-mi-šu 'to Tashmishu'. EGIR-pa 'back'. me-[mi-iš-ki-u-an(?)] 'to speak', restored after the first sign with (?), so bracketed. 'began' (dāiš) is not preserved (text is lost at the end of the line) and is not supplied; no verb of speaking survives, so the following lines take no quotation marks.\n\nThe words of § 12‴ have no quotation marks: no verb of speaking survives, and the speech's beginning and end are not secured."
      },
      "textual_note": "{d}A.A-aš = Ea (TLHdig '???'; overlay). A-NA {d}tàš-mi-šu 'to Tashmishu'. EGIR-pa 'back'. me-[mi-iš-ki-u-an(?)] 'to speak', restored after the first sign with (?), so bracketed. 'began' (dāiš) is not written on the line and is not supplied; no verb of speaking survives, so the following lines take no quotation marks.",
      "cuneiform": "𒀭𒀀𒀀𒀸𒀀𒈾𒀭𒀾𒈪𒋗𒂕𒉺𒈨𒈪𒅖𒆠𒌋𒀭▒",
@@ -5580,7 +5585,7 @@
      ],
      "restored": true,
      "restorations": [
-      "mi-iš-ki-u-an(?)"
+      "mi-iš-ki-u-an(?) ..."
      ],
      "logograms": [
       {
@@ -5600,8 +5605,8 @@
     {
      "n": "57′",
      "refId": "ULLI-WOH-3.II:57p",
-     "translit": "nu-kán I-NA {ḪUR.SAG}ga-an-du-ur-[na še-er(?)] [...]",
-     "text": "nu-kán I-NA {ḪUR.SAG}ga-an-du-ur-[na še-er(?)] [...]",
+     "translit": "nu-kán I-NA {ḪUR.SAG}ga-an-du-ur-[na še-er(?) ...] [...]",
+     "text": "nu-kán I-NA {ḪUR.SAG}ga-an-du-ur-[na še-er(?) ...] [...]",
      "i18n": {
       "en": "And [up](?) on Mount Kandur[na] […]"
      },
@@ -5639,7 +5644,7 @@
      ],
      "restored": true,
      "restorations": [
-      "na še-er(?)"
+      "na še-er(?) ..."
      ],
      "logograms": [
       {
@@ -5651,8 +5656,8 @@
     {
      "n": "58′",
      "refId": "ULLI-WOH-3.II:58p",
-     "translit": "I-NA {ḪUR.SAG}⸢la⸣-la-pa-du-wa š[e(?)-er(?)] [...]",
-     "text": "I-NA {ḪUR.SAG}⸢la⸣-la-pa-du-wa š[e(?)-er(?)] [...]",
+     "translit": "I-NA {ḪUR.SAG}⸢la⸣-la-pa-du-wa š[e(?)-er(?) ...] [...]",
+     "text": "I-NA {ḪUR.SAG}⸢la⸣-la-pa-du-wa š[e(?)-er(?) ...] [...]",
      "i18n": {
       "en": "[up](?) on Mount Lalapaduwa […]"
      },
@@ -5689,7 +5694,7 @@
      ],
      "restored": true,
      "restorations": [
-      "e(?)-er(?)"
+      "e(?)-er(?) ..."
      ],
      "logograms": [
       {
@@ -5747,10 +5752,10 @@
     {
      "n": "60′",
      "refId": "ULLI-WOH-3.II:60p",
-     "translit": "da-da-al-la ⸢ḫu⸣-ḫa-da-al-l[a]",
-     "text": "da-da-al-la ⸢ḫu⸣-ḫa-da-al-l[a]",
+     "translit": "da-da-al-la ⸢ḫu⸣-ḫa-da-al-l[a ...]",
+     "text": "da-da-al-la ⸢ḫu⸣-ḫa-da-al-l[a ...]",
      "i18n": {
-      "en": "paternal(?), grandpaternal(?)"
+      "en": "paternal(?), grandpaternal(?) […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -5781,7 +5786,7 @@
      ],
      "restored": true,
      "restorations": [
-      "a"
+      "a ..."
      ],
      "tlhdigNotes": [
       {
@@ -5794,8 +5799,8 @@
     {
      "n": "61′",
      "refId": "ULLI-WOH-3.II:61p",
-     "translit": "[n]u-kán {URUDU}ar-⸢da⸣-a-la pa-ra-[a] [...]",
-     "text": "[n]u-kán {URUDU}ar-⸢da⸣-a-la pa-ra-[a] [...]",
+     "translit": "[n]u-kán {URUDU}ar-⸢da⸣-a-la pa-ra-[a ...] [...]",
+     "text": "[n]u-kán {URUDU}ar-⸢da⸣-a-la pa-ra-[a ...] [...]",
      "i18n": {
       "en": "[And] the stone-saws [forth] […]"
      },
@@ -5830,7 +5835,7 @@
      "restored": true,
      "restorations": [
       "n",
-      "a"
+      "a ..."
      ]
     },
     {
@@ -5890,10 +5895,10 @@
     {
      "n": "63′",
      "refId": "ULLI-WOH-3.II:63p",
-     "translit": "[ma-a-a]n(?) {d}⸢É⸣-A-aš ud-da-a-a[r]",
-     "text": "[ma-a-a]n(?) {d}⸢É⸣-A-aš ud-da-a-a[r]",
+     "translit": "[ma-a-a]n(?) {d}⸢É⸣-A-aš ud-da-a-a[r ...]",
+     "text": "[ma-a-a]n(?) {d}⸢É⸣-A-aš ud-da-a-a[r ...]",
      "i18n": {
-      "en": "[When](?) Ea the words"
+      "en": "[When](?) Ea the words […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -5907,7 +5912,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[ma-a-a]n(?) = mān 'when', restored but for the last sign with (?). {d}⸢É⸣-A-aš = Ea. ud-da-a-a[r] 'the words', last sign partly restored. The verb is not written on the line and is not supplied."
+      "official": "[ma-a-a]n(?) = mān 'when', restored but for the last sign with (?). {d}⸢É⸣-A-aš = Ea. ud-da-a-a[r] 'the words', last sign partly restored. The verb is lost with the end of the line and is not supplied."
      },
      "textual_note": "[ma-a-a]n(?) = mān 'when', restored but for the last sign with (?). {d}⸢É⸣-A-aš = Ea. ud-da-a-a[r] 'the words', last sign partly restored. The verb is not written on the line and is not supplied.",
      "cuneiform": "𒈠𒀀𒀭𒀭𒂍𒀀𒀸𒌓𒁕𒀀𒅈▒",
@@ -5927,7 +5932,7 @@
      "restored": true,
      "restorations": [
       "ma-a-a",
-      "r"
+      "r ..."
      ],
      "logograms": [
       {
@@ -5960,7 +5965,7 @@
       "official": "Two lost words and TLHdig's placeholder for a possible further word; x-ša, an unread sign and -ša (TLHdig note 26: possibly [{d}tàš-mi-š]u-uš-ša 'and Tashmishu'). I-NA 'on' preserved. {ḪUR.S[AG}: 'Mount', last sign partly restored. [kán-dur-na(?) še-er(?)] the name and 'up', restored with (?). … TLHdig's lost-word placeholder at the end of the break, printed '[…]' (TLHdig note 27: … e-ša-at? … e-ša-an-ta-at? 'sat?', 'they sat?')."
      },
      "textual_note": "Two lost words and TLHdig's placeholder for a possible further word; x-ša, an unread sign and -ša (TLHdig note 26: possibly [{d}tàš-mi-š]u-uš-ša 'and Tashmishu'). I-NA 'on' preserved. {ḪUR.S[AG}: 'Mount', last sign partly restored. [kán-dur-na(?) še-er(?)] the name and 'up', restored with (?). … TLHdig's lost-word placeholder at the end of the break, printed '[…]' (TLHdig note 27: … e-ša-at? … e-ša-an-ta-at? 'sat?', 'they sat?').",
-     "cuneiform": "▒▒▒▒▒▒?°?▒𒊭𒄿𒈾𒄯𒊕𒃷𒄙𒈾𒊺𒅕▒▒▒▒",
+     "cuneiform": "▒▒▒▒▒▒▒▒𒊭𒄿𒈾𒄯𒊕𒃷𒄙𒈾𒊺𒅕▒▒▒▒",
      "witness_primary": "A ii 64′ (KBo 26.65+, TLHdig piece €1)",
      "tlhdigLabel": "{€1} Vs. II 64′",
      "attestation_line": "primary",
@@ -6003,10 +6008,10 @@
     {
      "n": "65′",
      "refId": "ULLI-WOH-3.II:65p",
-     "translit": "[I-NA {ḪUR.S]AG}la-la-pa-du-w[a še-er(?)]",
-     "text": "[I-NA {ḪUR.S]AG}la-la-pa-du-w[a še-er(?)]",
+     "translit": "[I-NA {ḪUR.S]AG}la-la-pa-du-w[a še-er(?) ...]",
+     "text": "[I-NA {ḪUR.S]AG}la-la-pa-du-w[a še-er(?) ...]",
      "i18n": {
-      "en": "[up](?) [on] [Mount] Lalapaduw[a]"
+      "en": "[up](?) [on] [Mount] Lalapaduw[a] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -6040,7 +6045,7 @@
      "restored": true,
      "restorations": [
       "I-NA {ḪUR.S",
-      "a še-er(?)"
+      "a še-er(?) ..."
      ],
      "logograms": [
       {
@@ -6070,7 +6075,7 @@
       "official": "Three lost words and TLHdig's placeholder for a possible further word. [P]A-NI ZI-ŠU = PANI ZI-ŠU 'before his soul' (TLHdig ZI-ŠU 'Seele'; overlay 'before (his) soul', here with -ŠU 'his' written): PA-NI's first sign restored, so '[before]'. [...] lost."
      },
      "textual_note": "Three lost words and TLHdig's placeholder for a possible further word. [P]A-NI ZI-ŠU = PANI ZI-ŠU 'before his soul' (TLHdig ZI-ŠU 'Seele'; overlay 'before (his) soul', here with -ŠU 'his' written): PA-NI's first sign restored, so '[before]'. [...] lost.",
-     "cuneiform": "▒▒▒▒▒▒▒▒▒?°?𒉺𒉌𒍣𒋗▒",
+     "cuneiform": "▒▒▒▒▒▒▒▒▒▒𒉺𒉌𒍣𒋗▒",
      "witness_primary": "A ii 66′ (KBo 26.65+, TLHdig piece €1)",
      "tlhdigLabel": "{€1} Vs. II 66′",
      "attestation_line": "primary",
@@ -6181,7 +6186,7 @@
       "official": "Copy F (KUB 33.107), standing where A is lost (clause 150). [_] is TLHdig's lost stretch inside a break, printed […]; six unread signs between breaks, one '…' each; no analysis. TLHdig clause 150."
      },
      "textual_note": "Copy F (KUB 33.107), standing where A is lost (clause 150). [_] is TLHdig's lost stretch inside a break, printed […]; six unread signs between breaks, one '…' each; no analysis. TLHdig clause 150.",
-     "cuneiform": "▒?°?▒▒▒▒?°?▒▒▒",
+     "cuneiform": "▒▒▒▒▒▒▒▒▒▒",
      "witness_primary": "F i 1′ (KUB 33.107)",
      "tlhdigLabel": "Vs. I 1′",
      "attestation_line": "duplicate-F-in-A-gap",
@@ -6204,10 +6209,10 @@
     {
      "n": "2′",
      "refId": "ULLI-WOH-3F.I:2p",
-     "translit": "[me]-mi-an ZI-[ni(?)] Ú-U[L]",
-     "text": "[me]-mi-an ZI-[ni(?)] Ú-U[L]",
+     "translit": "[me]-mi-an ZI-[ni(?)] Ú-U[L ...]",
+     "text": "[me]-mi-an ZI-[ni(?)] Ú-U[L ...]",
      "i18n": {
-      "en": "[a word] [to](?) (his) soul not"
+      "en": "[a word] [to](?) (his) soul not […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -6239,7 +6244,7 @@
      "restorations": [
       "me",
       "ni(?)",
-      "L"
+      "L ..."
      ],
      "logograms": [
       {
@@ -6311,10 +6316,10 @@
     {
      "n": "4′",
      "refId": "ULLI-WOH-3F.I:4p",
-     "translit": "na-aš ša-ra-⸢a⸣ ti-ia-at n[a-aš(?)]",
-     "text": "na-aš ša-ra-⸢a⸣ ti-ia-at n[a-aš(?)]",
+     "translit": "na-aš ša-ra-⸢a⸣ ti-ia-at n[a-aš(?) ...]",
+     "text": "na-aš ša-ra-⸢a⸣ ti-ia-at n[a-aš(?) ...]",
      "i18n": {
-      "en": "And he stepped up, [and he](?)"
+      "en": "And he stepped up, [and he](?) […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -6346,7 +6351,7 @@
      ],
      "restored": true,
      "restorations": [
-      "a-aš(?)"
+      "a-aš(?) ..."
      ],
      "inAGap": {
       "clauseIds": [
@@ -6470,10 +6475,10 @@
     {
      "n": "7′",
      "refId": "ULLI-WOH-3F.I:7p",
-     "translit": "ša-ra-a t[i]-⸢i⸣-e-er {d}10-aš-ma-[aš-ši(?)]",
-     "text": "ša-ra-a t[i]-⸢i⸣-e-er {d}10-aš-ma-[aš-ši(?)]",
+     "translit": "ša-ra-a t[i]-⸢i⸣-e-er {d}10-aš-ma-[aš-ši(?) ...]",
+     "text": "ša-ra-a t[i]-⸢i⸣-e-er {d}10-aš-ma-[aš-ši(?) ...]",
      "i18n": {
-      "en": "[stepped] up. But the Storm-god [to him](?)"
+      "en": "[stepped] up. But the Storm-god [to him](?) […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -6508,7 +6513,7 @@
      "restored": true,
      "restorations": [
       "i",
-      "aš-ši(?)"
+      "aš-ši(?) ..."
      ],
      "logograms": [
       {
@@ -6527,10 +6532,10 @@
     {
      "n": "8′",
      "refId": "ULLI-WOH-3F.I:8p",
-     "translit": "UR.SAG{ḪI.A}-[uš(?)] LUGAL-uš pé-ra-[an]",
-     "text": "UR.SAG{ḪI.A}-[uš(?)] LUGAL-uš pé-ra-[an]",
+     "translit": "UR.SAG{ḪI.A}-[uš(?)] LUGAL-uš pé-ra-[an ...]",
+     "text": "UR.SAG{ḪI.A}-[uš(?)] LUGAL-uš pé-ra-[an ...]",
      "i18n": {
-      "en": "the heroic(?) king, [before]"
+      "en": "the heroic(?) king, [before] […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -6560,7 +6565,7 @@
      "restored": true,
      "restorations": [
       "uš(?)",
-      "an"
+      "an ..."
      ],
      "logograms": [
       {
@@ -6671,7 +6676,7 @@
       "official": "Copy F (A lost; clause 159). ⸢pé⸣-ra-an = peran 'vor', 'before' (as kartimmiyatti peran, Tablet II i 2′–3′, 27′). [… (_)] = a lost word and TLHdig's possible further lost word, printed '[… (…)]'. -⸢iš⸣ = the end of a word whose stem is lost, printed as written '…-iš' (notation decision (6)). ta-mi-u[m-me-eš-ta] = TLHdig 'tamiummešta', no analysis (mrp '???'); the -ešš- partner of *tameummaḫtat*, kept in italics as Tablet II i 28′ *tameummešta* (cruxes entry), here spelled ta-mi-u- and restored from the m on; the bracket stands where the edition's does, inside the italic word, as *ma[ldani]*-… (Tablet II ii 1′).\n\nF's spelling ta-mi-u- is kept in the italic word; Tablet II i 28′ writes *tameummešta* (`cruxes-kept-visible-song-of-ullikummi`)."
      },
      "textual_note": "Copy F (A lost; clause 159). ⸢pé⸣-ra-an = peran 'vor', 'before' (as kartimmiyatti peran, Tablet II i 2′–3′, 27′). [… (_)] = a lost word and TLHdig's possible further lost word, printed '[… (…)]'. -⸢iš⸣ = the end of a word whose stem is lost, printed as written '…-iš' (notation decision (6)). ta-mi-u[m-me-eš-ta] = TLHdig 'tamiummešta', no analysis (mrp '???'); the -ešš- partner of *tameummaḫtat*, kept in italics as Tablet II i 28′ *tameummešta* (cruxes entry), here spelled ta-mi-u- and restored from the m on; the bracket stands where the edition's does, inside the italic word, as *ma[ldani]*-… (Tablet II ii 1′).",
-     "cuneiform": "𒁉𒊏𒀭▒▒▒?°?𒅖𒋫𒈪𒌝𒈨𒌍𒋫",
+     "cuneiform": "𒁉𒊏𒀭▒▒▒▒𒅖𒋫𒈪𒌝𒈨𒌍𒋫",
      "witness_primary": "F i 10′ (KUB 33.107)",
      "tlhdigLabel": "Vs. I 10′",
      "attestation_line": "duplicate-F-in-A-gap",
@@ -6759,10 +6764,10 @@
     {
      "n": "1′",
      "refId": "ULLI-WOH-3.III:1p",
-     "translit": "{d}[É-A-aš(?)]",
-     "text": "{d}[É-A-aš(?)]",
+     "translit": "{d}[É-A-aš(?) ...]",
+     "text": "{d}[É-A-aš(?) ...]",
      "i18n": {
-      "en": "[Ea](?)"
+      "en": "[Ea](?) […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -6796,7 +6801,7 @@
      ],
      "restored": true,
      "restorations": [
-      "É-A-aš(?)"
+      "É-A-aš(?) ..."
      ],
      "logograms": [
       {
@@ -6808,10 +6813,10 @@
     {
      "n": "2′",
      "refId": "ULLI-WOH-3.III:2p",
-     "translit": "nam-[ma]",
-     "text": "nam-[ma]",
+     "translit": "nam-[ma ...]",
+     "text": "nam-[ma ...]",
      "i18n": {
-      "en": "[then]"
+      "en": "[then] […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -6842,16 +6847,16 @@
      ],
      "restored": true,
      "restorations": [
-      "ma"
+      "ma ..."
      ]
     },
     {
      "n": "3′",
      "refId": "ULLI-WOH-3.III:3p",
-     "translit": "ŠU-⸢za⸣-at-ká[n] […(?)]",
-     "text": "ŠU-⸢za⸣-at-ká[n] […(?)]",
+     "translit": "ŠU-⸢za⸣-at-ká[n ...] […(?)]",
+     "text": "ŠU-⸢za⸣-at-ká[n ...] […(?)]",
      "i18n": {
-      "en": "With (the) hand it(?) [(…)]"
+      "en": "With (the) hand it(?) […] [(…)]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -6885,7 +6890,7 @@
      ],
      "restored": true,
      "restorations": [
-      "n"
+      "n ..."
      ],
      "logograms": [
       {
@@ -6900,8 +6905,8 @@
     {
      "n": "4′",
      "refId": "ULLI-WOH-3.III:4p",
-     "translit": "ku-⸢it⸣-ma-an-z[a] [...]",
-     "text": "ku-⸢it⸣-ma-an-z[a] [...]",
+     "translit": "ku-⸢it⸣-ma-an-z[a ...] [...]",
+     "text": "ku-⸢it⸣-ma-an-z[a ...] [...]",
      "i18n": {
       "en": "While […]"
      },
@@ -6935,7 +6940,7 @@
      ],
      "restored": true,
      "restorations": [
-      "a"
+      "a ..."
      ]
     },
     {
@@ -7236,8 +7241,8 @@
     {
      "n": "11′",
      "refId": "ULLI-WOH-3.III:11p",
-     "translit": "{d}É-A-aš A-NA {d}el-l[e-el] [...]",
-     "text": "{d}É-A-aš A-NA {d}el-l[e-el] [...]",
+     "translit": "{d}É-A-aš A-NA {d}el-l[e-el ...] [...]",
+     "text": "{d}É-A-aš A-NA {d}el-l[e-el ...] [...]",
      "i18n": {
       "en": "Ea to Ell[il] […]"
      },
@@ -7254,7 +7259,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "{d}É-A-aš = Ea (NOM/ERG). A-NA = ANA 'to'. {d}el-l[e-el] = Ellil (variant-names entry: 'Ellil' for every spelling; the spelling el-le-el as Tablet I iv 9), the edition restoring from the second l: in names the bracket sits where the edition's does, 'Ell[il]'. The verb is lost. Duplicate D 1′ (KBo 58.4, clause 175) preserves [m]e-mi-iš-ke-u-wa-an [...] 'to speak' ('[began] to speak'), D 2′ (clause 176) [ša-ak-t]i '[you know]', both in A's break; no difference in sense from what A has. TLHdig clauses 175, 176."
+      "official": "{d}É-A-aš = Ea (NOM/ERG). A-NA = ANA 'to'. {d}el-l[e-el] = Ellil (variant-names entry: 'Ellil' for every spelling; the spelling el-le-el as Tablet I iv 9), the edition restoring from the second l: in names the bracket sits where the edition's does, 'Ell[il]'. The verb is lost. Duplicate D 1′ (KBo 58.4, clause 175) preserves [... m]e-mi-iš-ke-u-wa-an [...] 'to speak' ('[began] to speak'), D 2′ (clause 176) [... ša-ak-t]i '[you know]', both in A's break; no difference in sense from what A has. TLHdig clauses 175, 176."
      },
      "textual_note": "{d}É-A-aš = Ea (NOM/ERG). A-NA = ANA 'to'. {d}el-l[e-el] = Ellil (variant-names entry: 'Ellil' for every spelling; the spelling el-le-el as Tablet I iv 9), the edition restoring from the second l: in names the bracket sits where the edition's does, 'Ell[il]'. The verb is lost. Duplicate D 1′ (KBo 58.4, clause 175) preserves [m]e-mi-iš-ke-u-wa-an [...] 'to speak' ('[began] to speak'), D 2′ (clause 176) [ša-ak-t]i '[you know]', both in A's break; no difference in sense from what A has. TLHdig clauses 175, 176.",
      "cuneiform": "𒀭𒂍𒀀𒀸𒀀𒈾𒀭𒂖𒇷𒂖▒▒▒",
@@ -7266,7 +7271,7 @@
       {
        "witness": "D 1′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:1p",
-       "translit": "[m]e-mi-iš-ke-u-wa-an [...]",
+       "translit": "[... m]e-mi-iš-ke-u-wa-an [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         175
@@ -7275,7 +7280,7 @@
       {
        "witness": "D 2′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:2p",
-       "translit": "[...] [ša-ak-t]i me-mi-ia-an-⸢na⸣-[wa-at-ta]",
+       "translit": "[...] [... ša-ak-t]i me-mi-ia-an-⸢na⸣-[wa-at-ta ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         175,
@@ -7295,7 +7300,7 @@
      ],
      "restored": true,
      "restorations": [
-      "e-el"
+      "e-el ..."
      ],
      "logograms": [
       {
@@ -7326,7 +7331,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "me-mi-ia-an-na-wa-at-ta: TLHdig parses memiyanna as the infinitive of memiya- 'sprechen', + quotative -wa + -tta 'to you' (2SG.DAT). The English reads memiyan 'word' (ACC.SG) + -a 'also, even', the doubled n as in te-kán-na = tekan=a 'and earth' (A iii 42′, 53′): in the parallel A iii 31′ the same word is the object of udaš 'brought', and in a negated clause -a gives 'even'. This is the Translator's and Editor's analysis against TLHdig, so 'even a word(?)'. The quotative -wa is not rendered. Three lost stretches follow. *Copies.* D 2′ (clause 177) has me-mi-ia-an-⸢na⸣-[wa-at-ta] (TLHdig note 30: -na- over an erasure), preceded by [ša-ak-t]i '[you know]', which stands in A's break; D 3′ (clauses 178–179) [{d}ku-m]ar-bi-iš-wa k[u-in] 'Kumarbi whom' stands in A's break (as A iii 32′); no difference in sense. TLHdig clauses 177, 178, 179.\n\n*For the Hittitologist.* memiyanna: memiyan=a 'even a word' (as rendered) or TLHdig's infinitive 'to speak'."
+      "official": "me-mi-ia-an-na-wa-at-ta: TLHdig parses memiyanna as the infinitive of memiya- 'sprechen', + quotative -wa + -tta 'to you' (2SG.DAT). The English reads memiyan 'word' (ACC.SG) + -a 'also, even', the doubled n as in te-kán-na = tekan=a 'and earth' (A iii 42′, 53′): in the parallel A iii 31′ the same word is the object of udaš 'brought', and in a negated clause -a gives 'even'. This is the Translator's and Editor's analysis against TLHdig, so 'even a word(?)'. The quotative -wa is not rendered. Three lost stretches follow. *Copies.* D 2′ (clause 177) has me-mi-ia-an-⸢na⸣-[wa-at-ta ...] (TLHdig note 30: -na- over an erasure), preceded by [... ša-ak-t]i '[you know]', which stands in A's break; D 3′ (clauses 178–179) [{d}ku-m]ar-bi-iš-wa k[u-in ...] 'Kumarbi whom […]' stands in A's break (as A iii 32′); no difference in sense. TLHdig clauses 177, 178, 179.\n\n*For the Hittitologist.* memiyanna: memiyan=a 'even a word' (as rendered) or TLHdig's infinitive 'to speak'."
      },
      "textual_note": "me-mi-ia-an-na-wa-at-ta: TLHdig parses memiyanna as the infinitive of memiya- 'sprechen' + quotative -wa + -tta 'to you' (2SG.DAT). The draft reads memiyan 'word' (ACC.SG) + -a 'and, also, even' (the doubled n as in te-kán-na = tekan=a 'and earth', A iii 42′, 53′), 'a word too', with (?) because it goes against TLHdig (Translator's analysis; editorial question): in the parallel A iii 31′ the same word is the object of udaš 'brought'. The quotative -wa is not rendered. Three lost stretches follow. Duplicate D 2′ (clause 177) has me-mi-ia-an-⸢na⸣-[wa-at-ta] (TLHdig note 30: -na- over an erasure); D 3′ (clauses 178–179) [{d}ku-m]ar-bi-iš-wa k[u-in] 'Kumarbi whom' stands in A's break (as A iii 32′); no difference in sense. TLHdig clauses 177, 178, 179.",
      "cuneiform": "𒈨𒈪𒅀𒀭𒈾𒉿𒀜𒋫▒▒▒▒▒▒",
@@ -7338,7 +7343,7 @@
       {
        "witness": "D 2′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:2p",
-       "translit": "[...] [ša-ak-t]i me-mi-ia-an-⸢na⸣-[wa-at-ta]",
+       "translit": "[...] [... ša-ak-t]i me-mi-ia-an-⸢na⸣-[wa-at-ta ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         177
@@ -7347,7 +7352,7 @@
       {
        "witness": "D 3′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:3p",
-       "translit": "[...] [{d}ku-m]ar-bi-iš-wa k[u-in]",
+       "translit": "[...] [{d}ku-m]ar-bi-iš-wa k[u-in ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         178,
@@ -7357,7 +7362,7 @@
       {
        "witness": "D 4′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:4p",
-       "translit": "[tar-pa-na-al-l]i-⸢in ša⸣-[am-na-et] [{NA₄}ŠU.U-zi-i]š(?) [...]",
+       "translit": "[... tar-pa-na-al-l]i-⸢in ša⸣-[am-na-et] [... {NA₄}ŠU.U-zi-i]š(?) [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         179
@@ -7381,8 +7386,8 @@
     {
      "n": "13′",
      "refId": "ULLI-WOH-3.III:13p",
-     "translit": "⸢A⸣-NA {d}10 IGI-an-da tar-pa-na-a[l-li-in] [...]",
-     "text": "⸢A⸣-NA {d}10 IGI-an-da tar-pa-na-a[l-li-in] [...]",
+     "translit": "⸢A⸣-NA {d}10 IGI-an-da tar-pa-na-a[l-li-in ...] [...]",
+     "text": "⸢A⸣-NA {d}10 IGI-an-da tar-pa-na-a[l-li-in ...] [...]",
      "i18n": {
       "en": "against the Storm-god a [substitute] […]"
      },
@@ -7398,7 +7403,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "⸢A⸣-NA {d}10 = ANA 'to' + the Storm-god; IGI-an-da = IGI-anda 'gegenüber', with the dative 'against' (proem entry: IGI-anda 'against'), so ANA is not given a separate 'to'. tar-pa-na-a[l-li-in] = tarpanallin 'substitute' (proem entry; TLHdig no analysis on this line), ACC; the AL sign partly and the last two signs wholly restored, so bracketed. Fill: D 4′ (KBo 58.4) preserves [tar-pa-na-al-l]i-⸢in⸣, the signs li-in that TLHdig restores on A; the bracket stays (fill). D 4′ goes on ša-[am-na-et] [{NA₄}ŠU.U-zi-i]š(?) '[set up], [the basalt](?)', in A's break; no difference in sense. TLHdig clauses 179, 180.\n\n*Copies.* The fill is checked against D 4′: D preserves li (partly) and in; the AL sign that A partly restores is restored on D too."
+      "official": "⸢A⸣-NA {d}10 = ANA 'to' + the Storm-god; IGI-an-da = IGI-anda 'gegenüber', with the dative 'against' (proem entry: IGI-anda 'against'), so ANA is not given a separate 'to'. tar-pa-na-a[l-li-in] = tarpanallin 'substitute' (proem entry; TLHdig no analysis on this line), ACC; the AL sign partly and the last two signs wholly restored, so bracketed. Fill: D 4′ (KBo 58.4) preserves [... tar-pa-na-al-l]i-⸢in⸣, the signs li-in that TLHdig restores on A; the bracket stays (fill). D 4′ goes on ša-[am-na-et] [... {NA₄}ŠU.U-zi-i]š(?) '[set up], […] [the basalt](?)', in A's break; no difference in sense. TLHdig clauses 179, 180.\n\n*Copies.* The fill is checked against D 4′: D preserves li (partly) and in; the AL sign that A partly restores is restored on D too."
      },
      "textual_note": "⸢A⸣-NA {d}10 = ANA 'to' + the Storm-god; IGI-an-da = IGI-anda 'gegenüber', with the dative 'against' (proem entry: IGI-anda 'against'), so ANA is not given a separate 'to'. tar-pa-na-a[l-li-in] = tarpanallin 'substitute' (proem entry; TLHdig no analysis on this line), ACC; the AL sign partly and the last two signs wholly restored, so bracketed. Fill: D 4′ (KBo 58.4) preserves [tar-pa-na-al-l]i-⸢in⸣, the signs li-in that TLHdig restores on A; the bracket stays (fill). D 4′ goes on ša-[am-na-et] [{NA₄}ŠU.U-zi-i]š(?) '[set up], [the basalt](?)', in A's break; no difference in sense. TLHdig clauses 179, 180.",
      "cuneiform": "𒀀𒈾𒀭𒌋𒅆𒀭𒁕𒋻𒉺𒈾𒀠𒇷𒅔▒▒▒",
@@ -7410,7 +7415,7 @@
       {
        "witness": "D 3′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:3p",
-       "translit": "[...] [{d}ku-m]ar-bi-iš-wa k[u-in]",
+       "translit": "[...] [{d}ku-m]ar-bi-iš-wa k[u-in ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         179
@@ -7419,7 +7424,7 @@
       {
        "witness": "D 4′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:4p",
-       "translit": "[tar-pa-na-al-l]i-⸢in ša⸣-[am-na-et] [{NA₄}ŠU.U-zi-i]š(?) [...]",
+       "translit": "[... tar-pa-na-al-l]i-⸢in ša⸣-[am-na-et] [... {NA₄}ŠU.U-zi-i]š(?) [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         179,
@@ -7439,7 +7444,7 @@
      ],
      "restored": true,
      "restorations": [
-      "l-li-in"
+      "l-li-in ..."
      ],
      "logograms": [
       {
@@ -7467,8 +7472,8 @@
     {
      "n": "14′",
      "refId": "ULLI-WOH-3.III:14p",
-     "translit": "mi-e-eš-ta nu-wa-ra-aš pár-g[a-aš-ti] [...]",
-     "text": "mi-e-eš-ta nu-wa-ra-aš pár-g[a-aš-ti] [...]",
+     "translit": "mi-e-eš-ta nu-wa-ra-aš pár-g[a-aš-ti ...] [...]",
+     "text": "mi-e-eš-ta nu-wa-ra-aš pár-g[a-aš-ti ...] [...]",
      "i18n": {
       "en": "grew. And he [in height] […]"
      },
@@ -7494,7 +7499,7 @@
       {
        "witness": "D 4′ (KBo 58.4)",
        "refId": "ULLI-WOH-3D.X:4p",
-       "translit": "[tar-pa-na-al-l]i-⸢in ša⸣-[am-na-et] [{NA₄}ŠU.U-zi-i]š(?) [...]",
+       "translit": "[... tar-pa-na-al-l]i-⸢in ša⸣-[am-na-et] [... {NA₄}ŠU.U-zi-i]š(?) [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         180
@@ -7515,7 +7520,7 @@
      ],
      "restored": true,
      "restorations": [
-      "a-aš-ti"
+      "a-aš-ti ..."
      ]
     },
     {
@@ -7570,10 +7575,10 @@
     {
      "n": "16′",
      "refId": "ULLI-WOH-3.III:16p",
-     "translit": "[...] [n]u tu-uk IGI-a[n-da]",
-     "text": "[...] [n]u tu-uk IGI-a[n-da]",
+     "translit": "[...] [n]u tu-uk IGI-a[n-da ...]",
+     "text": "[...] [n]u tu-uk IGI-a[n-da ...]",
      "i18n": {
-      "en": "[…] [and] [against] you"
+      "en": "[…] [and] [against] you […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -7607,7 +7612,7 @@
      "restored": true,
      "restorations": [
       "n",
-      "n-da"
+      "n-da ..."
      ],
      "logograms": [
       {
@@ -7619,10 +7624,10 @@
     {
      "n": "17′",
      "refId": "ULLI-WOH-3.III:17p",
-     "translit": "[k]a-ru-ú-i-[li-]",
-     "text": "[k]a-ru-ú-i-[li-]",
+     "translit": "[... k]a-ru-ú-i-[li- ...]",
+     "text": "[... k]a-ru-ú-i-[li- ...]",
      "i18n": {
-      "en": "[former]…"
+      "en": "[…] [former]…"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -7652,8 +7657,8 @@
      ],
      "restored": true,
      "restorations": [
-      "k",
-      "li-"
+      "... k",
+      "li- ..."
      ]
     },
     {
@@ -7679,7 +7684,7 @@
       "official": "[… … … (_)] = three lost words and TLHdig's possible further one. [nu-ut-t]a-ri-ia-aš = nuttariyaš, TLHdig nuttariya- 'schnell', NOM.SG.C; the first signs restored, so bracketed: 'swift(?)' as the growth entry renders nutarriyaš (Tablet I iv 35; the (?) is the entry's). [DINGIR-LIM-iš(?)] = DINGIR-LIM 'Gott' NOM.SG, wholly restored with (?): '[god](?)', (?) outside the bracket: the edition's restoration is doubtful (notation decision (13)); the (?) of '[swift(?)]' stays inside, because it marks the sense, and TLHdig marks no doubt on that restoration. The phrase 'the swift god' recurs as ACC in A iii 32′, 39′. A single ruling follows. TLHdig clause 186."
      },
      "textual_note": "[… … … (_)] = three lost words and TLHdig's possible further one. [nu-ut-t]a-ri-ia-aš = nuttariyaš, TLHdig nuttariya- 'schnell', NOM.SG.C; the first signs restored, so bracketed: 'swift(?)' as the growth entry renders nutarriyaš (Tablet I iv 35; the (?) is the entry's). [DINGIR-LIM-iš(?)] = DINGIR-LIM 'Gott' NOM.SG, wholly restored with (?): '[god(?)]'. The phrase 'the swift god' recurs as ACC in A iii 32′, 39′. A single ruling follows. TLHdig clause 186.",
-     "cuneiform": "▒▒▒▒▒▒▒▒▒?°?𒉡𒌓𒋫𒊑𒅀𒀸𒀭𒅆𒅖",
+     "cuneiform": "▒▒▒▒▒▒▒▒▒▒𒉡𒌓𒋫𒊑𒅀𒀸𒀭𒅆𒅖",
      "witness_primary": "A iii 18′ (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Rs. III 18′",
      "attestation_line": "primary",
@@ -7724,10 +7729,10 @@
     {
      "n": "19′",
      "refId": "ULLI-WOH-3.III:19p",
-     "translit": "[{d}e]l-li-lu-uš-š[a]",
-     "text": "[{d}e]l-li-lu-uš-š[a]",
+     "translit": "[... {d}e]l-li-lu-uš-š[a ...]",
+     "text": "[... {d}e]l-li-lu-uš-š[a ...]",
      "i18n": {
-      "en": "[And] [E]llil"
+      "en": "[…] [And] [E]llil […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -7760,8 +7765,8 @@
      ],
      "restored": true,
      "restorations": [
-      "{d}e",
-      "a"
+      "... {d}e",
+      "a ..."
      ],
      "ruling_after": "single"
     }
@@ -7821,10 +7826,10 @@
     {
      "n": "21′",
      "refId": "ULLI-WOH-3.III:21p",
-     "translit": "[… … … me-ma-a]ḫ-ḫi ku-iš-ká[n!]",
-     "text": "[… … … me-ma-a]ḫ-ḫi ku-iš-ká[n!]",
+     "translit": "[… … … me-ma-a]ḫ-ḫi ku-iš-ká[n! ...]",
+     "text": "[… … … me-ma-a]ḫ-ḫi ku-iš-ká[n! ...]",
      "i18n": {
-      "en": "[… … …] I [speak]. Who"
+      "en": "[… … …] I [speak]. Who […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -7858,16 +7863,16 @@
      "restored": true,
      "restorations": [
       "… … … me-ma-a",
-      "n!"
+      "n! ..."
      ]
     },
     {
      "n": "22′",
      "refId": "ULLI-WOH-3.III:22p",
-     "translit": "[...]x-aš šu-up-pa ⸢É⸣[{MEŠ}]",
-     "text": "[...]x-aš šu-up-pa ⸢É⸣[{MEŠ}]",
+     "translit": "[...]x-aš šu-up-pa ⸢É⸣[{MEŠ} ...]",
+     "text": "[...]x-aš šu-up-pa ⸢É⸣[{MEŠ} ...]",
      "i18n": {
-      "en": "[…] …-aš the pure houses"
+      "en": "[…] …-aš the pure houses […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -7897,7 +7902,7 @@
      ],
      "restored": true,
      "restorations": [
-      "{MEŠ}"
+      "{MEŠ} ..."
      ],
      "logograms": [
       {
@@ -7918,10 +7923,10 @@
     {
      "n": "23′",
      "refId": "ULLI-WOH-3.III:23p",
-     "translit": "⸢ma-a-an {d}É-A-aš ud⸣-[d]a-[a-ar]",
-     "text": "⸢ma-a-an {d}É-A-aš ud⸣-[d]a-[a-ar]",
+     "translit": "⸢ma-a-an {d}É-A-aš ud⸣-[d]a-[a-ar ...]",
+     "text": "⸢ma-a-an {d}É-A-aš ud⸣-[d]a-[a-ar ...]",
      "i18n": {
-      "en": "When Ea [the words]"
+      "en": "When Ea [the words] […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -7936,7 +7941,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "⸢ma-a-an⸣ = mān 'wenn' / 'wie', 'when' before a clause (proem entry). {d}É-A-aš = Ea. ud-[d]a-[a-ar] = uddār 'Wort; Sache' (NOM/ACC.PL.N), 'the words' (bulls entry); the second sign partly and the last wholly restored, so bracketed. The verb of the clause is not on the line (no break is marked after the restoration); nothing is supplied (A iii 45′ has the full clause 'When Ea heard the words'). TLHdig clause 192."
+      "official": "⸢ma-a-an⸣ = mān 'wenn' / 'wie', 'when' before a clause (proem entry). {d}É-A-aš = Ea. ud-[d]a-[a-ar] = uddār 'Wort; Sache' (NOM/ACC.PL.N), 'the words' (bulls entry); the second sign partly and the last wholly restored, so bracketed. The verb of the clause is not preserved (the edition marks lost text after the restored word); nothing is supplied (A iii 45′ has the full clause 'When Ea heard the words'). TLHdig clause 192."
      },
      "textual_note": "⸢ma-a-an⸣ = mān 'wenn' / 'wie', 'when' before a clause (proem entry). {d}É-A-aš = Ea. ud-[d]a-[a-ar] = uddār 'Wort; Sache' (NOM/ACC.PL.N), 'the words' (bulls entry); the second sign partly and the last wholly restored, so bracketed. The verb of the clause is not on the line (no break is marked after the restoration); nothing is supplied (A iii 45′ has the full clause 'When Ea heard the words'). TLHdig clause 192.",
      "cuneiform": "𒈠𒀀𒀭𒀭𒂍𒀀𒀸𒌓𒁕𒀀𒅈▒",
@@ -7956,7 +7961,7 @@
      "restored": true,
      "restorations": [
       "d",
-      "a-ar"
+      "a-ar ..."
      ],
      "logograms": [
       {
@@ -8082,10 +8087,10 @@
     {
      "n": "26′",
      "refId": "ULLI-WOH-3.III:26p",
-     "translit": "{d}ú-pé-el-lu-ri-iš A-NA {d}⸢É⸣-[A]",
-     "text": "{d}ú-pé-el-lu-ri-iš A-NA {d}⸢É⸣-[A]",
+     "translit": "{d}ú-pé-el-lu-ri-iš A-NA {d}⸢É⸣-[A ...]",
+     "text": "{d}ú-pé-el-lu-ri-iš A-NA {d}⸢É⸣-[A ...]",
      "i18n": {
-      "en": "Upelluri to E[a]:"
+      "en": "Upelluri to E[a] […]:"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -8100,7 +8105,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "{d}ú-pé-el-lu-ri-iš = Upelluri, NOM. A-NA {d}⸢É⸣-[A] = ANA 'to' + Ea, the second sign of the name wholly restored: the bracket sits where the edition's does, 'E[a]'. No verb of speaking is written; the colon marks that the next line is his greeting. TLHdig clause 197."
+      "official": "{d}ú-pé-el-lu-ri-iš = Upelluri, NOM. A-NA {d}⸢É⸣-[A] = ANA 'to' + Ea, the second sign of the name wholly restored: the bracket sits where the edition's does, 'E[a]'. No verb of speaking is preserved (text is lost after the name); the colon marks that the next line is his greeting. TLHdig clause 197."
      },
      "textual_note": "{d}ú-pé-el-lu-ri-iš = Upelluri, NOM. A-NA {d}⸢É⸣-[A] = ANA 'to' + Ea, the second sign of the name wholly restored: the bracket sits where the edition's does, 'E[a]'. No verb of speaking is written; the colon marks that the next line is his greeting (editorial question). TLHdig clause 197.",
      "cuneiform": "𒀭𒌑𒁉𒂖𒇻𒊑𒅖𒀀𒈾𒀭𒂍𒀀▒",
@@ -8119,7 +8124,7 @@
      ],
      "restored": true,
      "restorations": [
-      "A"
+      "A ..."
      ],
      "logograms": [
       {
@@ -8135,8 +8140,8 @@
     {
      "n": "27′",
      "refId": "ULLI-WOH-3.III:27p",
-     "translit": "TI-an-za-wa-za e-eš {d}É-A ša-r[a-a-ia-aš-kán(?)] [...]",
-     "text": "TI-an-za-wa-za e-eš {d}É-A ša-r[a-a-ia-aš-kán(?)] [...]",
+     "translit": "TI-an-za-wa-za e-eš {d}É-A ša-r[a-a-ia-aš-kán(?) ...] [...]",
+     "text": "TI-an-za-wa-za e-eš {d}É-A ša-r[a-a-ia-aš-kán(?) ...] [...]",
      "i18n": {
       "en": "Be alive, Ea! [And he up](?) […]"
      },
@@ -8176,7 +8181,7 @@
      ],
      "restored": true,
      "restorations": [
-      "a-a-ia-aš-kán(?)"
+      "a-a-ia-aš-kán(?) ..."
      ],
      "logograms": [
       {
@@ -8192,10 +8197,10 @@
     {
      "n": "28′",
      "refId": "ULLI-WOH-3.III:28p",
-     "translit": "A-NA {d}ú-pé-el-lu-ri TI-tar [da-a-i]š(?) T[I-an-za-wa-ra-aš]",
-     "text": "A-NA {d}ú-pé-el-lu-ri TI-tar [da-a-i]š(?) T[I-an-za-wa-ra-aš]",
+     "translit": "A-NA {d}ú-pé-el-lu-ri TI-tar [... da-a-i]š(?) T[I-an-za-wa-ra-aš ...]",
+     "text": "A-NA {d}ú-pé-el-lu-ri TI-tar [... da-a-i]š(?) T[I-an-za-wa-ra-aš ...]",
      "i18n": {
-      "en": "To Upelluri life he [set](?): [he (is) alive]"
+      "en": "To Upelluri life […] he [set](?): [he (is) alive] […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -8209,7 +8214,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "A-NA {d}ú-pé-el-lu-ri = 'to Upelluri'. TI-tar = TI-tar 'Leben' NOM/ACC.SG.N, 'life'. [da-a-i]š(?) = dāiš, TLHdig dai- 'setzen' 3SG.PST, 'set'; the stem is restored and the person ending -š preserved, so 'he' stands outside the bracket (notation decision (9)); the edition's (?) kept, outside the bracket (notation decision (13)): 'he [set](?)'. The subject is not named (Ea, by the context of iii 26′–27′). T[I-an-za-wa-ra-aš] = TI-anza 'alive' + quotative -wa + -aš (TLHdig PPRO.3SG.C.NOM 'he', or 3PL.ACC), all but the first sign restored: '[he (is) alive]', 'is' supplied (nominal sentence). The colon marks the restored quotative. TLHdig clauses 200, 201."
+      "official": "A-NA {d}ú-pé-el-lu-ri = 'to Upelluri'. TI-tar = TI-tar 'Leben' NOM/ACC.SG.N, 'life'. [da-a-i]š(?) = dāiš, TLHdig dai- 'setzen' 3SG.PST, 'set'; the stem is restored and the person ending -š preserved, so 'he' stands outside the bracket (notation decision (9)); the edition's (?) kept, outside the bracket (notation decision (13)): 'he [set](?)'. No subject is preserved; one may have stood in the break before the verb (Ea, by the context of iii 26′–27′). T[I-an-za-wa-ra-aš] = TI-anza 'alive' + quotative -wa + -aš (TLHdig PPRO.3SG.C.NOM 'he', or 3PL.ACC), all but the first sign restored: '[he (is) alive]', 'is' supplied (nominal sentence). The colon marks the restored quotative. TLHdig clauses 200, 201."
      },
      "textual_note": "A-NA {d}ú-pé-el-lu-ri = 'to Upelluri'. TI-tar = TI-tar 'Leben' NOM/ACC.SG.N, 'life'. [da-a-i]š(?) = dāiš, TLHdig dai- 'setzen' 3SG.PST, 'set'; the stem is restored and the person ending -š preserved, so 'he' stands outside the bracket (notation decision (9)); the edition's (?) kept. The subject is not named (Ea, by the context of iii 26′–27′). T[I-an-za-wa-ra-aš] = TI-anza 'alive' + quotative -wa + -aš (TLHdig PPRO.3SG.C.NOM 'he', or 3PL.ACC), all but the first sign restored: '[he (is) alive]', 'is' supplied (nominal sentence). The colon marks the restored quotative (editorial question). TLHdig clauses 200, 201.",
      "cuneiform": "𒀀𒈾𒀭𒌑𒁉𒂖𒇻𒊑𒋾𒋻▒𒁕𒀀𒅖𒋾𒀭𒍝𒉿𒊏𒀸▒",
@@ -8230,8 +8235,8 @@
      ],
      "restored": true,
      "restorations": [
-      "da-a-i",
-      "I-an-za-wa-ra-aš"
+      "... da-a-i",
+      "I-an-za-wa-ra-aš ..."
      ],
      "logograms": [
       {
@@ -8342,7 +8347,7 @@
       "official": "{d}A.A-aš = Ea (ea entry: 'Ea' for {d}A.A; here the scribe writes A.A, elsewhere in the column É-A). A-NA {d}ú-pé-el-lu-ri = 'to Upelluri'. [… (_) me-mi-i]š-ki-u-an = a lost word, a possible further lost word, and memiškiwan 'to speak' (TLHdig mem=išk- 'sprechen' IMPF.SUP), restored to the last sign: '[to speak]'. da-a-iš = dāiš 'began' (preserved). Colon after the verb of speaking. Ú-UL-wa ša-ak-ti = UL 'nicht' + quotative -wa + šakti, TLHdig šakk- 'wissen' 2SG.PRS, 'you do not know', a statement as in Tablet II i 38′ (a question is possible). Ea's speech runs to iii 39′, whose last words and the following ruling are on the tablet, so it takes quotation marks (speech entry). TLHdig clauses 203, 204."
      },
      "textual_note": "{d}A.A-aš = Ea (ea entry: 'Ea' for {d}A.A; here the scribe writes A.A, elsewhere in the column É-A). A-NA {d}ú-pé-el-lu-ri = 'to Upelluri'. [… (_) me-mi-i]š-ki-u-an = a lost word, a possible further lost word, and memiškiwan 'to speak' (TLHdig mem=išk- 'sprechen' IMPF.SUP), restored to the last sign: '[to speak]'. da-a-iš = dāiš 'began' (preserved). Colon after the verb of speaking. Ú-UL-wa ša-ak-ti = UL 'nicht' + quotative -wa + šakti, TLHdig šakk- 'wissen' 2SG.PRS, 'you do not know', a statement as in Tablet II i 38′ (a question is possible; editorial question). Ea's speech runs to iii 39′, whose last words and the following ruling are on the tablet, so it takes quotation marks (speech entry). TLHdig clauses 203, 204.",
-     "cuneiform": "𒀭𒀀𒀀𒀸𒀀𒈾𒀭𒌑𒁉𒂖𒇻𒊑▒▒▒?°?𒈨𒈪𒅖𒆠𒌋𒀭𒁕𒀀𒅖𒌑𒌌𒉿𒊭𒀝𒋾",
+     "cuneiform": "𒀭𒀀𒀀𒀸𒀀𒈾𒀭𒌑𒁉𒂖𒇻𒊑▒▒▒▒𒈨𒈪𒅖𒆠𒌋𒀭𒁕𒀀𒅖𒌑𒌌𒉿𒊭𒀝𒋾",
      "witness_primary": "A iii 30′ (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Rs. III 30′",
      "attestation_line": "primary",
@@ -9528,7 +9533,7 @@
       {
        "witness": "B 2′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:2p",
-       "translit": "[É {N]A₄}KIŠIB{ḪI.⸢A}⸣ [...]",
+       "translit": "[... É {N]A₄}KIŠIB{ḪI.⸢A}⸣ [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         230
@@ -9573,7 +9578,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "⸢É⸣ {NA₄}KIŠIB{ḪI.A} = É 'Haus' + KIŠIB 'Siegel' with the plural ḪI.A ({NA₄} not rendered): 'houses of the seals' (a storehouse). nu = 'and'. ka-ru-ú-i-li-ia-aš ⸢ad-da-aš⸣ = karuiliyaš 'früherer' + attaš 'Vater' GEN (SG or PL): 'of the former fathers' (the plural taken with karuiliyaš, as in 'the former gods'). {NA₄}KIŠIB = 'the seal'. ú-da-an-du = udandu, TLHdig uda- '(her)bringen' 3PL.IMP, 'let them bring'. Duplicate B 2′ (clauses 230–231): [É {N]A₄}KIŠIB{ḪI.⸢A}⸣ [...], the same words; no difference. TLHdig clauses 230, 231."
+      "official": "⸢É⸣ {NA₄}KIŠIB{ḪI.A} = É 'Haus' + KIŠIB 'Siegel' with the plural ḪI.A ({NA₄} not rendered): 'houses of the seals' (a storehouse). nu = 'and'. ka-ru-ú-i-li-ia-aš ⸢ad-da-aš⸣ = karuiliyaš 'früherer' + attaš 'Vater' GEN (SG or PL): 'of the former fathers' (the plural taken with karuiliyaš, as in 'the former gods'). {NA₄}KIŠIB = 'the seal'. ú-da-an-du = udandu, TLHdig uda- '(her)bringen' 3PL.IMP, 'let them bring'. Duplicate B 2′ (clauses 230–231): [... É {N]A₄}KIŠIB{ḪI.⸢A}⸣ [...], the same words; no difference. TLHdig clauses 230, 231."
      },
      "textual_note": "⸢É⸣ {NA₄}KIŠIB{ḪI.A} = É 'Haus' + KIŠIB 'Siegel' with the plural ḪI.A ({NA₄} not rendered): 'houses of the seals' (editorial question: a storehouse). nu = 'and'. ka-ru-ú-i-li-ia-aš ⸢ad-da-aš⸣ = karuiliyaš 'früherer' + attaš 'Vater' GEN (SG or PL): 'of the former fathers' (the plural taken with karuiliyaš, as in 'the former gods'; editorial question). {NA₄}KIŠIB = 'the seal'. ú-da-an-du = udandu, TLHdig uda- '(her)bringen' 3PL.IMP, 'let them bring'. Duplicate B 2′ (clauses 230–231): [É {N]A₄}KIŠIB{ḪI.⸢A}⸣ [...], the same words; no difference. TLHdig clauses 230, 231.",
      "cuneiform": "𒂍𒉌𒌓𒈩𒄭𒀀𒉡𒅗𒊒𒌑𒄿𒇷𒅀𒀸𒀜𒁕𒀸𒉌𒌓𒈩𒌑𒁕𒀭𒁺",
@@ -9585,7 +9590,7 @@
       {
        "witness": "B 2′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:2p",
-       "translit": "[É {N]A₄}KIŠIB{ḪI.⸢A}⸣ [...]",
+       "translit": "[... É {N]A₄}KIŠIB{ḪI.⸢A}⸣ [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         230,
@@ -9637,7 +9642,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[na-a]t(?) = nu 'and' + -at 'them/it', the first sign wholly restored with (?): '[and them](?)', (?) outside the bracket: the edition's restoration is doubtful (notation decision (13)). a!-pí-iz = apiz, the first sign read as corrected (TLHdig a!); TLHdig parses only api- 'Opfergrube' (+ -za) and other nouns; the English reads apiz, the ablative of apa- 'that', 'from there' or 'thereupon', with (?) (Translator's knowledge). EGIR-pa = 'again'. ši-ia-an-du = šiyandu, TLHdig šai- 'festdrücken' 3PL.IMP, 'let them seal' (pressing a seal). nu-kán = 'and'. ⸢ka-ru-ú⸣-i-li-ia = karuiliya 'former' NOM/ACC.PL.N (TLHdig; or + -ya). {URUDU}ar-da-a-la = ardala, TLHdig ardal- 'Steinsäge' NOM/ACC.PL.N, 'stone-saws' ({URUDU} 'copper' not rendered). Duplicates B 3′–4′ (clauses 232–234): [EGIR]-pa ši-ia-[an-du], [n]e-pí-iš te-kán-n[a], the same words; no difference. TLHdig clauses 232, 233.\n\n*For the Hittitologist.* a!-pí-iz as apiz 'from there' (TLHdig only api- 'Opfergrube'); šai- 'press, seal'."
+      "official": "[na-a]t(?) = nu 'and' + -at 'them/it', the first sign wholly restored with (?): '[and them](?)', (?) outside the bracket: the edition's restoration is doubtful (notation decision (13)). a!-pí-iz = apiz, the first sign read as corrected (TLHdig a!); TLHdig parses only api- 'Opfergrube' (+ -za) and other nouns; the English reads apiz, the ablative of apa- 'that', 'from there' or 'thereupon', with (?) (Translator's knowledge). EGIR-pa = 'again'. ši-ia-an-du = šiyandu, TLHdig šai- 'festdrücken' 3PL.IMP, 'let them seal' (pressing a seal). nu-kán = 'and'. ⸢ka-ru-ú⸣-i-li-ia = karuiliya 'former' NOM/ACC.PL.N (TLHdig; or + -ya). {URUDU}ar-da-a-la = ardala, TLHdig ardal- 'Steinsäge' NOM/ACC.PL.N, 'stone-saws' ({URUDU} 'copper' not rendered). Duplicates B 3′–4′ (clauses 232–234): [... EGIR]-pa ši-ia-[an-du] [...], [... n]e-pí-iš te-kán-n[a ...], the same words; no difference. TLHdig clauses 232, 233.\n\n*For the Hittitologist.* a!-pí-iz as apiz 'from there' (TLHdig only api- 'Opfergrube'); šai- 'press, seal'."
      },
      "textual_note": "[na-a]t(?) = nu 'and' + -at 'them/it', the first sign wholly restored with (?): '[and them(?)]'. a!-pí-iz = apiz, the first sign read as corrected (TLHdig a!); TLHdig parses only api- 'Opfergrube' (+ -za) and other nouns; the draft reads apiz, the ablative of apa- 'that', 'from there' or 'thereupon', with (?) (Translator's knowledge; editorial question). EGIR-pa = 'again'. ši-ia-an-du = šiyandu, TLHdig šai- 'festdrücken' 3PL.IMP, 'let them seal' (pressing a seal; editorial question). nu-kán = 'and'. ⸢ka-ru-ú⸣-i-li-ia = karuiliya 'former' NOM/ACC.PL.N (TLHdig; or + -ya). {URUDU}ar-da-a-la = ardala, TLHdig ardal- 'Steinsäge' NOM/ACC.PL.N, 'stone-saws' ({URUDU} 'copper' not rendered; editorial question). Duplicates B 3′–4′ (clauses 232–234): [EGIR]-pa ši-ia-[an-du], [n]e-pí-iš te-kán-n[a], the same words; no difference. TLHdig clauses 232, 233.",
      "cuneiform": "𒈾𒀜𒀀𒁉𒄑𒂕𒉺𒅆𒅀𒀭𒁺𒉡𒃷𒅗𒊒𒌑𒄿𒇷𒅀𒍏𒅈𒁕𒀀𒆷",
@@ -9649,7 +9654,7 @@
       {
        "witness": "B 3′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:3p",
-       "translit": "[EGIR]-pa ši-ia-[an-du] [...]",
+       "translit": "[... EGIR]-pa ši-ia-[an-du] [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         232,
@@ -9659,7 +9664,7 @@
       {
        "witness": "B 4′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:4p",
-       "translit": "[...] [n]e-pí-iš te-kán-n[a]",
+       "translit": "[...] [... n]e-pí-iš te-kán-n[a ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         233
@@ -9717,7 +9722,7 @@
       {
        "witness": "B 3′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:3p",
-       "translit": "[EGIR]-pa ši-ia-[an-du] [...]",
+       "translit": "[... EGIR]-pa ši-ia-[an-du] [...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         233
@@ -9726,7 +9731,7 @@
       {
        "witness": "B 4′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:4p",
-       "translit": "[...] [n]e-pí-iš te-kán-n[a]",
+       "translit": "[...] [... n]e-pí-iš te-kán-n[a ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         233,
@@ -9772,7 +9777,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[nu-ká]n(?) = nu 'and' + -kan, the first sign wholly and the second partly restored, with (?): '[And](?)', (?) outside the bracket: the edition's restoration is doubtful (notation decision (13)). {d}ul-lu-kum-mi-in = Ullikummi ACC (variant-names entry: 'Ullikummi' for ul-lu-kum-mi-). {NA₄}ŠU.U-zi-in = kunkunuzzin 'basalt(?)' ACC (irshirra entry). GÌR{MEŠ} GAM-an = GÌR 'Fuß' with plural + GAM-an 'unten', 'under (his) feet' ('his' supplied). ar-ḫa ar-du-[um-me-ni(?)] = arḫa 'weg' + artummeni, TLHdig ard- 'sägen' 1PL.PRS, the ending restored with (?): '[we saw](?) off' (notation decision (13)), 'we' inside the bracket (notation decision (9)); present tense as written, 'saw' the verb 'to saw', not the past of 'see'. Duplicate B 5′ (clause 235): [{NA₄}]ŠU.U-zi-in GÌR{ME[Š}], the same words. TLHdig clause 235."
+      "official": "[nu-ká]n(?) = nu 'and' + -kan, the first sign wholly and the second partly restored, with (?): '[And](?)', (?) outside the bracket: the edition's restoration is doubtful (notation decision (13)). {d}ul-lu-kum-mi-in = Ullikummi ACC (variant-names entry: 'Ullikummi' for ul-lu-kum-mi-). {NA₄}ŠU.U-zi-in = kunkunuzzin 'basalt(?)' ACC (irshirra entry). GÌR{MEŠ} GAM-an = GÌR 'Fuß' with plural + GAM-an 'unten', 'under (his) feet' ('his' supplied). ar-ḫa ar-du-[um-me-ni(?)] = arḫa 'weg' + artummeni, TLHdig ard- 'sägen' 1PL.PRS, the ending restored with (?): '[we saw](?) off' (notation decision (13)), 'we' inside the bracket (notation decision (9)); present tense as written, 'saw' the verb 'to saw', not the past of 'see'. Duplicate B 5′ (clause 235): [... {NA₄}]ŠU.U-zi-in GÌR{ME[Š} ...], the same words. TLHdig clause 235."
      },
      "textual_note": "[nu-ká]n(?) = nu 'and' + -kan, the first sign wholly and the second partly restored, with (?): '[And(?)]'. {d}ul-lu-kum-mi-in = Ullikummi ACC (variant-names entry: 'Ullikummi' for ul-lu-kum-mi-). {NA₄}ŠU.U-zi-in = kunkunuzzin 'basalt(?)' ACC (irshirra entry). GÌR{MEŠ} GAM-an = GÌR 'Fuß' with plural + GAM-an 'unten', 'under (his) feet' ('his' supplied). ar-ḫa ar-du-[um-me-ni(?)] = arḫa 'weg' + artummeni, TLHdig ard- 'sägen' 1PL.PRS, the ending restored with (?): '[we saw(?)] off', 'we' inside the bracket (notation decision (9)); present tense as written, 'saw' the verb 'to saw', not the past of 'see' (editorial question). Duplicate B 5′ (clause 235): [{NA₄}]ŠU.U-zi-in GÌR{ME[Š}], the same words. TLHdig clause 235.",
      "cuneiform": "𒉡𒃷𒀭𒌌𒇻𒄣𒈪𒅔𒉌𒌓𒋗𒌋𒍣𒅔𒄊𒈨𒌍𒃵𒀭𒅈𒄩𒅈𒁺𒌝𒈨𒉌",
@@ -9784,7 +9789,7 @@
       {
        "witness": "B 5′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:5p",
-       "translit": "[{NA₄}]ŠU.U-zi-in GÌR{ME[Š}]",
+       "translit": "[... {NA₄}]ŠU.U-zi-in GÌR{ME[Š} ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         235
@@ -9840,7 +9845,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[{d}k]u-mar-bi-iš = Kumarbi NOM, the determinative and first sign's consonant restored: '[K]umarbi' (bracket where the edition's is). ku-in = 'whom'. DINGIR{MEŠ}-na-aš IGI-⸢an⸣-[d]a = 'against the gods'; the DA sign partly restored (a partly restored last sign: no bracket). Fill: B 6′ (KBo 26.67) preserves IGI-an-da; the edition's brackets are kept in the transliteration; the English 'against' was not bracketed in any case. [tar-p]a-[n]a-⸢al-li⸣-in = tarpanallin 'substitute' (proem entry), first and third signs restored: '[substitute]'; '(as)' supplied, as Tablet I iv 19. Duplicate B 6′ (clause 236): [DINGIR{MEŠ}]-na-aš IGI-an-da t[ar-pa-na-al-li-in], the same words. TLHdig clause 236.\n\n*Copies.* The fill is checked against B 6′: B preserves IGI-an-da whole."
+      "official": "[{d}k]u-mar-bi-iš = Kumarbi NOM, the determinative and first sign's consonant restored: '[K]umarbi' (bracket where the edition's is). ku-in = 'whom'. DINGIR{MEŠ}-na-aš IGI-⸢an⸣-[d]a = 'against the gods'; the DA sign partly restored (a partly restored last sign: no bracket). Fill: B 6′ (KBo 26.67) preserves IGI-an-da; the edition's brackets are kept in the transliteration; the English 'against' was not bracketed in any case. [tar-p]a-[n]a-⸢al-li⸣-in = tarpanallin 'substitute' (proem entry), first and third signs restored: '[substitute]'; '(as)' supplied, as Tablet I iv 19. Duplicate B 6′ (clause 236): [... DINGIR{MEŠ}]-na-aš IGI-an-da t[ar-pa-na-al-li-in ...], the same words. TLHdig clause 236.\n\n*Copies.* The fill is checked against B 6′: B preserves IGI-an-da whole."
      },
      "textual_note": "[{d}k]u-mar-bi-iš = Kumarbi NOM, the determinative and first sign's consonant restored: '[K]umarbi' (bracket where the edition's is). ku-in = 'whom'. DINGIR{MEŠ}-na-aš IGI-⸢an⸣-[d]a = 'against the gods'; the DA sign partly restored (a partly restored last sign: no bracket). Fill: B 6′ (KBo 26.67) preserves IGI-an-da; the edition's brackets are kept in the transliteration; the English 'against' was not bracketed in any case. [tar-p]a-[n]a-⸢al-li⸣-in = tarpanallin 'substitute' (proem entry), first and third signs restored: '[substitute]'; '(as)' supplied, as Tablet I iv 19. Duplicate B 6′ (clause 236): [DINGIR{MEŠ}]-na-aš IGI-an-da t[ar-pa-na-al-li-in], the same words. TLHdig clause 236.",
      "cuneiform": "𒀭𒂉𒈥𒁉𒅖𒂉𒅔𒀭𒈨𒌍𒈾𒀸𒅆𒀭𒁕𒋻𒉺𒈾𒀠𒇷𒅔",
@@ -9852,7 +9857,7 @@
       {
        "witness": "B 6′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:6p",
-       "translit": "[DINGIR{MEŠ}]-na-aš IGI-an-da t[ar-pa-na-al-li-in]",
+       "translit": "[... DINGIR{MEŠ}]-na-aš IGI-an-da t[ar-pa-na-al-li-in ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         236
@@ -9923,7 +9928,7 @@
       {
        "witness": "B 6′ (KBo 26.67)",
        "refId": "ULLI-WOH-3B.X:6p",
-       "translit": "[DINGIR{MEŠ}]-na-aš IGI-an-da t[ar-pa-na-al-li-in]",
+       "translit": "[... DINGIR{MEŠ}]-na-aš IGI-an-da t[ar-pa-na-al-li-in ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         236
@@ -10000,10 +10005,10 @@
     {
      "n": "8′",
      "refId": "ULLI-WOH-3B.X:8p",
-     "translit": "[ka-r]u-⸢ú-i-li⸣(-)[...]",
-     "text": "[ka-r]u-⸢ú-i-li⸣(-)[...]",
+     "translit": "[... ka-r]u-⸢ú-i-li⸣(-)[...]",
+     "text": "[... ka-r]u-⸢ú-i-li⸣(-)[...]",
      "i18n": {
-      "en": "[former]… […]"
+      "en": "[…] [former]… […]"
      },
      "glossaryRefs": [
       "restoration-notation-three-copies-song-of-ullikummi",
@@ -10031,7 +10036,7 @@
      ],
      "restored": true,
      "restorations": [
-      "ka-r"
+      "... ka-r"
      ],
      "flags": [
       "TLHdig gap note after this line: 'Text bricht ab'."
@@ -10061,10 +10066,10 @@
     {
      "n": "1′",
      "refId": "ULLI-WOH-3.IV:1p",
-     "translit": "[… {d}(?)]⸢A(?)⸣.A(?)[(-)]",
-     "text": "[… {d}(?)]⸢A(?)⸣.A(?)[(-)]",
+     "translit": "[… {d}(?)]⸢A(?)⸣.A(?)[(-) ...]",
+     "text": "[… {d}(?)]⸢A(?)⸣.A(?)[(-) ...]",
      "i18n": {
-      "en": "[…] Ea(?)"
+      "en": "[…] Ea(?) […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -10334,7 +10339,7 @@
       "official": "[N]Í.TE-i-wa-aš-ši-kán = NÍ.TE 'Körper' D/L.SG + quotative -wa + -šši 'to him' + -kan: '[On] his [body]' (the first sign of the logogram is partly restored, so it is bracketed with its preposition; -šši is preserved). a[n-da] = anda 'in' (TLHdig 'darin/in'), its last sign restored: '[in]'; … … = TLHdig's lost-word placeholders, (_) a possible further lost word, '[(…)]'. ]x-eš: TLHdig fn. 36 'or ]MEŠ?'. ta-me-⸢um-mi-iš⸣-[š]a-⸢an⸣ = *tameummiššan*, TLHdig no analysis; kept in italics (cf. tameumm- 'fremd(?)', tameummeš- 'anders werden(?)' on iv 8′); one middle sign restored, bracketed inside the italic word as Tablet I *tameu[mm]aḫtat*. ⸢SAG.DU-i⸣-[ma-wa-aš-ši-kán] = SAG.DU 'Kopf' D/L.SG, preserved: 'on … head'; the enclitic chain -ma 'but' + -wa + -šši 'his' + -kan is wholly restored: '[but]', '[his]'."
      },
      "textual_note": "[N]Í.TE-i-wa-aš-ši-kán = NÍ.TE 'Körper' D/L.SG + quotative -wa + -šši 'to him' + -kan: '[On] his [body]' (the first sign of the logogram is partly restored, so it is bracketed with its preposition; -šši is preserved). a[n-da] = anda 'in' (TLHdig 'darin/in'), its last sign restored: '[in]'; … … = TLHdig's lost-word placeholders, (_) a possible further lost word, '[(…)]'. ]x-eš: TLHdig fn. 36 'or ]MEŠ?'. ta-me-⸢um-mi-iš⸣-[š]a-⸢an⸣ = *tameummiššan*, TLHdig no analysis; kept in italics (cf. tameumm- 'fremd(?)', tameummeš- 'anders werden(?)' on iv 8′); one middle sign restored, bracketed inside the italic word as Tablet I *tameu[mm]aḫtat*. ⸢SAG.DU-i⸣-[ma-wa-aš-ši-kán] = SAG.DU 'Kopf' D/L.SG, preserved: 'on … head'; the enclitic chain -ma 'but' + -wa + -šši 'his' + -kan is wholly restored: '[but]', '[his]'.",
-     "cuneiform": "𒅎𒋼𒄿𒉿𒀸𒅆𒃷𒀭𒁕▒▒▒▒▒▒?°?▒𒌍𒋫𒈨𒌝𒈪𒅖𒊭𒀭𒊕𒁺𒄿𒈠𒉿𒀸𒅆𒃷",
+     "cuneiform": "𒅎𒋼𒄿𒉿𒀸𒅆𒃷𒀭𒁕▒▒▒▒▒▒▒▒𒌍𒋫𒈨𒌝𒈪𒅖𒊭𒀭𒊕𒁺𒄿𒈠𒉿𒀸𒅆𒃷",
      "witness_primary": "A iv 7′ (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Rs. IV 7′",
      "attestation_line": "primary",
@@ -10399,7 +10404,7 @@
       "official": "še-er = šer 'oben/auf', 'above' (with SAG.DU-i in iv 7′, 'on [his] head above'). te-e-da-nu-uš = TLHdig tetana- 'Haar' NOM/ACC.PL.C (other parses: teta(n)- 'Brust' ACC.PL): 'the hairs', chosen with SAG.DU 'head'. t[a-me-u]m-eš-ta! = *tameumešta*, TLHdig tameummeš- 'anders werden(?)' 3SG.PST (or tameuma- 'fremd(?)' + -šta); kept in italics as Tablet II *tameummešta* (A i 28′); middle signs restored, bracketed inside the word; the last sign is read as corrected, TLHdig fn. 37 'Text: -ša'. te-eš-[_(?)]-t[a(?)] = an unanalysed form with a possible lost sign and a last sign restored with (?); printed as written in italics. Paragraph ruling after the line. End of clause 246."
      },
      "textual_note": "še-er = šer 'oben/auf', 'above' (with SAG.DU-i in iv 7′, 'on [his] head above'). te-e-da-nu-uš = TLHdig tetana- 'Haar' NOM/ACC.PL.C (other parses: teta(n)- 'Brust' ACC.PL): 'the hairs', chosen with SAG.DU 'head'. t[a-me-u]m-eš-ta! = *tameumešta*, TLHdig tameummeš- 'anders werden(?)' 3SG.PST (or tameuma- 'fremd(?)' + -šta); kept in italics as Tablet II *tameummešta* (A i 28′); middle signs restored, bracketed inside the word; the last sign is read as corrected, TLHdig fn. 37 'Text: -ša'. te-eš-[_(?)]-t[a(?)] = an unanalysed form with a possible lost sign and a last sign restored with (?); printed as written in italics. Paragraph ruling after the line. End of clause 246.",
-     "cuneiform": "𒊺𒅕𒋼𒂊𒁕𒉡𒍑𒋫𒈨𒌝𒌍𒋫𒋼𒌍?°?𒋫",
+     "cuneiform": "𒊺𒅕𒋼𒂊𒁕𒉡𒍑𒋫𒈨𒌝𒌍𒋫𒋼𒌍▒𒋫",
      "witness_primary": "A iv 8′ (KBo 26.65+, TLHdig piece €2)",
      "tlhdigLabel": "{€2} Rs. IV 8′",
      "attestation_line": "primary",
@@ -10750,7 +10755,7 @@
       "official": "[… (_)]x = a lost stretch, TLHdig's possible further lost word '[(…)]', one unread sign. {d}ul-lu-kum-mi-in = Ullikummi (ACC; spelling ul-lu- as Tablet I iv 33, 39). {NA₄}ŠU.U-zi-in = ŠU.U with the complement -zi-in, i.e. kunkunuzzin: 'the basalt(?)' (overlay, as Tablet II). na-an = nu + -an 'him'. i-it-tén = pai- 'gehen' 2PL.IMP: 'go'; za-aḫ-ḫe-eš-ke-et-tén = zaḫḫišk- 'sich gegenseitig bekämpfen' 2PL.IMP.IMPF: 'fight' (an imperative, so no 'keep'). Both verbs are plural: Ea addresses more than one (Tashmishu and the Storm-god?); English 'go' does not show the plural. nam-ma = namma 'noch/dann': 'again', where an act is repeated (overlay)."
      },
      "textual_note": "[… (_)]x = a lost stretch, TLHdig's possible further lost word '[(…)]', one unread sign. {d}ul-lu-kum-mi-in = Ullikummi (ACC; spelling ul-lu- as Tablet I iv 33, 39). {NA₄}ŠU.U-zi-in = ŠU.U with the complement -zi-in, i.e. kunkunuzzin: 'the basalt(?)' (overlay, as Tablet II). na-an = nu + -an 'him'. i-it-tén = pai- 'gehen' 2PL.IMP: 'go'; za-aḫ-ḫe-eš-ke-et-tén = zaḫḫišk- 'sich gegenseitig bekämpfen' 2PL.IMP.IMPF: 'fight' (an imperative, so no 'keep'). Both verbs are plural: Ea addresses more than one (Tashmishu and the Storm-god?); English 'go' does not show the plural (editorial question). nam-ma = namma 'noch/dann': 'again', where an act is repeated (overlay).",
-     "cuneiform": "▒▒▒?°?▒𒀭𒌌𒇻𒄣𒈪𒅔𒉌𒌓𒋗𒌋𒍣𒅔𒈾𒀭𒄿𒀉𒁷𒍝𒄴𒄭𒌍𒆠𒀉𒁷𒉆𒈠",
+     "cuneiform": "▒▒▒▒▒𒀭𒌌𒇻𒄣𒈪𒅔𒉌𒌓𒋗𒌋𒍣𒅔𒈾𒀭𒄿𒀉𒁷𒍝𒄴𒄭𒌍𒆠𒀉𒁷𒉆𒈠",
      "witness_primary": "A iv 14′ (KBo 26.65+, TLHdig piece €2+€1)",
      "tlhdigLabel": "{€2+1} Rs. IV 14′",
      "attestation_line": "primary",
@@ -10803,7 +10808,7 @@
       "official": "[… (_)]x-ša-aš-kán = a word whose stem is lost, printed as written (its -aš may be 'he'). {GIŠ}KÁ(!?) = KÁ 'Tür', read as a doubtful correction (TLHdig fn. 38: or {GIŠ}KÁ!?-aš!??; after collation on the photo partly written over an erasure): 'door(?)'. A[N].BAR = AN.BAR 'Eisen'; the first element is partly restored, so '[iron]' is bracketed (overlay decisions (4)–(5)); TLHdig fn. 39 'reading after the photo'. {GIŠ}ši-ia-at-tal = šiyattal 'Speer', 'the spear' (Tablet I iii 17 'spear'; no 'like' on this tablet, none supplied). le-e nam-ma ar-ta-ri = lē 'nicht!' + namma + ar- 'stehen' 2/3SG.PRS.MP: 'let him no longer stand' (namma with a negation is 'no longer', as A i 11′–12′ and i 23′; 3SG chosen, 2SG 'do not stand any longer' possible). Close of Ea's speech. {d}tàš-mi-šu-uš = Tashmishu (NOM), subject of iv 16′."
      },
      "textual_note": "[… (_)]x-ša-aš-kán = a word whose stem is lost, printed as written (its -aš may be 'he'). {GIŠ}KÁ(!?) = KÁ 'Tür', read as a doubtful correction (TLHdig fn. 38: or {GIŠ}KÁ!?-aš!??; after collation on the photo partly written over an erasure): 'door(?)'. A[N].BAR = AN.BAR 'Eisen'; the first element is partly restored, so '[iron]' is bracketed (overlay decisions (4)–(5)); TLHdig fn. 39 'reading after the photo'. {GIŠ}ši-ia-at-tal = šiyattal 'Speer', 'the spear' (Tablet I iii 17 'spear'; no 'like' on this tablet, none supplied). le-e nam-ma ar-ta-ri = lē 'nicht!' + namma + ar- 'stehen' 2/3SG.PRS.MP: 'let him not stand again' (3SG chosen; 2SG 'do not stand again' possible; 'no longer' for lē namma: editorial question). Close of Ea's speech. {d}tàš-mi-šu-uš = Tashmishu (NOM), subject of iv 16′.",
-     "cuneiform": "▒▒▒?°?▒𒊭𒀸𒃷𒄑𒆍𒀭𒁇𒄑𒅆𒅀𒀜𒊑𒇷𒂊𒉆𒈠𒅈𒋫𒊑𒀭𒀾𒈪𒋗𒍑",
+     "cuneiform": "▒▒▒▒▒𒊭𒀸𒃷𒄑𒆍𒀭𒁇𒄑𒅆𒅀𒀜𒊑𒇷𒂊𒉆𒈠𒅈𒋫𒊑𒀭𒀾𒈪𒋗𒍑",
      "witness_primary": "A iv 15′ (KBo 26.65+, TLHdig piece €2+€1)",
      "tlhdigLabel": "{€2+1} Rs. IV 15′",
      "attestation_line": "primary",
@@ -11155,7 +11160,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "{d}10-aš-kán = 'The Storm-god' + -kan. {GIŠ}ti-ia-ri-da-aš = tiyarit-, TLHdig '(Spindel?)' GEN/D/L.PL (with {GIŠ}, a wooden object): kept in italics, *tiyarit*, as TLHdig's gloss is marked doubtful and does not fit the scene ('onto' renders the D/L with šarā). ša-ra-a 'up'. ga-ga-aš-ti-ia-aš ma-a-an = gagaštiya- TLHdig 'Hase(?)' GEN/D/L + mān 'wie': 'like a hare(?)'. wa-at-ku-ut = watku- 'springen' 3SG.PST: 'sprang', as in the same simile formula (noun + mān + watkut) at Tablet I iii 18 and A i 5′ (overlay: 'leapt' / 'sprang'). na-aš-kán = nu + -aš 'he' + -kan. te-et-ḫe-eš-na-za = tetḫeššar 'Donner' ABL: 'with thunder' (ablative of means; 'from the thunder' possible). Copy C: C 1′ [{d}10-a]š-kán {GIŠ}ti-ia-ri-ta-[aš] (spelling -ta- for A's -da-, no difference in sense); C 2′ [ma-a-a]n wa-at-ku-ut na-aš-ká[n], as A. No fills."
+      "official": "{d}10-aš-kán = 'The Storm-god' + -kan. {GIŠ}ti-ia-ri-da-aš = tiyarit-, TLHdig '(Spindel?)' GEN/D/L.PL (with {GIŠ}, a wooden object): kept in italics, *tiyarit*, as TLHdig's gloss is marked doubtful and does not fit the scene ('onto' renders the D/L with šarā). ša-ra-a 'up'. ga-ga-aš-ti-ia-aš ma-a-an = gagaštiya- TLHdig 'Hase(?)' GEN/D/L + mān 'wie': 'like a hare(?)'. wa-at-ku-ut = watku- 'springen' 3SG.PST: 'sprang', as in the same simile formula (noun + mān + watkut) at Tablet I iii 18 and A i 5′ (overlay: 'leapt' / 'sprang'). na-aš-kán = nu + -aš 'he' + -kan. te-et-ḫe-eš-na-za = tetḫeššar 'Donner' ABL: 'with thunder' (ablative of means; 'from the thunder' possible). Copy C: C 1′ [{d}10-a]š-kán {GIŠ}ti-ia-ri-ta-[aš ...] (spelling -ta- for A's -da-, no difference in sense); C 2′ [ma-a-a]n wa-at-ku-ut na-aš-ká[n ...], as A. No fills."
      },
      "textual_note": "{d}10-aš-kán = 'The Storm-god' + -kan. {GIŠ}ti-ia-ri-da-aš = tiyarit-, TLHdig '(Spindel?)' GEN/D/L.PL (with {GIŠ}, a wooden object): kept in italics, *tiyarit*, as TLHdig's gloss is marked doubtful and does not fit the scene ('onto' renders the D/L with šarā; editorial question). ša-ra-a 'up'. ga-ga-aš-ti-ia-aš ma-a-an = gagaštiya- TLHdig 'Hase(?)' GEN/D/L + mān 'wie': 'like a hare(?)'. wa-at-ku-ut = watku- 'springen' 3SG.PST: 'leapt' (overlay). na-aš-kán = nu + -aš 'he' + -kan. te-et-ḫe-eš-na-za = tetḫeššar 'Donner' ABL: 'with thunder' (ablative of means; 'from the thunder' possible). Copy C: C 1′ [{d}10-a]š-kán {GIŠ}ti-ia-ri-ta-[aš] (spelling -ta- for A's -da-, no difference in sense); C 2′ [ma-a-a]n wa-at-ku-ut na-aš-ká[n], as A. No fills.",
      "cuneiform": "𒀭𒌋𒀸𒃷𒄑𒋾𒅀𒊑𒁕𒀸𒊭𒊏𒀀𒂵𒂵𒀸𒋾𒅀𒀸𒈠𒀀𒀭𒉿𒀜𒂉𒌓𒈾𒀸𒃷𒋼𒀉𒄭𒌍𒈾𒍝",
@@ -11167,7 +11172,7 @@
       {
        "witness": "C 1′ (KBo 26.68)",
        "refId": "ULLI-WOH-3C.X:1p",
-       "translit": "[{d}10-a]š-kán {GIŠ}ti-ia-ri-ta-[aš]",
+       "translit": "[{d}10-a]š-kán {GIŠ}ti-ia-ri-ta-[aš ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         265
@@ -11176,7 +11181,7 @@
       {
        "witness": "C 2′ (KBo 26.68)",
        "refId": "ULLI-WOH-3C.X:2p",
-       "translit": "[ma-a-a]n wa-at-ku-ut na-aš-ká[n]",
+       "translit": "[ma-a-a]n wa-at-ku-ut na-aš-ká[n ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         265,
@@ -11234,7 +11239,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "kat-ta a-ru-ni a-ar-aš = katta 'unten' + aruna- 'Meer' D/L.SG + ar-/er- 'ankommen' 3SG.PST: 'arrived down at the sea' (aruna- 'the sea', lower case, overlay). na-an = nu + -an 'him'. za-aḫ-ḫe-eš-ke-ez-zi = zaḫḫišk- 'sich gegenseitig bekämpfen' 3SG.PRS.IMPF: 'keeps fighting' (present as written). {d}10-aš: TLHdig fn. 42: written over an erasure (after collation). {NA₄}ku-un-ku-nu-zi-in = kunkunuzzi- 'Basalt(?)' ACC.SG.C: 'the basalt(?)', in apposition to -an. Copy C: C 3′ [… …] ⸢a⸣-ru-ni a-ar-aš; C 4′ na-a[n]; C 5′ [… … … {N]A₄}ku-un-ku-nu-zi-[in], as A. No fills. Paragraph ruling after the line."
+      "official": "kat-ta a-ru-ni a-ar-aš = katta 'unten' + aruna- 'Meer' D/L.SG + ar-/er- 'ankommen' 3SG.PST: 'arrived down at the sea' (aruna- 'the sea', lower case, overlay). na-an = nu + -an 'him'. za-aḫ-ḫe-eš-ke-ez-zi = zaḫḫišk- 'sich gegenseitig bekämpfen' 3SG.PRS.IMPF: 'keeps fighting' (present as written). {d}10-aš: TLHdig fn. 42: written over an erasure (after collation). {NA₄}ku-un-ku-nu-zi-in = kunkunuzzi- 'Basalt(?)' ACC.SG.C: 'the basalt(?)', in apposition to -an. Copy C: C 3′ [… …] ⸢a⸣-ru-ni a-ar-aš; C 4′ na-a[n ...]; C 5′ [… … … {N]A₄}ku-un-ku-nu-zi-[in], as A. No fills. Paragraph ruling after the line."
      },
      "textual_note": "kat-ta a-ru-ni a-ar-aš = katta 'unten' + aruna- 'Meer' D/L.SG + ar-/er- 'ankommen' 3SG.PST: 'arrived down at the sea' (aruna- 'the sea', lower case, overlay). na-an = nu + -an 'him'. za-aḫ-ḫe-eš-ke-ez-zi = zaḫḫišk- 'sich gegenseitig bekämpfen' 3SG.PRS.IMPF: 'keeps fighting' (present as written). {d}10-aš: TLHdig fn. 42: written over an erasure (after collation). {NA₄}ku-un-ku-nu-zi-in = kunkunuzzi- 'Basalt(?)' ACC.SG.C: 'the basalt(?)', in apposition to -an. Copy C: C 3′ [… …] ⸢a⸣-ru-ni a-ar-aš; C 4′ na-a[n]; C 5′ [… … … {N]A₄}ku-un-ku-nu-zi-[in], as A. No fills. Paragraph ruling after the line.",
      "cuneiform": "𒃰𒋫𒀀𒊒𒉌𒀀𒅈𒀸𒈾𒀭𒍝𒄴𒄭𒌍𒆠𒄑𒍣𒀭𒌋𒀸𒉌𒌓𒂉𒌦𒂉𒉡𒍣𒅔",
@@ -11246,7 +11251,7 @@
       {
        "witness": "C 2′ (KBo 26.68)",
        "refId": "ULLI-WOH-3C.X:2p",
-       "translit": "[ma-a-a]n wa-at-ku-ut na-aš-ká[n]",
+       "translit": "[ma-a-a]n wa-at-ku-ut na-aš-ká[n ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         266
@@ -11264,7 +11269,7 @@
       {
        "witness": "C 4′ (KBo 26.68)",
        "refId": "ULLI-WOH-3C.X:4p",
-       "translit": "na-a[n]",
+       "translit": "na-a[n ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         267
@@ -11336,7 +11341,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "{NA₄}ku-un-ku-nu-zi-iš = kunkunuzzi- NOM: 'The basalt(?)'. A-NA {d}10 EGIR-pa memiškiwan dāiš = 'began to speak back to the Storm-god'. ku-it-ta = TLHdig kuit + -ya 'and' (or kuišša 'every'): 'And what' (kuit + -ta 'to you' is also possible). me-ma-aḫ- ḫi = mema- 'sprechen' 1SG.PRS, written with a TLHdig space inside the word; a present in a question is rendered as a future ('shall I say', overlay). {d}10-ta = TLHdig Wettergott VOC.SG (FNL ta): 'Storm-god' (vocative). Copy C 6′ [{NA₄}ku-un-ku-nu-z]i-⸢iš A⸣-[NA], as A. The basalt's speech (clauses 269–272) ends at the ruling after iv 24′, whole: quotation marks."
+      "official": "{NA₄}ku-un-ku-nu-zi-iš = kunkunuzzi- NOM: 'The basalt(?)'. A-NA {d}10 EGIR-pa memiškiwan dāiš = 'began to speak back to the Storm-god'. ku-it-ta = TLHdig kuit + -ya 'and' (or kuišša 'every'): 'And what' (kuit + -ta 'to you' is also possible). me-ma-aḫ- ḫi = mema- 'sprechen' 1SG.PRS, written with a TLHdig space inside the word; a present in a question is rendered as a future ('shall I say', overlay). {d}10-ta = TLHdig Wettergott VOC.SG (FNL ta): 'Storm-god' (vocative). Copy C 6′ [{NA₄}ku-un-ku-nu-z]i-⸢iš A⸣-[NA ...], as A. The basalt's speech (clauses 269–272) ends at the ruling after iv 24′, whole: quotation marks."
      },
      "textual_note": "{NA₄}ku-un-ku-nu-zi-iš = kunkunuzzi- NOM: 'The basalt(?)'. A-NA {d}10 EGIR-pa memiškiwan dāiš = 'began to speak back to the Storm-god'. ku-it-ta = TLHdig kuit + -ya 'and' (or kuišša 'every'): 'And what' (kuit + -ta 'to you' is also possible: editorial question). me-ma-aḫ- ḫi = mema- 'sprechen' 1SG.PRS, written with a TLHdig space inside the word; a present in a question is rendered as a future ('shall I say', overlay). {d}10-ta = TLHdig Wettergott VOC.SG (FNL ta): 'Storm-god' (vocative). Copy C 6′ [{NA₄}ku-un-ku-nu-z]i-⸢iš A⸣-[NA], as A. The basalt's speech (clauses 269–272) ends at the ruling after iv 24′, whole: quotation marks.",
      "cuneiform": "𒉌𒌓𒂉𒌦𒂉𒉡𒍣𒅖𒀀𒈾𒀭𒌋𒂕𒉺𒈨𒈪𒅖𒆠𒌋𒀭𒁕𒀀𒅖𒂉𒀉𒋫𒈨𒈠𒄴𒄭𒀭𒌋𒋫",
@@ -11348,7 +11353,7 @@
       {
        "witness": "C 6′ (KBo 26.68)",
        "refId": "ULLI-WOH-3C.X:6p",
-       "translit": "[{NA₄}ku-un-ku-nu-z]i-⸢iš A⸣-[NA]",
+       "translit": "[{NA₄}ku-un-ku-nu-z]i-⸢iš A⸣-[NA ...]",
        "pairing": "TLHdig clause id",
        "sharedClauseIds": [
         268
@@ -11844,10 +11849,10 @@
     {
      "n": "31′",
      "refId": "ULLI-WOH-3.IV:31p",
-     "translit": "[… … …]x x[-i]a ar-ḫa da-a-[i(?)] [n]a-at ḪUR.SA[G]{MEŠ}-aš",
-     "text": "[… … …]x x[-i]a ar-ḫa da-a-[i(?)] [n]a-at ḪUR.SA[G]{MEŠ}-aš",
+     "translit": "[… … …]x x[... -i]a ar-ḫa da-a-[i(?)] [n]a-at ḪUR.SA[G]{MEŠ}-aš",
+     "text": "[… … …]x x[... -i]a ar-ḫa da-a-[i(?)] [n]a-at ḪUR.SA[G]{MEŠ}-aš",
      "i18n": {
-      "en": "[… … …] … …-[i]a [takes](?) away. [And] they, of the mountains"
+      "en": "[… … …] … … …-[i]a [takes](?) away. [And] they, of the mountains"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -11861,7 +11866,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[… … …] = three lost words (TLHdig placeholders). x x[-i]a = an unread sign and a fragment ending in -ia (partly restored), printed as written. ar-ḫa da-a-[i(?)] = arḫa 'weg' + dā- 'nehmen' 3SG.PRS (or dai- 'setzen' 3SG.PRS / 2SG.IMP, 'puts'); the last sign is wholly restored with (?): '[takes](?) away'. No pronoun: a subject may stand in the break. [n]a-at = nu (restored) + -at 3PL.C.NOM (or 3SG.N): '[And] they'. ḪUR.SA[G]{MEŠ}-aš = ḪUR.SAG 'Berg' GEN.PL (or D/L.PL): 'of the mountains'; the last element of the logogram is partly restored, no bracket (overlay decision (8))."
+      "official": "[… … …] = three lost words (TLHdig placeholders). x x[... -i]a = two unread signs, lost text and a fragment ending in -ia (partly restored), printed as written. ar-ḫa da-a-[i(?)] = arḫa 'weg' + dā- 'nehmen' 3SG.PRS (or dai- 'setzen' 3SG.PRS / 2SG.IMP, 'puts'); the last sign is wholly restored with (?): '[takes](?) away'. No pronoun: a subject may stand in the break. [n]a-at = nu (restored) + -at 3PL.C.NOM (or 3SG.N): '[And] they'. ḪUR.SA[G]{MEŠ}-aš = ḪUR.SAG 'Berg' GEN.PL (or D/L.PL): 'of the mountains'; the last element of the logogram is partly restored, no bracket (overlay decision (8))."
      },
      "textual_note": "[… … …] = three lost words (TLHdig placeholders). x x[-i]a = an unread sign and a fragment ending in -ia (partly restored), printed as written. ar-ḫa da-a-[i(?)] = arḫa 'weg' + dā- 'nehmen' 3SG.PRS (or dai- 'setzen' 3SG.PRS / 2SG.IMP, 'puts'); the last sign is wholly restored with (?): '[takes](?) away' (editorial question). No pronoun: a subject may stand in the break. [n]a-at = nu (restored) + -at 3PL.C.NOM (or 3SG.N): '[And] they'. ḪUR.SA[G]{MEŠ}-aš = ḪUR.SAG 'Berg' GEN.PL (or D/L.PL): 'of the mountains'; the last element of the logogram is partly restored, no bracket (overlay decision (8)).",
      "cuneiform": "▒▒▒▒▒▒▒▒▒▒▒𒅀𒅈𒄩𒁕𒀀𒄿𒈾𒀜𒄯𒊕𒈨𒌍𒀸",
@@ -11882,7 +11887,7 @@
      ],
      "restored": true,
      "restorations": [
-      "-i",
+      "... -i",
       "i(?)",
       "n",
       "G"
@@ -11949,10 +11954,10 @@
     {
      "n": "33′",
      "refId": "ULLI-WOH-3.IV:33p",
-     "translit": "[kat-t]e-ir-ri UR.S[AG- ḫal-z]e-⸢eš-ša⸣-an-du {U[Z]U}NÍG.GIG-ma-mu {UZU}ḫa-a[ḫ-ri-]",
-     "text": "[kat-t]e-ir-ri UR.S[AG- ḫal-z]e-⸢eš-ša⸣-an-du {U[Z]U}NÍG.GIG-ma-mu {UZU}ḫa-a[ḫ-ri-]",
+     "translit": "[kat-t]e-ir-ri UR.S[AG- ... ḫal-z]e-⸢eš-ša⸣-an-du {U[Z]U}NÍG.GIG-ma-mu {UZU}ḫa-a[ḫ-ri- ...]",
+     "text": "[kat-t]e-ir-ri UR.S[AG- ... ḫal-z]e-⸢eš-ša⸣-an-du {U[Z]U}NÍG.GIG-ma-mu {UZU}ḫa-a[ḫ-ri- ...]",
      "i18n": {
-      "en": "the [lower]; let them [call] hero…! But my liver, the [lungs]"
+      "en": "the [lower]; let them [call] hero…! But my liver, the [lungs] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -11988,9 +11993,9 @@
      "restored": true,
      "restorations": [
       "kat-t",
-      "AG- ḫal-z",
+      "AG- ... ḫal-z",
       "Z",
-      "ḫ-ri-"
+      "ḫ-ri- ..."
      ],
      "logograms": [
       {
@@ -12032,7 +12037,7 @@
       "official": "[ku]-⸢e⸣ = kui- REL.ACC.PL.C / NOM-ACC.PL.N, the first sign restored: '[which]' (referring to the organs of iv 33′). ša-ra-a 'up'. ḫu-u-x[...] = a word whose first signs are ḫu-u, whose next sign is unread and whose end is lost; not identified, so kept in italics with '-…' (notation decision (6)). [n]a-at-⸢kán⸣ pa-a-an-⸢du⸣ KUR-e an-da = '[and] let them go into the land' (nu restored). [...]x[… (_)]x[...] = breaks, unread signs and a possible further lost word '[(…)]'."
      },
      "textual_note": "[ku]-⸢e⸣ = kui- REL.ACC.PL.C / NOM-ACC.PL.N, the first sign restored: '[which]' (referring to the organs of iv 33′). ša-ra-a 'up'. ḫu-u-x[...] = a word fragment, printed as written. [n]a-at-⸢kán⸣ pa-a-an-⸢du⸣ KUR-e an-da = '[and] let them go into the land' (nu restored). [...]x[… (_)]x[...] = breaks, unread signs and a possible further lost word '[(…)]'.",
-     "cuneiform": "𒂉𒂊𒊭𒊏𒀀𒄷𒌋▒▒𒈾𒀜𒃷𒉺𒀀𒀭𒁺𒆳𒂊𒀭𒁕▒▒▒▒?°?▒▒",
+     "cuneiform": "𒂉𒂊𒊭𒊏𒀀𒄷𒌋▒▒𒈾𒀜𒃷𒉺𒀀𒀭𒁺𒆳𒂊𒀭𒁕▒▒▒▒▒▒▒",
      "witness_primary": "A iv 34′ (KBo 26.65+, TLHdig piece €4+€2+€1)",
      "tlhdigLabel": "{€4+2+1} Rs. IV 34′",
      "attestation_line": "primary",
@@ -12066,8 +12071,8 @@
     {
      "n": "35′",
      "refId": "ULLI-WOH-3.IV:35p",
-     "translit": "[ḫal-z]e-eš-ša-an-du {U[ZU} -ma-m]u {UZU}ÉLLAG.G[ÙN.A-i]a ku-⸢i⸣-e-eš ša-ra-a [… (_)]x-ia-⸢at⸣",
-     "text": "[ḫal-z]e-eš-ša-an-du {U[ZU} -ma-m]u {UZU}ÉLLAG.G[ÙN.A-i]a ku-⸢i⸣-e-eš ša-ra-a [… (_)]x-ia-⸢at⸣",
+     "translit": "[ḫal-z]e-eš-ša-an-du {U[ZU} ... -ma-m]u {UZU}ÉLLAG.G[ÙN.A-i]a ku-⸢i⸣-e-eš ša-ra-a [… (_)]x-ia-⸢at⸣",
+     "text": "[ḫal-z]e-eš-ša-an-du {U[ZU} ... -ma-m]u {UZU}ÉLLAG.G[ÙN.A-i]a ku-⸢i⸣-e-eš ša-ra-a [… (_)]x-ia-⸢at⸣",
      "i18n": {
       "en": "let them [call]! [But] [my] […] [and] the [ÉLLAG.GÙN.A], which up […] [(…)] …-ia-at"
      },
@@ -12083,10 +12088,10 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[ḫal-z]e-eš-ša-an-du = 'let them [call]' (first sign restored, ending preserved). {U[ZU} -ma-m]u = a body-part noun whose logogram is lost (TLHdig space), with -ma 'but' and -mu 'my' restored: '[But] [my] […]'. {UZU}ÉLLAG.G[ÙN.A-i]a = ÉLLAG.GÙN.A, TLHdig '(Körperteil)', + -ya 'and'. Literally 'speckled kidney' (ÉLLAG 'kidney', GÙN.A 'speckled'; Translator's knowledge); which organ is meant is not secured ('spleen' and 'pancreas' are proposed, Translator's knowledge), so the logogram is kept, as the BALAG.DI of Tablet II; the last element is wholly restored, so the whole logogram is bracketed, '[ÉLLAG.GÙN.A]' (overlay decision (4)); -ya's only sign is partly restored: '[and]' (notation decision (11)). ku-⸢i⸣-e-eš = kui- REL.NOM/ACC.PL.C: 'which'. ša-ra-a 'up'. [… (_)] = a break with a possible further lost word. x-ia-⸢at⸣ = a fragment printed as written.\n\n*For the Hittitologist.* ÉLLAG.GÙN.A: which organ."
+      "official": "[ḫal-z]e-eš-ša-an-du = 'let them [call]' (first sign restored, ending preserved). {U[ZU} ... -ma-m]u = a body-part noun whose logogram is lost (TLHdig space), with -ma 'but' and -mu 'my' restored: '[But] [my] […]'. {UZU}ÉLLAG.G[ÙN.A-i]a = ÉLLAG.GÙN.A, TLHdig '(Körperteil)', + -ya 'and'. Literally 'speckled kidney' (ÉLLAG 'kidney', GÙN.A 'speckled'; Translator's knowledge); which organ is meant is not secured ('spleen' and 'pancreas' are proposed, Translator's knowledge), so the logogram is kept, as the BALAG.DI of Tablet II; the last element is wholly restored, so the whole logogram is bracketed, '[ÉLLAG.GÙN.A]' (overlay decision (4)); -ya's only sign is partly restored: '[and]' (notation decision (11)). ku-⸢i⸣-e-eš = kui- REL.NOM/ACC.PL.C: 'which'. ša-ra-a 'up'. [… (_)] = a break with a possible further lost word. x-ia-⸢at⸣ = a fragment printed as written.\n\n*For the Hittitologist.* ÉLLAG.GÙN.A: which organ."
      },
      "textual_note": "[ḫal-z]e-eš-ša-an-du = 'let them [call]' (first sign restored, ending preserved). {U[ZU} -ma-m]u = a body-part noun whose logogram is lost (TLHdig space), with -ma 'but' and -mu 'my' restored: '[But] [my] […]'. {UZU}ÉLLAG.G[ÙN.A-i]a = ÉLLAG 'kidney' + GÙN.A 'speckled' (no TLHdig gloss; Translator's knowledge; the organ is not secured, 'spleen' and 'pancreas' are proposed in the literature: editorial question) + -ya 'and'; the last element of the compound is wholly restored, so the whole logogram is bracketed (overlay decision (4)); -ya's only sign is partly restored: '[and]'. ku-⸢i⸣-e-eš = kui- REL.NOM/ACC.PL.C: 'which'. ša-ra-a 'up'. [… (_)] = a break with a possible further lost word. x-ia-⸢at⸣ = a fragment printed as written.",
-     "cuneiform": "𒄬𒍣𒌍𒊭𒀭𒁺𒍜𒈠𒈬𒍜𒄵𒁯𒀀𒅀𒂉𒄿𒂊𒌍𒊭𒊏𒀀▒▒▒?°?▒𒅀𒀜",
+     "cuneiform": "𒄬𒍣𒌍𒊭𒀭𒁺𒍜𒈠𒈬𒍜𒄵𒁯𒀀𒅀𒂉𒄿𒂊𒌍𒊭𒊏𒀀▒▒▒▒▒𒅀𒀜",
      "witness_primary": "A iv 35′ (KBo 26.65+, TLHdig piece €4+€2+€1)",
      "tlhdigLabel": "{€4+2+1} Rs. IV 35′",
      "attestation_line": "primary",
@@ -12105,7 +12110,7 @@
      "restored": true,
      "restorations": [
       "ḫal-z",
-      "ZU} -ma-m",
+      "ZU} ... -ma-m",
       "ÙN.A-i"
      ],
      "logograms": [
@@ -12121,10 +12126,10 @@
     {
      "n": "36′",
      "refId": "ULLI-WOH-3.IV:36p",
-     "translit": "[n]a-at-kán pa-a-an-⸢du⸣ K[UR-e]x-⸢in⸣ ḫal-ze-eš-⸢ša-an⸣-du",
-     "text": "[n]a-at-kán pa-a-an-⸢du⸣ K[UR-e]x-⸢in⸣ ḫal-ze-eš-⸢ša-an⸣-du",
+     "translit": "[n]a-at-kán pa-a-an-⸢du⸣ K[UR-e ...]x-⸢in⸣ ḫal-ze-eš-⸢ša-an⸣-du",
+     "text": "[n]a-at-kán pa-a-an-⸢du⸣ K[UR-e ...]x-⸢in⸣ ḫal-ze-eš-⸢ša-an⸣-du",
      "i18n": {
-      "en": "[and] let them go [into the land] …-in; let them call!”"
+      "en": "[and] let them go [into the land] […] …-in; let them call!”"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -12138,7 +12143,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "[n]a-at-kán = nu (restored) + -at + -kan: '[and]'. pa-a-an-⸢du⸣ = 'let them go'. K[UR-e]x-⸢in⸣ = KUR 'Land' with its D/L ending; the logogram's only sign is partly restored, so it is bracketed with its preposition: '[into the land]'; x-in = a fragment, printed as written. ḫal-ze-eš-⸢ša-an⸣-du = 'let them call'. End of Ullikummi's speech: closing quotation mark. Paragraph ruling after the line. Clause 289."
+      "official": "[n]a-at-kán = nu (restored) + -at + -kan: '[and]'. pa-a-an-⸢du⸣ = 'let them go'. K[UR-e ...]x-⸢in⸣ = KUR 'Land' with its D/L ending; the logogram's only sign is partly restored, so it is bracketed with its preposition: '[into the land]'; x-in = a fragment, printed as written. ḫal-ze-eš-⸢ša-an⸣-du = 'let them call'. End of Ullikummi's speech: closing quotation mark. Paragraph ruling after the line. Clause 289."
      },
      "textual_note": "[n]a-at-kán = nu (restored) + -at + -kan: '[and]'. pa-a-an-⸢du⸣ = 'let them go'. K[UR-e]x-⸢in⸣ = KUR 'Land' with its D/L ending; the logogram's only sign is partly restored, so it is bracketed with its preposition: '[into the land]'; x-in = a fragment, printed as written. ḫal-ze-eš-⸢ša-an⸣-du = 'let them call'. End of Ullikummi's speech: closing quotation mark. Paragraph ruling after the line. Clause 289.",
      "cuneiform": "𒈾𒀜𒃷𒉺𒀀𒀭𒁺𒆳𒂊▒𒅔𒄬𒍣𒌍𒊭𒀭𒁺",
@@ -12158,7 +12163,7 @@
      "restored": true,
      "restorations": [
       "n",
-      "UR-e"
+      "UR-e ..."
      ],
      "logograms": [
       {
@@ -12224,10 +12229,10 @@
     {
      "n": "38′",
      "refId": "ULLI-WOH-3.IV:38p",
-     "translit": "ku-it ḫar-ni-ik-t[a] [ku(?)-i]t-⸢ki⸣ da-a-i nu-wa-aš-ši-kán ku-it ŠUM-an",
-     "text": "ku-it ḫar-ni-ik-t[a] [ku(?)-i]t-⸢ki⸣ da-a-i nu-wa-aš-ši-kán ku-it ŠUM-an",
+     "translit": "ku-it ḫar-ni-ik-t[a] [... ku(?)-i]t-⸢ki⸣ da-a-i nu-wa-aš-ši-kán ku-it ŠUM-an",
+     "text": "ku-it ḫar-ni-ik-t[a] [... ku(?)-i]t-⸢ki⸣ da-a-i nu-wa-aš-ši-kán ku-it ŠUM-an",
      "i18n": {
-      "en": "because he destroyed, [something](?) he takes(?). And he(?), the name which for him"
+      "en": "because he destroyed, […] takes(?) [something](?). And he(?), the name which for him"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -12241,7 +12246,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "ku-it = kuit 'weil' (or 'which/what'): 'because'. ḫar-ni-ik-t[a] = ḫarnink- 'zerstören' 3SG/2SG.PST, the last sign partly restored: 'he destroyed' (3SG chosen; 'you destroyed' possible); with -mu (iv 37′): 'because he destroyed me formerly'. [ku(?)-i]t-⸢ki⸣ = kuiški 'irgendein' NOM/ACC.SG.N, the first sign restored with (?): '[something](?)'. da-a-i = dā- 'nehmen' 3SG.PRS (or dai- 'setzen'): 'he takes(?)'. nu-wa-aš-ši-kán = nu + -wa + -aš (TLHdig 3SG.C.NOM 'he' or 3PL.C.ACC 'them') + -šši 'to him' + -kan: 'And he(?) … for him'. ku-it ŠUM-an = kui- REL + ŠUMU 'Name' ACC.SG.N: 'the name which'.\n\n*For the Hittitologist.* ḫarnikta 2SG or 3SG; kuit 'because' or 'what'; -aš in nu-wa-aš-ši-kán beside a 1SG verb."
+      "official": "ku-it = kuit 'weil' (or 'which/what'): 'because'. ḫar-ni-ik-t[a] = ḫarnink- 'zerstören' 3SG/2SG.PST, the last sign partly restored: 'he destroyed' (3SG chosen; 'you destroyed' possible); with -mu (iv 37′): 'because he destroyed me formerly'. [ku(?)-i]t-⸢ki⸣ = kuiški 'irgendein' NOM/ACC.SG.N, the first sign restored with (?): '[something](?)'. da-a-i = dā- 'nehmen' 3SG.PRS (or dai- 'setzen'): 'takes(?)'; no pronoun is printed, because the clause begins in a break (notation decision (12)). nu-wa-aš-ši-kán = nu + -wa + -aš (TLHdig 3SG.C.NOM 'he' or 3PL.C.ACC 'them') + -šši 'to him' + -kan: 'And he(?) … for him'. ku-it ŠUM-an = kui- REL + ŠUMU 'Name' ACC.SG.N: 'the name which'.\n\n*For the Hittitologist.* ḫarnikta 2SG or 3SG; kuit 'because' or 'what'; -aš in nu-wa-aš-ši-kán beside a 1SG verb."
      },
      "textual_note": "ku-it = kuit 'weil' (or 'which/what'): 'because'. ḫar-ni-ik-t[a] = ḫarnink- 'zerstören' 3SG/2SG.PST, the last sign partly restored: 'he destroyed' (3SG chosen; 'you destroyed' possible: editorial question); with -mu (iv 37′): 'because he destroyed me formerly'. [ku(?)-i]t-⸢ki⸣ = kuiški 'irgendein' NOM/ACC.SG.N, the first sign restored with (?): '[something](?)'. da-a-i = dā- 'nehmen' 3SG.PRS (or dai- 'setzen'): 'he takes(?)'. nu-wa-aš-ši-kán = nu + -wa + -aš (TLHdig 3SG.C.NOM 'he' or 3PL.C.ACC 'them') + -šši 'to him' + -kan: 'And he(?) … for him' (editorial question). ku-it ŠUM-an = kui- REL + ŠUMU 'Name' ACC.SG.N: 'the name which'.",
      "cuneiform": "𒂉𒀉𒄯𒉌𒅅𒋫▒𒂉𒀉𒆠𒁕𒀀𒄿𒉡𒉿𒀸𒅆𒃷𒂉𒀉𒋳𒀭",
@@ -12265,7 +12270,7 @@
      "restored": true,
      "restorations": [
       "a",
-      "ku(?)-i"
+      "... ku(?)-i"
      ],
      "logograms": [
       {
@@ -12327,10 +12332,10 @@
     {
      "n": "40′",
      "refId": "ULLI-WOH-3.IV:40p",
-     "translit": "ḫal-ze-eš-ša-an-d[u] [ḫal]-⸢ze⸣-eš-ša-⸢an⸣-du",
-     "text": "ḫal-ze-eš-ša-an-d[u] [ḫal]-⸢ze⸣-eš-ša-⸢an⸣-du",
+     "translit": "ḫal-ze-eš-ša-an-d[u] [... ḫal]-⸢ze⸣-eš-ša-⸢an⸣-du",
+     "text": "ḫal-ze-eš-ša-an-d[u] [... ḫal]-⸢ze⸣-eš-ša-⸢an⸣-du",
      "i18n": {
-      "en": "let them call, let them [call]!"
+      "en": "let them call, […] let them [call]!"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -12366,7 +12371,7 @@
      "restored": true,
      "restorations": [
       "u",
-      "ḫal"
+      "... ḫal"
      ]
     },
     {
@@ -12442,7 +12447,7 @@
       "official": "ku-it = kuit, TLHdig REL/INT 'which/what' or 'weil': 'what(?)'. e-eš-x[...] = a word whose end is lost, not identified (perhaps a form of eš- 'be' or ešša- 'make'), so kept in italics with '-…' (notation decision (6)). Breaks, unread signs and a possible further lost word. x-ti-iš-ša = a fragment printed as written; TLHdig fn. 44: after collation on the photo the sign before -ti has clearly two verticals (against the autograph of KBo 54.3)."
      },
      "textual_note": "ku-it = kuit, TLHdig REL/INT 'which/what' or 'weil': 'what(?)'. e-eš-x[...] = a fragment, printed as written (perhaps a form of eš- 'be' or ešša- 'make'). Breaks, unread signs and a possible further lost word. x-ti-iš-ša = a fragment printed as written; TLHdig fn. 44: after collation on the photo the sign before -ti has clearly two verticals (against the autograph of KBo 54.3).",
-     "cuneiform": "𒂉𒀉𒂊𒌍▒▒▒▒▒▒▒▒▒?°?▒𒋾𒅖𒊭",
+     "cuneiform": "𒂉𒀉𒂊𒌍▒▒▒▒▒▒▒▒▒▒▒𒋾𒅖𒊭",
      "witness_primary": "A iv 42′ (KBo 26.65+, TLHdig piece €4+€2)",
      "tlhdigLabel": "{€4+2} Rs. IV 42′",
      "attestation_line": "primary",
@@ -12473,8 +12478,8 @@
     {
      "n": "43′",
      "refId": "ULLI-WOH-3.IV:43p",
-     "translit": "nu-ut-ták-kán[-z]i-in",
-     "text": "nu-ut-ták-kán[-z]i-in",
+     "translit": "nu-ut-ták-kán[... -z]i-in",
+     "text": "nu-ut-ták-kán[... -z]i-in",
      "i18n": {
       "en": "And you …-[z]i-in"
      },
@@ -12487,7 +12492,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "nu-ut-ták-kán = nu + -tta 'you/to you' (2SG.DAT/ACC) + -kan: 'And you'. [-z]i-in = the end of a word (TLHdig marks the start of the word as lost), the first sign restored: printed as written."
+      "official": "nu-ut-ták-kán = nu + -tta 'you/to you' (2SG.DAT/ACC) + -kan: 'And you'. [... -z]i-in = the end of a word (TLHdig marks the start of the word as lost), the first sign restored: printed as written."
      },
      "textual_note": "nu-ut-ták-kán = nu + -tta 'you/to you' (2SG.DAT/ACC) + -kan: 'And you'. [-z]i-in = the end of a word (TLHdig marks the start of the word as lost), the first sign restored: printed as written.",
      "cuneiform": "𒉡𒌓𒁖𒃷𒍣𒅔",
@@ -12506,7 +12511,7 @@
      ],
      "restored": true,
      "restorations": [
-      "-z"
+      "... -z"
      ]
     },
     {
@@ -12651,10 +12656,10 @@
     {
      "n": "1",
      "refId": "ULLI-WOH-3FR.I:1",
-     "translit": "[me-mi-iš-ki-u-a]n(?) da-iš",
-     "text": "[me-mi-iš-ki-u-a]n(?) da-iš",
+     "translit": "[... me-mi-iš-ki-u-a]n(?) da-iš",
+     "text": "[... me-mi-iš-ki-u-a]n(?) da-iš",
      "i18n": {
-      "en": "began [to speak](?):"
+      "en": "[…] began [to speak](?):"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -12685,17 +12690,17 @@
      ],
      "restored": true,
      "restorations": [
-      "me-mi-iš-ki-u-a"
+      "... me-mi-iš-ki-u-a"
      ],
      "placement": "CTH 345.I.3.2: a fragment of Tablet III that the edition does not place in the text of A; its clause ids are a separate series and are not paired with A."
     },
     {
      "n": "2",
      "refId": "ULLI-WOH-3FR.I:2",
-     "translit": "[...]x ú-e-te-na-a[z(?)]",
-     "text": "[...]x ú-e-te-na-a[z(?)]",
+     "translit": "[...]x ú-e-te-na-a[z(?) ...]",
+     "text": "[...]x ú-e-te-na-a[z(?) ...]",
      "i18n": {
-      "en": "[…] … from the water(?)"
+      "en": "[…] … from the water(?) […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -12725,7 +12730,7 @@
      ],
      "restored": true,
      "restorations": [
-      "z(?)"
+      "z(?) ..."
      ],
      "placement": "CTH 345.I.3.2: a fragment of Tablet III that the edition does not place in the text of A; its clause ids are a separate series and are not paired with A."
     },
@@ -12793,10 +12798,10 @@
     {
      "n": "1",
      "refId": "ULLI-WOH-3FR.II:1",
-     "translit": "{d}ú-pé-el-[lu-ri-iš]",
-     "text": "{d}ú-pé-el-[lu-ri-iš]",
+     "translit": "{d}ú-pé-el-[lu-ri-iš ...]",
+     "text": "{d}ú-pé-el-[lu-ri-iš ...]",
      "i18n": {
-      "en": "Upel[luri]"
+      "en": "Upel[luri] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -12826,7 +12831,7 @@
      ],
      "restored": true,
      "restorations": [
-      "lu-ri-iš"
+      "lu-ri-iš ..."
      ],
      "flags": [
       "TLHdig gap note after this line: 'Vs. II bricht ab'."
@@ -12894,8 +12899,8 @@
     {
      "n": "2′",
      "refId": "ULLI-WOH-3FR.III:2p",
-     "translit": "nu-za ⸢{NA₄}ŠU.U⸣-[zi-]",
-     "text": "nu-za ⸢{NA₄}ŠU.U⸣-[zi-]",
+     "translit": "nu-za ⸢{NA₄}ŠU.U⸣-[zi- ...]",
+     "text": "nu-za ⸢{NA₄}ŠU.U⸣-[zi- ...]",
      "i18n": {
       "en": "And the basalt(?)…"
      },
@@ -12926,7 +12931,7 @@
      ],
      "restored": true,
      "restorations": [
-      "zi-"
+      "zi- ..."
      ],
      "logograms": [
       {
@@ -12939,10 +12944,10 @@
     {
      "n": "3′",
      "refId": "ULLI-WOH-3FR.III:3p",
-     "translit": "e-eš-ša-a-i [nu {d}u]l(?)-l[i(?)-kum-mi-iš]",
-     "text": "e-eš-ša-a-i [nu {d}u]l(?)-l[i(?)-kum-mi-iš]",
+     "translit": "e-eš-ša-a-i [nu {d}u]l(?)-l[i(?)-kum-mi-iš ...]",
+     "text": "e-eš-ša-a-i [nu {d}u]l(?)-l[i(?)-kum-mi-iš ...]",
      "i18n": {
-      "en": "keeps making. [And] [U]ll[ikummi](?)"
+      "en": "keeps making. [And] [U]ll[ikummi](?) […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -12977,7 +12982,7 @@
      "restored": true,
      "restorations": [
       "nu {d}u",
-      "i(?)-kum-mi-iš"
+      "i(?)-kum-mi-iš ..."
      ],
      "tlhdigNotes": [
       {
@@ -13245,8 +13250,8 @@
     {
      "n": "9′",
      "refId": "ULLI-WOH-3FR.III:9p",
-     "translit": "nu-wa ki-iš-ša-[a]n me-mi-iš-k[i-u-an]",
-     "text": "nu-wa ki-iš-ša-[a]n me-mi-iš-k[i-u-an]",
+     "translit": "nu-wa ki-iš-ša-[a]n me-mi-iš-k[i-u-an ...]",
+     "text": "nu-wa ki-iš-ša-[a]n me-mi-iš-k[i-u-an ...]",
      "i18n": {
       "en": "And thus speak…:"
      },
@@ -13261,7 +13266,7 @@
      ],
      "commentary": "",
      "notes": {
-      "official": "nu-wa = nu + quotative -wa: 'And'. ki-iš-ša-[a]n = kiššan 'in dieser Weise', the last sign partly restored: 'thus'. me-mi-iš-k[i-u-an] = memišk- 'sprechen', TLHdig memiškiuan; the stem is read, the ending restored: 'speak…' (overlay stem notation; the restored ending carries no English). No form of dai- is written, so 'began' is not printed (Tablet I iii 27 prints '(began) to speak' for a supine without dai-; here the supine's own ending is restored, so the stem notation is used). A colon after the verb of speaking.\n\n*Likeness.* See the note on FR iii 6′ for the wording shared with A iv 25′–28′ (a likeness only; the fragment is unplaced)."
+      "official": "nu-wa = nu + quotative -wa: 'And'. ki-iš-ša-[a]n = kiššan 'in dieser Weise', the last sign partly restored: 'thus'. me-mi-iš-k[i-u-an] = memišk- 'sprechen', TLHdig memiškiuan; the stem is read, the ending restored: 'speak…' (overlay stem notation; the restored ending carries no English). No form of dai- is preserved (text is lost after the supine), so 'began' is not printed (Tablet I iii 27 prints '(began) to speak' for a supine without dai-; here the supine's own ending is restored, so the stem notation is used). A colon after the verb of speaking.\n\n*Likeness.* See the note on FR iii 6′ for the wording shared with A iv 25′–28′ (a likeness only; the fragment is unplaced)."
      },
      "textual_note": "nu-wa = nu + quotative -wa: 'And'. ki-iš-ša-[a]n = kiššan 'in dieser Weise', the last sign partly restored: 'thus'. me-mi-iš-k[i-u-an] = memišk- 'sprechen', TLHdig memiškiuan; the stem is read, the ending restored: 'speak…' (overlay stem notation; the restored ending carries no English). No form of dai- is written, so 'began' is not printed (editorial question: '(began) to speak', as Tablet I iii 27). A colon after the verb of speaking.",
      "cuneiform": "𒉡𒉿𒆠𒅖𒊭𒀭𒈨𒈪𒅖𒆠𒌋𒀭▒",
@@ -13279,7 +13284,7 @@
      "restored": true,
      "restorations": [
       "a",
-      "i-u-an"
+      "i-u-an ..."
      ],
      "placement": "CTH 345.I.3.2: a fragment of Tablet III that the edition does not place in the text of A; its clause ids are a separate series and are not paired with A."
     },
@@ -13333,8 +13338,8 @@
     {
      "n": "11′",
      "refId": "ULLI-WOH-3FR.III:11p",
-     "translit": "nu-wa-za {URU}kum-mi-[ia-a]n [URU-an] [...]",
-     "text": "nu-wa-za {URU}kum-mi-[ia-a]n [URU-an] [...]",
+     "translit": "nu-wa-za {URU}kum-mi-[ia-a]n [URU-an ...] [...]",
+     "text": "nu-wa-za {URU}kum-mi-[ia-a]n [URU-an ...] [...]",
      "i18n": {
       "en": "and Kummi[ya], [the city], […]"
      },
@@ -13367,7 +13372,7 @@
      "restored": true,
      "restorations": [
       "ia-a",
-      "URU-an"
+      "URU-an ..."
      ],
      "logograms": [
       {
@@ -13380,10 +13385,10 @@
     {
      "n": "12′",
      "refId": "ULLI-WOH-3FR.III:12p",
-     "translit": "ŠA {URU}kum-mi-i[a]",
-     "text": "ŠA {URU}kum-mi-i[a]",
+     "translit": "ŠA {URU}kum-mi-i[a ...]",
+     "text": "ŠA {URU}kum-mi-i[a ...]",
      "i18n": {
-      "en": "of Kummiya"
+      "en": "of Kummiya […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -13412,7 +13417,7 @@
      ],
      "restored": true,
      "restorations": [
-      "a"
+      "a ..."
      ],
      "logograms": [
       {
@@ -13425,10 +13430,10 @@
     {
      "n": "13′",
      "refId": "ULLI-WOH-3FR.III:13p",
-     "translit": "DINGIR{MEŠ}-ma-wa-kán n[e-pí-ša-az]",
-     "text": "DINGIR{MEŠ}-ma-wa-kán n[e-pí-ša-az]",
+     "translit": "DINGIR{MEŠ}-ma-wa-kán n[e-pí-ša-az ...]",
+     "text": "DINGIR{MEŠ}-ma-wa-kán n[e-pí-ša-az ...]",
      "i18n": {
-      "en": "But the gods [from heaven]"
+      "en": "But the gods [from heaven] […]"
      },
      "glossaryRefs": [
       "lacuna-bracket-convention-sumerian-mesopotamian-project-standard",
@@ -13457,7 +13462,7 @@
      ],
      "restored": true,
      "restorations": [
-      "e-pí-ša-az"
+      "e-pí-ša-az ..."
      ],
      "logograms": [
       {

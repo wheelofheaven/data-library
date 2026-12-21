@@ -6,7 +6,7 @@
   "title": "Song of Emergence, Column IV — the months counted, the earth bore two children, and the scribe's colophon",
   "translation": {
     "track": "translation",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "status": "stable",
     "sourceText": "Song of Emergence (Kingship in Heaven), CTH 344, tablet A (KBo 52.10+ = KUB 33.120+), reverse column IV with the scribe's colophon, 35 lines on up to three joined pieces (KUB 33.119, CHDS 6.157, KUB 33.120, KBo 52.10, KUB 48.97), plus tablet B (KUB 36.1) left column, 4 line remnants; TLHdig Beta 0.4 transliteration, edition-dependent and labelled (hittite-oldest-witness-edition-dependent); see source-hit-4.json",
     "sourceLicense": "The ancient text is in the public domain. The transliteration and the cuneiform reading aid are from TLHdig Beta 0.4 — G. Müller, D. Prechel, E. Rieken, D. Schwemer (2026), doi:10.5281/zenodo.24373727 — CC BY 4.0, from E. Rieken et al., Mythen der Hethiter (hethiter.net/: CTH 344); markup converted to house notation (changes made). The English translation and notes are CC0 1.0.",
@@ -14,7 +14,7 @@
     "sourceAccessedVia": "TLHdig Beta 0.4 Zenodo deposit, files CTH 344_XML_MYTH/KBo 52.10+.xml (lines labelled Rs. IV) and KUB 36.1.xml (lk. Kol.), converted by work/scripts into source-hit-4.json (2026-12-19); TLHdig mrp lemma fields and footnote 40 of the same files read as the lexical aid (2026-12-19); source-hit-4.json rebuilt by the orchestrator after the draft (gap-width flags at iv 6′–8′, iv 7′ restored:false, tlhdigClauseIds, tablet B's left column with editionLines [] and TLHdig's 'not placeable' gap note); the Editor synced every source-carried field (2026-12-19)",
     "verificationStatus": "edition-dependent (sign values, breaks and restorations are TLHdig's); photo check pending; Hittitologist review required before sign-off (founder ruling 2026-12-14)",
     "glossaryVersion": "6.5.0",
-    "overlayGlossaryVersion": "1.3.0",
+    "overlayGlossaryVersion": "1.3.1",
     "modelDrafts": [
       "claude-opus-5-5",
       "claude-opus-5-5 (editor)"
@@ -619,7 +619,14 @@
         "Bracket rule extended by the founder (chapter 3 ruling, 2026-12-19, adding the enclitic -a to the group rule): written into translation.bracketConvention; column IV checked line by line — no restored enclitic -a, and every bracket already conforms; no English change"
       ]
     },
-    "signoffNote": "Founder sign-off 2026-12-19 (Provisional tier): tablet A column IV (iv 1′–35′, five joined pieces) with the colophon, and tablet B's left-column remnants (not placeable, per TLHdig), TLHdig Beta 0.4 (CC BY 4.0) transliteration, labelled; months as ordinals; colophon 'The first tablet of the song GÁxÈ.A; not finished'; scribal names as written (10-tashu, KAL-SUM); overlay 1.3.0; Hittitologist review and photo check pending."
+    "signoffNote": "Founder sign-off 2026-12-19 (Provisional tier): tablet A column IV (iv 1′–35′, five joined pieces) with the colophon, and tablet B's left-column remnants (not placeable, per TLHdig), TLHdig Beta 0.4 (CC BY 4.0) transliteration, labelled; months as ordinals; colophon 'The first tablet of the song GÁxÈ.A; not finished'; scribal names as written (10-tashu, KAL-SUM); overlay 1.3.0; Hittitologist review and photo check pending.",
+    "revisions": [
+      {
+        "version": "1.0.1",
+        "date": "2026-12-21",
+        "note": "Marks for lost text restored in the transliteration (a parser fault had dropped TLHdig's mark for further lost text) and shown as […] in the English; notes that called lost words 'not written' corrected; stray '?°?' in the cuneiform replaced. No reading changed. Checked against the edition's pages; two independent reviews; approved by the founder 2026-12-21."
+      }
+    ]
   },
   "segments": [
     {
@@ -664,8 +671,8 @@
         {
           "n": "2′",
           "refId": "EMRG-WOH-IV:2p",
-          "translit": "[-n]u-⸢uš-ke⸣-e[z-zi] [...]",
-          "text": "[-n]u-⸢uš-ke⸣-e[z-zi] [...]",
+          "translit": "[... -n]u-⸢uš-ke⸣-e[z-zi] [...]",
+          "text": "[... -n]u-⸢uš-ke⸣-e[z-zi] [...]",
           "cuneiform": "▒𒉡𒍑𒆠𒄑𒍣▒▒",
           "i18n": {
             "en": "[…] [(he) keeps …-ing] […]"
@@ -697,18 +704,18 @@
             254
           ],
           "restorations": [
-            "-n",
+            "... -n",
             "z-zi"
           ]
         },
         {
           "n": "3′",
           "refId": "EMRG-WOH-IV:3p",
-          "translit": "[{GIŠ}M]AR.GÍD.DA ša-ká[n(?)-]",
-          "text": "[{GIŠ}M]AR.GÍD.DA ša-ká[n(?)-]",
+          "translit": "[... {GIŠ}M]AR.GÍD.DA ša-ká[n(?)- ...]",
+          "text": "[... {GIŠ}M]AR.GÍD.DA ša-ká[n(?)- ...]",
           "cuneiform": "▒𒄑𒈥𒁍𒁕𒊭𒃷▒",
           "i18n": {
-            "en": "the [wagon] šaka[n](?)-…"
+            "en": "[…] the [wagon] šaka[n](?)-…"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -736,8 +743,8 @@
             254
           ],
           "restorations": [
-            "{GIŠ}M",
-            "n(?)-"
+            "... {GIŠ}M",
+            "n(?)- ..."
           ],
           "logograms": [
             {
@@ -749,11 +756,11 @@
         {
           "n": "4′",
           "refId": "EMRG-WOH-IV:4p",
-          "translit": "[IŠ-T]U {GIŠ}MAR.GÍD.DA x[...]",
-          "text": "[IŠ-T]U {GIŠ}MAR.GÍD.DA x[...]",
+          "translit": "[... IŠ-T]U {GIŠ}MAR.GÍD.DA x[...]",
+          "text": "[... IŠ-T]U {GIŠ}MAR.GÍD.DA x[...]",
           "cuneiform": "▒𒅖𒌅𒄑𒈥𒁍𒁕▒▒",
           "i18n": {
-            "en": "[from] the wagon … […]"
+            "en": "[…] [from] the wagon … […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -780,7 +787,7 @@
             255
           ],
           "restorations": [
-            "IŠ-T"
+            "... IŠ-T"
           ],
           "logograms": [
             {
@@ -796,11 +803,11 @@
         {
           "n": "5′",
           "refId": "EMRG-WOH-IV:5p",
-          "translit": "[-n]a-aš-ḫa-an-da ⸢na⸣-aš-t[a]",
-          "text": "[-n]a-aš-ḫa-an-da ⸢na⸣-aš-t[a]",
+          "translit": "[... -n]a-aš-ḫa-an-da ⸢na⸣-aš-t[a ...]",
+          "text": "[... -n]a-aš-ḫa-an-da ⸢na⸣-aš-t[a ...]",
           "cuneiform": "▒𒈾𒀸𒄩𒀭𒁕𒈾𒀸𒋫▒",
           "i18n": {
-            "en": "[…] … and then"
+            "en": "[…] … and then […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -828,8 +835,8 @@
             257
           ],
           "restorations": [
-            "-n",
-            "a"
+            "... -n",
+            "a ..."
           ],
           "ruling_after": "single"
         }
@@ -844,8 +851,8 @@
         {
           "n": "6′",
           "refId": "EMRG-WOH-IV:6p",
-          "translit": "[… … … IT]U ⸢6⸣{KAM} pa-it {GIŠ}MAR.GÍD.D[A (space)] x x [",
-          "text": "[… … … IT]U ⸢6⸣{KAM} pa-it {GIŠ}MAR.GÍD.D[A (space)] x x [",
+          "translit": "[… … … IT]U ⸢6⸣{KAM} pa-it {GIŠ}MAR.GÍD.D[A (space) ...] x x [...]",
+          "text": "[… … … IT]U ⸢6⸣{KAM} pa-it {GIŠ}MAR.GÍD.D[A (space) ...] x x [...]",
           "cuneiform": "▒▒▒▒▒▒▒▒▒𒌗𒐋𒄰𒉺𒀉𒄑𒈥𒁍𒁕▒▒▒▒",
           "i18n": {
             "en": "[… … …] the sixth [month] went (by). The wagon […] … … […]"
@@ -879,7 +886,7 @@
           ],
           "restorations": [
             "… … … IT",
-            "A (space)"
+            "A (space) ..."
           ],
           "logograms": [
             {
@@ -898,8 +905,8 @@
         {
           "n": "7′",
           "refId": "EMRG-WOH-IV:7p",
-          "translit": "[...]x-kán {GIŠ}MAR.GÍD.DA-aš LÚ-na-[(space)]x x x[",
-          "text": "[...]x-kán {GIŠ}MAR.GÍD.DA-aš LÚ-na-[(space)]x x x[",
+          "translit": "[...]x-kán {GIŠ}MAR.GÍD.DA-aš LÚ-na-[... (space) ...]x x x[...]",
+          "text": "[...]x-kán {GIŠ}MAR.GÍD.DA-aš LÚ-na-[... (space) ...]x x x[...]",
           "cuneiform": "▒▒𒃷𒄑𒈥𒁍𒁕𒀸𒇽𒈾▒▒▒",
           "i18n": {
             "en": "[…] … the wagon LÚ-na-[…] … … … […]"
@@ -946,11 +953,11 @@
         {
           "n": "8′",
           "refId": "EMRG-WOH-IV:8p",
-          "translit": "[{G]IŠ}MAR.GÍD.DA ⸢EGIR⸣-pa {URU}x[(space)]x-u-i-ia x x[",
-          "text": "[{G]IŠ}MAR.GÍD.DA ⸢EGIR⸣-pa {URU}x[(space)]x-u-i-ia x x[",
+          "translit": "[... {G]IŠ}MAR.GÍD.DA ⸢EGIR⸣-pa {URU}x[... (space) ...]x-u-i-ia x x[...]",
+          "text": "[... {G]IŠ}MAR.GÍD.DA ⸢EGIR⸣-pa {URU}x[... (space) ...]x-u-i-ia x x[...]",
           "cuneiform": "▒𒄑𒈥𒁍𒁕𒂕𒉺𒌷▒▒𒌋𒄿𒅀▒▒",
           "i18n": {
-            "en": "the wagon back … […] … … … […]"
+            "en": "[…] the wagon back … […] … … … […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -978,7 +985,7 @@
             261
           ],
           "restorations": [
-            "{G"
+            "... {G"
           ],
           "logograms": [
             {
@@ -1051,8 +1058,8 @@
         {
           "n": "10′",
           "refId": "EMRG-WOH-IV:10p",
-          "translit": "[-š]i(?)-x-ia-a-et {d}A.A-aš ḫa-at-ta-an-na-aš ⸢EN-aš(?)⸣ x x[...]",
-          "text": "[-š]i(?)-x-ia-a-et {d}A.A-aš ḫa-at-ta-an-na-aš ⸢EN-aš(?)⸣ x x[...]",
+          "translit": "[... -š]i(?)-x-ia-a-et {d}A.A-aš ḫa-at-ta-an-na-aš ⸢EN-aš(?)⸣ x x[...]",
+          "text": "[... -š]i(?)-x-ia-a-et {d}A.A-aš ḫa-at-ta-an-na-aš ⸢EN-aš(?)⸣ x x[...]",
           "cuneiform": "▒𒅆▒𒅀𒀀𒀉𒀭𒀀𒀀𒀸𒄩𒀜𒋫𒀭𒈾𒀸𒂗𒀸▒▒▒",
           "i18n": {
             "en": "[…] (he) …. Ea, lord(?) of wisdom, … … […]"
@@ -1088,7 +1095,7 @@
             264
           ],
           "restorations": [
-            "-š"
+            "... -š"
           ],
           "logograms": [
             {
@@ -1250,11 +1257,11 @@
         {
           "n": "14′",
           "refId": "EMRG-WOH-IV:14p",
-          "translit": "[I]TU 4{KAM} ITU 5{KAM} ITU 6{KAM} pa-it ITU 7{K[AM}]",
-          "text": "[I]TU 4{KAM} ITU 5{KAM} ITU 6{KAM} pa-it ITU 7{K[AM}]",
+          "translit": "[I]TU 4{KAM} ITU 5{KAM} ITU 6{KAM} pa-it ITU 7{K[AM} ...]",
+          "text": "[I]TU 4{KAM} ITU 5{KAM} ITU 6{KAM} pa-it ITU 7{K[AM} ...]",
           "cuneiform": "𒌗𒐼𒄰𒌗𒐊𒄰𒌗𒐋𒄰𒉺𒀉𒌗𒐌𒄰▒",
           "i18n": {
-            "en": "The fourth [month], the fifth month, the sixth month went (by). The seventh month,"
+            "en": "The fourth [month], the fifth month, the sixth month went (by). The seventh month […],"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1285,7 +1292,7 @@
           ],
           "restorations": [
             "I",
-            "AM}"
+            "AM} ..."
           ],
           "logograms": [
             {
@@ -1309,8 +1316,8 @@
         {
           "n": "15′",
           "refId": "EMRG-WOH-IV:15p",
-          "translit": "[I]TU 8{KAM} ⸢ITU 9⸣{KAM} pa-it nu ITU 10{KAM}-aš ti-[ia-at] [...]",
-          "text": "[I]TU 8{KAM} ⸢ITU 9⸣{KAM} pa-it nu ITU 10{KAM}-aš ti-[ia-at] [...]",
+          "translit": "[I]TU 8{KAM} ⸢ITU 9⸣{KAM} pa-it nu ITU 10{KAM}-aš ti-[ia-at ...] [...]",
+          "text": "[I]TU 8{KAM} ⸢ITU 9⸣{KAM} pa-it nu ITU 10{KAM}-aš ti-[ia-at ...] [...]",
           "cuneiform": "𒌗𒐍𒄰𒌗𒑆𒄰𒉺𒀉𒉡𒌗𒌋𒄰𒀸𒋾𒅀𒀜▒▒▒",
           "i18n": {
             "en": "the eighth [month], the ninth month went (by), and the tenth month [arrived]. […]"
@@ -1346,7 +1353,7 @@
           ],
           "restorations": [
             "I",
-            "ia-at"
+            "ia-at ..."
           ],
           "logograms": [
             {
@@ -1421,11 +1428,11 @@
         {
           "n": "17′",
           "refId": "EMRG-WOH-IV:17p",
-          "translit": "ma-a-an-za KI-aš ú-i-ú-i-iš-ke-et n[u(?)(-)]",
-          "text": "ma-a-an-za KI-aš ú-i-ú-i-iš-ke-et n[u(?)(-)]",
+          "translit": "ma-a-an-za KI-aš ú-i-ú-i-iš-ke-et n[u(?)(-) ...]",
+          "text": "ma-a-an-za KI-aš ú-i-ú-i-iš-ke-et n[u(?)(-) ...]",
           "cuneiform": "𒈠𒀀𒀭𒍝𒆠𒀸𒌑𒄿𒌑𒄿𒅖𒆠𒀉𒉡▒",
           "i18n": {
-            "en": "When the earth kept crying out, [and(?)]"
+            "en": "When the earth kept crying out, [and(?)] […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1456,7 +1463,7 @@
             274
           ],
           "restorations": [
-            "u(?)(-)"
+            "u(?)(-) ..."
           ],
           "logograms": [
             {
@@ -1468,11 +1475,11 @@
         {
           "n": "18′",
           "refId": "EMRG-WOH-IV:18p",
-          "translit": "DUMU{MEŠ}-uš ḫa-aš-⸢ta⸣ {LÚ}ṬE₄-MU pa-it nu-u[š(-)(?)]",
-          "text": "DUMU{MEŠ}-uš ḫa-aš-⸢ta⸣ {LÚ}ṬE₄-MU pa-it nu-u[š(-)(?)]",
+          "translit": "DUMU{MEŠ}-uš ḫa-aš-⸢ta⸣ {LÚ}ṬE₄-MU pa-it nu-u[š(-)(?) ...]",
+          "text": "DUMU{MEŠ}-uš ḫa-aš-⸢ta⸣ {LÚ}ṬE₄-MU pa-it nu-u[š(-)(?) ...]",
           "cuneiform": "𒌉𒈨𒌍𒍑𒄩𒀸𒋫𒇽𒋼𒈬𒉺𒀉𒉡𒍑▒",
           "i18n": {
-            "en": "(it) bore the children. The messenger went, and [them(?)]"
+            "en": "(it) bore the children. The messenger went, and [them(?)] […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1505,7 +1512,7 @@
             276
           ],
           "restorations": [
-            "š(-)(?)"
+            "š(-)(?) ..."
           ],
           "logograms": [
             {
@@ -1596,11 +1603,11 @@
         {
           "n": "20′",
           "refId": "EMRG-WOH-IV:20p",
-          "translit": "ša-ne-ez-zi ⸢ut⸣-tar ⸢na-a-an-na⸣-i[t(?)]",
-          "text": "ša-ne-ez-zi ⸢ut⸣-tar ⸢na-a-an-na⸣-i[t(?)]",
+          "translit": "ša-ne-ez-zi ⸢ut⸣-tar ⸢na-a-an-na⸣-i[t(?) ...]",
+          "text": "ša-ne-ez-zi ⸢ut⸣-tar ⸢na-a-an-na⸣-i[t(?) ...]",
           "cuneiform": "𒊭𒉈𒄑𒍣𒌓𒋻𒈾𒀀𒀭𒈾𒀉▒",
           "i18n": {
-            "en": "a pleasant word nannai[t](?)"
+            "en": "a pleasant word nannai[t](?) […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1628,7 +1635,7 @@
             277
           ],
           "restorations": [
-            "t(?)"
+            "t(?) ..."
           ]
         },
         {
@@ -1685,11 +1692,11 @@
         {
           "n": "22′",
           "refId": "EMRG-WOH-IV:22p",
-          "translit": "{d}A.A-aš ⸢INIM{ḪI⸣.A}-ar [iš-t]a-⸢ma⸣-aš-ta nu-uš-š[i]",
-          "text": "{d}A.A-aš ⸢INIM{ḪI⸣.A}-ar [iš-t]a-⸢ma⸣-aš-ta nu-uš-š[i]",
+          "translit": "{d}A.A-aš ⸢INIM{ḪI⸣.A}-ar [iš-t]a-⸢ma⸣-aš-ta nu-uš-š[i ...]",
+          "text": "{d}A.A-aš ⸢INIM{ḪI⸣.A}-ar [iš-t]a-⸢ma⸣-aš-ta nu-uš-š[i ...]",
           "cuneiform": "𒀭𒀀𒀀𒀸𒅗𒄭𒀀𒅈𒅖𒋫𒈠𒀸𒋫𒉡𒍑𒅆▒",
           "i18n": {
-            "en": "Ea [heard] the words, and to him"
+            "en": "Ea [heard] the words, and to him […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1721,7 +1728,7 @@
           ],
           "restorations": [
             "iš-t",
-            "i"
+            "i ..."
           ],
           "logograms": [
             {
@@ -1737,9 +1744,9 @@
         {
           "n": "23′",
           "refId": "EMRG-WOH-IV:23p",
-          "translit": "⸢KAxU(?)⸣-da kat-ta {LÚ}ṬE₄-[MU (_)]x ku-iš pa-it n[a-]",
-          "text": "⸢KAxU(?)⸣-da kat-ta {LÚ}ṬE₄-[MU (_)]x ku-iš pa-it n[a-]",
-          "cuneiform": "𒅗▒𒌋𒁕𒃰𒋫𒇽𒋼𒈬?°?▒𒂉𒅖𒉺𒀉𒈾▒",
+          "translit": "⸢KAxU(?)⸣-da kat-ta {LÚ}ṬE₄-[MU (_)]x ku-iš pa-it n[a- ...]",
+          "text": "⸢KAxU(?)⸣-da kat-ta {LÚ}ṬE₄-[MU (_)]x ku-iš pa-it n[a- ...]",
+          "cuneiform": "𒅗▒𒌋𒁕𒃰𒋫𒇽𒋼𒈬▒▒𒂉𒅖𒉺𒀉𒈾▒",
           "i18n": {
             "en": "mouth(?) down. The [messenger] [(…)] … who went, and […]"
           },
@@ -1773,7 +1780,7 @@
           ],
           "restorations": [
             "MU (_)",
-            "a-"
+            "a- ..."
           ],
           "logograms": [
             {
@@ -1796,11 +1803,11 @@
         {
           "n": "24′",
           "refId": "EMRG-WOH-IV:24p",
-          "translit": "LUGAL-uš NÍG.BA pí-i[a-na]-⸢a⸣-et TÚG-an-ši N[Í.TE-ŠU(?)]",
-          "text": "LUGAL-uš NÍG.BA pí-i[a-na]-⸢a⸣-et TÚG-an-ši N[Í.TE-ŠU(?)]",
+          "translit": "LUGAL-uš NÍG.BA pí-i[a-na]-⸢a⸣-et TÚG-an-ši N[Í.TE-ŠU(?) ...]",
+          "text": "LUGAL-uš NÍG.BA pí-i[a-na]-⸢a⸣-et TÚG-an-ši N[Í.TE-ŠU(?) ...]",
           "cuneiform": "𒈗𒍑𒃻𒁀𒁉𒅀𒈾𒀀𒀉𒌆𒀭𒅆𒅎𒋼𒋗▒",
           "i18n": {
-            "en": "The king [gave] gifts, a garment to him, [his body(?)]"
+            "en": "The king [gave] gifts, a garment to him, [his body(?)] […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1812,7 +1819,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "LUGAL-*uš* 'the king' (overlay entry `kingship-in-heaven-and-court-vocabulary-song-of-emergence`); the preserved lines do not say which king. NÍG.BA 'gift' (TLHdig 'Geschenk'; number unmarked, rendered 'gifts') *piyanaet* '[gave]' (TLHdig *piyanā(e)*- 'geben', or *piyanae*- 'belohnen', reward; 2nd or 3rd singular past). TÚG-*an*=*ši* 'a garment to him': TÚG is 'garment' (TLHdig 'Gewand'), as at ii 73 (overlay entry `coming-out-good-place-and-births-vocabulary-song-of-emergence`), and -*ši* is 'to him'. The edition restores the last word as NÍ.TE-ŠU 'his body' (TLHdig 'Körper').\n\n*Tablet.* Two signs in the middle of *piyanaet* are restored, so '[gave]'. Of NÍ.TE-ŠU only the first part of NÍ is preserved; the rest is restored with (?), so '[his body(?)]'.\n\n*For the Hittitologist.* 'gave gifts' or 'rewarded with gifts' for NÍG.BA *piyanae*-."
+            "official": "LUGAL-*uš* 'the king' (overlay entry `kingship-in-heaven-and-court-vocabulary-song-of-emergence`); the preserved lines do not say which king. NÍG.BA 'gift' (TLHdig 'Geschenk'; number unmarked, rendered 'gifts') *piyanaet* '[gave]' (TLHdig *piyanā(e)*- 'geben', or *piyanae*- 'belohnen', reward; 2nd or 3rd singular past). TÚG-*an*=*ši* 'a garment to him': TÚG is 'garment' (TLHdig 'Gewand'), as at ii 73 (overlay entry `coming-out-good-place-and-births-vocabulary-song-of-emergence`), and -*ši* is 'to him'. The edition restores the last word before the break as NÍ.TE-ŠU 'his body' (TLHdig 'Körper').\n\n*Tablet.* Two signs in the middle of *piyanaet* are restored, so '[gave]'. Of NÍ.TE-ŠU only the first part of NÍ is preserved; the rest is restored with (?), so '[his body(?)]'.\n\n*For the Hittitologist.* 'gave gifts' or 'rewarded with gifts' for NÍG.BA *piyanae*-."
           },
           "textual_note": "LUGAL-uš: 'the king' (TLHdig mrp1 'König'). NÍG.BA: 'gift(s)' (TLHdig 'Geschenk'). pí-i[a-na]-⸢a⸣-et: piyanaet (TLHdig mrp1 'geben', mrp2 'belohnen'), middle signs restored, so '[gave]'. TÚG-an-ši: 'a garment to him' (TLHdig mrp2 'Gewand' + -šši). N[Í.TE-ŠU(?)]: 'his body' (TLHdig 'Körper'), restored with (?), so '[his body(?)]'.",
           "witness_primary": "A iv 24′ (joined line: KUB 33.120 + KBo 52.10; KUB 33.120 own line Rs. IV 15′)",
@@ -1832,7 +1839,7 @@
           ],
           "restorations": [
             "a-na",
-            "Í.TE-ŠU(?)"
+            "Í.TE-ŠU(?) ..."
           ],
           "logograms": [
             {
@@ -1860,11 +1867,11 @@
         {
           "n": "25′",
           "refId": "EMRG-WOH-IV:25p",
-          "translit": "{TÚG}GÚ.È.A-aš-ši-ká[n {U]ZU}GABA-iš-ši a[n-da]",
-          "text": "{TÚG}GÚ.È.A-aš-ši-ká[n {U]ZU}GABA-iš-ši a[n-da]",
+          "translit": "{TÚG}GÚ.È.A-aš-ši-ká[n {U]ZU}GABA-iš-ši a[n-da ...]",
+          "text": "{TÚG}GÚ.È.A-aš-ši-ká[n {U]ZU}GABA-iš-ši a[n-da ...]",
           "cuneiform": "𒌆𒄘𒌓𒁺𒀀𒀸𒅆𒃷𒍜𒂃𒅖𒅆𒀭𒁕▒",
           "i18n": {
-            "en": "a garment on his breast [in]"
+            "en": "a garment on his breast [in] […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1892,7 +1899,7 @@
           ],
           "restorations": [
             "n {U",
-            "n-da"
+            "n-da ..."
           ],
           "logograms": [
             {
@@ -1908,11 +1915,11 @@
         {
           "n": "26′",
           "refId": "EMRG-WOH-IV:26p",
-          "translit": "KÙ.BABBAR-aš I-PA-AN-TU A-N[A {LÚ}Ṭ]E₄-MI iš-tar-ni-i[š-mi]",
-          "text": "KÙ.BABBAR-aš I-PA-AN-TU A-N[A {LÚ}Ṭ]E₄-MI iš-tar-ni-i[š-mi]",
+          "translit": "KÙ.BABBAR-aš I-PA-AN-TU A-N[A {LÚ}Ṭ]E₄-MI iš-tar-ni-i[š-mi ...]",
+          "text": "KÙ.BABBAR-aš I-PA-AN-TU A-N[A {LÚ}Ṭ]E₄-MI iš-tar-ni-i[š-mi ...]",
           "cuneiform": "𒆬𒌓𒀸𒄿𒉺𒀭𒌅𒀀𒈾𒇽𒋼𒈪𒅖𒋻𒉌𒅖𒈪▒",
           "i18n": {
-            "en": "an I-PA-AN-TU of silver to the [messenger] in [their] midst"
+            "en": "an I-PA-AN-TU of silver to the [messenger] in [their] midst […]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -1943,7 +1950,7 @@
           ],
           "restorations": [
             "A {LÚ}Ṭ",
-            "š-mi"
+            "š-mi ..."
           ],
           "logograms": [
             {
@@ -2508,8 +2515,8 @@
         {
           "n": "4′",
           "refId": "EMRG-WOH-B:L4p",
-          "translit": "[-š]i(?)-it",
-          "text": "[-š]i(?)-it",
+          "translit": "[... -š]i(?)-it",
+          "text": "[... -š]i(?)-it",
           "cuneiform": "▒𒅆𒀉",
           "i18n": {
             "en": "[…] …"
@@ -2536,7 +2543,7 @@
             295
           ],
           "restorations": [
-            "-š"
+            "... -š"
           ],
           "flags": [
             "TLHdig gap note after this line: 'Zeilen 5-8 enthalten, soweit erhalten, keine Zeichen.'."
@@ -2546,11 +2553,11 @@
         {
           "n": "9′",
           "refId": "EMRG-WOH-B:L9p",
-          "translit": "[U]L(?)",
-          "text": "[U]L(?)",
+          "translit": "[... U]L(?)",
+          "text": "[... U]L(?)",
           "cuneiform": "▒𒌌",
           "i18n": {
-            "en": "[not(?)]"
+            "en": "[…] [not(?)]"
           },
           "glossaryRefs": [
             "restoration-notation-single-witness-song-of-emergence",
@@ -2559,7 +2566,7 @@
           ],
           "commentary": "",
           "notes": {
-            "official": "UL 'not' (Akkadogram, TLHdig 'nicht'), partly restored and marked (?). TLHdig notes after this line that the rest of the left column is broken away.\n\n*Tablet.* The first part of the sign UL is restored and the sign is marked (?). UL is a word of one sign, so '[not(?)]' is bracketed; as at iv 3′, 4′ and 8′, the break that opens before a word whose first sign is restored adds no separate '[…]' (overlay entry `restoration-notation-single-witness-song-of-emergence`).\n\n*For the Hittitologist.* Where B's left-column remnants belong (TLHdig: not placeable)."
+            "official": "UL 'not' (Akkadogram, TLHdig 'nicht'), partly restored and marked (?). TLHdig notes after this line that the rest of the left column is broken away.\n\n*Tablet.* The first part of the sign UL is restored and the sign is marked (?). UL is a word of one sign, so '[not(?)]' is bracketed; as at iv 3′, 4′ and 8′, the text lost before it is shown by its own '[…]' (overlay entry `restoration-notation-single-witness-song-of-emergence`).\n\n*For the Hittitologist.* Where B's left-column remnants belong (TLHdig: not placeable)."
           },
           "textual_note": "[U]L(?): UL 'not' (TLHdig mrp 'nicht' NEG), partly restored with (?), so '[not(?)]'. TLHdig clause id 296; gap note 'Der Rest der li. Kol. ist weggebrochen.'",
           "witness_primary": "KUB 36.1 (B) l. col. 9′",
@@ -2574,7 +2581,7 @@
             296
           ],
           "restorations": [
-            "U"
+            "... U"
           ],
           "logograms": [
             {
