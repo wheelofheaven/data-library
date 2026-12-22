@@ -1,0 +1,181 @@
+{
+  "reviewer": "claude-opus-5-5 acting as woh-reviewer (reviewer B)",
+  "reviewedAt": "2026-12-22",
+  "verdicts": {
+    "approve": 153,
+    "revise": 10,
+    "flag-for-human": 2
+  },
+  "verdictLines": {
+    "revise": [
+      "SILV-WOH-2.4A:2p",
+      "SILV-WOH-2.4A:9p",
+      "SILV-WOH-2.4A:10p",
+      "SILV-WOH-2.4A:14p",
+      "SILV-WOH-2.5A:8p",
+      "SILV-WOH-2.5A:17p",
+      "SILV-WOH-1.1A:8",
+      "SILV-WOH-1.2A.II:8p",
+      "SILV-WOH-1.2B.II:11p",
+      "SILV-WOH-1.2B.II:8p"
+    ],
+    "flag-for-human": [
+      "SILV-WOH-2.5A:13p",
+      "SILV-WOH-2.5A:16p"
+    ],
+    "approve": "all other 153 lines of chapters 1 (105) and 2 (60)"
+  },
+  "proposals": [
+    {
+      "refId": "SILV-WOH-2.4A:2p",
+      "field": "i18n.en",
+      "current": "[…] the orphan child, Silver, with a [staff] […]",
+      "proposed": "[…] Silver, with a [staff], the orphan child […]",
+      "reason": "wannummiyan DUMU-an is ACC (object), KÙ.BABBAR-anza NOM/ERG (doer). With commas on both sides, 'the orphan child, Silver,' reads as apposition: the orphan child IS Silver. That is the wrong grammar, and a reader who knows the taunt of 6′ will take it as meant. Subject before object is the English order the line rule asks for. The verb stays lost at the end. The note already says who does what and can stay.",
+      "severity": "must"
+    },
+    {
+      "refId": "SILV-WOH-2.4A:9p",
+      "field": "i18n.en",
+      "current": "began to speak: “In front of the gate [the children] [with whom] […]",
+      "proposed": "began to speak: “In front of the gate [the children] [whom] […]",
+      "reason": "'with' renders kattan, which copy A preserves at the start of 10′ (kat-ta-an). Only DUMU{MEŠ} kuedaš comes from copy B 8′. Putting 'with' inside the copy-B bracket marks a word of A as a fill from B. Move 'with' to 10′, unbracketed: 'the children whom I kept playing with'.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.4A:9p",
+      "field": "notes.official",
+      "current": "Silver tells his mother what happened. 'The children' and 'with whom' are preserved in copy B (KBo 22.82).",
+      "proposed": "Silver tells his mother what happened. 'The children' and 'whom' are preserved in copy B (KBo 22.82).",
+      "reason": "Follows the change to the English: 'with' is copy A's kattan in 10′.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.4A:10p",
+      "field": "i18n.en",
+      "current": "I kept playing, and they [*teriškanzi*] me.",
+      "proposed": "I kept playing with, and they [*teriškanzi*] me.",
+      "reason": "kat-ta-an is preserved in this line, so its English belongs here (see 9′). 'whom … I kept playing with' is ordinary English.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.4A:14p",
+      "field": "i18n.en",
+      "current": "do you keep striking? And [us] […]",
+      "proposed": "do you keep [striking]? And [us] […]",
+      "reason": "[GUL-aḫ-ḫi-i]š-⸢ke⸣-ši: the signs GUL, aḫ and ḫi, which carry the verb's stem, are wholly restored. Only -ške-ši ('do you keep -ing') is preserved. The restoration is not even a copy of 5′, which has kuwaške-. Elsewhere the book brackets words whose stem signs are restored ([ut]-tar 'his word', [ud-da]-a-ar 'the words', [ták-na-aš-š]a). This line should do the same.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.4A:14p",
+      "field": "notes.official",
+      "current": "Copy C (KBo 26.146) also has 'and us'.",
+      "proposed": "'Striking' is restored by the edition; only the ending of the verb is preserved. Copy C (KBo 26.146) also has 'and us'.",
+      "reason": "Lines with copy-based or edition restorations of a key word need a reader note.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.5A:13p",
+      "field": "i18n.en",
+      "current": "[…] Do not strike us! But we",
+      "proposed": "“[…] Do not strike us! But we",
+      "reason": "The beginning of the speech can be placed. 12′ (with copy B 6′ dāer) ends 'began to speak to Silver', and clause 15, the first clause of the speech, fills the break at the start of 13′. The quotative -wa stands on lē. By the book's own rule ('no marks only where neither beginning nor end can be placed') the quote opens here. The ending is placed too: see 17′. (The strike/kill choice in this line is founder item F2, listed separately.)",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.5A:13p",
+      "field": "notes.official",
+      "current": "The Sun-god and the Moon-god speak. The beginning of their speech is lost and its end is not preserved, so no quotation marks are set. 'Strike' may also mean 'kill'.",
+      "proposed": "The Sun-god and the Moon-god speak to Silver; the first words of their speech are lost. 'Strike' may also mean 'kill'.",
+      "reason": "Follows the quotation marks.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.5A:17p",
+      "field": "i18n.en",
+      "current": "[…] [dark] [with the body(?)] you keep assigning.",
+      "proposed": "[…] [dark] [with the body(?)] you keep assigning.”",
+      "reason": "maniyaḫḫiškeši ends clause 21. The next clause (22, B 11′ / A 18′) is narrative: 'the soul in [him] …', with no -wa. So the speech ends here, and the closing mark can be set.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.5A:17p",
+      "field": "notes.official",
+      "current": "'Dark' and 'with the body(?)' are preserved only in copy B (KUB 33.91).",
+      "proposed": "'Dark' and 'with the body(?)' are preserved only in copy B (KUB 33.91). The verb rendered 'assign' can also mean 'govern'. The two gods may be saying that if they are struck down, the land will be dark.",
+      "reason": "As it stands, 16′–17′ give a general reader no sense. maniyaḫḫ- with KUR 'land' as object is the 'administer, govern' use; 'assign' needs a recipient, and none is preserved. I keep 'assign' in the English for the cross-book rule (light-and-torch entry). The note gives the reader the likely point, which follows from the gods calling themselves the sources of light and the torches (14′–15′), and it stays hedged with 'may'.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-2.5A:8p",
+      "field": "notes.official",
+      "current": "Whether the gods 'see' or 'come' is not certain; both verbs have this form. 'The weight(?)' may be the object of 'seized' in the next line: someone takes dignity for himself.",
+      "proposed": "Whether the gods 'see' or 'come' is not certain; both verbs have this form. 'The weight(?)', in the sense of dignity or importance, may be the object of 'seized' in the next line: someone takes it for himself.",
+      "reason": "The English says 'weight' and the note suddenly says 'dignity'. Linking the two lets the reader see that one Hittite word (nakkiyatar) is meant.",
+      "severity": "could"
+    },
+    {
+      "refId": "SILV-WOH-1.1A:8",
+      "field": "notes.official",
+      "current": "Wise men tell the singer, or give the singer, something about an orphan, probably Silver, who grows up without his father; the verb is lost. 'Wise' is a doubtful sense of the word. KBo 52.262 has the same words.",
+      "proposed": "Wise men tell the singer, or give the singer, something about an orphan, probably Silver, who grows up without his father; the verb is lost. 'Wise' is a doubtful sense of the word. KBo 52.262 also has 'wise(?) men'.",
+      "reason": "KBo 52.262 line 6′ preserves only [ḫa-ad]-⸢da-an-te-eš LÚ⸣{M[EŠ}. It has nothing for wannummiya-. 'The same words' claims more than this witness shows.",
+      "severity": "should"
+    },
+    {
+      "refId": "SILV-WOH-1.2A.II:8p",
+      "field": "i18n.en",
+      "current": "fears, and to one, K[umarbi], […]” [the mother's words]",
+      "proposed": "fears, and one, K[umarbi], […]” [the mother's words]",
+      "reason": "naḫḫ- takes the one feared in the D/L, as the textual note of ii 4′ says, and ii 4′ renders 1-edani … DINGIR-LIM-ni 'one [god]' with no 'to'. In 8′ the same D/L after naḫi is most likely the same construction ('and one, Kumarbi, [he fears]'), and 'to one' points the reader elsewhere. The verb of clause 42 is lost, so 'to' cannot be ruled out. Hence 'could': the change makes the line consistent with 4′.",
+      "severity": "could"
+    },
+    {
+      "refId": "SILV-WOH-1.2B.II:11p",
+      "field": "i18n.en",
+      "current": "[…] for all [the lands] judgment […]",
+      "proposed": "[…] judgment for all [the lands] […]",
+      "reason": "The line rule asks for English order inside the line. 'for all the lands judgment' keeps Hittite order. Nothing crosses a boundary.",
+      "severity": "could"
+    },
+    {
+      "refId": "SILV-WOH-1.2B.II:8p",
+      "field": "i18n.en",
+      "current": "[…] [the city]: I tell it to you.",
+      "proposed": "[…] [the city] — I tell it to you.",
+      "reason": "The colon reads like the start of a new speech inside the speech. =an in uk=an=tta takes up 'the city', and a dash shows the resumption better.",
+      "severity": "could"
+    },
+    {
+      "refId": "line-tense-and-word-order-song-of-silver",
+      "field": "glossary",
+      "current": "The tense of each verb is kept. -šk- and durative forms are 'keep(s) …-ing'; supine + dai- 'began to', or '(began)' where the verb is lost. nu is 'and', also after a 'when' or 'if' clause, and is not rendered after a relative clause; -ma is 'but', or 'and' where it only links. lē with the present is 'must not'. The order inside a line is English; words do not cross a line boundary, except one bracketed word at 1 A ii 6′, which the note reports.",
+      "proposed": "The tense of each verb is kept. -šk- and durative forms are 'keep(s) …-ing'; supine + dai- 'began to', or '(began)' where the verb is lost. nu is 'and', also after a 'when' or 'if' clause, and is not rendered after a relative clause; -ma is 'but', or 'and' where it only links. lē with the present is a prohibition, 'Do not …!' ('Do not strike me!', 'Do not strike us!'). The order inside a line is English; words do not cross a line boundary, except one bracketed word at 1 A ii 6′, which the note reports.",
+      "reason": "The convention entry still says lē + present = 'must not', but the editor made 1 B ii 7′ and 2 piece 5 A 13′ 'Do not strike …!' (strike-kuen entry). The two entries contradict each other. 'Do not' is the right English: lē + present indicative is the ordinary Hittite prohibitive.",
+      "severity": "should"
+    },
+    {
+      "refId": "restoration-notation-song-of-silver",
+      "field": "glossary",
+      "current": "[word] = English that rests on signs the edition restores or that only another copy preserves (the note names the copy). […] = lost; … = an unread sign; [(…)] = a word may be lost. (?) outside a bracket = the restoration is doubtful, inside = the meaning is doubtful. ( ) = English supplied for idiom. A word whose last sign is wholly restored is bracketed. Where the transliteration has no space, the English has none ('[…]…-uš'). Fragments of words are printed as written, with hyphens. An empty bracket [ ] is not a loss. No pronoun is supplied as subject where a clause begins in a break.",
+      "proposed": "[word] = English that rests on signs the edition restores or that only another copy preserves (the note names the copy). […] = lost; … = an unread sign; [(…)] = a word may be lost. (?) outside a bracket = the restoration is doubtful, inside = the meaning is doubtful. ( ) = English supplied for idiom. A word is bracketed when its last sign or the signs carrying its stem are wholly restored; a sign that is only partly broken ([n]a, [l]e, [UR]U) does not bracket the word. Where the transliteration has no space, the English has none ('[…]…-uš'). Fragments of words are printed as written, with hyphens. An empty bracket [ ] is not a loss. No pronoun is supplied as subject where a clause begins in a break.",
+      "reason": "The book does not apply one rule. Chapter 1 brackets words on partly broken first signs: [n]a-aš '[And] he' (1 B ii 10′), [n]u-mu '[And]' (1 A 8), [N]U.GÁL '[not present]' (1 A 9), [i]š-ḫa-mi- '[I sing]' (1 A 7), [UR]U/[U]RU '[the city]' (B ii 8′–9′), [a]ršanzi '[flow]' (A i 11′), [ú]-e-ḫe-eš- '[keeps turning]' (A ii 12′), [EG]IR-pa '[back]' (B ii 5′). Chapter 2 does not ([n]a-aš 'And he' 4 A 7′, [l]e-e 'Do not' 5 A 13′), and leaves 'striking' unbracketed in 4 A 14′, where the whole stem is restored. Proposed: one written rule, then a mechanical pass by the editor. If the founder prefers to keep the current practice, at least 4 A 14′ needs the bracket.",
+      "severity": "could"
+    }
+  ],
+  "founder": [
+    {
+      "item": "F1 orphan / fatherless",
+      "view": "Agree with the editor: 'orphan' throughout, with 'fatherless' in the note. TLHdig glosses 'verwaist'. From memory, wannummiya- is also used of bereft persons more widely ('bereft, orphaned'), so 'orphan' is the plain gloss and 'fatherless' would be an interpretation tailored to Silver. The taunt in 4 A 6′ ('you too are an orphan child like us') needs one word for Silver and the children."
+    },
+    {
+      "item": "F2 strike / kill",
+      "view": "Split, not one word. Keep 'strike' in piece 4: the iterative kuwašk- is paired with GUL-aḫḫ- 'strike' when Silver repeats the question, and it describes children. Keep 'strike' in 1 B ii 7′ too, where the mother has just seen the staff taken. But use 'kill' in piece 5 A 13′ and 16′. kuen- with =kan is in the first place 'kill' (from memory, the usual dictionary sense). The text itself shows it: the gods plead that they are the sources of light and the torches, and the result in 16′–17′ is a dark land, which follows from their removal, not from a blow. The note can say that the same verb stands in piece 4. Proposed English: 5 A 13′ '[…] Do not kill us! But we', 5 A 16′ '[…] you kill, and you come; the land'.",
+      "recommendation": "option 2 restricted to piece 5"
+    },
+    {
+      "item": "F3 fetter / sole",
+      "view": "Agree: 'fetter(?)'. One argument to add to the entry: the determinative is GIŠ (wood). A shoe sole would be leather (KUŠ), so 'Schuhsohle' fits the determinative badly, while a wooden foot-fetter or stocks fits it and fits 'put … into it' (5 A 3′–4′, dai-). The (?) stays, and the other books stay unchanged until the Hittitologist has seen it."
+    }
+  ]
+}
