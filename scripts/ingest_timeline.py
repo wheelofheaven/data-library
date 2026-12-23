@@ -13,7 +13,7 @@ from the existing woh-fan-* timeline translations later.
 
 Gradient casting (audiobook-first):
   - section headings (## / ###)          -> kind=title,     speaker=Narrator
-  - paired {% scripture %}English{% end %} -> kind=scripture, speaker=Scripture
+  - paired {% <scripture …> %}English{% </scripture> %} -> kind=scripture, speaker=Scripture
   - everything else                        -> kind=body,      speaker=Narrator
 
 Known gap (surfaced, not silently resolved): self-closing
@@ -71,25 +71,25 @@ CHAP_N = {slug: i + 1 for i, slug in enumerate(ORDER)}
 #     later be split into its own Scripture-voiced paragraph. ---
 S_OPEN, S_CLOSE = "\x00SCRIP\x00", "\x00/SCRIP\x00"
 
-# paired {% scripture(...) %}English{% end %}  -> keep English, wrapped
+# paired {% <scripture …> %}English{% </scripture> %}  -> keep English, wrapped
 RE_SCRIPTURE_PAIRED = re.compile(
-    r"\{%\s*scripture\([^%]*?%\}(.*?)\{%\s*end\s*%\}", re.DOTALL)
-# self-closing {{ scripture(...) }} -> drop (record ref)
-RE_SCRIPTURE_SELF = re.compile(r"\{\{\s*scripture\((?P<args>[^}]*?)\}\}")
-# paired {% footnote(...) %}...{% end %} -> drop entirely (not spoken)
+    r"\{%\s*<scripture\s[^%]*?%\}(.*?)\{%\s*</scripture>\s*%\}", re.DOTALL)
+# self-closing {{ <scripture … /> }} -> drop (record ref)
+RE_SCRIPTURE_SELF = re.compile(r"\{\{\s*<scripture\s(?P<args>.*?)/>\s*\}\}", re.DOTALL)
+# paired {% <footnote …> %}...{% </footnote> %} -> drop entirely (not spoken)
 RE_FOOTNOTE_PAIRED = re.compile(
-    r"\{%\s*footnote\([^%]*?%\}.*?\{%\s*end\s*%\}", re.DOTALL)
-# paired keep-label shortcodes {% wiki|libref(...) %}LABEL{% end %} -> LABEL
+    r"\{%\s*<footnote\s[^%]*?%\}.*?\{%\s*</footnote>\s*%\}", re.DOTALL)
+# paired keep-label components {% <wiki|libref …> %}LABEL{% </…> %} -> LABEL
 RE_KEEP_LABEL = re.compile(
-    r"\{%\s*(?:wiki|libref)\([^%]*?%\}(.*?)\{%\s*end\s*%\}", re.DOTALL)
-# inline drops {{ cite|figure|footnote(...) }}
-RE_INLINE_DROP = re.compile(r"\{\{\s*(?:cite|figure|footnote)\([^}]*?\}\}")
-# any stray shortcode leftover (opening/closing/self)
+    r"\{%\s*<(wiki|libref)\s[^%]*?%\}(.*?)\{%\s*</\1>\s*%\}", re.DOTALL)
+# inline drops {{ <cite|figure|footnote … /> }}
+RE_INLINE_DROP = re.compile(r"\{\{\s*<(?:cite|figure|footnote)\s.*?/>\s*\}\}", re.DOTALL)
+# any stray component tag left over (opening/closing/self)
 RE_STRAY = re.compile(r"\{[%{].*?[%}]\}")
 # Hebrew-script runs incl. combining points and maqaf; keep the (*translit*)
 RE_HEBREW = re.compile(r"[֐-׿יִ-ﭏ]+")
 
-RE_ARG = lambda name: re.compile(rf"{name}\s*=\s*[\"']?([^,\"')]+)")
+RE_ARG = lambda name: re.compile(rf"\b{name}\s*=\s*[\"{{]([^\"}}]+)")
 
 
 def strip_frontmatter(text: str) -> tuple[dict, str]:
@@ -171,7 +171,7 @@ def resolve_verse(book: str | None, chapter: str | None, verse: str | None) -> s
 
 
 def clean(body: str, diag: dict) -> str:
-    """Resolve shortcodes + strip Hebrew/markdown. Preserves lines + headings."""
+    """Resolve components + strip Hebrew/markdown. Preserves lines + headings."""
     # paired scripture -> sentinel-wrapped English (spoken in Scripture voice)
     def _paired(m):
         diag["scripture_paired"] += 1
@@ -191,7 +191,7 @@ def clean(body: str, diag: dict) -> str:
     body = RE_SCRIPTURE_SELF.sub(_self, body)
 
     body = RE_FOOTNOTE_PAIRED.sub("", body)
-    body = RE_KEEP_LABEL.sub(r"\1", body)
+    body = RE_KEEP_LABEL.sub(r"\2", body)
     body = RE_INLINE_DROP.sub("", body)
     body = RE_STRAY.sub("", body)
 
