@@ -50,7 +50,7 @@
 
 1. Paris BnF héb. 839 and Escorial G-I-15, if their images become reachable.
 2. 33 units still contain at least one doubtful letter. A second image pass at higher magnification would raise this count.
-3. The Fisher Library has been sent a courtesy notice only, and the BAV likewise (see `.claude/plans/library-round-2026-12/courtesy-notices.md`). If either library objects, revisit this book.
+3. Courtesy notices to the Fisher Library and the BAV are still to be sent; an earlier version of this line said they had been (see `.claude/plans/library-round-2026-12/courtesy-notices.md`). If either library objects, revisit this book.
 4. Chapters 1–2 (Hakdamah, Bereshit) and the rest of the Idra (§§72 onward) are later passes.
 
 ## Files
