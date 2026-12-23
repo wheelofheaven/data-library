@@ -126,6 +126,16 @@ SOURCE_LICENSES = [
      "credit": "Gospel of Thomas, Sahidic Coptic text of Nag Hammadi Codex II,2, ed. Paul C. Dilley, "
                "in the Coptic Scriptorium corpus (thomas-gospel). Licensed under CC BY 4.0 "
                "(https://creativecommons.org/licenses/by/4.0/). Source: https://copticscriptorium.org/"},
+    # Elkunirsha and Ashertu (CTH 342): same source, its own composition number in the credit.
+    {"match": ("TLHdig", "CC BY 4.0", "CTH 342"), "spdx": "cc-by-4.0",
+     "kaggle": "Attribution 4.0 International (CC BY 4.0)",
+     "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/",
+     "terms": "this attribution",
+     "credit": "Transliteration and cuneiform reading aid from TLHdig Beta 0.4: G. Müller, D. Prechel, "
+               "E. Rieken, D. Schwemer (2026), Thesaurus Linguarum Hethaeorum digitalis, Zenodo, "
+               "doi:10.5281/zenodo.24373727, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); "
+               "text from E. Rieken et al., Mythen der Hethiter (hethiter.net, CTH 342.1.1–342.2.5). "
+               "Changes made: markup converted to the house notation."},
     # Song of Silver (CTH 364): same source, its own composition number in the credit.
     {"match": ("TLHdig", "CC BY 4.0", "CTH 364"), "spdx": "cc-by-4.0",
      "kaggle": "Attribution 4.0 International (CC BY 4.0)",

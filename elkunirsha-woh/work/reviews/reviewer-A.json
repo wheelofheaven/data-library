@@ -1,0 +1,182 @@
+{
+  "reviewer": "A (claude-opus-5-5 acting as woh-reviewer)",
+  "verdicts": {
+    "approve": 196,
+    "revise": 5,
+    "flag-for-human": 0
+  },
+  "revise_lines": [
+    "ELKU-WOH-1.1-1B.I:4p",
+    "ELKU-WOH-1.1-2A.II:1p",
+    "ELKU-WOH-1.1-2A.II:14p",
+    "ELKU-WOH-2.J:18",
+    "ELKU-WOH-2.J:23"
+  ],
+  "note": "Lines with only 'could' proposals are counted as approve. Every line was read against the transliteration, the gloss file and its duplicates before the editor reports were opened; the reports changed no verdict.",
+  "proposals": [
+    {
+      "refId": "ELKU-WOH-1.1-1B.I:4p",
+      "field": "i18n.en",
+      "current": "[…] I press [down]",
+      "proposed": "[…] [with mine(?)] I press [down]",
+      "reason": "Copy fill incomplete. Clause 23 of copy A runs nu-wa-ták-kán am-mi-ta-az (A i 13′) / [... k]at-ta ta-ma-aš-mi (A i 14′). B i 3′ ends with nu-wa-ták-kán, so A's am-mi-ta-az falls in B i 4′'s break and is preserved on A: by the copy-fill rule it is given in [ ]. It is best read as a spelling of am-mé-e-da-za 'with mine' (uk ABL), the form of the very next clause (A i 14′, rendered '[but with mine]' in B i 5′); the two threats then stand parallel ('with mine I press down … but with mine I stab you'). The (?) sits inside the bracket because the words stand on copy A and the doubt is about the sense (TLHdig has only the personal name Ammiti).",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-1.1-1B.I:4p",
+      "field": "notes.official",
+      "current": "Copy A (i 14′) has 'down' before the verb. What one presses with is lost in both copies; in the first lines of the column it is 'the word'.",
+      "proposed": "Copy A (i 13′–14′) has two of these words: a word that probably means 'with mine', and 'down' before the verb. In the first lines of the column the threat is made 'with the word'.",
+      "reason": "The current note says that what one presses with is lost in both copies; copy A in fact preserves am-mi-ta-az in this clause. The new note goes with the fill above.",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-1.1-1B.I:4p",
+      "field": "textual_note",
+      "current": "A i 14′: [... k]at-ta ta-ma-aš-mi am-mé-e-da-za-ma-wa-ta (clauses 23–24). [t]a-ma-aš-mi: damašš- 'drücken' 1SG.PRS, first sign partly broken (not bracketed). katta 'down' from A.",
+      "proposed": "A i 14′: [... k]at-ta ta-ma-aš-mi am-mé-e-da-za-ma-wa-ta (clauses 23–24). [t]a-ma-aš-mi: damašš- 'drücken' 1SG.PRS, first sign partly broken (not bracketed). katta 'down' from A. Reviewer A: A i 13′ am-mi-ta-az (clause 23, after nu-wa-ták-kán, which ends B i 3′) falls in B's break before [t]a-ma-aš-mi; given as '[with mine(?)]', read as a variant spelling of am-mé-e-da-za (uk ABL, A i 14′). TLHdig analyses it only as the personal name Ammiti.",
+      "reason": "Records the philology of the fill.",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-1.1-2A.II:1p",
+      "field": "notes.official",
+      "current": "Piece 1.2 (copy A, KUB 12.61). The edition places it after piece 1.1; the order is a reconstruction.",
+      "proposed": "Piece 1.2 (copy A, KUB 12.61). The edition places it after piece 1.1; the order is a reconstruction. A second, better kept copy of this scene (KUB 36.37 with KUB 31.118) is not in the open data, so its words cannot fill the gaps here.",
+      "reason": "First-line note of the bird scene. source-hit-1.json 'missing' speaks of 1.2 B's 'unique clauses (about 21–51)', so 1.2 B also has clauses shared with 1.2 A, i.e. it is a copy of this scene (clauses 1–20). A reader of ii 1′–14′ should know that the many brackets here could be filled from a copy that exists but is not in the open data; at present this is said only at iii 1′.",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-1.1-2A.II:14p",
+      "field": "i18n.en",
+      "current": "[…] (began) [to speak](?) […]",
+      "proposed": "[…] [to speak](?) […]",
+      "reason": "'(began)' supplies a word that is lost in the break after the supine (dāiš is not preserved or restored in this line). Round brackets are for English supplied for idiom, not for lost words; the loss is already shown by the closing […]. Compare A i 20′, where dāiš is restored and correctly rendered '[began](?)'.",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-1.1-2A.II:14p",
+      "field": "notes.official",
+      "current": "",
+      "proposed": "Perhaps the formula 'began to speak'; the word 'began' would stand in the break. TLHdig's word aid reads the signs instead as 'keep telling him!'.",
+      "reason": "The line has a doubtful, mostly restored reading and an alternative analysis in TLHdig; by the brief such a line needs notes.official.",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-1.1-2A.III:1p",
+      "field": "notes.official",
+      "current": "Column iii follows a gap. Here the edition has a second copy, KUB 36.37 with KUB 31.118; about thirty lines of it are not in the open data, so they are missing from this translation.",
+      "proposed": "Column iii follows a gap. Here the edition has a second copy, KUB 36.37 with KUB 31.118; a passage of it, about thirty clauses of the edition (21–51), is not in the open data and so is missing from this translation.",
+      "reason": "source-hit-1.json counts the missing passage in clauses (about 21–51), not lines; 'about thirty lines' is not documented. The same wording would suit the lacuna text before this segment.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-1.XA:5p",
+      "field": "textual_note",
+      "current": "[{É}k]a-ri-mi: no TLHdig analysis; {É} marks buildings; first sign partly broken; italics. ŠÀ É: 'in the house' (ŠÀ 'in', É 'Haus').",
+      "proposed": "[{É}k]a-ri-mi: no TLHdig analysis; {É} marks buildings; first sign partly broken; italics. ŠÀ É: 'in the house' (ŠÀ 'in', É 'Haus'). Reviewer A (from memory, for the Hittitologist): a noun {É}karimmi-/karimni- 'temple, shrine' is known in Hittite; if this is that word, the line speaks of a temple.",
+      "reason": "Gives the Hittitologist a lead; the English rightly keeps the word in italics, since TLHdig has no analysis.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.J:18",
+      "field": "notes.official",
+      "current": "The lid is placed beside the kneeling man.",
+      "proposed": "The lid is set at the knees of the lord of the offering, who has sat down.",
+      "reason": "The current note says 'beside the kneeling man', but the line says he 'sits down' (ešari) and that the lid is put 'at the knees' (genuwaš); nothing says he kneels.",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-2.J:23",
+      "field": "notes.official",
+      "current": "This is the Sun-goddess of the earth of line 21: the clause goes on with the 'if' of that line, and no other sun deity is named. Her name has no ending, so the line may say that she made someone angry or that someone made her angry.",
+      "proposed": "This is the Sun-goddess of the earth of line 21: the clause goes on with the 'if' of that line, and no other sun deity is named. Her name has no ending, so the line may say that she made someone angry or that someone made her angry. A different sun deity, such as the Sun-god of heaven, cannot be excluded.",
+      "reason": "F3. Reading the bare {d}U[TU] as an abbreviation of takna- {d}UTU after našma is the most natural reading, but in such paired conditions a second deity is also possible; the note should not imply certainty ('no other sun deity is named' is true of the preserved text only).",
+      "severity": "should"
+    },
+    {
+      "refId": "ELKU-WOH-2.J:28",
+      "field": "i18n.en",
+      "current": "out a[p(?)-] the wolf, the fox-bird(?), the snake, the scorpion you keep taking [out].",
+      "proposed": "out a[p(?)-] the wolf, the fox(?), the snake, the scorpion you keep taking [out].",
+      "reason": "KA₅.A without the bird determinative MUŠEN is the Sumerian word sign for the fox (from memory); a list of dangerous animals (wolf, snake, scorpion) also suits the fox. TLHdig's word aid offers both 'Fuchsvogel' and 'Fuchs'; 'fox-bird' is an odd word for a general reader. The overlay entry sleep-and-short-years-elkunirsha would follow.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.J:28",
+      "field": "notes.official",
+      "current": "The \"fox-bird\" is an unknown creature, perhaps a kind of owl or simply the fox.",
+      "proposed": "KA₅.A is the word sign for the fox; TLHdig's word aid also offers a 'fox-bird'.",
+      "reason": "Goes with the change above.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.J:32",
+      "field": "i18n.en",
+      "current": "[… …]… the wolf, the fox-bird(?), the snake(?) […]”",
+      "proposed": "[… …]… the wolf, the fox(?), the snake(?) […]”",
+      "reason": "As J 28.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.2-1B.III:9p",
+      "field": "notes.official",
+      "current": "\"Drink\" is restored by the edition; the same words are better kept in line 13′ and on copy A.",
+      "proposed": "\"Drink\" is restored by the edition; the same words are better kept in line 13′ (copy A has them there too); copy A's version of this line keeps only the end of 'may it eat'.",
+      "reason": "Copy A obv. 2′ (the duplicate of this clause) has only [... e-ez-z]a-aš-d[u]; 'drink' is kept on copy A only in obv. 6′, the duplicate of iii 13′. The current note can be read as if copy A kept 'drink' in this line.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.2-1B.IV:4p",
+      "field": "i18n.en",
+      "current": "As to the man(?) […]",
+      "proposed": "Just as to the man(?) […]",
+      "reason": "English 'As to …' reads as 'concerning …'. maḫḫan here introduces a comparison ('just as'); 'Just as' removes the misreading without adding sense.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.2-1B.IV:8p",
+      "field": "i18n.en",
+      "current": "As to the Storm-god al-w[a(?)-] […]",
+      "proposed": "Just as to the Storm-god al-w[a(?)-] […]",
+      "reason": "As iv 4′ (GIM-an = maḫḫan).",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.J:22",
+      "field": "i18n.en",
+      "current": "and against him tu-…[… …]…-ia-at, and to him, innocent, *parkuwalla*(-)[… …]-ni(?), called,",
+      "proposed": "and to him tu-…[… …]…-ia-at, and to him, innocent, *parkuwalla*(-)[… …]-ni(?), called,",
+      "reason": "nu=šši=kan is a plain dative 'to him'; 'against' adds a hostile sense that the lost verb may or may not carry. The second clause already has 'and to him' for nu=šši.",
+      "severity": "could"
+    },
+    {
+      "refId": "ELKU-WOH-2.J:16",
+      "field": "i18n.en",
+      "current": "[…] on the lid they put. One black sheep, nine thick loaves of a half-measure(?), na-[…]",
+      "proposed": "[…] they put on the lid. One black sheep, nine thick loaves of a half-measure(?), na-[…]",
+      "reason": "Natural English order inside the line; the object is lost in the break, so nothing is gained by keeping the verb last.",
+      "severity": "could"
+    }
+  ],
+  "founder": [
+    {
+      "item": "F1",
+      "refId": "ELKU-WOH-1.1-2A.II:7p",
+      "view": "Agree with the editor: 'became a cup(?) in the hand'. GAL is the usual word sign for zeri- 'cup', the complement -iš fits zeriš, and 'in the hand' plus the change of shape into a bird in the next clause make 'cup' the reading with sense; 'great' gives none. From memory, this is also how scholarship commonly takes the line (a cup, then an owl(?)), but I do not name a source. Keep the (?) and 'great' in the note until the Hittitologist confirms.",
+      "recommendation": "option 1 (as in the text)"
+    },
+    {
+      "item": "F2",
+      "refId": "ELKU-WOH-2.J:11; ELKU-WOH-2.2-5A:11p",
+      "view": "Agree: UḪ₇ is the standard word sign for Hittite alwanzatar 'sorcery', and UḪ₇-tar shows exactly that word's ending; UḪ₇-za 'from sorcery' fits the wish for the horses. The (?) may be dropped after the Hittitologist's check; keeping alwanza in italics is right. Small point: in J 11 the verb-last English 'evil sorcery(?) puts together' can be misread with 'evil sorcery' as subject; the note on the break helps, but the Hittitologist may prefer 'puts together … evil sorcery(?)'.",
+      "recommendation": "option 1 (as in the text)"
+    },
+    {
+      "item": "F3",
+      "refId": "ELKU-WOH-2.J:23",
+      "view": "Accept 'the Sun-goddess' as the more natural reading (našma continues the mān clause of J 21, and a bare {d}UTU after the full name is an ordinary abbreviation), but the note should say that another sun deity cannot be excluded (proposal above). Keeping 'the Sun-god' in B iv 12′ is consistent.",
+      "recommendation": "option 1, with the note added"
+    }
+  ]
+}
