@@ -1,0 +1,160 @@
+{
+ "reviewer": "claude-opus-5-6 acting as woh-reviewer (Reviewer A)",
+ "reviewedAt": "2026-12-23",
+ "verdicts": {
+  "approve": 196,
+  "revise": 7,
+  "flag-for-human": 0
+ },
+ "reviseLines": [
+  "APPU-WOH-1.1A.I:19",
+  "APPU-WOH-1.1A.I:25",
+  "APPU-WOH-1.1A.II:12",
+  "APPU-WOH-1.1A.II:13",
+  "APPU-WOH-2.1A.IV:7",
+  "APPU-WOH-2.1G:6pp",
+  "APPU-WOH-2.XA:4p"
+ ],
+ "lens-leakage-flags": [],
+ "proposals": [
+  {
+   "refId": "APPU-WOH-1.1A.II:12",
+   "field": "i18n.en",
+   "current": "set out. The Storm-god, with the Sun-god [opposite] (him),",
+   "proposed": "set out. The Storm-god the Sun-god [opposite] (him)",
+   "reason": "{d}UTU-un is accusative, the object of a-uš-ta in A ii 13, as the textual_note itself says. 'With the Sun-god' makes it a circumstance and brings in a word, 'with', that is neither on the tablet nor in ( ). The object-verb order over a line end is already used in A i 2-3. The Song of Ullikummi I iv 43 has the plain transitive for the same words: 'saw the Sun-god opposite'. Goes together with A ii 13.",
+   "severity": "must"
+  },
+  {
+   "refId": "APPU-WOH-1.1A.II:13",
+   "field": "i18n.en",
+   "current": "saw (him) at three DANNA, and to his vizier",
+   "proposed": "saw at three DANNA, and to his vizier",
+   "reason": "Follows from A ii 12: the object is written there, so the supplied '(him)' would double it. If A ii 12 is not changed, this line stays as it is.",
+   "severity": "must"
+  },
+  {
+   "refId": "APPU-WOH-1.1A.I:19",
+   "field": "i18n.en",
+   "current": "and each gives (his) son bread and fat;",
+   "proposed": "and one gives (his) son bread and fat;",
+   "reason": "ku-iš-ša here is answered by [ku-i]š-ma-za 'but another' in A i 20, so it is the pair 'one ... another'; 'each ... another' is not a pair in English, and if each gives bread there is no other left. Copy F obv. 6'' has [ku-i]š directly before DUMU-iš-ši, without -ša, which can only be 'one / who', not 'each'. 'And' is nu. If accepted, change 'each ... another' in house-and-bed-appu too.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-1.1A.I:19",
+   "field": "textual_note",
+   "current": "ku-iš-ša: 'each', or kuiš + -a 'one …', answered by kuiš-ma in the next line. {UZU}Ì-ia: 'and fat', with the determinative for meat, which is not translated. DUMU.NITA-li D/L; copy F has DUMU-iš-ši 'to his son'.",
+   "proposed": "ku-iš-ša: kuiš + -a, 'and one …', answered by kuiš-ma in the next line; TLHdig also offers kuišša 'each', but copy F has [ku-i]š without -ša. {UZU}Ì-ia: 'and fat', with the determinative for meat, which is not translated. DUMU.NITA-li D/L; copy F has DUMU-iš-ši 'to his son'.",
+   "reason": "Goes with the English of this line.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-1.1A.I:25",
+   "field": "i18n.en",
+   "current": "he set out. And [he went]",
+   "proposed": "he set out. [He went]",
+   "reason": "p[a-i-t]a-aš-ša-an is pait + -aš 'he' + -ššan (so the textual_note); no connective is written. The same form pa-a-i-ta-aš in A i 29 is given as 'She went', without 'and'.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-2.1A.IV:7",
+   "field": "i18n.en",
+   "current": "began to speak: “Who[…]”",
+   "proposed": "began to speak: “And who[…]”",
+   "reason": "nu-wa: nu opens the speech and is lost from the English. The overlay (line-tense-and-word-order-appu) gives nu as 'and', and A i 29, 34, 37 and B i 2'' do so at the same place.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-2.1A.IV:7",
+   "field": "notes.official",
+   "current": "The whole answer of Just is lost except for its first word.",
+   "proposed": "The whole answer of Just is lost except for its first two words.",
+   "reason": "Goes with the English: two words, 'and' and 'who', are preserved.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-2.1G:6pp",
+   "field": "i18n.en",
+   "current": "[…] [Evil](?) began to curse [the Sun-god]. The Sun-god […]",
+   "proposed": "[…] [Evil](?) began [to curse] [the Sun-god]. The Sun-god […]",
+   "reason": "[... ḫur]-za-ki-u-wa-an: the first sign, which carries the stem ḫurt-, is wholly restored, and copies D and H do not have the word. The book brackets the same situation elsewhere: [ḫa-na-aḫ]-ḫi '[judge]' (G 8''), [šar-ra]-an-ta-at '[divided]' (A iv 3).",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-2.1G:6pp",
+   "field": "notes.official",
+   "current": "Copy H has 'Evil' (doubtful) and names the Sun-god as the one cursed. In copies D and G neither name is preserved in this sentence.",
+   "proposed": "Copy H has 'Evil' (doubtful) and names the Sun-god as the one cursed. The beginning of the word for cursing is restored; the next line has the word 'curses' whole. In copies D and G neither name is preserved in this sentence.",
+   "reason": "Tells the reader why '[to curse]' stands in brackets and that it is well supported.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-2.XA:4p",
+   "field": "i18n.en",
+   "current": "[…]…-uš [and] of humankind […]",
+   "proposed": "[…]…-uš [and of humankind] […]",
+   "reason": "da-an-du-ki-iš-n[a-aš-ša: the genitive ending -aš is wholly restored, so the last sign of the word is lost and the word needs the bracket (restoration-notation-appu), as in i-ia-an-n[i-iš] '[set out]'.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-2.XA:4p",
+   "field": "notes.official",
+   "current": "",
+   "proposed": "The end of the word for 'humankind' is restored, and 'and' with it. What it belonged to is lost.",
+   "reason": "A line with a restored word needs a reader note.",
+   "severity": "should"
+  },
+  {
+   "refId": "APPU-WOH-1.1A.I:11",
+   "field": "notes.official",
+   "current": "",
+   "proposed": "The words may also mean that he is the richest in the land: Hittite has no special form for 'richest'.",
+   "reason": "ḫappenant- is a positive, but with KUR-e-kán ištarna 'within the land' and the stressed a-pa-a-aš 'he' the superlative is the natural sense. The English rightly keeps 'rich'; the reader should know the other half.",
+   "severity": "could"
+  },
+  {
+   "refId": "APPU-WOH-1.1A.I:41",
+   "field": "notes.official",
+   "current": "The verb is restored; copy H has it.",
+   "proposed": "The verb is restored; copy H has it. The Hittite word for 'sky' also means 'heaven'.",
+   "reason": "For F2, if 'sky' stays: the reader of the other Hittite books meets the same word as 'heaven'.",
+   "severity": "could"
+  },
+  {
+   "refId": "APPU-WOH-1.1B.I:6pp",
+   "field": "notes.official",
+   "current": "The Sun-god tells Appu to sleep with his wife. Copy A has the bracketed words.",
+   "proposed": "The Sun-god tells Appu to sleep with his wife. Copy A has the bracketed words. The three unread signs at the end may be the word 'sleep' itself.",
+   "reason": "The English shows '[sleep]' from copy A and also '… … …'; the note should say that the two may be the same word, so nothing seems doubled.",
+   "severity": "could"
+  }
+ ],
+ "founder": [
+  {
+   "id": "F1",
+   "view": "Keep 'taken hold(?)' with the note.",
+   "reason": "epp- is 'seize, take', katta 'down'; no object is written, so 'slept with me' would add words. Grammar allows 2SG and 3SG in all four lines. From memory: scholarship also takes the phrase as 'succeed'; unverified, for the Hittitologist."
+  },
+  {
+   "id": "F2",
+   "view": "Founder's choice; both are correct. I lean to 'sky' with the one-sentence note proposed at A i 41.",
+   "reason": "In all places here the word is a place one looks down from or goes up to. Against it: in the published Hittite books checked, every line with nepiš- that names it has 'heaven' (about 30 lines, none with 'sky'), and the brief asks for the same English for the same formula. If one word for the whole series matters more, change A i 41, A ii 11, A iv 22 and A iv 30 together with the notes and sun-god-and-sky-appu."
+  },
+  {
+   "id": "F3",
+   "view": "Keep 'So let …'. The Ullikummi line should follow.",
+   "reason": "The enclitics -an, -at and -šmaš hang on paiddu but belong to the second verb, and singular paiddu stands before plural ḫalzeššandu: one clause, not two. 'Let him go!' is a grammatical mistake in Ullikummi I iii 18, not a second option."
+  },
+  {
+   "id": "F4",
+   "view": "Keep 'the bad cow' with the note.",
+   "reason": "ḪUL-lu-un is an accusative adjective without {LÚ}, set against SIG₅-un 'good' (copies F, G) and SIG₅-ru 'become good' (A iv 32). The pair is good / bad quality; 'evil cow' would break it."
+  }
+ ],
+ "observations": [
+  "Copy-text rule: applied as stated in both chapters. One point to record: for clause 145 (A iv 28) copies G 6' and F rev. 7' together give the clause nearly whole with 'good' (SIG₅-un), which copy A does not have. The note says so; the source file need not change.",
+  "a-ra-i-ša-pa (A i 24, 38) is given as 'And Appu got up'. TLHdig allows =(m)a=(a)pa as well as =apa alone, so 'And' can stand.",
+  "No dictionary could be opened for this review: scholarly citations are therefore TLHdig Beta 0.4 lemma fields and the project's own parallel lines. Hittitologist review stays required."
+ ]
+}
