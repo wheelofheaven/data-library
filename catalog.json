@@ -1,6 +1,88 @@
 {
   "version": "1.0",
-  "updated": "2026-12-14",
+  "updated": "2026-12-23",
+  "groups": [
+    {
+      "id": "raelian",
+      "name": {
+        "en": "Raëlian Corpus",
+        "de": "Raëlianisches Korpus",
+        "fr": "Corpus Raëlien",
+        "es": "Corpus Raëliano",
+        "ru": "Раэлианский корпус",
+        "ja": "ラエリアン文献",
+        "zh": "雷尔文集",
+        "zh-Hant": "雷爾文集",
+        "ko": "라엘리안 문헌",
+        "he": "הקורפוס הראלי"
+      },
+      "order": 1
+    },
+    {
+      "id": "bible-and-quran",
+      "name": {
+        "en": "Bible and Qur'an",
+        "de": "Bibel und Koran",
+        "fr": "Bible et Coran",
+        "es": "Biblia y Corán",
+        "ru": "Библия и Коран",
+        "ja": "聖書とクルアーン",
+        "zh": "圣经与古兰经",
+        "zh-Hant": "聖經與古蘭經",
+        "ko": "성경과 꾸란",
+        "he": "המקרא, הברית החדשה והקוראן"
+      },
+      "order": 2
+    },
+    {
+      "id": "ancient-near-east-mediterranean",
+      "name": {
+        "en": "Ancient Near East and Mediterranean",
+        "de": "Alter Orient und Mittelmeerraum",
+        "fr": "Proche-Orient ancien et Méditerranée",
+        "es": "Antiguo Oriente Próximo y Mediterráneo",
+        "ru": "Древний Ближний Восток и Средиземноморье",
+        "ja": "古代オリエントと地中海",
+        "zh": "古代近东与地中海",
+        "zh-Hant": "古代近東與地中海",
+        "ko": "고대 근동과 지중해",
+        "he": "המזרח הקדום והים התיכון"
+      },
+      "order": 3
+    },
+    {
+      "id": "india-east-asia",
+      "name": {
+        "en": "India and East Asia",
+        "de": "Indien und Ostasien",
+        "fr": "Inde et Asie de l’Est",
+        "es": "India y Asia oriental",
+        "ru": "Индия и Восточная Азия",
+        "ja": "インドと東アジア",
+        "zh": "印度与东亚",
+        "zh-Hant": "印度與東亞",
+        "ko": "인도와 동아시아",
+        "he": "הודו ומזרח אסיה"
+      },
+      "order": 4
+    },
+    {
+      "id": "modern-revelations",
+      "name": {
+        "en": "Modern revelations",
+        "de": "Neuzeitliche Offenbarungen",
+        "fr": "Révélations modernes",
+        "es": "Revelaciones modernas",
+        "ru": "Откровения Нового времени",
+        "ja": "近代の啓示",
+        "zh": "近代启示",
+        "zh-Hant": "近代啟示",
+        "ko": "근대의 계시",
+        "he": "התגלויות מודרניות"
+      },
+      "order": 5
+    }
+  ],
   "traditions": [
     {
       "id": "raelian",
@@ -30,90 +112,8 @@
         "he": "טקסטי היסוד של התנועה הראלית, ובהם המסרים שקלוד ווריון (ראל) קיבל מן האלוהים."
       },
       "order": 1,
-      "icon": "message-circle"
-    },
-    {
-      "id": "hebrew-bible",
-      "code": "TANAKH",
-      "name": {
-        "en": "Hebrew Bible",
-        "fr": "Bible hébraïque",
-        "de": "Hebräische Bibel",
-        "es": "Biblia hebrea",
-        "ja": "ヘブライ語聖書",
-        "zh": "希伯来圣经",
-        "zh-Hant": "希伯來聖經",
-        "ru": "Еврейская Библия",
-        "ko": "히브리어 성경",
-        "he": "תַּנַ״ךְ"
-      },
-      "description": {
-        "en": "The Tanakh — the Hebrew Bible: Torah, Nevi'im (Prophets), and Ketuvim (Writings). Interpreted through the Wheel of Heaven framework.",
-        "fr": "Le Tanakh — la Bible hébraïque : Torah, Nevi'im (Prophètes) et Ketuvim (Écrits). Interprétée à travers le cadre de Wheel of Heaven.",
-        "de": "Der Tanach — die Hebräische Bibel: Tora, Nevi'im (Propheten) und Ketuvim (Schriften). Im Rahmen von Wheel of Heaven gelesen.",
-        "es": "El Tanaj, la Biblia hebrea: Torá, Nevi’im (Profetas) y Ketuvim (Escritos). Interpretado en el marco de Wheel of Heaven.",
-        "ru": "Танах — еврейская Библия: Тора, Невиим (Пророки) и Ктувим (Писания). В прочтении Wheel of Heaven.",
-        "ja": "タナハ、すなわちヘブライ語聖書。トーラー、ネビイーム（預言者）、ケトゥビーム（諸書）。Wheel of Heavenの枠組みで読み解きます。",
-        "zh": "塔纳赫，即希伯来圣经：妥拉、先知书与圣录。以 Wheel of Heaven 的框架解读。",
-        "zh-Hant": "塔納赫，即希伯來聖經：妥拉、先知書與聖錄。以 Wheel of Heaven 的框架解讀。",
-        "ko": "타나크, 곧 히브리어 성경입니다. 토라, 네비임(예언서), 케투빔(성문서)으로 이루어지며 Wheel of Heaven의 틀로 읽습니다.",
-        "he": "התנ״ך: תורה, נביאים וכתובים. בפרשנות במסגרת של Wheel of Heaven."
-      },
-      "order": 2,
-      "icon": "book-open"
-    },
-    {
-      "id": "christian",
-      "code": "NT",
-      "name": {
-        "en": "Christian Texts",
-        "fr": "Textes chrétiens",
-        "de": "Christliche Texte",
-        "es": "Textos cristianos",
-        "ja": "キリスト教テキスト",
-        "zh": "基督教文本",
-        "zh-Hant": "基督教文本",
-        "ru": "Христианские тексты",
-        "ko": "기독교 본문",
-        "he": "כתבים נוצריים"
-      },
-      "description": {
-        "en": "The Greek New Testament — Gospels, Acts, Pauline letters, the general epistles, and Revelation. Interpreted through the Wheel of Heaven framework.",
-        "fr": "Le Nouveau Testament grec — Évangiles, Actes, lettres pauliniennes, épîtres générales et Apocalypse. Interprété à travers le cadre de Wheel of Heaven.",
-        "de": "Das griechische Neue Testament — Evangelien, Apostelgeschichte, Paulusbriefe, katholische Briefe und Offenbarung. Im Rahmen von Wheel of Heaven gelesen.",
-        "es": "El Nuevo Testamento griego: Evangelios, Hechos, cartas paulinas, epístolas generales y Apocalipsis. Interpretado en el marco de Wheel of Heaven.",
-        "ru": "Греческий Новый Завет: Евангелия, Деяния, послания Павла, соборные послания и Откровение. В прочтении Wheel of Heaven.",
-        "ja": "ギリシア語新約聖書。福音書、使徒言行録、パウロ書簡、公同書簡、黙示録。Wheel of Heavenの枠組みで読み解きます。",
-        "zh": "希腊文新约：福音书、使徒行传、保罗书信、普通书信与启示录。以 Wheel of Heaven 的框架解读。",
-        "zh-Hant": "希臘文新約：福音書、使徒行傳、保羅書信、普通書信與啟示錄。以 Wheel of Heaven 的框架解讀。",
-        "ko": "그리스어 신약성경입니다. 복음서, 사도행전, 바울 서신, 공동 서신, 요한계시록으로 이루어지며 Wheel of Heaven의 틀로 읽습니다.",
-        "he": "הברית החדשה ביוונית: הבשורות, מעשי השליחים, איגרות פאולוס, האיגרות הכלליות וההתגלות. בפרשנות במסגרת של Wheel of Heaven."
-      },
-      "order": 3,
-      "icon": "circling-fish"
-    },
-    {
-      "id": "judaic",
-      "code": "JEW",
-      "name": {
-        "en": "Judaic Texts",
-        "fr": "Textes judaïques",
-        "de": "Judaische Texte",
-        "es": "Textos judaicos",
-        "ja": "ユダヤ教テキスト",
-        "zh": "犹太教文本",
-        "zh-Hant": "猶太教文本",
-        "ru": "Иудаические тексты",
-        "ko": "유대교 본문",
-        "he": "כתבים יהודיים"
-      },
-      "description": {
-        "en": "Post-biblical Jewish literature — Mishnah, Talmud, midrash, and related rabbinic + medieval Jewish texts. Reserved; no entries yet.",
-        "fr": "Littérature juive post-biblique — Mishna, Talmud, midrash et autres textes rabbiniques et médiévaux juifs. Réservé ; aucune entrée pour le moment.",
-        "de": "Nachbiblische jüdische Literatur — Mischna, Talmud, Midrasch und verwandte rabbinische und mittelalterliche jüdische Texte. Reserviert; noch keine Einträge."
-      },
-      "order": 4,
-      "icon": "scroll-unfurled"
+      "icon": "lotus",
+      "group": "raelian"
     },
     {
       "id": "ancient-astronaut",
@@ -142,8 +142,102 @@
         "ko": "고대 우주비행사 가설과 관련 분야에 기여한 연구자와 저자들의 주요 문헌입니다.",
         "he": "טקסטים מרכזיים של חוקרים ומחברים שתרמו להשערת האסטרונאוטים הקדומים ולתחומים קרובים."
       },
-      "order": 5,
-      "icon": "rocket"
+      "order": 2,
+      "icon": "ufo",
+      "group": "raelian"
+    },
+    {
+      "id": "hebrew-bible",
+      "code": "TANAKH",
+      "name": {
+        "en": "Hebrew Bible",
+        "fr": "Bible hébraïque",
+        "de": "Hebräische Bibel",
+        "es": "Biblia hebrea",
+        "ja": "ヘブライ語聖書",
+        "zh": "希伯来圣经",
+        "zh-Hant": "希伯來聖經",
+        "ru": "Еврейская Библия",
+        "ko": "히브리어 성경",
+        "he": "תַּנַ״ךְ"
+      },
+      "description": {
+        "en": "The Tanakh — the Hebrew Bible: Torah, Nevi'im (Prophets), and Ketuvim (Writings). Interpreted through the Wheel of Heaven framework.",
+        "fr": "Le Tanakh — la Bible hébraïque : Torah, Nevi'im (Prophètes) et Ketuvim (Écrits). Interprétée à travers le cadre de Wheel of Heaven.",
+        "de": "Der Tanach — die Hebräische Bibel: Tora, Nevi'im (Propheten) und Ketuvim (Schriften). Im Rahmen von Wheel of Heaven gelesen.",
+        "es": "El Tanaj, la Biblia hebrea: Torá, Nevi’im (Profetas) y Ketuvim (Escritos). Interpretado en el marco de Wheel of Heaven.",
+        "ru": "Танах — еврейская Библия: Тора, Невиим (Пророки) и Ктувим (Писания). В прочтении Wheel of Heaven.",
+        "ja": "タナハ、すなわちヘブライ語聖書。トーラー、ネビイーム（預言者）、ケトゥビーム（諸書）。Wheel of Heavenの枠組みで読み解きます。",
+        "zh": "塔纳赫，即希伯来圣经：妥拉、先知书与圣录。以 Wheel of Heaven 的框架解读。",
+        "zh-Hant": "塔納赫，即希伯來聖經：妥拉、先知書與聖錄。以 Wheel of Heaven 的框架解讀。",
+        "ko": "타나크, 곧 히브리어 성경입니다. 토라, 네비임(예언서), 케투빔(성문서)으로 이루어지며 Wheel of Heaven의 틀로 읽습니다.",
+        "he": "התנ״ך: תורה, נביאים וכתובים. בפרשנות במסגרת של Wheel of Heaven."
+      },
+      "order": 3,
+      "icon": "stone-tablet",
+      "group": "bible-and-quran"
+    },
+    {
+      "id": "christian",
+      "code": "NT",
+      "name": {
+        "en": "Christian Texts",
+        "fr": "Textes chrétiens",
+        "de": "Christliche Texte",
+        "es": "Textos cristianos",
+        "ja": "キリスト教テキスト",
+        "zh": "基督教文本",
+        "zh-Hant": "基督教文本",
+        "ru": "Христианские тексты",
+        "ko": "기독교 본문",
+        "he": "כתבים נוצריים"
+      },
+      "description": {
+        "en": "The Greek New Testament — Gospels, Acts, Pauline letters, the general epistles, and Revelation. Interpreted through the Wheel of Heaven framework.",
+        "fr": "Le Nouveau Testament grec — Évangiles, Actes, lettres pauliniennes, épîtres générales et Apocalypse. Interprété à travers le cadre de Wheel of Heaven.",
+        "de": "Das griechische Neue Testament — Evangelien, Apostelgeschichte, Paulusbriefe, katholische Briefe und Offenbarung. Im Rahmen von Wheel of Heaven gelesen.",
+        "es": "El Nuevo Testamento griego: Evangelios, Hechos, cartas paulinas, epístolas generales y Apocalipsis. Interpretado en el marco de Wheel of Heaven.",
+        "ru": "Греческий Новый Завет: Евангелия, Деяния, послания Павла, соборные послания и Откровение. В прочтении Wheel of Heaven.",
+        "ja": "ギリシア語新約聖書。福音書、使徒言行録、パウロ書簡、公同書簡、黙示録。Wheel of Heavenの枠組みで読み解きます。",
+        "zh": "希腊文新约：福音书、使徒行传、保罗书信、普通书信与启示录。以 Wheel of Heaven 的框架解读。",
+        "zh-Hant": "希臘文新約：福音書、使徒行傳、保羅書信、普通書信與啟示錄。以 Wheel of Heaven 的框架解讀。",
+        "ko": "그리스어 신약성경입니다. 복음서, 사도행전, 바울 서신, 공동 서신, 요한계시록으로 이루어지며 Wheel of Heaven의 틀로 읽습니다.",
+        "he": "הברית החדשה ביוונית: הבשורות, מעשי השליחים, איגרות פאולוס, האיגרות הכלליות וההתגלות. בפרשנות במסגרת של Wheel of Heaven."
+      },
+      "order": 4,
+      "icon": "circling-fish",
+      "group": "bible-and-quran"
+    },
+    {
+      "id": "gnostic",
+      "code": "GNO",
+      "name": {
+        "en": "Gnostic and Nag Hammadi Texts",
+        "de": "Gnostische und Nag-Hammadi-Texte",
+        "fr": "Textes gnostiques et de Nag Hammadi",
+        "es": "Textos gnósticos y de Nag Hammadi",
+        "ru": "Гностические тексты и тексты Наг-Хаммади",
+        "ja": "グノーシス文書とナグ・ハマディ文書",
+        "zh": "诺斯替文献与拿戈玛第文献",
+        "zh-Hant": "諾斯底文獻與拿戈瑪第文獻",
+        "ko": "영지주의 및 나그함마디 문헌",
+        "he": "כתבים גנוסטיים וכתבי נג׳ חמאדי"
+      },
+      "description": {
+        "en": "Texts of the Gnostic currents and of the Coptic library found near Nag Hammadi in 1945, beginning with the Gospel of Thomas.",
+        "de": "Texte der gnostischen Strömungen und der 1945 bei Nag Hammadi gefundenen koptischen Bibliothek, beginnend mit dem Thomasevangelium.",
+        "fr": "Textes des courants gnostiques et de la bibliothèque copte découverte près de Nag Hammadi en 1945, à commencer par l’Évangile selon Thomas.",
+        "es": "Textos de las corrientes gnósticas y de la biblioteca copta hallada cerca de Nag Hammadi en 1945, empezando por el Evangelio de Tomás.",
+        "ru": "Тексты гностических течений и коптской библиотеки, найденной близ Наг-Хаммади в 1945 году, начиная с Евангелия от Фомы.",
+        "ja": "グノーシス諸派の文書と、1945年にナグ・ハマディ近郊で発見されたコプト語文書群。まず『トマスによる福音書』を収めます。",
+        "zh": "诺斯替诸流派的文献，以及1945年在拿戈玛第附近发现的科普特文文库，首先收入《多马福音》。",
+        "zh-Hant": "諾斯底諸流派的文獻，以及1945年在拿戈瑪第附近發現的科普特文文庫，首先收入《多馬福音》。",
+        "ko": "영지주의 여러 흐름의 문헌과 1945년 나그함마디 부근에서 발견된 콥트어 문헌으로, 도마복음부터 시작합니다.",
+        "he": "כתבים של הזרמים הגנוסטיים ושל הספרייה הקופטית שנמצאה ליד נג׳ חמאדי ב־1945, החל בבשורה על פי תומא."
+      },
+      "icon": "ouroboros",
+      "group": "bible-and-quran",
+      "order": 5
     },
     {
       "id": "apocrypha",
@@ -173,7 +267,63 @@
         "he": "טקסטים דתיים שמחוץ לקאנון, המוסיפים הקשר ונקודות מבט על הסיפורים הקדומים."
       },
       "order": 6,
-      "icon": "scroll"
+      "icon": "secret-book",
+      "group": "bible-and-quran"
+    },
+    {
+      "id": "judaic",
+      "code": "JEW",
+      "name": {
+        "en": "Judaic Texts",
+        "fr": "Textes judaïques",
+        "de": "Judaische Texte",
+        "es": "Textos judaicos",
+        "ja": "ユダヤ教テキスト",
+        "zh": "犹太教文本",
+        "zh-Hant": "猶太教文本",
+        "ru": "Иудаические тексты",
+        "ko": "유대교 본문",
+        "he": "כתבים יהודיים"
+      },
+      "description": {
+        "en": "Post-biblical Jewish literature — Mishnah, Talmud, midrash, and related rabbinic + medieval Jewish texts. Reserved; no entries yet.",
+        "fr": "Littérature juive post-biblique — Mishna, Talmud, midrash et autres textes rabbiniques et médiévaux juifs. Réservé ; aucune entrée pour le moment.",
+        "de": "Nachbiblische jüdische Literatur — Mischna, Talmud, Midrasch und verwandte rabbinische und mittelalterliche jüdische Texte. Reserviert; noch keine Einträge."
+      },
+      "order": 7,
+      "icon": "scroll-unfurled",
+      "group": "bible-and-quran"
+    },
+    {
+      "id": "kabbalah",
+      "code": "KAB",
+      "name": {
+        "en": "Kabbalah & Jewish Mysticism",
+        "he": "קַבָּלָה",
+        "de": "Kabbala & jüdische Mystik",
+        "fr": "Kabbale et mystique juive",
+        "es": "Cábala y mística judía",
+        "ru": "Каббала и еврейская мистика",
+        "ja": "カバラとユダヤ神秘主義",
+        "zh": "卡巴拉与犹太神秘主义",
+        "zh-Hant": "卡巴拉與猶太神秘主義",
+        "ko": "카발라와 유대 신비주의"
+      },
+      "description": {
+        "en": "Jewish esoteric and mystical literature, encompassing the Hekhalot/Merkavah throne-and-chariot mysticism of late antiquity (Shi'ur Qomah, Hekhalot Rabbati, Hekhalot Zutarti, Ma'aseh Merkavah, 3 Enoch / Sefer Hekhalot — the proto-Kabbalistic precursor stream, 3rd–9th c. CE), the early medieval primers (Sefer Yetzirah, Sefer Bahir, 12th c.), classical theosophical Kabbalah (Zohar, 13th c.), and the Lurianic system (16th c. Safed). Includes the magical-name traditions, divine-body anthropomorphism, sefirot cosmology, and the cosmic-restoration (tikkun olam) framework.",
+        "de": "Esoterische und mystische Literatur des Judentums, von der Thronwagen-Mystik der Hekhalot-Texte (Schiur Qoma) über Sefer Jetzira und Bahir bis zum Sohar und zum lurianischen System.",
+        "fr": "Littérature ésotérique et mystique juive, de la mystique du char et du trône des Hekhalot (Shiʿur Qomah) au Sefer Yetsirah et au Bahir, puis au Zohar et au système lourianique.",
+        "es": "Literatura esotérica y mística judía, desde la mística del trono y el carro de los textos Hejalot (Shi’ur Qomah) y el Sefer Yetzirah y el Bahir hasta el Zóhar y el sistema luriánico.",
+        "ru": "Еврейская эзотерическая и мистическая литература: от мистики престола и колесницы в текстах Хейхалот (Шиур Кома), Сефер Йецира и Багир до Зоара и лурианской системы.",
+        "ja": "ユダヤ教の秘教・神秘文学。ヘーハロート文書の玉座と戦車の神秘主義（シウール・コーマー）から、セーフェル・イェツィラー、バーヒール、ゾーハル、ルーリア派の体系まで。",
+        "zh": "犹太教的秘传与神秘文学：从圣殿文献的宝座与战车神秘主义（《身量》）、《创造之书》与《光明之书》，直至《光辉之书》与卢里亚体系。",
+        "zh-Hant": "猶太教的秘傳與神秘文學：從聖殿文獻的寶座與戰車神秘主義（《身量》）、《創造之書》與《光明之書》，直至《光輝之書》與盧里亞體系。",
+        "ko": "유대교의 비전 문학과 신비 문학입니다. 헤칼롯 문헌의 보좌와 전차 신비주의(시우르 코마)에서 세페르 예치라와 바히르를 거쳐 조하르와 루리아 체계에 이릅니다.",
+        "he": "ספרות הסוד והמיסטיקה היהודית: מתורת המרכבה של ספרות ההיכלות (שיעור קומה), דרך ספר יצירה וספר הבהיר, ועד הזוהר ושיטת האר״י."
+      },
+      "order": 8,
+      "icon": "throne-king",
+      "group": "bible-and-quran"
     },
     {
       "id": "islamic",
@@ -203,8 +353,9 @@
         "ko": "꾸란과 관련 이슬람 경전을 라엘리안 정전과의 비교 대화 속에서 살펴봅니다.",
         "he": "הקוראן וכתבי קודש אסלאמיים קרובים, בדיאלוג השוואתי עם הקאנון הראלי."
       },
-      "order": 7,
-      "icon": "moon"
+      "order": 9,
+      "icon": "stone-block-door",
+      "group": "bible-and-quran"
     },
     {
       "id": "mesopotamian",
@@ -233,68 +384,71 @@
         "ko": "고대 수메르, 아카드, 바빌로니아의 문헌으로 창조 서사시, 홍수 이야기, 왕권 기록을 포함합니다.",
         "he": "טקסטים שומריים, אכדיים ובבליים קדומים: עלילות בריאה, סיפורי מבול ורשומות מלוכה."
       },
-      "order": 8,
-      "icon": "layers"
-    },
-    {
-      "id": "mormon",
-      "code": "MOR",
-      "name": {
-        "en": "Latter-day Saint Texts",
-        "de": "Texte der Heiligen der Letzten Tage",
-        "fr": "Textes des Saints des Derniers Jours",
-        "es": "Textos de los Santos de los Últimos Días",
-        "ru": "Тексты Святых последних дней",
-        "ja": "末日聖徒の文書",
-        "zh": "后期圣徒文献",
-        "zh-Hant": "後期聖徒文獻",
-        "ko": "후기 성도 문헌",
-        "he": "כתבי קדושי אחרית הימים"
-      },
-      "description": {
-        "en": "Scriptures of the Latter Day Saint movement, including the Book of Mormon.",
-        "de": "Schriften der Bewegung der Heiligen der Letzten Tage, darunter das Buch Mormon.",
-        "fr": "Écritures du mouvement des saints des derniers jours, dont le Livre de Mormon.",
-        "es": "Escrituras del movimiento de los Santos de los Últimos Días, entre ellas el Libro de Mormón.",
-        "ru": "Писания движения Святых последних дней, включая Книгу Мормона.",
-        "ja": "モルモン書をはじめとする、末日聖徒運動の聖典。",
-        "zh": "后期圣徒运动的经典，包括《摩尔门经》。",
-        "zh-Hant": "後期聖徒運動的經典，包括《摩爾門經》。",
-        "ko": "몰몬경을 비롯한 후기 성도 운동의 경전입니다.",
-        "he": "כתבי הקודש של תנועת קדושי אחרית הימים, ובהם ספר מורמון."
-      },
-      "order": 9,
-      "icon": "book"
-    },
-    {
-      "id": "western_esoteric",
-      "code": "WES",
-      "name": {
-        "en": "Western Esoteric Texts",
-        "de": "Texte der westlichen Esoterik",
-        "fr": "Textes de l’ésotérisme occidental",
-        "es": "Textos del esoterismo occidental",
-        "ru": "Тексты западного эзотеризма",
-        "ja": "西洋秘教文書",
-        "zh": "西方秘传文献",
-        "zh-Hant": "西方秘傳文獻",
-        "ko": "서양 비교 문헌",
-        "he": "כתבי האזוטריקה המערבית"
-      },
-      "description": {
-        "en": "The Hermetic corpus and related esoteric philosophical works.",
-        "de": "Das hermetische Korpus und verwandte Werke esoterischer Philosophie.",
-        "fr": "Le corpus hermétique et les œuvres apparentées de philosophie ésotérique.",
-        "es": "El corpus hermético y obras afines de filosofía esotérica.",
-        "ru": "Герметический корпус и родственные сочинения эзотерической философии.",
-        "ja": "ヘルメス文書と、それに連なる秘教哲学の著作。",
-        "zh": "赫尔墨斯文集及相关的秘传哲学著作。",
-        "zh-Hant": "赫密士文集及相關的秘傳哲學著作。",
-        "ko": "헤르메스 문헌과 그에 관련된 비교 철학 저작입니다.",
-        "he": "הקורפוס ההרמטי וחיבורים קרובים של פילוסופיה אזוטרית."
-      },
       "order": 10,
-      "icon": "star"
+      "icon": "broken-tablet-cuneiform",
+      "group": "ancient-near-east-mediterranean"
+    },
+    {
+      "id": "anatolian",
+      "code": "ANA",
+      "order": 11,
+      "icon": "deer",
+      "name": {
+        "en": "Hittite & Hurrian Texts",
+        "fr": "Textes hittites et hourrites",
+        "de": "Hethitische & hurritische Texte",
+        "es": "Textos hititas y hurritas",
+        "ja": "ヒッタイト・フルリ文書",
+        "zh": "赫梯与胡里文献",
+        "zh-Hant": "赫梯與胡里文獻",
+        "ru": "Хеттские и хурритские тексты",
+        "ko": "히타이트·후르리 문헌",
+        "he": "כתבים חיתיים וחוריים"
+      },
+      "description": {
+        "en": "Mythological texts from Bronze Age Anatolia — the Kumarbi succession cycle, Illuyanka, and Telipinu — the bridge between Mesopotamian and Greek theomachies.",
+        "fr": "Textes mythologiques de l'Anatolie de l'âge du bronze — le cycle de succession de Kumarbi, Illuyanka et Telipinu — le pont entre les théomachies mésopotamienne et grecque.",
+        "de": "Mythologische Texte aus dem bronzezeitlichen Anatolien: der Kumarbi-Zyklus, Illuyanka und Telipinu, die Brücke zwischen mesopotamischen und griechischen Götterkämpfen.",
+        "es": "Textos mitológicos de la Anatolia de la Edad del Bronce: el ciclo de Kumarbi, Illuyanka y Telipinu, el puente entre las teomaquias mesopotámicas y griegas.",
+        "ru": "Мифологические тексты Анатолии бронзового века: цикл о Кумарби, Иллуянка и Телепину — мост между месопотамскими и греческими теомахиями.",
+        "ja": "青銅器時代アナトリアの神話文書。クマルビ神話群、イルルヤンカ、テリピヌ。メソポタミアとギリシアの神々の戦いをつなぐ橋。",
+        "zh": "青铜时代安纳托利亚的神话文本：库马尔比诗组、伊卢扬卡与泰利皮努，是美索不达米亚与希腊诸神之战之间的桥梁。",
+        "zh-Hant": "青銅時代安納托利亞的神話文本：庫馬爾比詩組、伊盧揚卡與泰利皮努，是美索不達米亞與希臘諸神之戰之間的橋樑。",
+        "ko": "청동기 시대 아나톨리아의 신화 문헌입니다. 쿠마르비 신화군, 일루얀카, 텔리피누로, 메소포타미아와 그리스의 신들의 전쟁을 잇는 다리입니다.",
+        "he": "טקסטים מיתולוגיים מאנטוליה של תקופת הברונזה: מחזור כומרבי, אילויאנקה וטליפינו, הגשר בין מלחמות האלים של מסופוטמיה ושל יוון."
+      },
+      "group": "ancient-near-east-mediterranean"
+    },
+    {
+      "id": "levantine",
+      "code": "LEV",
+      "name": {
+        "en": "Levantine Texts",
+        "de": "Levantinische Texte",
+        "fr": "Textes levantins",
+        "es": "Textos levantinos",
+        "ru": "Левантийские тексты",
+        "ja": "レヴァント文書",
+        "zh": "黎凡特文献",
+        "zh-Hant": "黎凡特文獻",
+        "ko": "레반트 문헌",
+        "he": "כתבים לבנטיניים"
+      },
+      "description": {
+        "en": "Late Bronze Age Northwest-Semitic mythological and ritual literature from the eastern Mediterranean littoral, principally the Ugaritic corpus from Ras Shamra (Baal Cycle, Aqhat, Kirta) — the primary comparative-mythology nexus for Hebrew Bible scholarship on the El/Baal/Yamm/Mot pantheon and the Chaoskampf storm-god tradition.",
+        "de": "Mythologische und rituelle Literatur der späten Bronzezeit aus der Levante, vor allem das ugaritische Korpus aus Ras Schamra (Baal-Zyklus, Aqhat, Kirta), der wichtigste Vergleichsbestand für die Hebräische Bibel.",
+        "fr": "Littérature mythologique et rituelle du Levant à l’âge du bronze récent, surtout le corpus ougaritique de Ras Shamra (cycle de Baal, Aqhat, Kirta), principal point de comparaison pour la Bible hébraïque.",
+        "es": "Literatura mitológica y ritual del Levante en el Bronce Final, sobre todo el corpus ugarítico de Ras Shamra (ciclo de Baal, Aqhat, Kirta), la principal referencia comparativa para la Biblia hebrea.",
+        "ru": "Мифологическая и ритуальная литература Леванта поздней бронзы, прежде всего угаритский корпус из Рас-Шамры (цикл о Баале, Акхат, Кирта) — главный материал для сравнения с Еврейской Библией.",
+        "ja": "後期青銅器時代レヴァントの神話・儀礼文学。中心はラス・シャムラ出土のウガリト文書（バアル神話群、アクハト、キルタ）で、ヘブライ語聖書を比較するうえで最も重要な資料です。",
+        "zh": "青铜时代晚期黎凡特的神话与仪式文学，主要是拉斯沙姆拉出土的乌加里特文献（巴力史诗、阿迦特、基尔塔），是与希伯来圣经比较的首要材料。",
+        "zh-Hant": "青銅時代晚期黎凡特的神話與儀式文學，主要是拉斯沙姆拉出土的烏加里特文獻（巴力史詩、阿迦特、基爾塔），是與希伯來聖經比較的首要材料。",
+        "ko": "후기 청동기 시대 레반트의 신화·의례 문학입니다. 라스 샴라에서 나온 우가리트 문헌(바알 신화, 아카트, 키르타)이 중심이며, 히브리어 성경을 비교하는 데 가장 중요한 자료입니다.",
+        "he": "ספרות מיתולוגית ופולחנית מן הלבנט של תקופת הברונזה המאוחרת, בעיקר הקורפוס האוגריתי מראס שמרה (עלילות בעל, אקהת, כרת), חומר ההשוואה העיקרי למקרא."
+      },
+      "order": 12,
+      "icon": "olive",
+      "group": "ancient-near-east-mediterranean"
     },
     {
       "id": "egyptian",
@@ -323,8 +477,133 @@
         "ko": "고대 이집트의 장례 문헌과 우주론 문헌입니다.",
         "he": "טקסטים מצריים עתיקים העוסקים בקבורה ובקוסמולוגיה."
       },
-      "order": 11,
-      "icon": "sun"
+      "order": 13,
+      "icon": "eye-of-horus",
+      "group": "ancient-near-east-mediterranean"
+    },
+    {
+      "id": "greek",
+      "code": "GRC",
+      "order": 14,
+      "icon": "lyre",
+      "name": {
+        "en": "Greek Texts",
+        "fr": "Textes grecs",
+        "de": "Griechische Texte",
+        "es": "Textos griegos",
+        "ja": "ギリシア文書",
+        "zh": "希腊文献",
+        "zh-Hant": "希臘文獻",
+        "ru": "Греческие тексты",
+        "ko": "그리스 문헌",
+        "he": "כתבים יווניים"
+      },
+      "description": {
+        "en": "Greek mythological, philosophical, and historiographical texts — Hesiod's succession myth and Ages of Man, Plato's demiurge and cyclical catastrophes, and the Hellenistic witnesses to Mesopotamian and Phoenician tradition.",
+        "fr": "Textes mythologiques, philosophiques et historiographiques grecs — le mythe de succession et les Âges de l'homme d'Hésiode, le démiurge et les catastrophes cycliques de Platon, et les témoins hellénistiques des traditions mésopotamienne et phénicienne.",
+        "de": "Mythologische, philosophische und historiographische Texte der Griechen: Hesiods Göttergenerationen und Weltalter, Platons Demiurg und die wiederkehrenden Katastrophen.",
+        "es": "Textos mitológicos, filosóficos e historiográficos griegos: el mito de sucesión y las edades del hombre de Hesíodo, el demiurgo y las catástrofes cíclicas de Platón.",
+        "ru": "Греческие мифологические, философские и исторические тексты: миф о смене богов и века человечества у Гесиода, демиург и циклические катастрофы у Платона.",
+        "ja": "ギリシアの神話・哲学・歴史文献。ヘシオドスの王権交代神話と人間の五時代、プラトンのデミウルゴスと周期的な大災害。",
+        "zh": "希腊神话、哲学与史学文本：赫西俄德的神权更替神话与人类五纪，柏拉图的造物主与周期性灾变。",
+        "zh-Hant": "希臘神話、哲學與史學文本：赫西俄德的神權更替神話與人類五紀，柏拉圖的造物主與週期性災變。",
+        "ko": "그리스의 신화, 철학, 역사 문헌입니다. 헤시오도스의 신들의 왕위 계승 신화와 인간의 시대, 플라톤의 데미우르고스와 주기적 대재앙을 담고 있습니다.",
+        "he": "טקסטים יווניים במיתולוגיה, בפילוסופיה ובהיסטוריוגרפיה: מיתוס חילופי האלים ודורות האדם של הסיודוס, הדמיורגוס והאסונות המחזוריים של אפלטון."
+      },
+      "group": "ancient-near-east-mediterranean"
+    },
+    {
+      "id": "persian",
+      "code": "PER",
+      "order": 15,
+      "icon": "fire-bowl",
+      "name": {
+        "en": "Persian & Zoroastrian Texts",
+        "fr": "Textes perses et zoroastriens",
+        "de": "Persische & zoroastrische Texte",
+        "es": "Textos persas y zoroástricos",
+        "ja": "ペルシア・ゾロアスター教文書",
+        "zh": "波斯与琐罗亚斯德教文献",
+        "zh-Hant": "波斯與瑣羅亞斯德教文獻",
+        "ru": "Персидские и зороастрийские тексты",
+        "ko": "페르시아·조로아스터 문헌",
+        "he": "כתבים פרסיים וזורואסטריים"
+      },
+      "description": {
+        "en": "The Avesta and the Pahlavi books — Yima's sheltered enclosure, the Gathas' cosmic order, and the Bundahishn's creation account.",
+        "fr": "L'Avesta et les livres pehlevis — l'enclos abrité de Yima, l'ordre cosmique des Gathas et le récit de création du Bundahishn.",
+        "de": "Das Avesta und die Pahlavi-Bücher: Yimas schützende Einfriedung, die kosmische Ordnung der Gathas und der Schöpfungsbericht des Bundahischn.",
+        "es": "El Avesta y los libros en pahlavi: el recinto protector de Yima, el orden cósmico de los Gathas y el relato de la creación del Bundahishn.",
+        "ru": "Авеста и пехлевийские книги: убежище Йимы, космический порядок Гат и рассказ о творении в Бундахишне.",
+        "ja": "アヴェスターとパフラヴィー語文書。イマの避難の囲い、ガーサーの宇宙秩序、ブンダヒシュンの創造の記述。",
+        "zh": "《阿维斯塔》与巴列维语诸书：伊玛的庇护围场、《伽萨》的宇宙秩序与《班达希申》的创世记述。",
+        "zh-Hant": "《阿維斯陀》與巴列維語諸書：伊瑪的庇護圍場、《伽薩》的宇宙秩序與《班達希申》的創世記述。",
+        "ko": "아베스타와 팔라비어 문헌입니다. 이마의 보호된 울타리, 가타의 우주 질서, 분다히슌의 창조 이야기를 담고 있습니다.",
+        "he": "האווסטה וספרי הפהלווי: המתחם המוגן של יימה, הסדר הקוסמי של הגאתות וסיפור הבריאה של הבונדהישן."
+      },
+      "group": "ancient-near-east-mediterranean"
+    },
+    {
+      "id": "western_esoteric",
+      "code": "WES",
+      "name": {
+        "en": "Western Esoteric Texts",
+        "de": "Texte der westlichen Esoterik",
+        "fr": "Textes de l’ésotérisme occidental",
+        "es": "Textos del esoterismo occidental",
+        "ru": "Тексты западного эзотеризма",
+        "ja": "西洋秘教文書",
+        "zh": "西方秘传文献",
+        "zh-Hant": "西方秘傳文獻",
+        "ko": "서양 비교 문헌",
+        "he": "כתבי האזוטריקה המערבית"
+      },
+      "description": {
+        "en": "The Hermetic corpus and related esoteric philosophical works.",
+        "de": "Das hermetische Korpus und verwandte Werke esoterischer Philosophie.",
+        "fr": "Le corpus hermétique et les œuvres apparentées de philosophie ésotérique.",
+        "es": "El corpus hermético y obras afines de filosofía esotérica.",
+        "ru": "Герметический корпус и родственные сочинения эзотерической философии.",
+        "ja": "ヘルメス文書と、それに連なる秘教哲学の著作。",
+        "zh": "赫尔墨斯文集及相关的秘传哲学著作。",
+        "zh-Hant": "赫密士文集及相關的秘傳哲學著作。",
+        "ko": "헤르메스 문헌과 그에 관련된 비교 철학 저작입니다.",
+        "he": "הקורפוס ההרמטי וחיבורים קרובים של פילוסופיה אזוטרית."
+      },
+      "order": 16,
+      "icon": "ibis",
+      "group": "ancient-near-east-mediterranean"
+    },
+    {
+      "id": "manichaean",
+      "code": "MAN",
+      "name": {
+        "en": "Manichaean Texts",
+        "de": "Manichäische Texte",
+        "fr": "Textes manichéens",
+        "es": "Textos maniqueos",
+        "ru": "Манихейские тексты",
+        "ja": "マニ教文書",
+        "zh": "摩尼教文献",
+        "zh-Hant": "摩尼教文獻",
+        "ko": "마니교 문헌",
+        "he": "כתבים מניכאיים"
+      },
+      "description": {
+        "en": "Texts of Manichaeism, the religion founded by Mani (216-276 CE): hymns and teachings of Light and Darkness, preserved in Coptic, Iranian and Chinese.",
+        "de": "Texte des Manichäismus, der von Mani (216–276 n. Chr.) gegründeten Religion: Hymnen und Lehren von Licht und Finsternis, koptisch, iranisch und chinesisch überliefert.",
+        "fr": "Textes du manichéisme, religion fondée par Mani (216-276 apr. J.-C.) : hymnes et enseignements de la Lumière et des Ténèbres, conservés en copte, en langues iraniennes et en chinois.",
+        "es": "Textos del maniqueísmo, la religión fundada por Mani (216-276 d. C.): himnos y enseñanzas de la Luz y las Tinieblas, conservados en copto, lenguas iranias y chino.",
+        "ru": "Тексты манихейства, религии, основанной Мани (216–276 гг.): гимны и учения о Свете и Тьме, сохранившиеся на коптском, иранских и китайском языках.",
+        "ja": "マニ（216–276年）が創始したマニ教の文書。光と闇をめぐる讃歌と教えが、コプト語、イラン諸語、漢文で伝わっています。",
+        "zh": "摩尼（216—276年）所创摩尼教的文本：关于光明与黑暗的赞诗与教义，以科普特文、伊朗诸语与汉文保存。",
+        "zh-Hant": "摩尼（216—276年）所創摩尼教的文本：關於光明與黑暗的讚詩與教義，以科普特文、伊朗諸語與漢文保存。",
+        "ko": "마니(216–276)가 세운 마니교의 문헌입니다. 빛과 어둠에 관한 찬가와 가르침이 콥트어, 이란계 언어, 한문으로 전해집니다.",
+        "he": "טקסטים של המניכאיזם, הדת שייסד מאני (276–216 לספירה): המנונים ותורות על האור והחושך, שנשמרו בקופטית, בשפות איראניות ובסינית."
+      },
+      "order": 17,
+      "icon": "moon",
+      "group": "ancient-near-east-mediterranean"
     },
     {
       "id": "vedic",
@@ -354,430 +633,9 @@
         "ko": "베다 전통에 속하는 고대 인도의 찬가와 철학 문헌입니다.",
         "he": "המנונים וטקסטים פילוסופיים מהודו העתיקה, מן המסורת הוודית."
       },
-      "order": 12,
-      "icon": "flame"
-    },
-    {
-      "id": "levantine",
-      "code": "LEV",
-      "name": {
-        "en": "Levantine Texts",
-        "de": "Levantinische Texte",
-        "fr": "Textes levantins",
-        "es": "Textos levantinos",
-        "ru": "Левантийские тексты",
-        "ja": "レヴァント文書",
-        "zh": "黎凡特文献",
-        "zh-Hant": "黎凡特文獻",
-        "ko": "레반트 문헌",
-        "he": "כתבים לבנטיניים"
-      },
-      "description": {
-        "en": "Late Bronze Age Northwest-Semitic mythological and ritual literature from the eastern Mediterranean littoral, principally the Ugaritic corpus from Ras Shamra (Baal Cycle, Aqhat, Kirta) — the primary comparative-mythology nexus for Hebrew Bible scholarship on the El/Baal/Yamm/Mot pantheon and the Chaoskampf storm-god tradition.",
-        "de": "Mythologische und rituelle Literatur der späten Bronzezeit aus der Levante, vor allem das ugaritische Korpus aus Ras Schamra (Baal-Zyklus, Aqhat, Kirta), der wichtigste Vergleichsbestand für die Hebräische Bibel.",
-        "fr": "Littérature mythologique et rituelle du Levant à l’âge du bronze récent, surtout le corpus ougaritique de Ras Shamra (cycle de Baal, Aqhat, Kirta), principal point de comparaison pour la Bible hébraïque.",
-        "es": "Literatura mitológica y ritual del Levante en el Bronce Final, sobre todo el corpus ugarítico de Ras Shamra (ciclo de Baal, Aqhat, Kirta), la principal referencia comparativa para la Biblia hebrea.",
-        "ru": "Мифологическая и ритуальная литература Леванта поздней бронзы, прежде всего угаритский корпус из Рас-Шамры (цикл о Баале, Акхат, Кирта) — главный материал для сравнения с Еврейской Библией.",
-        "ja": "後期青銅器時代レヴァントの神話・儀礼文学。中心はラス・シャムラ出土のウガリト文書（バアル神話群、アクハト、キルタ）で、ヘブライ語聖書を比較するうえで最も重要な資料です。",
-        "zh": "青铜时代晚期黎凡特的神话与仪式文学，主要是拉斯沙姆拉出土的乌加里特文献（巴力史诗、阿迦特、基尔塔），是与希伯来圣经比较的首要材料。",
-        "zh-Hant": "青銅時代晚期黎凡特的神話與儀式文學，主要是拉斯沙姆拉出土的烏加里特文獻（巴力史詩、阿迦特、基爾塔），是與希伯來聖經比較的首要材料。",
-        "ko": "후기 청동기 시대 레반트의 신화·의례 문학입니다. 라스 샴라에서 나온 우가리트 문헌(바알 신화, 아카트, 키르타)이 중심이며, 히브리어 성경을 비교하는 데 가장 중요한 자료입니다.",
-        "he": "ספרות מיתולוגית ופולחנית מן הלבנט של תקופת הברונזה המאוחרת, בעיקר הקורפוס האוגריתי מראס שמרה (עלילות בעל, אקהת, כרת), חומר ההשוואה העיקרי למקרא."
-      },
-      "order": 13,
-      "icon": "waves"
-    },
-    {
-      "id": "kabbalah",
-      "code": "KAB",
-      "name": {
-        "en": "Kabbalah & Jewish Mysticism",
-        "he": "קַבָּלָה",
-        "de": "Kabbala & jüdische Mystik",
-        "fr": "Kabbale et mystique juive",
-        "es": "Cábala y mística judía",
-        "ru": "Каббала и еврейская мистика",
-        "ja": "カバラとユダヤ神秘主義",
-        "zh": "卡巴拉与犹太神秘主义",
-        "zh-Hant": "卡巴拉與猶太神秘主義",
-        "ko": "카발라와 유대 신비주의"
-      },
-      "description": {
-        "en": "Jewish esoteric and mystical literature, encompassing the Hekhalot/Merkavah throne-and-chariot mysticism of late antiquity (Shi'ur Qomah, Hekhalot Rabbati, Hekhalot Zutarti, Ma'aseh Merkavah, 3 Enoch / Sefer Hekhalot — the proto-Kabbalistic precursor stream, 3rd–9th c. CE), the early medieval primers (Sefer Yetzirah, Sefer Bahir, 12th c.), classical theosophical Kabbalah (Zohar, 13th c.), and the Lurianic system (16th c. Safed). Includes the magical-name traditions, divine-body anthropomorphism, sefirot cosmology, and the cosmic-restoration (tikkun olam) framework.",
-        "de": "Esoterische und mystische Literatur des Judentums, von der Thronwagen-Mystik der Hekhalot-Texte (Schiur Qoma) über Sefer Jetzira und Bahir bis zum Sohar und zum lurianischen System.",
-        "fr": "Littérature ésotérique et mystique juive, de la mystique du char et du trône des Hekhalot (Shiʿur Qomah) au Sefer Yetsirah et au Bahir, puis au Zohar et au système lourianique.",
-        "es": "Literatura esotérica y mística judía, desde la mística del trono y el carro de los textos Hejalot (Shi’ur Qomah) y el Sefer Yetzirah y el Bahir hasta el Zóhar y el sistema luriánico.",
-        "ru": "Еврейская эзотерическая и мистическая литература: от мистики престола и колесницы в текстах Хейхалот (Шиур Кома), Сефер Йецира и Багир до Зоара и лурианской системы.",
-        "ja": "ユダヤ教の秘教・神秘文学。ヘーハロート文書の玉座と戦車の神秘主義（シウール・コーマー）から、セーフェル・イェツィラー、バーヒール、ゾーハル、ルーリア派の体系まで。",
-        "zh": "犹太教的秘传与神秘文学：从圣殿文献的宝座与战车神秘主义（《身量》）、《创造之书》与《光明之书》，直至《光辉之书》与卢里亚体系。",
-        "zh-Hant": "猶太教的秘傳與神秘文學：從聖殿文獻的寶座與戰車神秘主義（《身量》）、《創造之書》與《光明之書》，直至《光輝之書》與盧里亞體系。",
-        "ko": "유대교의 비전 문학과 신비 문학입니다. 헤칼롯 문헌의 보좌와 전차 신비주의(시우르 코마)에서 세페르 예치라와 바히르를 거쳐 조하르와 루리아 체계에 이릅니다.",
-        "he": "ספרות הסוד והמיסטיקה היהודית: מתורת המרכבה של ספרות ההיכלות (שיעור קומה), דרך ספר יצירה וספר הבהיר, ועד הזוהר ושיטת האר״י."
-      },
-      "order": 14,
-      "icon": "hexagram"
-    },
-    {
-      "id": "bahai",
-      "code": "BAH",
-      "order": 15,
-      "icon": "sunrise",
-      "name": {
-        "en": "Bahá'í Writings",
-        "fr": "Écrits bahá'ís",
-        "de": "Bahá'í-Schriften",
-        "es": "Escritos bahá'ís",
-        "ja": "バハイ教文書",
-        "zh": "巴哈伊文献",
-        "zh-Hant": "巴哈伊文獻",
-        "ru": "Тексты бахаи",
-        "ko": "바하이 문헌",
-        "fa": "آثار بهائی",
-        "he": "כתבים בהאיים"
-      },
-      "description": {
-        "en": "The writings of the Báb, Bahá'u'lláh, and 'Abdu'l-Bahá — Persian and Arabic originals of a tradition built on progressive revelation across successive ages.",
-        "fr": "Les écrits du Báb, de Bahá'u'lláh et de 'Abdu'l-Bahá — originaux persans et arabes d'une tradition fondée sur la révélation progressive à travers les âges successifs.",
-        "de": "Die Schriften des Báb, Bahá’u’lláhs und ‘Abdu’l-Bahás: persische und arabische Originale einer Tradition der fortschreitenden Offenbarung.",
-        "es": "Los escritos del Báb, Bahá’u’lláh y ‘Abdu’l-Bahá: originales persas y árabes de una tradición basada en la revelación progresiva.",
-        "ru": "Писания Баба, Бахауллы и Абдул-Баха: персидские и арабские оригиналы традиции, основанной на прогрессивном откровении.",
-        "ja": "バーブ、バハオラ、アブドル・バハーの著作。漸進的啓示に基づく伝統の、ペルシア語とアラビア語の原典。",
-        "zh": "巴孛、巴哈欧拉与阿博都-巴哈的著作：以渐进启示为基础的传统之波斯文与阿拉伯文原典。",
-        "zh-Hant": "巴孛、巴哈歐拉與阿博都-巴哈的著作：以漸進啟示為基礎的傳統之波斯文與阿拉伯文原典。",
-        "ko": "바브, 바하올라, 압돌바하의 저술입니다. 점진적 계시에 바탕을 둔 전통의 페르시아어·아랍어 원전입니다.",
-        "he": "כתבי הבאב, בהאא־אללה ועבד אל־בהאא: מקורות בפרסית ובערבית של מסורת המבוססת על התגלות מתקדמת."
-      }
-    },
-    {
-      "id": "caodai",
-      "code": "CAO",
-      "order": 16,
-      "icon": "eye",
-      "name": {
-        "en": "Caodaist Canon",
-        "fr": "Canon caodaïste",
-        "de": "Caodaistischer Kanon",
-        "es": "Canon caodaísta",
-        "ja": "カオダイ教正典",
-        "zh": "高台教正典",
-        "zh-Hant": "高臺教正典",
-        "ru": "Каодайский канон",
-        "ko": "까오다이 정전",
-        "vi": "Kinh điển Cao Đài",
-        "he": "הקאנון הקאו־דאיי"
-      },
-      "description": {
-        "en": "The canonical texts of Đạo Cao Đài — dated séance messages, liturgy, and constitutional texts of the Third Universal Amnesty (Tam Kỳ Phổ Độ), received in Vietnam from 1925 onward.",
-        "fr": "Les textes canoniques du Đạo Cao Đài — messages de séance datés, liturgie et textes constitutionnels de la Troisième Amnistie Universelle (Tam Kỳ Phổ Độ), reçus au Vietnam à partir de 1925.",
-        "de": "Die kanonischen Texte des Đạo Cao Đài: datierte Séance-Botschaften, Liturgie und Verfassungstexte, in Vietnam ab 1925 empfangen.",
-        "es": "Los textos canónicos del Đạo Cao Đài: mensajes de sesiones fechados, liturgia y textos constitucionales, recibidos en Vietnam desde 1925.",
-        "ru": "Канонические тексты Đạo Cao Đài: датированные послания сеансов, литургия и уставные тексты, полученные во Вьетнаме с 1925 года.",
-        "ja": "カオダイ教の正典。1925年以降にベトナムで受け取られた、日付のある降霊の言葉、典礼文、憲章的文書。",
-        "zh": "高台教的正典：自1925年起在越南接收的、注有日期的降笔信息、礼仪文与教规文本。",
-        "zh-Hant": "高臺教的正典：自1925年起在越南接收的、註有日期的降筆訊息、禮儀文與教規文本。",
-        "ko": "까오다이교의 정전으로, 1925년부터 베트남에서 받은 날짜가 적힌 강신 메시지, 전례문, 교헌 문서입니다.",
-        "he": "הטקסטים הקאנוניים של קאו דאי: מסרי סיאנס מתוארכים, ליטורגיה וטקסטים מכוננים שהתקבלו בווייטנאם החל מ־1925."
-      }
-    },
-    {
-      "id": "oomoto",
-      "code": "OMT",
-      "order": 17,
-      "icon": "torii-gate",
-      "name": {
-        "en": "Oomoto Scriptures",
-        "fr": "Écritures Oomoto",
-        "de": "Oomoto-Schriften",
-        "es": "Escrituras Oomoto",
-        "ja": "大本教典",
-        "zh": "大本教典籍",
-        "zh-Hant": "大本教典籍",
-        "ru": "Писания Оомото",
-        "ko": "오모토 경전",
-        "he": "כתבי אומוטו"
-      },
-      "description": {
-        "en": "The channeled corpus of Oomoto — Deguchi Nao's automatic writings (Oomoto Shin'yu) and Deguchi Onisaburō's Reikai Monogatari, centred on the rebuilding and renewal of the world (tatekae tatenaoshi).",
-        "fr": "Le corpus canalisé d'Oomoto — les écritures automatiques de Deguchi Nao (Oomoto Shin'yu) et le Reikai Monogatari de Deguchi Onisaburō, centrés sur la reconstruction et le renouvellement du monde (tatekae tatenaoshi).",
-        "de": "Das offenbarte Korpus der Oomoto: Deguchi Naos automatische Schriften (Oomoto Shin’yu) und Deguchi Onisaburōs Reikai Monogatari, über den Umbau und die Erneuerung der Welt.",
-        "es": "El corpus revelado de Oomoto: la escritura automática de Deguchi Nao (Oomoto Shin’yu) y el Reikai Monogatari de Deguchi Onisaburō, sobre la reconstrucción y renovación del mundo.",
-        "ru": "Корпус откровений Оомото: автоматические записи Дэгути Нао (Оомото синъю) и «Рэйкай моногатари» Дэгути Онисабуро — о перестройке и обновлении мира.",
-        "ja": "大本の啓示文書。出口なおの筆先（大本神諭）と出口王仁三郎の『霊界物語』。世の立替え立直しを中心とします。",
-        "zh": "大本教的启示文集：出口直的自动书写（《大本神谕》）与出口王仁三郎的《灵界物语》，以世界的重建与更新为中心。",
-        "zh-Hant": "大本教的啟示文集：出口直的自動書寫（《大本神諭》）與出口王仁三郎的《靈界物語》，以世界的重建與更新為中心。",
-        "ko": "오모토의 계시 문헌입니다. 데구치 나오의 자동기술(오모토 신유)과 데구치 오니사부로의 『영계 이야기』로, 세상을 다시 세우고 새롭게 함을 중심으로 합니다.",
-        "he": "קורפוס ההתגלויות של אומוטו: הכתיבה האוטומטית של דגוצ׳י נאו (אומוטו שיניו) ו״רייקאי מונוגטארי״ של דגוצ׳י אוניסבורו, על בנייתו מחדש של העולם וחידושו."
-      }
-    },
-    {
-      "id": "anatolian",
-      "code": "ANA",
       "order": 18,
-      "icon": "mountain",
-      "name": {
-        "en": "Hittite & Hurrian Texts",
-        "fr": "Textes hittites et hourrites",
-        "de": "Hethitische & hurritische Texte",
-        "es": "Textos hititas y hurritas",
-        "ja": "ヒッタイト・フルリ文書",
-        "zh": "赫梯与胡里文献",
-        "zh-Hant": "赫梯與胡里文獻",
-        "ru": "Хеттские и хурритские тексты",
-        "ko": "히타이트·후르리 문헌",
-        "he": "כתבים חיתיים וחוריים"
-      },
-      "description": {
-        "en": "Mythological texts from Bronze Age Anatolia — the Kumarbi succession cycle, Illuyanka, and Telipinu — the bridge between Mesopotamian and Greek theomachies.",
-        "fr": "Textes mythologiques de l'Anatolie de l'âge du bronze — le cycle de succession de Kumarbi, Illuyanka et Telipinu — le pont entre les théomachies mésopotamienne et grecque.",
-        "de": "Mythologische Texte aus dem bronzezeitlichen Anatolien: der Kumarbi-Zyklus, Illuyanka und Telipinu, die Brücke zwischen mesopotamischen und griechischen Götterkämpfen.",
-        "es": "Textos mitológicos de la Anatolia de la Edad del Bronce: el ciclo de Kumarbi, Illuyanka y Telipinu, el puente entre las teomaquias mesopotámicas y griegas.",
-        "ru": "Мифологические тексты Анатолии бронзового века: цикл о Кумарби, Иллуянка и Телепину — мост между месопотамскими и греческими теомахиями.",
-        "ja": "青銅器時代アナトリアの神話文書。クマルビ神話群、イルルヤンカ、テリピヌ。メソポタミアとギリシアの神々の戦いをつなぐ橋。",
-        "zh": "青铜时代安纳托利亚的神话文本：库马尔比诗组、伊卢扬卡与泰利皮努，是美索不达米亚与希腊诸神之战之间的桥梁。",
-        "zh-Hant": "青銅時代安納托利亞的神話文本：庫馬爾比詩組、伊盧揚卡與泰利皮努，是美索不達米亞與希臘諸神之戰之間的橋樑。",
-        "ko": "청동기 시대 아나톨리아의 신화 문헌입니다. 쿠마르비 신화군, 일루얀카, 텔리피누로, 메소포타미아와 그리스의 신들의 전쟁을 잇는 다리입니다.",
-        "he": "טקסטים מיתולוגיים מאנטוליה של תקופת הברונזה: מחזור כומרבי, אילויאנקה וטליפינו, הגשר בין מלחמות האלים של מסופוטמיה ושל יוון."
-      }
-    },
-    {
-      "id": "persian",
-      "code": "PER",
-      "order": 19,
-      "icon": "flame",
-      "name": {
-        "en": "Persian & Zoroastrian Texts",
-        "fr": "Textes perses et zoroastriens",
-        "de": "Persische & zoroastrische Texte",
-        "es": "Textos persas y zoroástricos",
-        "ja": "ペルシア・ゾロアスター教文書",
-        "zh": "波斯与琐罗亚斯德教文献",
-        "zh-Hant": "波斯與瑣羅亞斯德教文獻",
-        "ru": "Персидские и зороастрийские тексты",
-        "ko": "페르시아·조로아스터 문헌",
-        "he": "כתבים פרסיים וזורואסטריים"
-      },
-      "description": {
-        "en": "The Avesta and the Pahlavi books — Yima's sheltered enclosure, the Gathas' cosmic order, and the Bundahishn's creation account.",
-        "fr": "L'Avesta et les livres pehlevis — l'enclos abrité de Yima, l'ordre cosmique des Gathas et le récit de création du Bundahishn.",
-        "de": "Das Avesta und die Pahlavi-Bücher: Yimas schützende Einfriedung, die kosmische Ordnung der Gathas und der Schöpfungsbericht des Bundahischn.",
-        "es": "El Avesta y los libros en pahlavi: el recinto protector de Yima, el orden cósmico de los Gathas y el relato de la creación del Bundahishn.",
-        "ru": "Авеста и пехлевийские книги: убежище Йимы, космический порядок Гат и рассказ о творении в Бундахишне.",
-        "ja": "アヴェスターとパフラヴィー語文書。イマの避難の囲い、ガーサーの宇宙秩序、ブンダヒシュンの創造の記述。",
-        "zh": "《阿维斯塔》与巴列维语诸书：伊玛的庇护围场、《伽萨》的宇宙秩序与《班达希申》的创世记述。",
-        "zh-Hant": "《阿維斯陀》與巴列維語諸書：伊瑪的庇護圍場、《伽薩》的宇宙秩序與《班達希申》的創世記述。",
-        "ko": "아베스타와 팔라비어 문헌입니다. 이마의 보호된 울타리, 가타의 우주 질서, 분다히슌의 창조 이야기를 담고 있습니다.",
-        "he": "האווסטה וספרי הפהלווי: המתחם המוגן של יימה, הסדר הקוסמי של הגאתות וסיפור הבריאה של הבונדהישן."
-      }
-    },
-    {
-      "id": "greek",
-      "code": "GRC",
-      "order": 20,
-      "icon": "landmark",
-      "name": {
-        "en": "Greek Texts",
-        "fr": "Textes grecs",
-        "de": "Griechische Texte",
-        "es": "Textos griegos",
-        "ja": "ギリシア文書",
-        "zh": "希腊文献",
-        "zh-Hant": "希臘文獻",
-        "ru": "Греческие тексты",
-        "ko": "그리스 문헌",
-        "he": "כתבים יווניים"
-      },
-      "description": {
-        "en": "Greek mythological, philosophical, and historiographical texts — Hesiod's succession myth and Ages of Man, Plato's demiurge and cyclical catastrophes, and the Hellenistic witnesses to Mesopotamian and Phoenician tradition.",
-        "fr": "Textes mythologiques, philosophiques et historiographiques grecs — le mythe de succession et les Âges de l'homme d'Hésiode, le démiurge et les catastrophes cycliques de Platon, et les témoins hellénistiques des traditions mésopotamienne et phénicienne.",
-        "de": "Mythologische, philosophische und historiographische Texte der Griechen: Hesiods Göttergenerationen und Weltalter, Platons Demiurg und die wiederkehrenden Katastrophen.",
-        "es": "Textos mitológicos, filosóficos e historiográficos griegos: el mito de sucesión y las edades del hombre de Hesíodo, el demiurgo y las catástrofes cíclicas de Platón.",
-        "ru": "Греческие мифологические, философские и исторические тексты: миф о смене богов и века человечества у Гесиода, демиург и циклические катастрофы у Платона.",
-        "ja": "ギリシアの神話・哲学・歴史文献。ヘシオドスの王権交代神話と人間の五時代、プラトンのデミウルゴスと周期的な大災害。",
-        "zh": "希腊神话、哲学与史学文本：赫西俄德的神权更替神话与人类五纪，柏拉图的造物主与周期性灾变。",
-        "zh-Hant": "希臘神話、哲學與史學文本：赫西俄德的神權更替神話與人類五紀，柏拉圖的造物主與週期性災變。",
-        "ko": "그리스의 신화, 철학, 역사 문헌입니다. 헤시오도스의 신들의 왕위 계승 신화와 인간의 시대, 플라톤의 데미우르고스와 주기적 대재앙을 담고 있습니다.",
-        "he": "טקסטים יווניים במיתולוגיה, בפילוסופיה ובהיסטוריוגרפיה: מיתוס חילופי האלים ודורות האדם של הסיודוס, הדמיורגוס והאסונות המחזוריים של אפלטון."
-      }
-    },
-    {
-      "id": "manichaean",
-      "code": "MAN",
-      "name": {
-        "en": "Manichaean Texts",
-        "de": "Manichäische Texte",
-        "fr": "Textes manichéens",
-        "es": "Textos maniqueos",
-        "ru": "Манихейские тексты",
-        "ja": "マニ教文書",
-        "zh": "摩尼教文献",
-        "zh-Hant": "摩尼教文獻",
-        "ko": "마니교 문헌",
-        "he": "כתבים מניכאיים"
-      },
-      "description": {
-        "en": "Texts of Manichaeism, the religion founded by Mani (216-276 CE): hymns and teachings of Light and Darkness, preserved in Coptic, Iranian and Chinese.",
-        "de": "Texte des Manichäismus, der von Mani (216–276 n. Chr.) gegründeten Religion: Hymnen und Lehren von Licht und Finsternis, koptisch, iranisch und chinesisch überliefert.",
-        "fr": "Textes du manichéisme, religion fondée par Mani (216-276 apr. J.-C.) : hymnes et enseignements de la Lumière et des Ténèbres, conservés en copte, en langues iraniennes et en chinois.",
-        "es": "Textos del maniqueísmo, la religión fundada por Mani (216-276 d. C.): himnos y enseñanzas de la Luz y las Tinieblas, conservados en copto, lenguas iranias y chino.",
-        "ru": "Тексты манихейства, религии, основанной Мани (216–276 гг.): гимны и учения о Свете и Тьме, сохранившиеся на коптском, иранских и китайском языках.",
-        "ja": "マニ（216–276年）が創始したマニ教の文書。光と闇をめぐる讃歌と教えが、コプト語、イラン諸語、漢文で伝わっています。",
-        "zh": "摩尼（216—276年）所创摩尼教的文本：关于光明与黑暗的赞诗与教义，以科普特文、伊朗诸语与汉文保存。",
-        "zh-Hant": "摩尼（216—276年）所創摩尼教的文本：關於光明與黑暗的讚詩與教義，以科普特文、伊朗諸語與漢文保存。",
-        "ko": "마니(216–276)가 세운 마니교의 문헌입니다. 빛과 어둠에 관한 찬가와 가르침이 콥트어, 이란계 언어, 한문으로 전해집니다.",
-        "he": "טקסטים של המניכאיזם, הדת שייסד מאני (276–216 לספירה): המנונים ותורות על האור והחושך, שנשמרו בקופטית, בשפות איראניות ובסינית."
-      },
-      "order": 21,
-      "icon": "lamp"
-    },
-    {
-      "id": "tenrikyo",
-      "code": "TNR",
-      "name": {
-        "en": "Tenrikyō Scriptures",
-        "de": "Tenrikyō-Schriften",
-        "fr": "Écritures Tenrikyō",
-        "es": "Escrituras Tenrikyō",
-        "ru": "Писания Тэнрикё",
-        "ja": "天理教の原典",
-        "zh": "天理教典籍",
-        "zh-Hant": "天理教典籍",
-        "ko": "천리교 경전",
-        "he": "כתבי טנריקיו"
-      },
-      "description": {
-        "en": "Scriptures of Tenrikyō, founded by Nakayama Miki (1798-1887) after her 1838 experience of 'God the Parent'.",
-        "de": "Schriften der Tenrikyō, gegründet von Nakayama Miki (1798–1887) nach ihrer Erfahrung mit „Gott dem Elternteil“ im Jahr 1838.",
-        "fr": "Écritures de la Tenrikyō, fondée par Nakayama Miki (1798-1887) après son expérience de « Dieu le Parent » en 1838.",
-        "es": "Escrituras de la Tenrikyō, fundada por Nakayama Miki (1798-1887) tras su experiencia de «Dios Progenitor» en 1838.",
-        "ru": "Писания Тэнрикё, основанной Накаямой Мики (1798–1887) после переживания встречи с «Богом-Родителем» в 1838 году.",
-        "ja": "1838年の「親神」の体験を経て、中山みき（1798–1887）が開いた天理教の原典。",
-        "zh": "天理教的典籍，由中山美伎（1798—1887）在1838年经历“亲神”之后创立。",
-        "zh-Hant": "天理教的典籍，由中山美伎（1798—1887）在1838年經歷「親神」之後創立。",
-        "ko": "나카야마 미키(1798–1887)가 1838년 ‘어버이신’을 체험한 뒤 세운 천리교의 경전입니다.",
-        "he": "כתבי טנריקיו, שייסדה נקאיאמה מיקי (1887–1798) לאחר חוויית ״האל ההורה״ שלה ב־1838."
-      },
-      "order": 22,
-      "icon": "moon-sun"
-    },
-    {
-      "id": "jain",
-      "code": "JAI",
-      "name": {
-        "en": "Jain Scriptures",
-        "de": "Jainistische Schriften",
-        "fr": "Écritures jaïnes",
-        "es": "Escrituras jainistas",
-        "ru": "Джайнские писания",
-        "ja": "ジャイナ教の聖典",
-        "zh": "耆那教经典",
-        "zh-Hant": "耆那教經典",
-        "ko": "자이나교 경전",
-        "he": "כתבי הג׳ייניזם"
-      },
-      "description": {
-        "en": "Scriptures of Jainism: the lives of the twenty-four Tīrthaṅkaras and the cycles of the ages.",
-        "de": "Schriften des Jainismus: die Lebensbeschreibungen der vierundzwanzig Tīrthaṅkaras und die Zyklen der Zeitalter.",
-        "fr": "Écritures du jaïnisme : les vies des vingt-quatre Tīrthaṅkaras et les cycles des âges.",
-        "es": "Escrituras del jainismo: las vidas de los veinticuatro Tīrthaṅkaras y los ciclos de las eras.",
-        "ru": "Писания джайнизма: жизнеописания двадцати четырёх тиртханкаров и циклы веков.",
-        "ja": "ジャイナ教の聖典。二十四人のティールタンカラの生涯と、時代の循環。",
-        "zh": "耆那教经典：二十四位祖师（蒂尔丹嘉拉）的生平与时代的循环。",
-        "zh-Hant": "耆那教經典：二十四位祖師（蒂爾丹嘉拉）的生平與時代的循環。",
-        "ko": "자이나교의 경전으로, 스물네 명의 티르탕카라의 생애와 시대의 순환을 담고 있습니다.",
-        "he": "כתבי הקודש של הג׳ייניזם: תולדות עשרים וארבעה הטירטהנקרות ומחזורי העידנים."
-      },
-      "order": 23,
-      "icon": "hand"
-    },
-    {
-      "id": "shinto",
-      "code": "SHN",
-      "name": {
-        "en": "Shintō Classics",
-        "de": "Klassiker des Shintō",
-        "fr": "Classiques du Shintō",
-        "es": "Clásicos del Shintō",
-        "ru": "Классика синто",
-        "ja": "神道の古典",
-        "zh": "神道经典",
-        "zh-Hant": "神道經典",
-        "ko": "신도 고전",
-        "he": "הקלאסיקה של השינטו"
-      },
-      "description": {
-        "en": "The classical Japanese records of the kami, beginning with the Kojiki (712).",
-        "de": "Die klassischen japanischen Aufzeichnungen über die Kami, beginnend mit dem Kojiki (712).",
-        "fr": "Les recueils classiques japonais sur les kami, à commencer par le Kojiki (712).",
-        "es": "Los registros clásicos japoneses de los kami, comenzando por el Kojiki (712).",
-        "ru": "Классические японские записи о ками, начиная с «Кодзики» (712).",
-        "ja": "『古事記』（712年）に始まる、神々についての日本の古典。",
-        "zh": "关于诸神（kami）的日本古典记录，始于《古事记》（712年）。",
-        "zh-Hant": "關於諸神（kami）的日本古典記錄，始於《古事記》（712年）。",
-        "ko": "『고사기』(712)로 시작하는, 가미에 관한 일본의 고전 기록입니다.",
-        "he": "הרשומות היפניות הקלאסיות על הקאמי, החל בקוג׳יקי (712)."
-      },
-      "order": 24,
-      "icon": "mirror"
-    },
-    {
-      "id": "cheondogyo",
-      "code": "CHD",
-      "name": {
-        "en": "Cheondogyo Scriptures",
-        "de": "Cheondogyo-Schriften",
-        "fr": "Écritures Cheondogyo",
-        "es": "Escrituras Cheondogyo",
-        "ru": "Писания Чхондогё",
-        "ja": "天道教の経典",
-        "zh": "天道教经典",
-        "zh-Hant": "天道教經典",
-        "ko": "천도교 경전",
-        "he": "כתבי צ׳ונדוגיו"
-      },
-      "description": {
-        "en": "Scriptures of Donghak / Cheondogyo, founded by Choe Je-u (1824-1864) after his 1860 experience of Sangje.",
-        "de": "Schriften des Donghak beziehungsweise Cheondogyo, gegründet von Choe Je-u (1824–1864) nach seiner Begegnung mit Sangje im Jahr 1860.",
-        "fr": "Écritures du Donghak, ou Cheondogyo, fondé par Choe Je-u (1824-1864) après son expérience de Sangje en 1860.",
-        "es": "Escrituras del Donghak o Cheondogyo, fundado por Choe Je-u (1824-1864) tras su experiencia de Sangje en 1860.",
-        "ru": "Писания Тонхак, или Чхондогё, основанного Чхве Чеу (1824–1864) после встречи с Санчже в 1860 году.",
-        "ja": "1860年の上帝体験を経て崔済愚（1824–1864）が創始した東学・天道教の経典。",
-        "zh": "东学（天道教）的经典，由崔济愚（1824—1864）在1860年经历上帝显现之后创立。",
-        "zh-Hant": "東學（天道教）的經典，由崔濟愚（1824—1864）在1860年經歷上帝顯現之後創立。",
-        "ko": "최제우(1824–1864)가 1860년 상제를 체험한 뒤 창시한 동학·천도교의 경전입니다.",
-        "he": "כתבי דונגהאק, הוא צ׳ונדוגיו, שייסד צ׳ה ג׳ה־או (1864–1824) לאחר חוויית סאנגג׳ה שלו ב־1860."
-      },
-      "order": 25,
-      "icon": "gungeul"
-    },
-    {
-      "id": "korean",
-      "code": "KOR",
-      "name": {
-        "en": "Korean Myth and Classics",
-        "de": "Koreanische Mythen und Klassiker",
-        "fr": "Mythes et classiques coréens",
-        "es": "Mitos y clásicos coreanos",
-        "ru": "Корейские мифы и классика",
-        "ja": "朝鮮の神話と古典",
-        "zh": "朝鲜神话与古籍",
-        "zh-Hant": "朝鮮神話與古籍",
-        "ko": "한국의 신화와 고전",
-        "he": "מיתוסים וקלאסיקה קוריאניים"
-      },
-      "description": {
-        "en": "Korean foundation myths and classical histories, beginning with the Dangun account of the Samguk yusa (c. 1281).",
-        "de": "Koreanische Gründungsmythen und klassische Geschichtswerke, beginnend mit dem Dangun-Bericht des Samguk yusa (um 1281).",
-        "fr": "Mythes fondateurs et histoires classiques de la Corée, à commencer par le récit de Dangun dans le Samguk yusa (vers 1281).",
-        "es": "Mitos fundacionales e historias clásicas de Corea, comenzando por el relato de Dangun en el Samguk yusa (c. 1281).",
-        "ru": "Корейские мифы об основании и классические истории, начиная с рассказа о Тангуне в «Самгук юса» (ок. 1281).",
-        "ja": "『三国遺事』（1281年頃）の檀君の記述に始まる、朝鮮の建国神話と古典史書。",
-        "zh": "朝鲜的建国神话与古典史书，始于《三国遗事》（约1281年）中的檀君记述。",
-        "zh-Hant": "朝鮮的建國神話與古典史書，始於《三國遺事》（約1281年）中的檀君記述。",
-        "ko": "『삼국유사』(1281년경)의 단군 이야기로 시작하는 한국의 건국 신화와 고전 사서입니다.",
-        "he": "מיתוסי הייסוד וההיסטוריות הקלאסיות של קוריאה, החל בסיפור דנגון שבסמגוק יוסה (1281 לערך)."
-      },
-      "order": 26,
-      "icon": "mountain-tree"
+      "icon": "om",
+      "group": "india-east-asia"
     },
     {
       "id": "buddhist",
@@ -806,8 +664,290 @@
         "ko": "팔리어 『디가 니카야』의 설법으로 시작하는 불교 경전입니다.",
         "he": "כתבי הבודהיזם, החל בדרשות הפאלי של דיגהה ניקאיה."
       },
+      "order": 19,
+      "icon": "dharma-wheel",
+      "group": "india-east-asia"
+    },
+    {
+      "id": "jain",
+      "code": "JAI",
+      "name": {
+        "en": "Jain Scriptures",
+        "de": "Jainistische Schriften",
+        "fr": "Écritures jaïnes",
+        "es": "Escrituras jainistas",
+        "ru": "Джайнские писания",
+        "ja": "ジャイナ教の聖典",
+        "zh": "耆那教经典",
+        "zh-Hant": "耆那教經典",
+        "ko": "자이나교 경전",
+        "he": "כתבי הג׳ייניזם"
+      },
+      "description": {
+        "en": "Scriptures of Jainism: the lives of the twenty-four Tīrthaṅkaras and the cycles of the ages.",
+        "de": "Schriften des Jainismus: die Lebensbeschreibungen der vierundzwanzig Tīrthaṅkaras und die Zyklen der Zeitalter.",
+        "fr": "Écritures du jaïnisme : les vies des vingt-quatre Tīrthaṅkaras et les cycles des âges.",
+        "es": "Escrituras del jainismo: las vidas de los veinticuatro Tīrthaṅkaras y los ciclos de las eras.",
+        "ru": "Писания джайнизма: жизнеописания двадцати четырёх тиртханкаров и циклы веков.",
+        "ja": "ジャイナ教の聖典。二十四人のティールタンカラの生涯と、時代の循環。",
+        "zh": "耆那教经典：二十四位祖师（蒂尔丹嘉拉）的生平与时代的循环。",
+        "zh-Hant": "耆那教經典：二十四位祖師（蒂爾丹嘉拉）的生平與時代的循環。",
+        "ko": "자이나교의 경전으로, 스물네 명의 티르탕카라의 생애와 시대의 순환을 담고 있습니다.",
+        "he": "כתבי הקודש של הג׳ייניזם: תולדות עשרים וארבעה הטירטהנקרות ומחזורי העידנים."
+      },
+      "order": 20,
+      "icon": "elephant",
+      "group": "india-east-asia"
+    },
+    {
+      "id": "shinto",
+      "code": "SHN",
+      "name": {
+        "en": "Shintō Classics",
+        "de": "Klassiker des Shintō",
+        "fr": "Classiques du Shintō",
+        "es": "Clásicos del Shintō",
+        "ru": "Классика синто",
+        "ja": "神道の古典",
+        "zh": "神道经典",
+        "zh-Hant": "神道經典",
+        "ko": "신도 고전",
+        "he": "הקלאסיקה של השינטו"
+      },
+      "description": {
+        "en": "The classical Japanese records of the kami, beginning with the Kojiki (712).",
+        "de": "Die klassischen japanischen Aufzeichnungen über die Kami, beginnend mit dem Kojiki (712).",
+        "fr": "Les recueils classiques japonais sur les kami, à commencer par le Kojiki (712).",
+        "es": "Los registros clásicos japoneses de los kami, comenzando por el Kojiki (712).",
+        "ru": "Классические японские записи о ками, начиная с «Кодзики» (712).",
+        "ja": "『古事記』（712年）に始まる、神々についての日本の古典。",
+        "zh": "关于诸神（kami）的日本古典记录，始于《古事记》（712年）。",
+        "zh-Hant": "關於諸神（kami）的日本古典記錄，始於《古事記》（712年）。",
+        "ko": "『고사기』(712)로 시작하는, 가미에 관한 일본의 고전 기록입니다.",
+        "he": "הרשומות היפניות הקלאסיות על הקאמי, החל בקוג׳יקי (712)."
+      },
+      "order": 21,
+      "icon": "shinto-shrine",
+      "group": "india-east-asia"
+    },
+    {
+      "id": "korean",
+      "code": "KOR",
+      "name": {
+        "en": "Korean Myth and Classics",
+        "de": "Koreanische Mythen und Klassiker",
+        "fr": "Mythes et classiques coréens",
+        "es": "Mitos y clásicos coreanos",
+        "ru": "Корейские мифы и классика",
+        "ja": "朝鮮の神話と古典",
+        "zh": "朝鲜神话与古籍",
+        "zh-Hant": "朝鮮神話與古籍",
+        "ko": "한국의 신화와 고전",
+        "he": "מיתוסים וקלאסיקה קוריאניים"
+      },
+      "description": {
+        "en": "Korean foundation myths and classical histories, beginning with the Dangun account of the Samguk yusa (c. 1281).",
+        "de": "Koreanische Gründungsmythen und klassische Geschichtswerke, beginnend mit dem Dangun-Bericht des Samguk yusa (um 1281).",
+        "fr": "Mythes fondateurs et histoires classiques de la Corée, à commencer par le récit de Dangun dans le Samguk yusa (vers 1281).",
+        "es": "Mitos fundacionales e historias clásicas de Corea, comenzando por el relato de Dangun en el Samguk yusa (c. 1281).",
+        "ru": "Корейские мифы об основании и классические истории, начиная с рассказа о Тангуне в «Самгук юса» (ок. 1281).",
+        "ja": "『三国遺事』（1281年頃）の檀君の記述に始まる、朝鮮の建国神話と古典史書。",
+        "zh": "朝鲜的建国神话与古典史书，始于《三国遗事》（约1281年）中的檀君记述。",
+        "zh-Hant": "朝鮮的建國神話與古典史書，始於《三國遺事》（約1281年）中的檀君記述。",
+        "ko": "『삼국유사』(1281년경)의 단군 이야기로 시작하는 한국의 건국 신화와 고전 사서입니다.",
+        "he": "מיתוסי הייסוד וההיסטוריות הקלאסיות של קוריאה, החל בסיפור דנגון שבסמגוק יוסה (1281 לערך)."
+      },
+      "order": 22,
+      "icon": "bear-head",
+      "group": "india-east-asia"
+    },
+    {
+      "id": "mormon",
+      "code": "MOR",
+      "name": {
+        "en": "Latter-day Saint Texts",
+        "de": "Texte der Heiligen der Letzten Tage",
+        "fr": "Textes des Saints des Derniers Jours",
+        "es": "Textos de los Santos de los Últimos Días",
+        "ru": "Тексты Святых последних дней",
+        "ja": "末日聖徒の文書",
+        "zh": "后期圣徒文献",
+        "zh-Hant": "後期聖徒文獻",
+        "ko": "후기 성도 문헌",
+        "he": "כתבי קדושי אחרית הימים"
+      },
+      "description": {
+        "en": "Scriptures of the Latter Day Saint movement, including the Book of Mormon.",
+        "de": "Schriften der Bewegung der Heiligen der Letzten Tage, darunter das Buch Mormon.",
+        "fr": "Écritures du mouvement des saints des derniers jours, dont le Livre de Mormon.",
+        "es": "Escrituras del movimiento de los Santos de los Últimos Días, entre ellas el Libro de Mormón.",
+        "ru": "Писания движения Святых последних дней, включая Книгу Мормона.",
+        "ja": "モルモン書をはじめとする、末日聖徒運動の聖典。",
+        "zh": "后期圣徒运动的经典，包括《摩尔门经》。",
+        "zh-Hant": "後期聖徒運動的經典，包括《摩爾門經》。",
+        "ko": "몰몬경을 비롯한 후기 성도 운동의 경전입니다.",
+        "he": "כתבי הקודש של תנועת קדושי אחרית הימים, ובהם ספר מורמון."
+      },
+      "order": 23,
+      "icon": "metal-plate",
+      "group": "modern-revelations"
+    },
+    {
+      "id": "tenrikyo",
+      "code": "TNR",
+      "name": {
+        "en": "Tenrikyō Scriptures",
+        "de": "Tenrikyō-Schriften",
+        "fr": "Écritures Tenrikyō",
+        "es": "Escrituras Tenrikyō",
+        "ru": "Писания Тэнрикё",
+        "ja": "天理教の原典",
+        "zh": "天理教典籍",
+        "zh-Hant": "天理教典籍",
+        "ko": "천리교 경전",
+        "he": "כתבי טנריקיו"
+      },
+      "description": {
+        "en": "Scriptures of Tenrikyō, founded by Nakayama Miki (1798-1887) after her 1838 experience of 'God the Parent'.",
+        "de": "Schriften der Tenrikyō, gegründet von Nakayama Miki (1798–1887) nach ihrer Erfahrung mit „Gott dem Elternteil“ im Jahr 1838.",
+        "fr": "Écritures de la Tenrikyō, fondée par Nakayama Miki (1798-1887) après son expérience de « Dieu le Parent » en 1838.",
+        "es": "Escrituras de la Tenrikyō, fundada por Nakayama Miki (1798-1887) tras su experiencia de «Dios Progenitor» en 1838.",
+        "ru": "Писания Тэнрикё, основанной Накаямой Мики (1798–1887) после переживания встречи с «Богом-Родителем» в 1838 году.",
+        "ja": "1838年の「親神」の体験を経て、中山みき（1798–1887）が開いた天理教の原典。",
+        "zh": "天理教的典籍，由中山美伎（1798—1887）在1838年经历“亲神”之后创立。",
+        "zh-Hant": "天理教的典籍，由中山美伎（1798—1887）在1838年經歷「親神」之後創立。",
+        "ko": "나카야마 미키(1798–1887)가 1838년 ‘어버이신’을 체험한 뒤 세운 천리교의 경전입니다.",
+        "he": "כתבי טנריקיו, שייסדה נקאיאמה מיקי (1887–1798) לאחר חוויית ״האל ההורה״ שלה ב־1838."
+      },
+      "order": 24,
+      "icon": "eclipse",
+      "group": "modern-revelations"
+    },
+    {
+      "id": "bahai",
+      "code": "BAH",
+      "order": 25,
+      "icon": "nine-pointed-star",
+      "name": {
+        "en": "Bahá'í Writings",
+        "fr": "Écrits bahá'ís",
+        "de": "Bahá'í-Schriften",
+        "es": "Escritos bahá'ís",
+        "ja": "バハイ教文書",
+        "zh": "巴哈伊文献",
+        "zh-Hant": "巴哈伊文獻",
+        "ru": "Тексты бахаи",
+        "ko": "바하이 문헌",
+        "fa": "آثار بهائی",
+        "he": "כתבים בהאיים"
+      },
+      "description": {
+        "en": "The writings of the Báb, Bahá'u'lláh, and 'Abdu'l-Bahá — Persian and Arabic originals of a tradition built on progressive revelation across successive ages.",
+        "fr": "Les écrits du Báb, de Bahá'u'lláh et de 'Abdu'l-Bahá — originaux persans et arabes d'une tradition fondée sur la révélation progressive à travers les âges successifs.",
+        "de": "Die Schriften des Báb, Bahá’u’lláhs und ‘Abdu’l-Bahás: persische und arabische Originale einer Tradition der fortschreitenden Offenbarung.",
+        "es": "Los escritos del Báb, Bahá’u’lláh y ‘Abdu’l-Bahá: originales persas y árabes de una tradición basada en la revelación progresiva.",
+        "ru": "Писания Баба, Бахауллы и Абдул-Баха: персидские и арабские оригиналы традиции, основанной на прогрессивном откровении.",
+        "ja": "バーブ、バハオラ、アブドル・バハーの著作。漸進的啓示に基づく伝統の、ペルシア語とアラビア語の原典。",
+        "zh": "巴孛、巴哈欧拉与阿博都-巴哈的著作：以渐进启示为基础的传统之波斯文与阿拉伯文原典。",
+        "zh-Hant": "巴孛、巴哈歐拉與阿博都-巴哈的著作：以漸進啟示為基礎的傳統之波斯文與阿拉伯文原典。",
+        "ko": "바브, 바하올라, 압돌바하의 저술입니다. 점진적 계시에 바탕을 둔 전통의 페르시아어·아랍어 원전입니다.",
+        "he": "כתבי הבאב, בהאא־אללה ועבד אל־בהאא: מקורות בפרסית ובערבית של מסורת המבוססת על התגלות מתקדמת."
+      },
+      "group": "modern-revelations"
+    },
+    {
+      "id": "cheondogyo",
+      "code": "CHD",
+      "name": {
+        "en": "Cheondogyo Scriptures",
+        "de": "Cheondogyo-Schriften",
+        "fr": "Écritures Cheondogyo",
+        "es": "Escrituras Cheondogyo",
+        "ru": "Писания Чхондогё",
+        "ja": "天道教の経典",
+        "zh": "天道教经典",
+        "zh-Hant": "天道教經典",
+        "ko": "천도교 경전",
+        "he": "כתבי צ׳ונדוגיו"
+      },
+      "description": {
+        "en": "Scriptures of Donghak / Cheondogyo, founded by Choe Je-u (1824-1864) after his 1860 experience of Sangje.",
+        "de": "Schriften des Donghak beziehungsweise Cheondogyo, gegründet von Choe Je-u (1824–1864) nach seiner Begegnung mit Sangje im Jahr 1860.",
+        "fr": "Écritures du Donghak, ou Cheondogyo, fondé par Choe Je-u (1824-1864) après son expérience de Sangje en 1860.",
+        "es": "Escrituras del Donghak o Cheondogyo, fundado por Choe Je-u (1824-1864) tras su experiencia de Sangje en 1860.",
+        "ru": "Писания Тонхак, или Чхондогё, основанного Чхве Чеу (1824–1864) после встречи с Санчже в 1860 году.",
+        "ja": "1860年の上帝体験を経て崔済愚（1824–1864）が創始した東学・天道教の経典。",
+        "zh": "东学（天道教）的经典，由崔济愚（1824—1864）在1860年经历上帝显现之后创立。",
+        "zh-Hant": "東學（天道教）的經典，由崔濟愚（1824—1864）在1860年經歷上帝顯現之後創立。",
+        "ko": "최제우(1824–1864)가 1860년 상제를 체험한 뒤 창시한 동학·천도교의 경전입니다.",
+        "he": "כתבי דונגהאק, הוא צ׳ונדוגיו, שייסד צ׳ה ג׳ה־או (1864–1824) לאחר חוויית סאנגג׳ה שלו ב־1860."
+      },
+      "order": 26,
+      "icon": "ink-swirl",
+      "group": "modern-revelations"
+    },
+    {
+      "id": "oomoto",
+      "code": "OMT",
       "order": 27,
-      "icon": "dharma-wheel"
+      "icon": "torii-gate",
+      "name": {
+        "en": "Oomoto Scriptures",
+        "fr": "Écritures Oomoto",
+        "de": "Oomoto-Schriften",
+        "es": "Escrituras Oomoto",
+        "ja": "大本教典",
+        "zh": "大本教典籍",
+        "zh-Hant": "大本教典籍",
+        "ru": "Писания Оомото",
+        "ko": "오모토 경전",
+        "he": "כתבי אומוטו"
+      },
+      "description": {
+        "en": "The channeled corpus of Oomoto — Deguchi Nao's automatic writings (Oomoto Shin'yu) and Deguchi Onisaburō's Reikai Monogatari, centred on the rebuilding and renewal of the world (tatekae tatenaoshi).",
+        "fr": "Le corpus canalisé d'Oomoto — les écritures automatiques de Deguchi Nao (Oomoto Shin'yu) et le Reikai Monogatari de Deguchi Onisaburō, centrés sur la reconstruction et le renouvellement du monde (tatekae tatenaoshi).",
+        "de": "Das offenbarte Korpus der Oomoto: Deguchi Naos automatische Schriften (Oomoto Shin’yu) und Deguchi Onisaburōs Reikai Monogatari, über den Umbau und die Erneuerung der Welt.",
+        "es": "El corpus revelado de Oomoto: la escritura automática de Deguchi Nao (Oomoto Shin’yu) y el Reikai Monogatari de Deguchi Onisaburō, sobre la reconstrucción y renovación del mundo.",
+        "ru": "Корпус откровений Оомото: автоматические записи Дэгути Нао (Оомото синъю) и «Рэйкай моногатари» Дэгути Онисабуро — о перестройке и обновлении мира.",
+        "ja": "大本の啓示文書。出口なおの筆先（大本神諭）と出口王仁三郎の『霊界物語』。世の立替え立直しを中心とします。",
+        "zh": "大本教的启示文集：出口直的自动书写（《大本神谕》）与出口王仁三郎的《灵界物语》，以世界的重建与更新为中心。",
+        "zh-Hant": "大本教的啟示文集：出口直的自動書寫（《大本神諭》）與出口王仁三郎的《靈界物語》，以世界的重建與更新為中心。",
+        "ko": "오모토의 계시 문헌입니다. 데구치 나오의 자동기술(오모토 신유)과 데구치 오니사부로의 『영계 이야기』로, 세상을 다시 세우고 새롭게 함을 중심으로 합니다.",
+        "he": "קורפוס ההתגלויות של אומוטו: הכתיבה האוטומטית של דגוצ׳י נאו (אומוטו שיניו) ו״רייקאי מונוגטארי״ של דגוצ׳י אוניסבורו, על בנייתו מחדש של העולם וחידושו."
+      },
+      "group": "modern-revelations"
+    },
+    {
+      "id": "caodai",
+      "code": "CAO",
+      "order": 28,
+      "icon": "semi-closed-eye",
+      "name": {
+        "en": "Caodaist Canon",
+        "fr": "Canon caodaïste",
+        "de": "Caodaistischer Kanon",
+        "es": "Canon caodaísta",
+        "ja": "カオダイ教正典",
+        "zh": "高台教正典",
+        "zh-Hant": "高臺教正典",
+        "ru": "Каодайский канон",
+        "ko": "까오다이 정전",
+        "vi": "Kinh điển Cao Đài",
+        "he": "הקאנון הקאו־דאיי"
+      },
+      "description": {
+        "en": "The canonical texts of Đạo Cao Đài — dated séance messages, liturgy, and constitutional texts of the Third Universal Amnesty (Tam Kỳ Phổ Độ), received in Vietnam from 1925 onward.",
+        "fr": "Les textes canoniques du Đạo Cao Đài — messages de séance datés, liturgie et textes constitutionnels de la Troisième Amnistie Universelle (Tam Kỳ Phổ Độ), reçus au Vietnam à partir de 1925.",
+        "de": "Die kanonischen Texte des Đạo Cao Đài: datierte Séance-Botschaften, Liturgie und Verfassungstexte, in Vietnam ab 1925 empfangen.",
+        "es": "Los textos canónicos del Đạo Cao Đài: mensajes de sesiones fechados, liturgia y textos constitucionales, recibidos en Vietnam desde 1925.",
+        "ru": "Канонические тексты Đạo Cao Đài: датированные послания сеансов, литургия и уставные тексты, полученные во Вьетнаме с 1925 года.",
+        "ja": "カオダイ教の正典。1925年以降にベトナムで受け取られた、日付のある降霊の言葉、典礼文、憲章的文書。",
+        "zh": "高台教的正典：自1925年起在越南接收的、注有日期的降笔信息、礼仪文与教规文本。",
+        "zh-Hant": "高臺教的正典：自1925年起在越南接收的、註有日期的降筆訊息、禮儀文與教規文本。",
+        "ko": "까오다이교의 정전으로, 1925년부터 베트남에서 받은 날짜가 적힌 강신 메시지, 전례문, 교헌 문서입니다.",
+        "he": "הטקסטים הקאנוניים של קאו דאי: מסרי סיאנס מתוארכים, ליטורגיה וטקסטים מכוננים שהתקבלו בווייטנאם החל מ־1925."
+      },
+      "group": "modern-revelations"
     }
   ],
   "collections": [
@@ -913,7 +1053,8 @@
         "jonah",
         "micah",
         "nahum",
-        "habakkuk"
+        "habakkuk",
+        "zephaniah"
       ]
     },
     {
@@ -986,7 +1127,8 @@
       "order": 1,
       "books": [
         "book-of-enoch",
-        "book-of-jubilees"
+        "book-of-jubilees",
+        "jubilees-woh"
       ]
     },
     {
@@ -1104,7 +1246,6 @@
     },
     {
       "id": "woh-translations",
-      "tradition": "biblical",
       "code": "WOH",
       "name": {
         "en": "Wheel of Heaven Translations",
@@ -1212,8 +1353,41 @@
         "kalpa-sutra-woh",
         "kojiki-woh",
         "donggyeong-daejeon-woh",
-        "samguk-yusa-woh"
-      ]
+        "samguk-yusa-woh",
+        "daniel-woh",
+        "1-kings-woh",
+        "2-kings-woh",
+        "mark-woh",
+        "luke-woh",
+        "acts-woh",
+        "zohar-woh",
+        "enki-and-ninmah-woh",
+        "flood-story-woh",
+        "enki-and-ninhursag-woh",
+        "adapa-woh",
+        "baal-cycle-woh",
+        "numbers-woh",
+        "deuteronomy-woh",
+        "joshua-woh",
+        "judges-woh",
+        "1-samuel-woh",
+        "psalms-woh",
+        "proverbs-woh",
+        "ecclesiastes-woh",
+        "jeremiah-woh",
+        "amos-woh",
+        "jonah-woh",
+        "zephaniah-woh",
+        "zechariah-woh",
+        "wisdom-of-solomon-woh",
+        "leviticus-woh",
+        "2-samuel-woh",
+        "micah-woh",
+        "tobit-woh",
+        "1-thessalonians-woh",
+        "agganna-sutta-woh"
+      ],
+      "allTraditions": true
     },
     {
       "id": "lds-restoration",
@@ -10655,7 +10829,7 @@
       "translationProgram": true,
       "slug": "gospel-of-thomas-woh",
       "code": "THOM-WOH",
-      "tradition": "christian",
+      "tradition": "gnostic",
       "order": 7,
       "priority": 5,
       "originalTitle": "ⲡⲉⲩⲁⲅⲅⲉⲗⲓⲟⲛ ⲡⲕⲁⲧⲁ ⲑⲱⲙⲁⲥ (Gospel of Thomas, NHC II,2)",
@@ -10693,7 +10867,7 @@
       "translationProgram": true,
       "slug": "pistis-sophia-woh",
       "code": "PIST-WOH",
-      "tradition": "christian",
+      "tradition": "gnostic",
       "order": 8,
       "priority": 6,
       "originalTitle": "Πίστις Σοφία (Pistis Sophia, selections)",
@@ -10731,7 +10905,7 @@
       "translationProgram": true,
       "slug": "apocryphon-of-john-woh",
       "code": "AJOH-WOH",
-      "tradition": "christian",
+      "tradition": "gnostic",
       "order": 9,
       "priority": 6,
       "originalTitle": "ⲡⲁⲡⲟⲕⲣⲩⲫⲟⲛ ⲛ̄ⲓ̈ⲱϩⲁⲛⲛⲏⲥ (Apocryphon of John, NHC II,1)",
@@ -10770,7 +10944,7 @@
       "translationProgram": true,
       "slug": "hypostasis-of-the-archons-woh",
       "code": "HYPA-WOH",
-      "tradition": "christian",
+      "tradition": "gnostic",
       "order": 10,
       "priority": 7,
       "originalTitle": "Hypostasis of the Archons (NHC II,4)",
@@ -10808,7 +10982,7 @@
       "translationProgram": true,
       "slug": "on-the-origin-of-the-world-woh",
       "code": "ORGW-WOH",
-      "tradition": "christian",
+      "tradition": "gnostic",
       "order": 11,
       "priority": 7,
       "originalTitle": "On the Origin of the World (NHC II,5)",
@@ -10844,7 +11018,7 @@
       "translationProgram": true,
       "slug": "hymn-of-the-pearl-woh",
       "code": "PRL-WOH",
-      "tradition": "christian",
+      "tradition": "gnostic",
       "order": 12,
       "priority": 7,
       "originalTitle": "Hymn of the Pearl (Acts of Thomas 108–113)",

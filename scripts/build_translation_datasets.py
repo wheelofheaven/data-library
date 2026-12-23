@@ -77,7 +77,7 @@ LANG_NAME = {"he": "Hebrew", "arc": "Aramaic", "grc": "Ancient Greek",
 
 # Catalog tradition per book: the card's subject tag says "biblical-studies"
 # only for biblical and related traditions, "religious-studies" otherwise.
-BIBLICAL_TRADITIONS = {"hebrew-bible", "christian", "apocrypha", "judaic"}
+BIBLICAL_TRADITIONS = {"hebrew-bible", "christian", "gnostic", "apocrypha", "judaic"}
 try:
     TRADITION = {b["slug"]: b.get("tradition") for b in
                  json.load(open(ROOT / "catalog.json", encoding="utf-8"))["books"]}
