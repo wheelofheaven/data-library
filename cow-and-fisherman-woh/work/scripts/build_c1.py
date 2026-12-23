@@ -100,9 +100,9 @@ UNPL = "[The place of this fragment in the text is not known.]"
 # (segment id, edition piece label, lacuna text or None, English lacuna, lines)
 TALE = [x for x in pick("1A", "II") if x["line"].endswith("′")]  # ii 1-27 = the Ishtar hymn, CTH 717
 CH = {
- 1: [("the-cow-in-the-meadow", "1", "[The beginning of the tale is lost.]", "[The beginning of the tale is lost.]", TALE),
-     ("the-cow-is-with-young", "1", "[About four lines are lost.]", "[About four lines are lost.]", [x for x in pick("1A", "III") if x["line"].endswith("′")]),
-     ("the-child-with-two-legs", "1", "[About five lines are lost.]", "[About five lines are lost.]", [x for x in pick("1A", "III") if x["line"].endswith("″")])],
+ 1: [("the-cow-in-the-meadow", "1", "[About nineteen lines are lost, with the beginning of the tale.]", "[About nineteen lines are lost, with the beginning of the tale.]", TALE),
+     ("column-iii", "1", "[About four lines are lost.]", "[About four lines are lost.]", [x for x in pick("1A", "III") if x["line"].endswith("′")]),
+     ("column-iii-lower", "1", "[About five lines are lost.]", "[About five lines are lost.]", [x for x in pick("1A", "III") if x["line"].endswith("″")])],
  2: [("at-the-rock", "1", "[About eight lines are lost.]", "[About eight lines are lost.]", [x for x in pick("1A", "IV") if x["line"] == "9′"]),
      ("at-the-rock-2", "1", "[About three lines are lost.]", "[About three lines are lost.]", [x for x in pick("1A", "IV") if x["line"] != "9′" and x["line"] != "59″"]),
      ("colophon", "1", None, None, [x for x in pick("1A", "IV") if x["line"] == "59″"]),
@@ -110,18 +110,29 @@ CH = {
 
 
 def split(segs):
+    """Split at rulings. A line in which nothing is preserved is no text line: it becomes a stated gap, and its ruling still splits."""
     out = []
     for sid, pc, lac, en, L in segs:
-        L = [x for x in L if x["words"] and SIGN.search(tidy(x["translit"]))]
-        parts, cur = [], []
+        parts, cur, gap, lost = [], [], lac, 0
         for x in L:
+            if not (x["words"] and SIGN.search(tidy(x["translit"]))):
+                assert not cur or x["ruling_after"], ("empty line inside a segment", x["lnr"])
+                lost += 1
+                print("EMPTY LINE -> GAP", x["lnr"], "ruling", bool(x["ruling_after"]))
+                if cur:
+                    parts.append((gap, cur)); cur, gap = [], None
+                continue
+            if lost:
+                assert lost == 1 and gap is None
+                gap, lost = "[One line is lost.]", 0
             cur.append(x)
             if x["ruling_after"]:
-                parts.append(cur); cur = []
+                parts.append((gap, cur)); cur, gap = [], None
         if cur:
-            parts.append(cur)
-        for i, P in enumerate(parts):
-            out.append((sid if i == 0 else f"{sid}-{i + 1}", pc, lac if i == 0 else None, en if i == 0 else None, P))
+            parts.append((gap, cur))
+        assert not lost
+        for i, (g, P) in enumerate(parts):
+            out.append((sid if i == 0 else f"{sid}-{i + 1}", pc, g, g, P))
     return out
 
 
@@ -218,7 +229,7 @@ for ch, segdefs in CH.items():
            "composition": f"The Sun-god, the Cow and the Fisherman (CTH 363), chapter {ch} of 2: " + ("the Sun-god and the cow (cols. ii–iii)" if ch == 1 else "the fisherman (col. iv; a fragment)"),
            "order": "The order of the tablet. 363.2 (KBo 34.266) has no known place in the tale and stands at the end.",
            "copyTextRule": "Founder rule 2026-12-01 (oldest witness): the tale is known from one tablet, KUB 24.7, and one small fragment, KBo 34.266; no passage has a second copy, so there is no choice to make.",
-           "missing": "Nothing: every line of the edition (130 + 8) is in the TLHdig Beta 0.4 deposit, KUB 24.7 under CTH 717 (checked 2026-12-23). Columns i–ii 27 of KUB 24.7 hold another text, a hymn to Ishtar (CTH 717), and are not part of this book. About nineteen lines between the two texts, with the beginning of the tale, are lost; so are the head of cols. iii and iv and about five lines in the middle of col. iii.",
+           "missing": "Nothing: every line of the edition (130 + 8) is in the TLHdig Beta 0.4 deposit, KUB 24.7 under CTH 717 (checked 2026-12-23). Columns i–ii 27 of KUB 24.7 hold another text, a hymn to Ishtar (CTH 717), and are not part of this book. About nineteen lines between the two texts, with the beginning of the tale, are lost; so are the head of cols. iii and iv about five lines in the middle of col. iii, and col. iv 21″, a line in which nothing is preserved (a ruling follows it).",
            "method": "Edition-dependent, labelled. Transliteration as published in TLHdig Beta 0.4 (CC BY 4.0), from E. Rieken et al., Mythen der Hethiter. Sign values, breaks, damage and restorations follow that edition and are not an independent reading. Markup converted mechanically (work/scripts/parse_any.py, build_c1.py). Photo check PENDING.",
            "witnesses": {F[k][0]: F[k][2] + f" ({F[k][4]} script)" for k in F if any(chapter_of.get(id(x)) == ch for x in ALL[k])},
            "readingAids": ["cuneiform: TLHdig's own Unicode rendering per line, a reading aid back-rendered from the transliteration, not a facsimile.",

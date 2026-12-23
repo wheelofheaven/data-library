@@ -126,6 +126,16 @@ SOURCE_LICENSES = [
      "credit": "Gospel of Thomas, Sahidic Coptic text of Nag Hammadi Codex II,2, ed. Paul C. Dilley, "
                "in the Coptic Scriptorium corpus (thomas-gospel). Licensed under CC BY 4.0 "
                "(https://creativecommons.org/licenses/by/4.0/). Source: https://copticscriptorium.org/"},
+    # The Sun-god, the Cow and the Fisherman (CTH 363): same source, its own composition number in the credit.
+    {"match": ("TLHdig", "CC BY 4.0", "CTH 363"), "spdx": "cc-by-4.0",
+     "kaggle": "Attribution 4.0 International (CC BY 4.0)",
+     "name": "CC BY 4.0", "url": "https://creativecommons.org/licenses/by/4.0/",
+     "terms": "this attribution",
+     "credit": "Transliteration and cuneiform reading aid from TLHdig Beta 0.4: G. Müller, D. Prechel, "
+               "E. Rieken, D. Schwemer (2026), Thesaurus Linguarum Hethaeorum digitalis, Zenodo, "
+               "doi:10.5281/zenodo.24373727, licensed CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/); "
+               "text from E. Rieken et al., Mythen der Hethiter (hethiter.net, CTH 363.1–363.2). "
+               "Changes made: markup converted to the house notation."},
     # Appu and His Two Sons (CTH 360): same source, its own composition number in the credit.
     {"match": ("TLHdig", "CC BY 4.0", "CTH 360"), "spdx": "cc-by-4.0",
      "kaggle": "Attribution 4.0 International (CC BY 4.0)",

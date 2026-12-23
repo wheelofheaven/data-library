@@ -1,0 +1,322 @@
+{
+  "reviewer": "claude-opus-5-6 acting as woh-reviewer (B)",
+  "reviewedAt": "2026-12-23",
+  "verdicts": {
+    "approve": 120,
+    "revise": 16,
+    "flag-for-human": 1
+  },
+  "reviseLines": [
+    "COWF-WOH-2.1A.IV:22pp",
+    "COWF-WOH-2.1A.IV:34pp",
+    "COWF-WOH-1.1A.III:20p",
+    "COWF-WOH-1.1A.III:21p",
+    "COWF-WOH-1.1A.III:8p",
+    "COWF-WOH-1.1A.III:9p",
+    "COWF-WOH-1.1A.III:61pp",
+    "COWF-WOH-1.1A.III:62pp",
+    "COWF-WOH-1.1A.III:22p",
+    "COWF-WOH-2.1A.IV:30pp",
+    "COWF-WOH-2.1A.IV:29pp",
+    "COWF-WOH-2.1A.IV:50pp",
+    "COWF-WOH-2.1A.IV:57pp",
+    "COWF-WOH-1.1A.III:5p",
+    "COWF-WOH-2.1A.IV:45pp",
+    "COWF-WOH-1.1A.II:46p"
+  ],
+  "flagLines": [
+    "COWF-WOH-2.1A.IV:20pp"
+  ],
+  "approve": "every line not listed",
+  "proposals": [
+    {
+      "refId": "COWF-WOH-2.1A.IV:20pp",
+      "field": "textual_note",
+      "current": "ku-wa-pí-ik-ki: kuwapikki 'irgendwo'; 'somewhere' is the usual rendering. 'At some time' is possible. The word before it ended in -eš and carried the particle -kan. TLHdig has no line 21″; it numbers the next line 22″.",
+      "proposed": "ku-wa-pí-ik-ki: kuwapikki 'irgendwo'; 'somewhere' is the usual rendering. 'At some time' is possible. The word before it ended in -eš and carried the particle -kan. TLHdig has a line 21″ after this one, with nothing preserved, and a ruling after it; the line is not in the source file of this book.",
+      "reason": "KUB 24.7.xml has lnr 'Rs. IV 21″' as a line of its own: only a loss '[...]', followed by a paragraph ruling (<parsep/>). The build dropped it, so the present statement is false and the reader is not told of a lost line or of the ruling.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:20pp",
+      "field": "notes.official",
+      "current": "",
+      "proposed": "The next line of the tablet (21″) is wholly lost. A ruled line follows it.",
+      "reason": "KUB 24.7.xml has lnr 'Rs. IV 21″' as a line of its own: only a loss '[...]', followed by a paragraph ruling (<parsep/>). The build dropped it, so the present statement is false and the reader is not told of a lost line or of the ruling.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:22pp",
+      "field": "label",
+      "current": "No. 1, A iv 13″ – A iv 27″ — The son, the mountains and the birds",
+      "proposed": "No. 1, A iv 22″ – A iv 27″ — The son, the mountains and the birds",
+      "reason": "Every other ruling of the tablet begins a new segment; the ruling after iv 21″ was lost with that line. Split the segment here: iv 13″–20″ become '… — Broken lines before the ruling', and iv 22″–27″ take this label with preceding_lacuna '[One line is lost.]'. If the segment is not split, the two notes proposed at iv 20″ are the minimum. No wording before iv 22″ may imply continuous text.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:34pp",
+      "field": "i18n.en",
+      "current": "And I was seen(?) by the Sun-god, and for the sake(?) of the [child]",
+      "proposed": "And I appeared(?) to the Sun-god, and for the sake(?) of the [child]",
+      "reason": "{d}UTU-i is dative-locative. The agent of a Hittite middle or passive stands in the ablative or instrumental, not the dative, so 'by the Sun-god' has no support in the form; 'appear to' takes the dative. The meaning stays doubtful, hence (?).",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:34pp",
+      "field": "notes.official",
+      "current": "The words may also mean 'I appeared to the Sun-god' or 'I looked at the Sun-god'.",
+      "proposed": "The words may also mean 'I was seen by the Sun-god', that is, that the god noticed him. 'He' in the next line is most likely the Sun-god.",
+      "reason": "Follows the change in the English; 'I looked at the Sun-god' is the least likely of the three and can stay in the textual note. The second sentence says who 'he' is, which the reader needs here.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:34pp",
+      "field": "textual_note",
+      "current": "{d}UTU-i-ma: D/L.SG (TLHdig also vocative, 'O Sun-god'); nu … =ma in one clause is unusual. u-wa-aḫ-ḫa-at: 1SG.PST middle of 'sehen' (TLHdig): 'I was seen, I appeared'. D[UMU-li]: the sign is half preserved, the ending restored after iv 36″. še-er ar-ḫa: šer 'over, because of' + arḫa 'away'; 'for the sake of a child' or 'over to the child'. nu-mu-kán: 'and me'. No =wa from here on.",
+      "proposed": "{d}UTU-i-ma: D/L.SG (TLHdig also vocative, 'O Sun-god'); nu … =ma in one clause is unusual. u-wa-aḫ-ḫa-at: 1SG.PST middle of 'sehen' (TLHdig): 'I appeared' (so in the English, with the dative), 'I was seen'; 'I looked at' is less likely. D[UMU-li]: the sign is half preserved, the ending restored after iv 36″. še-er ar-ḫa: šer 'over, because of' + arḫa 'away'; 'for the sake of a child' or 'over to the child'. nu-mu-kán: 'and me'. No =wa from here on.",
+      "reason": "Goes with the English.",
+      "severity": "must"
+    },
+    {
+      "refId": "fisherman-and-the-sun-god-cow",
+      "field": "glossary",
+      "current": "'I was seen(?) by the Sun-god'",
+      "proposed": "'I appeared(?) to the Sun-god'",
+      "reason": "wohChoice must follow iv 34″ (part of the field; the rest unchanged).",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:20p",
+      "field": "notes.official",
+      "current": "'Heaven' is mostly restored. The sentence goes on in the next line.",
+      "proposed": "'Heaven' is mostly restored. The verb is lost; the edition begins a new sentence in the gap at the end of this line.",
+      "reason": "TLHdig sets a clause boundary (clb 50) in the break at the end of iii 20′: 'the cow back to heaven […]' is clause 49, 'looked away, glaring' clause 50. The note joins what the edition separates, and 'look up to heaven' is built on that join and on a mostly restored word.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:21p",
+      "field": "notes.official",
+      "current": "'Away' is literal; the cow seems to look up to heaven in anger. She then begins to speak, but the one she speaks to is not named.",
+      "proposed": "The one who looked is probably the cow, and 'glaring' means an angry look. What is looked at is lost. Someone then begins to speak; the words that follow show that it is the cow.",
+      "reason": "TLHdig sets a clause boundary (clb 50) in the break at the end of iii 20′: 'the cow back to heaven […]' is clause 49, 'looked away, glaring' clause 50. The note joins what the edition separates, and 'look up to heaven' is built on that join and on a mostly restored word.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:8p",
+      "field": "notes.official",
+      "current": "The cow is the object of the sentence, which seems to run on into the next line.",
+      "proposed": "The cow is the object of the sentence; the verb is lost.",
+      "reason": "TLHdig sets a clause boundary (clb 36) in the break at the end of iii 8′: the cow in the accusative is in clause 35, 'drove' in clause 36, whose subject and object are lost.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:8p",
+      "field": "textual_note",
+      "current": "GU₄-u[n: ACC.SG.C. The verb may be pé-en-ni-iš-ta in A iii 9′.",
+      "proposed": "GU₄-u[n: ACC.SG.C. The verb is lost; TLHdig counts pé-en-ni-iš-ta in A iii 9′ to the next clause.",
+      "reason": "TLHdig sets a clause boundary (clb 36) in the break at the end of iii 8′: the cow in the accusative is in clause 35, 'drove' in clause 36, whose subject and object are lost.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:9p",
+      "field": "notes.official",
+      "current": "Probably the Sun-god drove the cow somewhere. The verb can also mean 'led'.",
+      "proposed": "Who drove whom is lost. The Sun-god driving the cow is likely, since both are named in the line before. The verb can also mean 'led'.",
+      "reason": "TLHdig sets a clause boundary (clb 36) in the break at the end of iii 8′: the cow in the accusative is in clause 35, 'drove' in clause 36, whose subject and object are lost.",
+      "severity": "must"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:61pp",
+      "field": "i18n.en",
+      "current": "And when the Sun-god …[…] up to heaven",
+      "proposed": "And when the Sun-god …[…], up to heaven",
+      "reason": "TLHdig's clauses: 91 'And when the Sun-god …[…]', 92 '[…] up to heaven set out', 93 'DUMU-an šaet'. The when-clause ends in the gap, and 'set out' is the main verb. As printed, 'when' governs 'set out' and 'šaet' becomes the main clause, which gives another order of events.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:62pp",
+      "field": "i18n.en",
+      "current": "set out, (he) *šaet*(?) the child.",
+      "proposed": "set out. (He) *šaet*(?) the child.",
+      "reason": "TLHdig's clauses: 91 'And when the Sun-god …[…]', 92 '[…] up to heaven set out', 93 'DUMU-an šaet'. The when-clause ends in the gap, and 'set out' is the main verb. As printed, 'when' governs 'set out' and 'šaet' becomes the main clause, which gives another order of events.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:61pp",
+      "field": "notes.official",
+      "current": "The Sun-god returns to heaven, as the next line shows.",
+      "proposed": "What the Sun-god first did is lost. The one who then sets out up to heaven is probably he, but the name does not stand again.",
+      "reason": "TLHdig's clauses: 91 'And when the Sun-god …[…]', 92 '[…] up to heaven set out', 93 'DUMU-an šaet'. The when-clause ends in the gap, and 'set out' is the main verb. As printed, 'when' governs 'set out' and 'šaet' becomes the main clause, which gives another order of events.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:62pp",
+      "field": "notes.official",
+      "current": "The Sun-god goes back to heaven. The last word of the line is a verb with 'the child' as its object. Its first sign is damaged and its meaning is open: 'was angry at' and 'pressed' have both been considered. So it is not known what the Sun-god did to the child.",
+      "proposed": "The Sun-god seems to go back to heaven. The last word of the line is a verb with 'the child' as its object. Its first sign is damaged and its meaning is open: 'was angry at' and 'pressed' have both been considered. So it is not known what the Sun-god did to the child.",
+      "reason": "TLHdig's clauses: 91 'And when the Sun-god …[…]', 92 '[…] up to heaven set out', 93 'DUMU-an šaet'. The when-clause ends in the gap, and 'set out' is the main verb. As printed, 'when' governs 'set out' and 'šaet' becomes the main clause, which gives another order of events.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:22p",
+      "field": "i18n.en",
+      "current": "began: “To me, mercy(?)! ḫal(?)-[…]-uš-ša-an",
+      "proposed": "began: “To me(?), mercy(?) ḫal(?)-[…]-uš-ša-an",
+      "reason": "ammuk=wa=za duddu :ḫal(?)-[… is one clause in TLHdig (clb 52). The exclamation mark cuts it after duddu and gives a complete cry that the tablet does not have. ammuk may be the nominative 'I', with -za and a lost 1st person verb beginning in ḫal(?)-. From memory: duddu is discussed with ḫalzai- 'call' as 'cry for mercy'; that would fit, but the word must not be filled in.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:22p",
+      "field": "notes.official",
+      "current": "The cow speaks. 'Mercy' is one possible sense; the word may also be a cry such as 'stop!'. What has 'four feet' in the next line is lost here.",
+      "proposed": "The cow speaks. The sentence is broken: it may be a plea ('have mercy on me') or 'I …', with a verb that is lost. 'Mercy' is one possible sense; the word may also be a cry such as 'stop!'. What has 'four feet' in the next line is lost here.",
+      "reason": "ammuk=wa=za duddu :ḫal(?)-[… is one clause in TLHdig (clb 52). The exclamation mark cuts it after duddu and gives a complete cry that the tablet does not have. ammuk may be the nominative 'I', with -za and a lost 1st person verb beginning in ḫal(?)-. From memory: duddu is discussed with ḫalzai- 'call' as 'cry for mercy'; that would fit, but the word must not be filled in.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:30pp",
+      "field": "i18n.en",
+      "current": "[…] keeps laughing(?). And his eyes, at him(?),",
+      "proposed": "[…] keeps laughing(?). And his eyes",
+      "reason": "-šši after 'his eyes' is the possessive dative, as nu-uš-ši NÍ.TE-aš in iii 63″, which the book gives as 'his body'. 'At him(?)' treats the same construction differently, and the note brings in the fisherman, whom no preserved line has named yet.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:30pp",
+      "field": "notes.official",
+      "current": "'His eyes' are probably the child's, and 'him' may be the fisherman, but no name is preserved.",
+      "proposed": "'His eyes' are probably the child's, but no name is preserved.",
+      "reason": "-šši after 'his eyes' is the possessive dative, as nu-uš-ši NÍ.TE-aš in iii 63″, which the book gives as 'his body'. 'At him(?)' treats the same construction differently, and the note brings in the fisherman, whom no preserved line has named yet.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:30pp",
+      "field": "textual_note",
+      "current": "ḫ]a-aḫ-ri-eš-ke!-ez-zi: the tablet has -kán- for -ke- (TLHdig note). IGI{ḪI.A}-ŠU-ma-aš-ši: 'his eyes' + =ma + =šši 'to him, to her'; =šši could also only mark the owner ('his eyes').",
+      "proposed": "ḫ]a-aḫ-ri-eš-ke!-ez-zi: the tablet has -kán- for -ke- (TLHdig note). IGI{ḪI.A}-ŠU-ma-aš-ši: 'his eyes' + =ma + =šši 'to him, to her'; =šši marks the owner beside -ŠU ('his eyes'), as in iii 63″; 'at him' is possible.",
+      "reason": "-šši after 'his eyes' is the possessive dative, as nu-uš-ši NÍ.TE-aš in iii 63″, which the book gives as 'his body'. 'At him(?)' treats the same construction differently, and the note brings in the fisherman, whom no preserved line has named yet.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:29pp",
+      "field": "notes.official",
+      "current": "Probably a child that laughs with its whole body, but 'laughs' is not certain. Much the same is said of the child in chapter 1.",
+      "proposed": "Probably the child laughs with its whole body, but the verb is not certain: it may also be a word for scratching. A line in chapter 1 is nearly the same and also names only 'his body'.",
+      "reason": "The argument against 'scratch' (no object) does not hold: IGI{ḪI.A} 'eyes' is neuter plural and can be the object, and the start of iv 28″–30″a is lost with room for a subject or object. By form ḫaḫrišk- also suits the verb for raking and scratching. 'Laughing(?)' may stay, as TLHdig's gloss, but the reader should hear the other sense. 'Much the same is said of the child' overstates iii 63″, where only 'his body' stands.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:29pp",
+      "field": "textual_note",
+      "current": "NÍ.TE-aš: 'body', NOM.SG or GEN. IT-TI SAG.DU-ŠÚ: 'with his/her/its head'; the possessor is not named, 'his' because the child is a son (iv 24″). ḫa-aḫ-ri-eš-ke-ez-zi: ḫaḫrišk-, TLHdig 'höhnisch lachen' (laugh scornfully), 3SG.PRS.IMPF; with body, head and eyes as subjects a scornful laugh is odd. The parallel is iii 62″–63″. Editor: a verb 'scratch' would need an object, and 'with his head' beside 'body' is an adjunct of the subject; so 'laugh(?)'.",
+      "proposed": "NÍ.TE-aš: 'body', NOM.SG or GEN. IT-TI SAG.DU-ŠÚ: 'with his/her/its head'; the possessor is not named, 'his' because the child is a son (iv 24″). ḫa-aḫ-ri-eš-ke-ez-zi: ḫaḫrišk-, TLHdig 'höhnisch lachen' (laugh scornfully), 3SG.PRS.IMPF; with body, head and eyes as subjects a scornful laugh is odd. The parallel is iii 62″–63″. Editor: 'laugh(?)' follows TLHdig. A verb 'scratch, rake' is possible by form; it needs an object, which the lost line beginnings or IGI{ḪI.A} 'eyes' (neuter plural) in iv 30″ could supply.",
+      "reason": "The argument against 'scratch' (no object) does not hold: IGI{ḪI.A} 'eyes' is neuter plural and can be the object, and the start of iv 28″–30″a is lost with room for a subject or object. By form ḫaḫrišk- also suits the verb for raking and scratching. 'Laughing(?)' may stay, as TLHdig's gloss, but the reader should hear the other sense. 'Much the same is said of the child' overstates iii 63″, where only 'his body' stands.",
+      "severity": "should"
+    },
+    {
+      "refId": "laughing-cow",
+      "field": "glossary",
+      "current": "but a scratching needs an object, and here 'body', 'with his head' and 'his eyes' are all on the side of the subject.",
+      "proposed": "and a scratching is possible here too: 'his eyes' (neuter plural) could be its object, and the beginnings of the lines in column iv are lost. TLHdig's gloss is followed, and the note at A iv 29″ gives the other sense.",
+      "reason": "The argument against 'scratch' (no object) does not hold: IGI{ḪI.A} 'eyes' is neuter plural and can be the object, and the start of iv 28″–30″a is lost with room for a subject or object. By form ḫaḫrišk- also suits the verb for raking and scratching. 'Laughing(?)' may stay, as TLHdig's gloss, but the reader should hear the other sense. 'Much the same is said of the child' overstates iii 63″, where only 'his body' stands. (Part of the rationale; the rest unchanged.)",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:50pp",
+      "field": "i18n.en",
+      "current": "it has cut (itself) off(?). Through the authority(?) of the god",
+      "proposed": "it has cut (itself) off(?). And she(?) through the authority(?) of the god",
+      "reason": "ŠA DINGIR-LIM is already a complete genitive in Akkadian writing; a further Hittite ending -iaš is not expected. -ia-aš-kán reads best as =ya=aš=kan, 'and she/it', which also gives the clause the connective it otherwise lacks. The broken next line may end in a predicate […]…-za.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:50pp",
+      "field": "textual_note",
+      "current": "[pa]-ra-a kar-ša-an ḫar-zi: karš- 'abschneiden', participle with ḫark- 'has cut off' or 'keeps cut off'; the object is not written, '(itself)' is supplied, and the subject may be the mind or the woman. The last sign of parā is preserved, so there is no bracket. mi-it-na-za: TLHdig mitna- 'Befehlsgewalt(?)', ablative; an all but unknown word. ŠA DINGIR-LIM-ia-aš: 'of the god', no name; 'of the gods' is possible. Editor: TLHdig takes -ia-aš as part of the word; =ya=aš 'and she' is possible ('and she, through the authority of the god').",
+      "proposed": "[pa]-ra-a kar-ša-an ḫar-zi: karš- 'abschneiden', participle with ḫark- 'has cut off' or 'keeps cut off'; the object is not written, '(itself)' is supplied, and the subject may be the mind or the woman. The last sign of parā is preserved, so there is no bracket. mi-it-na-za: TLHdig mitna- 'Befehlsgewalt(?)', ablative; an all but unknown word. ŠA DINGIR-LIM-ia-aš: 'of the god', no name. -ia-aš-kán read as =ya=aš=kan 'and she/it'; TLHdig takes -ia-aš as part of the word.",
+      "reason": "Goes with the English.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:57pp",
+      "field": "notes.official",
+      "current": "What the men of the city began to do is lost. The gifts in the next line make 'bring' likely.",
+      "proposed": "The men of the city are named, and then several people began to do something, probably the same men. What they began is lost. The gifts in the next line make 'bring' likely.",
+      "reason": "TLHdig sets a clause boundary (clb 167) in the break between 'the men of the city' and 'they began'. The subject of 'began' is not preserved in its own clause.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:5p",
+      "field": "notes.official",
+      "current": "One damaged word from a speech; 'you' may also be 'to you'. The first half of this column has kept only the beginnings of its lines.",
+      "proposed": "One damaged word from a speech; 'you' may also be 'to you'. Most lines in the first half of this column have kept only their beginnings.",
+      "reason": "iii 21′–27′ are in the first half and nearly complete.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:45pp",
+      "field": "notes.official",
+      "current": "'This child' is the one he has just brought home.",
+      "proposed": "'This child' should be the one he lifted up and carried away; the line that tells of the carrying is broken.",
+      "reason": "No preserved line says that he brought the child into the house: in iv 40″–41″ the object of 'carried' is lost, and iv 42″–43″ do not name the child.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.II:46p",
+      "field": "label",
+      "current": "[The beginning of the tale is lost.]",
+      "proposed": "[About nineteen lines are lost, with the beginning of the tale.]",
+      "reason": "Gap text before the first segment (preceding_lacuna, text and i18n.en). TLHdig gives the size: 'Lücke von ca. 19 Zeilen'. All other gaps of the book state theirs. It should not say that all nineteen belong to the tale.",
+      "severity": "should"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:47pp",
+      "field": "notes.official",
+      "current": "These nine lines have kept only one or two signs each at their beginning.",
+      "proposed": "These nine lines have kept only one to three signs each at their beginning.",
+      "reason": "iii 55″ has da-an- and a further trace: three signs.",
+      "severity": "could"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:53pp",
+      "field": "notes.official",
+      "current": "The wife does what she was told in line 45″. The words that named her are lost at the start of the line.",
+      "proposed": "The wife seems to do what she was told in line 45″. The words that named her are lost at the start of the line.",
+      "reason": "The note itself says that the words naming her are lost.",
+      "severity": "could"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:9p",
+      "field": "i18n.en",
+      "current": "drove […]",
+      "proposed": "[drove] […]",
+      "reason": "Book rule: bracket where the signs carrying the stem are restored. [pé]- is wholly restored and is what separates 'drove (there)' from nanna-. If kept without a bracket, add '[pé] restored' to the textual note.",
+      "severity": "could"
+    },
+    {
+      "refId": "COWF-WOH-2.1A.IV:35pp",
+      "field": "i18n.en",
+      "current": "he brought me away. Do you somehow know me, Sun-god? Because a child for me",
+      "proposed": "he(?) brought me away. Do you somehow know me, Sun-god? Because a child for me",
+      "reason": "The form is the same as in iv 36″, which has 'you(?)'. Equal doubt, equal mark.",
+      "severity": "could"
+    },
+    {
+      "refId": "COWF-WOH-1.1A.III:69pp",
+      "field": "i18n.en",
+      "current": "But with their pegs(?) let them divide(?) away from over him",
+      "proposed": "But with their pegs(?) let them part(?) from over him",
+      "reason": "'Divide away from over him' is hard to follow; 'part' keeps šarra- and lets the sentence run on to 'the serpents'.",
+      "severity": "could"
+    }
+  ],
+  "founder": [
+    "F1: agree, 'feet'. TLHdig has 'Fuß'; the note mentions the legs.",
+    "F2: keep 'keeps laughing(?)' as TLHdig's gloss, but the reason given against 'scratch' is not sound; the note at iv 29″ and the overlay should name that sense.",
+    "F3: agree, keep šaet; the first sign itself is open (ša or da). Separate the sentence from 'set out'.",
+    "F4: agree, 'he' then 'you(?)'; better 'he(?)' as well.",
+    "F5: agree, the speech ends with 'fat'; the note says that he may still be speaking.",
+    "F6: agree, only in the note and called an inference.",
+    "New: line iv 21″ (lost, with a ruling) is in TLHdig but missing from source-hit-2.json, whose 'missing' field says 'Nothing: every line of the edition'. The source file is immutable for the Reviewer: decide whether to rebuild it with the line (then 138 lines) or to correct the statement and mark the gap in the chapter."
+  ]
+}
