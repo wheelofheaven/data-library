@@ -1,6 +1,6 @@
 # Sign-off package: Appu and His Two Sons (appu-woh), chapters 1–2
 
-Status: editor-review 1.0.0-rc1, awaiting the founder. Reviewed by two independent Reviewers, merged 2026-12-23. Overlay glossary 1.0.1 (34 entries: 17 direct, 17 inferred, 0 speculative).
+Status: stable 1.0.0, signed off by the founder on 2026-12-23 (Provisional). Reviewed by two independent Reviewers, merged 2026-12-23. Overlay glossary 1.0.1 (34 entries: 17 direct, 17 inferred, 0 speculative).
 
 | | Chapter 1 (the childless man) | Chapter 2 (the two brothers) |
 |---|---|---|
@@ -13,7 +13,7 @@ Status: editor-review 1.0.0-rc1, awaiting the founder. Reviewed by two independe
 - Correction to the source file: the colophon (A iv 34) follows A iv 33 directly; the gap before it came from the build script and is removed. The judgment scene is known only from the older copies D, G and H.
 - No copy is missing from the deposit.
 
-## Founder items (recommendation is in the text)
+## Founder items (all ruled as recommended, 2026-12-23)
 
 - F1 A i 28–34: "taken hold(?)", plain meaning in the note; against "slept(?) with me" ("with me" is not on the tablet). Both Reviewers agree.
 - F2 nepiš-: "heaven" (4 lines), as in all 39 lines of the published Hittite books; the Editor and both Reviewers leaned to "sky" but left it to the founder.
