@@ -1,4 +1,11 @@
-# Wheel of Heaven Library Data
+<p align="center">
+  <a href="https://www.wheelofheaven.world/library/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset=".github/assets/banner-dark.png">
+      <img alt="Wheel of Heaven library data: source texts as data, verse by verse" src=".github/assets/banner-light.png" width="100%">
+    </picture>
+  </a>
+</p>
 
 A curated collection of religious, philosophical, and ancient texts exploring humanity's origins and cosmic connections.
 
@@ -6,18 +13,28 @@ A curated collection of religious, philosophical, and ancient texts exploring hu
 
 This repository contains structured book data for the [Wheel of Heaven](https://www.wheelofheaven.world) library reader. Texts are organized by tradition and include multilingual translations.
 
-### Traditions
+### What is inside
 
-| Tradition | Description | Status |
-|-----------|-------------|--------|
-| **Raëlian** | The Messages from the Elohim | Active |
-| **Biblical** | Hebrew Bible, New Testament, Apocrypha | Planned |
-| **Ancient Astronaut** | Key works in the genre | Planned |
-| **Ancient Texts** | Sumerian, Egyptian, Vedic sources | Planned |
+In December 2026 the catalog holds 172 readable texts from 26 traditions. 56 of them are partial editions, and more are planned. [`catalog.json`](catalog.json) is the current list.
 
-### Current Books
+| Tradition | Texts |
+|---|---|
+| Hebrew Bible | 60 |
+| Christian Texts | 33 |
+| Latter-day Saint Texts | 19 |
+| Mesopotamian Texts | 13 |
+| Hittite & Hurrian Texts | 9 |
+| Apocrypha & Pseudepigrapha | 6 |
+| Raëlian Corpus | 3 |
+| Egyptian Texts | 3 |
+| Vedic Texts | 3 |
+| Greek Texts | 3 |
+| Islamic Texts | 2 |
+| Kabbalah & Jewish Mysticism | 2 |
+| Bahá'í Writings | 2 |
+| Buddhist Scriptures | 2 |
 
-- **The Book Which Tells the Truth** (1973) - Raël's first contact account
+One text each: Western Esoteric Texts, Levantine Texts, Persian & Zoroastrian Texts, Gnostic and Nag Hammadi Texts, Caodaist Canon, Oomoto Scriptures, Manichaean Texts, Tenrikyō Scriptures, Jain Scriptures, Shintō Classics, Cheondogyo Scriptures, Korean Myth and Classics.
 
 ## Directory Structure
 
