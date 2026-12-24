@@ -1,10 +1,10 @@
 # Jubilees, prologue and chapter 1: sign-off package
 
-Version 2.0.0-rc2, status awaiting-human. Not published.
+Version 2.0.0, signed off by the founder on 2026-12-24. Not published: it goes out together with chapters 2–12.
 
 Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Programme, EAP286/1/1/409 (Institute of Ethiopian Studies, Addis Ababa), parchment codex, 15th century (catalogue date), images 81–85; our own transcription from the images, 2026-12-24. Words in square brackets are missing in that manuscript. In 1:5, 1:10 and 1:19 they are supplied from EAP286/1/1/414, dated 1505–1506 in the catalogue, which was read at selected places only and by one reader; in 1:6 from R. H. Charles, The Ethiopic Version of the Hebrew Book of Jubilees (Oxford 1895), public domain. Charles's edition and the readings he reports from his four manuscripts were compared throughout. The older Hebrew fragments from Qumran (4Q216) were not used.
 
-## For decision
+## Decided (all three as proposed)
 
 1. 1:6: “[I was more righteous]” from Charles 1895, because 414 (“they were righteous”) gives no clear sense.
 2. እግዚአብሔር = “the Lord”, አምላክ = “God”, for the whole book.
