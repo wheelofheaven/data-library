@@ -6,14 +6,15 @@
   "title": "1 Enoch 36 — The gates of the south and the east",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
-    "sourceText": "Translated from the Ge'ez (Ethiopic) version in the manuscript Gunda Gunde 151, a parchment manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia, folio 13 verso, column 1, line 21, to column 2, line 18; our own transcription from the photographs published by the University of Toronto Scarborough. The Greek of this chapter is lost: Codex Panopolitanus ends in 32:6, and the excerpts of George Syncellus do not contain it. A second Ge'ez manuscript, London, British Library, Or. 485 (16th century), and the text and notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. In the translation, words in square brackets are not in the manuscript as it stands. The older Aramaic fragments from Qumran were not used.",
+    "version": "2.0.0-rc1",
+    "sourceText": "Translated from the Ge'ez (Ethiopic) version in the manuscript Gunda Gunde 151, a parchment manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia, folio 13 verso, column 1, line 21, to column 2, line 18; our own transcription from the photographs published by the University of Toronto Scarborough. The Greek of this chapter is lost: Codex Panopolitanus ends in 32:6, and the excerpts of George Syncellus do not contain it. A second Ge'ez manuscript, London, British Library, Or. 485 (16th century), and the text and notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://gundagunde.digital.utsc.utoronto.ca/61220/utsc36495",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -25,10 +26,10 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "wa-ʾəm-həyya ḥorku mangala ʾazeb ba-ʾaṣnāfa mədr wa-ba-həyya rəʾiku śalasta-ḫāwāḫəwa samāy rəḫəwāt wa-ʾəm-həyya yəwaḍḍəʾ ʾazeb ṭall wa-zənām wa-nafās",
       "i18n": {
-        "en": "And from there I went toward the south, at the ends of the earth, and there I saw three gates of heaven open, and from there the south goes out, dew and rain and wind."
+        "en": "And from there I went toward the south, at the ends of the earth, and there I saw three gates of heaven open, and from there the south wind goes out, dew and rain and wind."
       },
       "notes": {
-        "official": "",
+        "official": "The Ge'ez word for “south” can also mean the south wind, and the second time it is taken in that sense here. R. H. Charles (1906) thought the word a mistake in this place.",
         "community": []
       },
       "glossaryRefs": []
@@ -57,10 +58,10 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "wa-ʾaḥadu-ʾəm-ʾəlləku ḫāwāḫəw nəʾusān yaḫalləfu kawākəbta samāy wa-yaḥawwəru məʿrāba ba-fənot ʾənta tarʾəyat lomu",
       "i18n": {
-        "en": "And [through] one of those small gates the stars of heaven pass, and they go to the west on the path that was shown to them."
+        "en": "And through one of those small gates the stars of heaven pass, and they go to the west on the path that was shown to them."
       },
       "notes": {
-        "official": "",
+        "official": "The manuscript says literally “and one of those small gates the stars of heaven pass”; “through” gives the sense. R. H. Charles (1906) printed “through each one of those small gates”, after a few later manuscripts.",
         "community": []
       },
       "glossaryRefs": []
@@ -73,128 +74,14 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "wa-soba rəʾiku bāraku ba-kʷəllu gize wa-ʾəbārrəko la-ʾəgziʾa səbḥat za-gabra taʾammərāta ʿabiyāna wa-səbbuḥāna kama yārʾi ʿəbaya gəbru la-malāʾəktihu wa-la-nafāsāt wa-la-sabʾ kama yəsabbəḥəwwo gəbro kʷəllu tagbāru kama yərʾay gəbra ḫaylu wa-yəsebbəḥəwwo la-gəbra ʾədehu ʿabiy wa-yəbārrəkəwwo ʾəska la-ʿālam",
       "i18n": {
-        "en": "And when I saw, I blessed at all times, and I will bless the Lord of glory, who made great and glorious wonders, to show the greatness of his work to his angels and to the winds and to human beings, so that they may praise it, his work, all his deeds, so that he may see the work of his power; and they will praise the great work of his hand and bless him for ever."
+        "en": "And when I saw, I blessed at all times, and I will bless the Lord of glory, who made great and glorious wonders, to show the greatness of his work to his angels and to the winds and to human beings, so that they may praise his work, all his deeds, so that he may see the work of his power; and they will praise the great work of his hand and bless him for ever."
       },
       "notes": {
-        "official": "",
+        "official": "Instead of “to the winds” Charles printed “to the souls”, a very similar word in Ge'ez. “He may see” is singular in the manuscript, although “they may praise” comes before it; it is not clear who is meant. Charles printed “they may see”.",
         "community": []
       },
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": 1,
-      "type": "lexical",
-      "question": "ይወፅእ፡ አዜብ፡ ጠል፡ ወዝናም፡ ወነፋስ: \"the south goes out\"; አዜብ is \"south\" and can also be the south wind. \"South\" is the direction in the same verse, and \"wind\" stands at the end of the list. Charles marks the word as corrupt and suspects a Greek word for \"moisture\", or a marginal note.",
-      "options": [
-        "from there the south goes out, dew and rain and wind",
-        "from there the south wind goes out, dew and rain and wind",
-        "from there go out, from the south, dew and rain and wind"
-      ],
-      "translatorDefault": "literal; \"the south wind\" is defensible without brackets and clearer, but then \"wind\" is doubled. Note either way"
-    },
-    {
-      "verse": 1,
-      "type": "syntax",
-      "question": "No \"and\" between \"the south\" and \"dew\" in this manuscript (Or. 485 and Charles have it). The three words can explain \"the south\" or continue a list.",
-      "options": [
-        "the south goes out, dew and rain and wind",
-        "there go out the south, dew, rain and wind"
-      ],
-      "translatorDefault": "open, with a comma"
-    },
-    {
-      "verse": 2,
-      "type": "textual",
-      "question": "\"At the ends of heaven\", where 34:1, 35:1 and 36:1 have \"of the earth\"; also in Or. 485 and Charles.",
-      "options": [
-        "the ends of heaven"
-      ],
-      "translatorDefault": "as written; no note needed"
-    },
-    {
-      "verse": 3,
-      "type": "syntax",
-      "question": "ወ፩እምእልኩ፡ ኃዋኅው፡ ንኡሳን፡ የኀልፉ፡ ከዋክብተ፡ ሰማይ: \"and one of those small gates pass the stars of heaven\"; no preposition. Taken as an object of \"pass\" (\"pass one of those gates\") it can be construed, but a numeral shows no case, so the text does not decide. \"Through one\" stands in t and many later manuscripts, \"through each one\" in a, b, c, x (and perhaps h); g (Or. 485) has our reading, q and u \"one\".",
-      "options": [
-        "And [through] one of those small gates the stars of heaven pass",
-        "And through one of those small gates the stars of heaven pass (no brackets)",
-        "And [through each] one of those small gates the stars of heaven pass"
-      ],
-      "translatorDefault": "[through]; not \"each\""
-    },
-    {
-      "verse": 3,
-      "type": "lexical",
-      "question": "ተርእየት፡ ሎሙ: \"was seen by them, appeared to them, was shown to them\". \"The stars\" ከዋክብተ has the ending of the construct state, no object.",
-      "options": [
-        "on the path that was shown to them",
-        "on the path that appeared to them"
-      ],
-      "translatorDefault": "was shown"
-    },
-    {
-      "verse": 4,
-      "type": "syntax",
-      "question": "ባረኩ፡ በኵሉ፡ ጊዜ፡ ወእባርኮ: past, then imperfect (\"I bless\" or \"I will bless\") with \"him\" taken up by \"the Lord of glory\". The later manuscripts have \"I blessed, and at all times I bless\" (\"and\" moved). \"When I saw\" has no object.",
-      "options": [
-        "And when I saw, I blessed at all times, and I will bless the Lord of glory",
-        "And when I saw it, I blessed, and at all times I will bless the Lord of glory"
-      ],
-      "translatorDefault": "the word order of the manuscript"
-    },
-    {
-      "verse": 4,
-      "type": "lexical",
-      "question": "ነፋሳት: the ordinary plural of \"wind\", as in 34:2. Charles prints ነፍሳት \"souls\"; ነፋሳት stands in g, m, q and in u (first hand), and some of the later manuscripts join the words to \"the souls of men\". \"Spirits\" is possible in sense between angels and human beings, but would normally be another word.",
-      "options": [
-        "to the winds",
-        "to the spirits"
-      ],
-      "translatorDefault": "winds"
-    },
-    {
-      "verse": 4,
-      "type": "syntax",
-      "question": "ይሰብሕዎ፡ ግብሮ፡ ኵሉ፡ ተግባሩ: \"praise it (or: him), his work\"; \"all his deed\" has the form of a subject, so it stands loosely beside \"his work\". No \"and\". ተግባር is singular.",
-      "options": [
-        "so that they may praise it, his work, all his deeds",
-        "so that they may praise his work, all that he does",
-        "so that they may praise him for his work, all his deeds"
-      ],
-      "translatorDefault": "the first; the second is smoother and loses nothing but the doubled object"
-    },
-    {
-      "verse": 4,
-      "type": "textual",
-      "question": "ከመ፡ ይርአይ: singular, also in g, m, u, a, b, c, x. The subject can be God (\"he may see\") or ሰብእ \"mankind\", a collective that can take a singular verb. Charles prints the plural with t and most later manuscripts.",
-      "options": [
-        "so that he may see the work of his power",
-        "so that they may see the work of his power (mankind, collective singular)",
-        "so that [they] may see the work of his power"
-      ],
-      "translatorDefault": "he, as written; the second is attractive in sense. Note needed"
-    },
-    {
-      "verse": 4,
-      "type": "lexical",
-      "question": "ለግብረ፡ እዴሁ፡ ዐቢይ: እዴሁ is \"his hand\", singular, also in Or. 485 and Charles; q and the later manuscripts have \"his hands\". Our summary and the brief say \"hands\". ዐቢይ \"great\" goes with \"work\", less likely with \"hand\".",
-      "options": [
-        "the great work of his hand",
-        "the great work of his hands"
-      ],
-      "translatorDefault": "hand"
-    },
-    {
-      "verse": 4,
-      "type": "syntax",
-      "question": "ወይሴብሕዎ: with ሴ this is the indicative, \"and they (will) praise\" (so also q and d); ይሰብሕዎ earlier in the verse is \"that they may praise\". The last verb, \"bless\", does not show the difference.",
-      "options": [
-        "so that he may see the work of his power; and they will praise … and bless him",
-        "so that he may see … and they may praise … and bless him"
-      ],
-      "translatorDefault": "will praise, following the vowel; if thought a spelling matter, \"may\""
-    }
-  ]
+  "editorial_questions": []
 }

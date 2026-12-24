@@ -6,14 +6,15 @@
   "title": "1 Enoch 35 — The three gates in the west",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
+    "version": "2.0.0-rc1",
     "sourceText": "Translated from the Ge'ez (Ethiopic) version in the manuscript Gunda Gunde 151, a parchment manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia, folio 13 verso, column 1, lines 14 to 20; our own transcription from the photographs published by the University of Toronto Scarborough. The Greek of this chapter is lost: Codex Panopolitanus ends in 32:6, and the excerpts of George Syncellus do not contain it. A second Ge'ez manuscript, London, British Library, Or. 485 (16th century), and the text and notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://gundagunde.digital.utsc.utoronto.ca/61220/utsc36495",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -28,42 +29,11 @@
         "en": "And from there I went toward the west, at the ends of the earth, and I saw there three gates of heaven open, as I saw in the east, according to the number of the gates and according to the number of its exits."
       },
       "notes": {
-        "official": "",
+        "official": "Enoch comes to the three gates in the east only later, in 36:2. R. H. Charles (1906) therefore thought “in the east” a mistake for “in the north”, but the manuscripts he used have “east”. The text does not say what “its” refers to.",
         "community": []
       },
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": 1,
-      "type": "textual",
-      "question": "በምሥራቅ \"in the east\": Enoch reaches the east with its three gates only in 36:2. Charles thinks the word a mistake for \"in the north\" (በመስዕ); no manuscript has that.",
-      "options": [
-        "as I saw in the east",
-        "as I saw in the [north]"
-      ],
-      "translatorDefault": "the manuscript, with a short note. 33:2 does name gates to the east of the beasts, so the backward reference is not wholly without an object"
-    },
-    {
-      "verse": 1,
-      "type": "textual",
-      "question": "ኃዋኅዊ: ዊ for ው, a slip of the pen; Or. 485 and Charles ኃዋኅው.",
-      "options": [
-        "the gates"
-      ],
-      "translatorDefault": "gates, no brackets: spelling only"
-    },
-    {
-      "verse": 1,
-      "type": "lexical",
-      "question": "በአምጣነ … ወበአምጣነ: \"according to the number (or measure) of\". ሙፃአቱ: \"its exit\", singular in form (the plural would end in -ātihu); with \"number\" a plural is meant. \"Its\" has no clear reference (heaven, the west, or the east). The phrase loosely explains \"as I saw in the east\": as many gates, as many exits.",
-      "options": [
-        "according to the number of the gates and according to the number of its exits",
-        "the same number of gates and the same number of exits",
-        "… according to the measure of its exit"
-      ],
-      "translatorDefault": "literal, plural \"exits\""
-    }
-  ]
+  "editorial_questions": []
 }

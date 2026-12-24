@@ -6,14 +6,15 @@
   "title": "1 Enoch 34 — The three gates toward the north",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
+    "version": "2.0.0-rc1",
     "sourceText": "Translated from the Ge'ez (Ethiopic) version in the manuscript Gunda Gunde 151, a parchment manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia, folio 13 recto, column 2, line 27, to folio 13 verso, column 1, line 14; our own transcription from the photographs published by the University of Toronto Scarborough. The Greek of this chapter is lost: Codex Panopolitanus ends in 32:6, and the excerpts of George Syncellus do not contain it. A second Ge'ez manuscript, London, British Library, Or. 485 (16th century), and the text and notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://gundagunde.digital.utsc.utoronto.ca/61220/utsc36495",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -28,7 +29,7 @@
         "en": "And from there I went toward the north, at the ends of the earth, and there I saw a great and glorious counsel at the ends of the whole earth."
       },
       "notes": {
-        "official": "",
+        "official": "“Counsel” or “plan” is the usual meaning of the Ge'ez word, although it is strange as something that is seen. Some manuscripts, most of them later ones, have “wonder” instead.",
         "community": []
       },
       "glossaryRefs": []
@@ -41,10 +42,10 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "wa-ba-həyya rəʾiku ḫāwāḫəwa samāy fətuḥāt ba-samāy śalasta-babba ʾaḥadu-ʾəmənnehon yəwaḍḍəʾ nafāsāt ba-mangala masʿ soba yənaffəḥ qʷərr barad wa-ʾasḥatyā wa-ḥamadā wa-ṭall wa-zənām",
       "i18n": {
-        "en": "And there I saw gates of heaven opened in heaven, three; through each one of them winds go out toward the north; when they blow: cold, hail and hoarfrost and snow and dew and rain."
+        "en": "And there I saw three gates of heaven opened in heaven; through each one of them winds go out toward the north; when they blow: cold, hail and hoarfrost and snow and dew and rain."
       },
       "notes": {
-        "official": "",
+        "official": "The number three is taken from the small guide figure that the scribe wrote in the margin; the red figure in the line looks more like a one. A second manuscript (London, British Library, Or. 485) has “three” written as a word.",
         "community": []
       },
       "glossaryRefs": []
@@ -57,107 +58,14 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "wa-ʾəm-ʾaḥatti ḫoḫt ba-śannāy yənaffəḥu wa-soba ba-kəlʾehon ḫāwāḫəw yənaffəḫu ba-ḫayl wa-ba-ṣāʿr yəkawwən diba mədr wa-ba-ḫayl yənaffəḫu",
       "i18n": {
-        "en": "And from one gate they blow for good; and when they blow through the two of them, the gates, with force and with distress it is upon the earth, and with force they blow."
+        "en": "And from one gate they blow for good; and when they blow through the two gates, it is with force and with distress upon the earth, and they blow with force."
       },
       "notes": {
-        "official": "",
+        "official": "The end of this verse is rough in the manuscripts. R. H. Charles (1906) thought it corrupt and suspected that it once read “they blow with force, and there is distress upon the earth”.",
         "community": []
       },
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": 1,
-      "type": "lexical",
-      "question": "ምክር: \"counsel, advice, plan\", odd as something seen. m and the later manuscripts have \"wonder\" (መንክረ), an easier reading that differs in one letter. Charles prints ምክረ.",
-      "options": [
-        "a great and glorious counsel",
-        "a great and glorious plan",
-        "a great and glorious device"
-      ],
-      "translatorDefault": "counsel, literal; note with \"wonder\""
-    },
-    {
-      "verse": 1,
-      "type": "lexical",
-      "question": "መስዕ: \"north\"; the dictionaries should be checked for a wider use (north-west, north wind). 35:1 has \"west\", 36:1 \"south\", 36:2 \"east\", so the plain fourth quarter is wanted. Nothing in the text says \"north-west\"; our summary of Charles has it with a question mark.",
-      "options": [
-        "toward the north",
-        "toward the northwest"
-      ],
-      "translatorDefault": "north"
-    },
-    {
-      "verse": 2,
-      "type": "textual",
-      "question": "፫በበ: the red numeral in the line looks like ፩ (oval), the guide numeral in the margin like ፫. \"One\" gives no sense beside \"each one of them\"; Or. 485 has \"three\" as a word, and so does Charles.",
-      "options": [
-        "three",
-        "one"
-      ],
-      "translatorDefault": "three, without brackets: the scribe's own guide numeral has it"
-    },
-    {
-      "verse": 2,
-      "type": "syntax",
-      "question": "\"Three\" stands after \"opened in heaven\" and can only go with \"gates\". ፍቱሓት \"opened\" is another word than ርኅዋት \"open\" (33:2, 35:1, 36:1-2).",
-      "options": [
-        "gates of heaven opened in heaven, three",
-        "three gates of heaven opened in heaven"
-      ],
-      "translatorDefault": "the order of the manuscript; the second reads more easily"
-    },
-    {
-      "verse": 2,
-      "type": "syntax",
-      "question": "ይወፅእ፡ ነፋሳት: singular verb with \"winds\", which Ge'ez allows. በመንገለ፡ መስዕ: \"in the direction of the north\"; it can say where the winds go or on which side they come out.",
-      "options": [
-        "winds go out toward the north",
-        "winds go out on the north side"
-      ],
-      "translatorDefault": "toward the north, as in verse 1"
-    },
-    {
-      "verse": 2,
-      "type": "syntax",
-      "question": "ሶበ፡ ይነፍሕ፡ ቍር፡ በረድ፡ ወ…: the verb is singular. Either \"when it (the winds) blows: cold, hail …\" or \"when cold blows, hail and hoarfrost …\". Charles prints the same singular; he has \"and\" before \"hail\".",
-      "options": [
-        "when they blow: cold, hail and hoarfrost and snow and dew and rain",
-        "when cold blows, hail and hoarfrost and snow and dew and rain"
-      ],
-      "translatorDefault": "they = the winds, colon instead of a supplied verb"
-    },
-    {
-      "verse": 2,
-      "type": "lexical",
-      "question": "አስሐትያ and ሐመዳ: \"frost, hoarfrost\" and \"snow\".",
-      "options": [
-        "hoarfrost and snow",
-        "frost and snow"
-      ],
-      "translatorDefault": "hoarfrost and snow"
-    },
-    {
-      "verse": 3,
-      "type": "syntax",
-      "question": "በክልኤሆን፡ ኃዋኅው: \"through the two of them, the gates\": the other two of the three. \"Other\" is not in the text. The preposition is በ \"through, in\"; with the one gate it is እም \"from\".",
-      "options": [
-        "through the two of them, the gates",
-        "through the two gates",
-        "through the [other] two gates"
-      ],
-      "translatorDefault": "literal; \"through the two gates\" is smoother"
-    },
-    {
-      "verse": 3,
-      "type": "syntax",
-      "question": "\"With force\" can go with \"blow\" before it or with \"it is\" after it: ይነፍኁ፡ በኀይል፡ ወበጻዕር፡ ይከውን. The subject of \"it is\" is not named. Charles marks the passage from the first \"with force\" to the end as corrupt.",
-      "options": [
-        "and when they blow through the two of them, the gates, with force and with distress it is upon the earth, and with force they blow",
-        "and when they blow with force through the two of them, the gates, it is also with distress upon the earth, and with force they blow"
-      ],
-      "translatorDefault": "\"with force and with distress it is\"; the sentence is rough but not without sense, so no repair"
-    }
-  ]
+  "editorial_questions": []
 }
