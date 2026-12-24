@@ -19,8 +19,9 @@ def digest(value):
 
 QUOTATIONS = ROOT / 'reviews/lwte-quotations-2026-12'
 NOTES_SPEAKERS = ROOT / 'reviews/lwte-notes-speakers-2026-12'
+SPLIT_WORD = ROOT / 'reviews/lwte-split-word-2026-12'
 # Later migrations first: each receipt is undone in turn.
-RECEIPTS = [NOTES_SPEAKERS, QUOTATIONS]
+RECEIPTS = [SPLIT_WORD, NOTES_SPEAKERS, QUOTATIONS]
 
 
 def undo_receipt(raw, receipt):
