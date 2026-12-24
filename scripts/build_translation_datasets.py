@@ -236,9 +236,18 @@ SOURCE_LICENSES = [
 ]
 
 
+# A book whose original-language layer was withdrawn (`originalWithdrawn` in
+# _meta.json): the text, transliteration and witness columns stay blank and the
+# card says why, from `sourceIntegrityNote`.
+WITHDRAWN = {"withhold": True, "withdrawn": True, "spdx": "cc0-1.0", "kaggle": "CC0-1.0",
+             "name": "layer withdrawn", "url": "", "credit": ""}
+
+
 def source_text_license(book_dir, meta=None):
     """The licence of the source text in the `original` column, or None when it
     is public domain / CC0. Returns a SOURCE_LICENSES entry with `credit` filled."""
+    if (meta or {}).get("originalWithdrawn"):
+        return dict(WITHDRAWN)
     texts = []
     for f in glob.glob(str(book_dir / "source-*.json")):
         try:
@@ -373,6 +382,8 @@ def rows_for(book_dir, meta, ref=None, orig_lic="", withhold=False):
     src = load_source_map(book_dir)
     ref_map, ref_ver, ref_lic = ref or ({}, "", "")
     orig_lang = meta.get("originalLang") or meta.get("primaryLang") or ""
+    if meta.get("originalWithdrawn"):
+        src, orig_lang = {}, ""
     rows = []
     chapters = sorted(glob.glob(str(book_dir / "chapter-*.json"))
                       + glob.glob(str(book_dir / "tablet-*.json")),
@@ -447,6 +458,8 @@ def glossary_terms(gloss):
 def review_status(book_dir, meta):
     """An honest one-line review status for the card (never overclaims sign-off)."""
     # Per-chapter sign-off outranks a book-level status that predates it.
+    if meta.get("reviewStatusNote"):
+        return meta["reviewStatusNote"]
     chs = []
     for f in glob.glob(str(book_dir / "chapter-*.json")):
         try:
@@ -520,7 +533,9 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
     intro = (
         f"The Wheel of Heaven English translation of **{en_title}**, verse by verse, with "
         f"per-verse translator commentary and a translation glossary. The {orig_name} text is "
-        f"not included; see the licence section below. {desc}\n\n"
+        f"not included; see "
+        + ("the source-layer note" if (src_lic or {}).get("withdrawn") else "the licence section")
+        + f" below. {desc}\n\n"
         if withheld else
         f"A verse-aligned parallel corpus of **{en_title}** — the {orig_name} source text "
         f"alongside the Wheel of Heaven English translation, with transliteration, "
@@ -559,7 +574,8 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         + (f"**Script and transliteration:** {meta['interlinearNote']}\n\n" if meta.get("interlinearNote") else "")
         + (f"**Source-layer warning:** {meta['sourceIntegrityNote']}\n\n" if meta.get("sourceIntegrityNote") else "")
         + "## License & citation\n\n"
-        + (f"**The {orig_name} text is not included.** It comes from {src_lic['credit']}, which is "
+        + ("" if (src_lic or {}).get("withdrawn") else
+           f"**The {orig_name} text is not included.** It comes from {src_lic['credit']}, which is "
            "not openly licensed; read it there.\n\n" if withheld else "")
         + (f"**This dataset is licensed {src_lic['name']}** because "
            + (src_lic.get("why") or f"the `original` column reproduces a {src_lic['name']} edition") + f". Reuse of that column requires {src_lic['terms']}:\n\n"
@@ -612,7 +628,7 @@ def kaggle_subtitle(orig_name):
 
 
 def kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss, ref_ver, ref_lic, ref_status, n_ref,
-                src_lic=None):
+                src_lic=None, note=""):
     has_ref = ref_status == "ok" and n_ref
     withheld = bool(src_lic and src_lic.get("withhold"))
     if has_ref:
@@ -623,6 +639,14 @@ def kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss, ref_ver, ref_lic, re
     else:
         ref_line = ("No aligned public-domain English reference is bundled for this text; the "
                     "`reference_english` column is present but empty.")
+    if withheld and src_lic.get("withdrawn"):
+        return (
+            f"The Wheel of Heaven English version of **{en_title}**, verse by verse, with translator "
+            f"notes and a {n_gloss}-entry translation glossary.\n\n"
+            f"**No original-language text is included.** {note}\n\n"
+            f"**Rows:** {n_rows} (one per verse).\n\n"
+            f"**License:** CC0-1.0. Reading edition: {WWW}/library/{slug}/\n"
+        )
     if withheld:
         return (
             f"The Wheel of Heaven English translation of **{en_title}**, verse by verse, with per-verse "
@@ -666,7 +690,8 @@ def kaggle_meta(slug, meta, n_rows, n_gloss, ref_ver, ref_lic, ref_status, n_ref
         "id": f"{owner}/{slug}",
         "subtitle": subtitle,
         "description": kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss,
-                                   ref_ver, ref_lic, ref_status, n_ref, src_lic),
+                                   ref_ver, ref_lic, ref_status, n_ref, src_lic,
+                                   meta.get("sourceIntegrityNote") or ""),
         "licenses": [{"name": src_lic["kaggle"] if src_lic else "CC0-1.0"}],
         # Kaggle uses a CONTROLLED tag vocabulary AND caps the number of
         # category-tags per dataset ("exceeded the max category limit" if too
