@@ -1,6 +1,6 @@
 # Jubilees, chapter 9: sign-off package
 
-Version 2.0.0, signed off by the founder on 2026-12-24. Not published: it goes out together with chapters 1–12.
+Version 2.0.0, signed off by the founder on 2026-12-24. 
 
 Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Programme, EAP286/1/1/409 (Institute of Ethiopian Studies, Addis Ababa), parchment codex, 15th century (catalogue date), images 111–113; our own transcription from the images, 2026-12-24. The word in square brackets (9:4) is missing in that manuscript; it is supplied from EAP286/1/1/414, dated 1505–1506 in the catalogue, which was read in full for this chapter by one reader. R. H. Charles, The Ethiopic Version of the Hebrew Book of Jubilees (Oxford 1895), public domain, and the readings he reports from his four manuscripts were compared throughout. No Hebrew fragments were used.
 

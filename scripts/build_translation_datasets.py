@@ -353,11 +353,11 @@ def load_reference(book_slug):
 
 
 COMPOSITE_BOOKS = {"atrahasis-woh", "gilgamesh-woh", "adapa-woh", "baal-cycle-woh", "enuma-elish-woh"}
-FRAGMENT_BOOKS = {"book-of-enoch-woh", "jubilees-woh"}
+FRAGMENT_BOOKS = {"book-of-enoch-woh"}
 # Source layer failed verification against the edition it cites (2026-11-26);
 # every original line counts as reconstruction until re-sourced. See the
 # book's _meta.sourceIntegrityNote.
-UNVERIFIED_BOOKS = {"book-of-enoch-woh", "jubilees-woh"}
+UNVERIFIED_BOOKS = {"book-of-enoch-woh"}
 
 
 def attestation(slug, lang, witness, original):

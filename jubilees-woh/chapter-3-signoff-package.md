@@ -1,6 +1,6 @@
 # Jubilees, chapter 3: sign-off package
 
-Version 2.0.0, signed off by the founder on 2026-12-24. Not published: it goes out together with chapters 1–12.
+Version 2.0.0, signed off by the founder on 2026-12-24. 
 
 Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Programme, EAP286/1/1/409 (Institute of Ethiopian Studies, Addis Ababa), parchment codex, 15th century (catalogue date), images 89–93; our own transcription from the images, 2026-12-24. Words in square brackets are missing in that manuscript or replace a plain slip. In 3:9, 3:10 and 3:13 they are supplied from EAP286/1/1/414, dated 1505–1506 in the catalogue, which was read in full for this chapter by one reader; in 3:6 from R. H. Charles, The Ethiopic Version of the Hebrew Book of Jubilees (Oxford 1895), public domain. Charles's edition and the readings he reports from his four manuscripts were compared throughout. No Hebrew fragments were used.
 
