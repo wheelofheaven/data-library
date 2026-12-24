@@ -1,8 +1,8 @@
 {
   "$schema": "../book-of-enoch-woh/_translation-glossary.json#",
   "name": "jubilees-woh-overlay",
-  "version": "1.1.0",
-  "released": "2026-06-06",
+  "version": "2.0.0-rc1",
+  "released": "2026-12-24",
   "description": "Per-translation overlay glossary for the Wheel of Heaven translation of Jubilees. Holds composition-specific lexical decisions that don't warrant central-glossary entries.",
   "sourceLanguages": [
     "he",
@@ -11,10 +11,22 @@
   ],
   "terms": [
     {
-      "id": "jubilees-layered-witness-hebrew-greek-geez-convention",
+      "id": "jubilees-copy-text-geez-manuscript-convention",
       "claim_type": "direct",
-      "lemma": "Jubilees per-verse layered-witness convention",
-      "rationale": "Jubilees Ship A uses a three-layer witness convention: Hebrew (4Q216/4Q218/11Q12 DSS fragments) primary where preserved; Greek (Epiphanius De mensuris et ponderibus + Syncellus + Cedrenus patristic citations) secondary where extant (notably the table-of-nations material in chs 8-9); Ge'ez (VanderKam 1989 + Charles 1902 PD) tertiary and fallback. This parallels the 1 Enoch layered-witness convention but differs in that (a) the original composition language is Hebrew, not Aramaic; (b) Greek survives only in fragmentary patristic citations, not in continuous codex form; (c) Hebrew DSS coverage of Ship A scope is sparse (only chs 1-2, 4-5 have Hebrew witnesses; chs 3, 6-12 are Ge'ez-only)."
+      "lemma": "Jubilees copy text (version 2)",
+      "rationale": "The English follows the Ge'ez of EAP286/1/1/409 (15th century). Words are supplied only where that manuscript has a gap or gives no sense, first from EAP286/1/1/414 (1505-1506), then from Charles 1895; supplied English stands in square brackets and the note names the witness. Replaces the layered-witness rule of version 1, which described a text that has been withdrawn."
+    },
+    {
+      "id": "jubilees-geez-divine-names-convention",
+      "claim_type": "direct",
+      "lemma": "እግዚአብሔር / እግዚእ / አምላክ",
+      "rationale": "እግዚአብሔር and እግዚእ = 'the Lord'; አምላክ = 'God'. No back-translation into Hebrew names, because the Ge'ez does not show which Hebrew name stood in the original."
+    },
+    {
+      "id": "jubilees-berhar-beliar-convention",
+      "claim_type": "direct",
+      "lemma": "ቤርሐር (Jub 1:20)",
+      "rationale": "The spirit's name is given as the manuscript spells it (Berhar); the note gives the other spellings and the usual identification with Beliar."
     },
     {
       "id": "mastema-proper-noun-preserved-convention",
