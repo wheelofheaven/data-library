@@ -75,7 +75,7 @@ Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Pro
 
 **7:18** And these are the sons of Shem: Elam and Asshur and Arpachshad. These are this generation, two years after the flood. Aram begot
 
-> The text is disturbed here, and the last sentence runs on into 7:19. In Genesis 10:22 Aram is himself a son of Shem, and in Genesis 11:10 it is Arpachshad who is born two years after the flood. Charles rebuilt the sentence to agree with this, but no manuscript has his wording.
+> The text is disturbed here, and the last sentence runs on into 7:19. In Genesis 10:22 Aram is himself a son of Shem, and in Genesis 11:10 it is Arpachshad who is born two years after the flood. Charles rebuilt the sentence to agree with this, but none of the manuscripts compared here has his wording.
 
 **7:19** sons. And Japheth begot Gomer and Magog and Madai and Javan, Tubal, Meshech and Tiras. These are the sons of Noah.
 
@@ -97,7 +97,7 @@ Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Pro
 
 **7:24** And after these, all the beasts and birds too, what moves and what walks about upon the earth. And much blood was shed upon the earth; and all the thought and desire of people was intent on what is vain and evil, all the days.
 
-> The first sentence has no verb: the text does not say what happened to the beasts and birds. It may continue 7:22, so that they too killed one another. The manuscript of 1505–1506 is just as short. Charles changed it to “after this they sinned against the beasts and birds”, following 1 Enoch 7:5, but no manuscript has this.
+> The first sentence has no verb: the text does not say what happened to the beasts and birds. It may continue 7:22, so that they too killed one another. The manuscript of 1505–1506 is just as short. Charles changed it to “after this they sinned against the beasts and birds”, following 1 Enoch 7:5, but none of the manuscripts compared here has this.
 
 **7:25** And the Lord wiped out everything from the face of the whole earth because of their deeds and because of the blood that was shed in the midst of the earth.
 
