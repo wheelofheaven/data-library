@@ -6,14 +6,15 @@
   "title": "1 Enoch 26 — The middle of the earth and its deep ravines",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
+    "version": "2.0.0-rc1",
     "sourceText": "Translated from the Greek of Codex Panopolitanus (Cairo, Egyptian Museum, CG 10759), a parchment codex from Akhmim, page 63 line 17 to page 64 line 10; our own transcription from the photographic plates in A. Lods, L'Évangile et l'Apocalypse de Pierre … le texte grec du livre d'Énoch (Paris 1893). The date of the codex is disputed: Bouriant and Lods put it in the 8th–12th century, more recent scholarship usually in the 5th–6th century or somewhat later. The spelling is that of the codex; word division, accents and punctuation are ours. In the translation, words in square brackets are not in the codex as it stands. The Ge'ez (Ethiopic) text and the notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The excerpts of George Syncellus do not contain this chapter. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://archive.org/details/MMAF9.3",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -24,10 +25,10 @@
       "text_lang": "grc",
       "translit": "kai ekeithen ephōdeusa eis to meson tēs gēs kai idon topon ēulogēmenon en hō dendra echonta paraphyadas menousas kai blastousas tou dendrou ekkopentos",
       "i18n": {
-        "en": "And from there I went on to the middle of the earth, and I saw a blessed place, in which there were trees with shoots, remaining and sprouting, of the tree that had been cut down."
+        "en": "And from there I went on to the middle of the earth, and I saw a blessed place, in which there were trees with shoots that remained and sprouted after the tree had been cut down."
       },
       "notes": {
-        "official": "",
+        "official": "The change from “trees” to “the tree” is in the codex. The last words can also mean “shoots of the tree that had been cut down”. The Ge'ez (Ethiopic) version speaks only of “branches”, not of “trees”, and most of its manuscripts have “from a tree that was cut down”.",
         "community": []
       },
       "glossaryRefs": []
@@ -39,10 +40,10 @@
       "text_lang": "grc",
       "translit": "kakei tetheame oros hagion hypokatō tou orous hydōr ex anatolōn kai tēn dysin eichen pros noton",
       "i18n": {
-        "en": "And there I saw a holy mountain; beneath the mountain there was water from the east, and it had its [flow] to the south."
+        "en": "And there I saw a holy mountain; beneath the mountain there was water from the east, and its [flow] was to the south."
       },
       "notes": {
-        "official": "",
+        "official": "“Flow” follows the Ge'ez version. The codex has a word for “setting” (of the sun) or “west”, which gives no sense here; the Greek word for “flow” differs from it by a single letter, and R. H. Charles (1906) held it to be right.",
         "community": []
       },
       "glossaryRefs": []
@@ -54,10 +55,10 @@
       "text_lang": "grc",
       "translit": "kai idon pros anatolas allo oros hypsēloteron toutou kai ana meson autou pharangan batheian ouk echousan platos kai di autēs hydōr poreuetai hypokatō hypo to oros",
       "i18n": {
-        "en": "And I saw to the east another mountain, higher than this one, and in the middle of it a deep ravine that had no width, and through it water goes, beneath, under the mountain."
+        "en": "And I saw to the east another mountain, higher than this one, and in the middle of it a deep ravine that had no width, and through it water runs beneath, under the mountain;"
       },
       "notes": {
-        "official": "",
+        "official": "The codex speaks of the middle of a single mountain. The Ge'ez version has “between them”, that is, between the two mountains, and R. H. Charles thought this the better reading.",
         "community": []
       },
       "glossaryRefs": []
@@ -69,7 +70,7 @@
       "text_lang": "grc",
       "translit": "kai pros dysmas toutou allo oros tapeinoteron autou kai ouk echon hypsos kai pharangan batheian kai xēran ana meson autōn kai allēn pharangan batheian kai xēran ep akrōn tōn triōn oreōn",
       "i18n": {
-        "en": "And to the west of this one I saw another mountain, lower than it and having no height, and a deep and dry ravine between them, and another deep and dry ravine at the ends of the three mountains."
+        "en": "and to the west of this one another mountain, lower than it and having no height, and a deep and dry ravine between them, and another deep and dry ravine at the ends of the three mountains."
       },
       "notes": {
         "official": "",
@@ -87,7 +88,7 @@
         "en": "And [all] the ravines are deep, of hard rock, and no tree was planted on them."
       },
       "notes": {
-        "official": "",
+        "official": "“All” follows the Ge'ez version and R. H. Charles's correction of the Greek. The codex has “pose”, which is not a regular word; it could be a spelling of “how many”, but only three ravines have been named.",
         "community": []
       },
       "glossaryRefs": []
@@ -102,168 +103,11 @@
         "en": "And I wondered about the ravine, and I wondered greatly."
       },
       "notes": {
-        "official": "",
+        "official": "The Ge'ez version has “I wondered at the rock, and I wondered at the valley, and I wondered greatly”. R. H. Charles thought that the words about the rocks had been lost in the Greek.",
         "community": []
       },
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": 1,
-      "type": "syntax",
-      "question": "ἐν ᾧ δένδρα ἔχοντα παραφυάδας …: no main verb after \"in which\". \"There were\" can be taken as the English copula (as in 22:2) or put in brackets.",
-      "options": [
-        "in which there were trees with shoots",
-        "in which [there were] trees with shoots"
-      ],
-      "translatorDefault": "no brackets: nothing beyond the copula is supplied"
-    },
-    {
-      "verse": 1,
-      "type": "textual",
-      "question": "τοῦ δένδρου ἐκκοπέντος: \"of the tree cut down\", one tree, after \"trees\" in the plural. The genitive can depend on \"shoots\", or stand alone (\"when the tree had been cut down\"). Charles prints the words in square brackets as a disturbing gloss and calls the sentence difficult. In the Ge'ez the manuscripts have \"from a tree that was cut down\" (two later ones \"that was planted\"), which Charles also brackets; they have no \"trees\", only \"branches\".",
-      "options": [
-        "trees with shoots, remaining and sprouting, of the tree that had been cut down",
-        "trees with shoots that remained and sprouted when the tree had been cut down",
-        "trees with shoots, remaining and sprouting (last words left out, with Charles)"
-      ],
-      "translatorDefault": "the codex, genitive with \"shoots\"; singular kept, no explanation. A short note may say that the change from \"trees\" to \"the tree\" is in the codex"
-    },
-    {
-      "verse": 1,
-      "type": "lexical",
-      "question": "μενούσας: \"remaining\"; Charles suspects a Semitic word that could be rendered \"living\" here. The two participles are present: \"that remain and sprout\" is equally possible.",
-      "options": [
-        "with shoots, remaining and sprouting,",
-        "with shoots that remain and sprout",
-        "with shoots, living and sprouting,"
-      ],
-      "translatorDefault": "remaining"
-    },
-    {
-      "verse": 2,
-      "type": "textual",
-      "question": "τὴν δύσιν εἶχεν πρὸς νότον: δύσις is \"setting\" (of the sun) or \"west\" (17:4). Said of water it gives hardly any sense. Charles prints it between daggers, calls it corrupt and says that ῥύσιν \"flow\", behind the Ge'ez, is right; the words differ in the first letter, and δ is clear in the codex. A rendering \"going-down\" is possible only by stretching the word.",
-      "options": [
-        "and it had its [flow] to the south",
-        "and it had its going-down to the south",
-        "and it had its setting to the south"
-      ],
-      "translatorDefault": "[flow], with a note that the codex has \"setting\" or \"west\". The Editor should test whether \"going-down\" is defensible; then the codex would stand without brackets"
-    },
-    {
-      "verse": 2,
-      "type": "syntax",
-      "question": "Division: \"a holy mountain; beneath the mountain water from the east\" (our stop) or, with the Ge'ez, \"and beneath the mountain\". ἐξ ἀνατολῶν: \"from the east\" (coming from there) or \"on the east side\". No verb for the water.",
-      "options": [
-        "beneath the mountain there was water from the east",
-        "beneath the mountain there was water on the east side"
-      ],
-      "translatorDefault": "from the east; the older Ge'ez manuscripts except one have \"from toward the east\" as well"
-    },
-    {
-      "verse": 3,
-      "type": "textual",
-      "question": "ἀνὰ μέσον αὐτοῦ: singular. \"Between it\" is not possible in English; \"in the middle of it\" gives sense and is the signed-off wording for the same words in 22:2. Charles: \"Better αὐτῶν\" (\"between them\"), with the Ge'ez; so also the codex itself in verse 4.",
-      "options": [
-        "and in the middle of it a deep ravine",
-        "and between [them] a deep ravine"
-      ],
-      "translatorDefault": "the codex, as in 22:2; \"it\" is then the higher mountain. \"Between [them]\" fits verse 4 (\"between them\") and \"the three mountains\" better, so a note is needed either way"
-    },
-    {
-      "verse": 3,
-      "type": "lexical",
-      "question": "ὑποκάτω ὑπὸ τὸ ὄρος: two words for \"under\". The Ge'ez has only \"toward the mountain\". Which mountain is meant is not said.",
-      "options": [
-        "through it water goes, beneath, under the mountain",
-        "through it water goes down under the mountain"
-      ],
-      "translatorDefault": "both words kept"
-    },
-    {
-      "verse": 3,
-      "type": "lexical",
-      "question": "οὐκ ἔχουσαν πλάτος \"not having width\": narrow. πορεύεται is present after \"I saw\".",
-      "options": [
-        "that had no width, and through it water goes",
-        "that had no width, and through it water went"
-      ],
-      "translatorDefault": "literal, present tense kept"
-    },
-    {
-      "verse": 4,
-      "type": "syntax",
-      "question": "No verb of its own; \"another mountain\" still depends on \"I saw\" in verse 3, which is repeated in English. πρὸς δυσμὰς τούτου, αὐτοῦ: \"this one\" and \"it\" can be the first mountain or the one to the east.",
-      "options": [
-        "And to the west of this one I saw another mountain, lower than it",
-        "and to the west of this one another mountain, lower than it"
-      ],
-      "translatorDefault": "\"I saw\" repeated without brackets for the sake of an English sentence; if that is too free, use the second option with a semicolon after verse 3. Reference left open"
-    },
-    {
-      "verse": 4,
-      "type": "lexical",
-      "question": "οὐκ ἔχον ὕψος: \"not having height\" beside \"lower\": low.",
-      "options": [
-        "and having no height",
-        "and not high"
-      ],
-      "translatorDefault": "literal, parallel to \"no width\""
-    },
-    {
-      "verse": 4,
-      "type": "lexical",
-      "question": "ἐπ’ ἄκρων τῶν τριῶν ὀρέων: \"at the ends\", \"at the tops\" or \"at the edges\". ἄκρα is \"ends\" in 1:5. The Ge'ez: \"toward the end (edge) of the three\".",
-      "options": [
-        "at the ends of the three mountains",
-        "at the tops of the three mountains",
-        "at the edges of the three mountains"
-      ],
-      "translatorDefault": "ends: as in 1:5 and with the Ge'ez; a ravine on the tops would be odd"
-    },
-    {
-      "verse": 5,
-      "type": "textual",
-      "question": "πόσε φάρανγες: Charles prints πᾶσαι \"all\"; the Ge'ez has \"all\". ο is clear. With the usual ε for αι the letters could also be read as πόσαι \"how many\": \"And how many ravines there are, deep, of hard rock!\"",
-      "options": [
-        "And [all] the ravines are deep, of hard rock",
-        "And how many deep ravines there are, of hard rock!",
-        "And all the ravines are deep, of hard rock (no brackets)"
-      ],
-      "translatorDefault": "[all]: ο for α is more than spelling, so brackets as with \"[in]\" in 25:4. \"How many\" would keep the letters, but only two or three ravines have been named and a plain statement follows"
-    },
-    {
-      "verse": 5,
-      "type": "syntax",
-      "question": "ἐφυτεύετο: imperfect passive, \"was planted\" or \"was being planted\", beside the present εἰσιν. The Ge'ez as corrected by Charles has \"is not planted\". ἐπ’ αὐτάς \"on them\".",
-      "options": [
-        "and no tree was planted on them",
-        "and no tree is planted on them",
-        "and no tree would be planted on them"
-      ],
-      "translatorDefault": "was planted"
-    },
-    {
-      "verse": 5,
-      "type": "lexical",
-      "question": "ἐκ πέτρας στερεᾶς: \"of hard rock\", as in 22:1.",
-      "options": [
-        "of hard rock",
-        "out of hard rock"
-      ],
-      "translatorDefault": "of hard rock"
-    },
-    {
-      "verse": 6,
-      "type": "textual",
-      "question": "The codex has the ravine only. The Ge'ez: \"I wondered at the rock, and I wondered at the valley, and I wondered greatly\"; Charles would add \"about the rocks, and I wondered\", lost by a jump from one \"I wondered\" to the next. \"Ravine\" is singular after \"all the ravines\".",
-      "options": [
-        "And I wondered about the ravine, and I wondered greatly",
-        "And I wondered [about the rocks, and I wondered] about the ravine, and I wondered greatly"
-      ],
-      "translatorDefault": "the codex: complete sense, no supplement"
-    }
-  ]
+  "editorial_questions": []
 }

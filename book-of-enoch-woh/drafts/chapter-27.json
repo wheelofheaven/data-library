@@ -6,14 +6,15 @@
   "title": "1 Enoch 27 — The accursed ravine",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
+    "version": "2.0.0-rc1",
     "sourceText": "Translated from the Greek of Codex Panopolitanus (Cairo, Egyptian Museum, CG 10759), a parchment codex from Akhmim, page 64 lines 10 to 27; our own transcription from the photographic plates in A. Lods, L'Évangile et l'Apocalypse de Pierre … le texte grec du livre d'Énoch (Paris 1893). The date of the codex is disputed: Bouriant and Lods put it in the 8th–12th century, more recent scholarship usually in the 5th–6th century or somewhat later. The spelling is that of the codex; word division, accents and punctuation are ours. The Ge'ez (Ethiopic) text and the notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The excerpts of George Syncellus do not contain this chapter. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://archive.org/details/MMAF9.3",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -24,7 +25,7 @@
       "text_lang": "grc",
       "translit": "kai eipon dia ti hē gē hautē hē eulogēmenē kai pasa plērēs dendrōn hautē de hē pharanx kekatēramenē estin",
       "i18n": {
-        "en": "And I said: Why is this land the blessed one and all full of trees, while this ravine is accursed?"
+        "en": "And I said: Why is this land blessed and all of it full of trees, while this ravine is accursed?"
       },
       "notes": {
         "official": "",
@@ -39,10 +40,10 @@
       "text_lang": "grc",
       "translit": "gē kataratos tois kekataramenois estin mechri aiōnos hōde episynachthēsontai pantes hoi kekatēramenoi tines erousin tō stomati autōn kata kyriou phōnēn aprepē kai peri tēs doxēs autou sklēra lalēsousin hōde episynachthēsontai kai hōde estai to oiketērion",
       "i18n": {
-        "en": "It is an accursed land for the accursed, for ever. Here all the accursed will be gathered; some will utter with their mouth an unseemly word against the Lord, and they will speak harsh things about his glory. Here they will be gathered, and here will be the dwelling place,"
+        "en": "It is an accursed land for the accursed, for ever. Here all the accursed will be gathered; some will utter an unseemly word against the Lord with their mouths, and they will speak harsh things about his glory. Here they will be gathered, and here will be the dwelling place,"
       },
       "notes": {
-        "official": "",
+        "official": "The codex does not say who answers; in most manuscripts of the Ge'ez (Ethiopic) version it is “Uriel, one of the holy angels”. The answer has “land” although the question was about the ravine; the Ge'ez version has “valley”, and R. H. Charles (1906) took the Greek word here for a Semitic word for “valley” written in Greek letters. Instead of “some will utter” the Ge'ez version has “all who say”, and Charles corrected the Greek to “who will utter”.",
         "community": []
       },
       "glossaryRefs": []
@@ -54,10 +55,10 @@
       "text_lang": "grc",
       "translit": "ep aischatois aiōsin en tais hēmerais tēs kriseōs tēs alētheinēs enantion tōn dikaiōn eis ton hapanta chronon hōde eulogēsousin hoi asebeis ton kyrion tēs doxēs ton basilea tou aiōnos",
       "i18n": {
-        "en": "in the last ages, in the days of the true judgment before the righteous for all time; here the impious will bless the Lord of glory, the King of eternity;"
+        "en": "in the last ages, in the days of the true judgment before the righteous, for all time. Here the impious will bless the Lord of glory, the King of eternity;"
       },
       "notes": {
-        "official": "",
+        "official": "“The impious” is what the codex clearly has. R. H. Charles held this to be a mistake for “the godly”, a Greek word that differs only at the beginning. The manuscripts of the Ge'ez version have “the merciful”, which Charles corrected to “those who have found mercy”.",
         "community": []
       },
       "glossaryRefs": []
@@ -72,7 +73,7 @@
         "en": "in the days of their judgment they will bless in mercy, as he allotted to them."
       },
       "notes": {
-        "official": "",
+        "official": "“They” are the people of the second half of verse 3. The text does not say what “he”, the Lord, allotted to them; most likely it is the mercy.",
         "community": []
       },
       "glossaryRefs": []
@@ -84,7 +85,7 @@
       "text_lang": "grc",
       "translit": "tote ēulogēsa ton kyrion tēs doxēs kai tēn doxan autou edēlōsa kai hymnēsa megaloprepōs",
       "i18n": {
-        "en": "Then I blessed the Lord of glory, and I made his glory known and sang praise in a manner befitting greatness."
+        "en": "Then I blessed the Lord of glory, and I made his glory known and sang praise in a way that befits greatness."
       },
       "notes": {
         "official": "",
@@ -93,169 +94,5 @@
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": 1,
-      "type": "syntax",
-      "question": "διὰ τί ἡ γῆ αὕτη ἡ εὐλογημένη καὶ πᾶσα πλήρης δένδρων, αὕτη δὲ …: the first half has no verb, and \"blessed\" has the article. Either ἐστίν serves both halves, or \"this blessed land\" is only named. The Ge'ez: \"Why is this land blessed and all of it full of trees\".",
-      "options": [
-        "Why is this land the blessed one and all full of trees, while this ravine is accursed?",
-        "Why is this land blessed and all full of trees, while this ravine is accursed?",
-        "Why this blessed land, all full of trees, but this ravine is accursed?"
-      ],
-      "translatorDefault": "the first, which keeps the article; the second is smoother and also acceptable"
-    },
-    {
-      "verse": 1,
-      "type": "lexical",
-      "question": "κεκατηραμένη, and κατάρατος, κεκαταραμένοις, κεκατηραμένοι in verse 2: one word family. 22:11 has \"accursed\" for the participle.",
-      "options": [
-        "accursed in all four places",
-        "cursed for the participle, accursed for κατάρατος"
-      ],
-      "translatorDefault": "accursed throughout: the repetition carries the passage"
-    },
-    {
-      "verse": 2,
-      "type": "textual",
-      "question": "The answer has no speaker in the codex. The Ge'ez: \"Then Uriel, one of the holy angels, who was with me, answered me and said to me\" (a few later manuscripts name Rufael instead); Charles would add it in Greek from the Ge'ez and prints dots in the text.",
-      "options": [
-        "no addition; a note says that the speaker is not named and what the Ge'ez has",
-        "[Then Uriel, one of the holy angels, who was with me, answered me and said:] It is an accursed land …"
-      ],
-      "translatorDefault": "note only: the change of speaker is clear from the question, and a whole sentence would be a long supplement. As the text stands, the reader needs the note"
-    },
-    {
-      "verse": 2,
-      "type": "textual",
-      "question": "γῆ κατάρατος: \"land\" as written, the word of \"this land\" in verse 1, although the question is about the ravine. The Ge'ez: \"this cursed valley\". Charles takes γῆ for a Semitic word for \"valley\" in Greek letters and would add αὕτη ἡ \"this\" before it.",
-      "options": [
-        "It is an accursed land for the accursed, for ever",
-        "[This] accursed land is for the accursed for ever",
-        "[This] accursed [ravine] is for the accursed for ever"
-      ],
-      "translatorDefault": "land, as written; \"it\" is only the English subject"
-    },
-    {
-      "verse": 2,
-      "type": "syntax",
-      "question": "μέχρι αἰῶνος can go with \"is\" or with \"the accursed\" (so 22:11: \"those who are accursed for ever\").",
-      "options": [
-        "It is an accursed land for the accursed, for ever.",
-        "It is an accursed land for those who are accursed for ever."
-      ],
-      "translatorDefault": "with \"is\", as in the Ge'ez; the second would match 22:11"
-    },
-    {
-      "verse": 2,
-      "type": "textual",
-      "question": "πάντες οἱ κεκατηραμένοι τινὲς ἐροῦσιν: \"all the accursed; some will say\". Charles prints οἵτινες \"who\"; the Ge'ez has \"all who say\", without \"the accursed\". The codex may simply have lost οἱ after -οι.",
-      "options": [
-        "Here all the accursed will be gathered; some will utter …",
-        "Here all the accursed will be gathered, [who] will utter …"
-      ],
-      "translatorDefault": "the codex: \"some\" gives sense, though the sentences stand side by side without a link. The correction is a likely one and deserves a note"
-    },
-    {
-      "verse": 2,
-      "type": "lexical",
-      "question": "ἐροῦσιν … φωνὴν ἀπρεπῆ: literally \"say an unseemly voice\". σκληρά: \"harsh\" words as in 1:9. The futures are kept (Ge'ez: \"say\", \"speak\").",
-      "options": [
-        "utter with their mouth an unseemly word against the Lord",
-        "utter with their mouth an unseemly sound against the Lord"
-      ],
-      "translatorDefault": "word"
-    },
-    {
-      "verse": 2,
-      "type": "lexical",
-      "question": "οἰκητήριον: \"dwelling place\", without \"their\". The Ge'ez: \"their place of judgment\"; Charles suggests, with \"perhaps\", that this is miswritten for \"their place\".",
-      "options": [
-        "and here will be the dwelling place",
-        "and here will be [their] dwelling place"
-      ],
-      "translatorDefault": "without \"their\""
-    },
-    {
-      "verse": 3,
-      "type": "syntax",
-      "question": "Where the sentence ends. In the codex \"in the last ages, in the days of the true judgment\" can only continue 27:2; the Ge'ez begins a new sentence: \"In the last days there will be on them the spectacle of a just judgment\". εἰς τὸν ἅπαντα χρόνον can go with the dwelling place, the judgment, or the blessing that follows.",
-      "options": [
-        "dwelling place, / in the last ages, in the days of the true judgment before the righteous for all time; here …",
-        "dwelling place. / In the last ages, in the days of the true judgment before the righteous, for all time, here the impious will bless …"
-      ],
-      "translatorDefault": "runs on from verse 2, stop after \"for all time\", as in our transcription"
-    },
-    {
-      "verse": 3,
-      "type": "lexical",
-      "question": "ἐπ’ ἐσχάτοις αἰῶσιν: \"ages\" (plural); the Ge'ez \"days\". ἀληθινῆς \"true\"; the Ge'ez \"just\". ἐναντίον \"before, in the presence of\".",
-      "options": [
-        "in the last ages, in the days of the true judgment before the righteous",
-        "in the last times, in the days of the true judgment in the presence of the righteous"
-      ],
-      "translatorDefault": "ages, true, before"
-    },
-    {
-      "verse": 3,
-      "type": "textual",
-      "question": "οἱ ἀσεβεῖς: α is clear, \"the impious will bless\". Charles prints εὐσεβεῖς \"the godly\" and calls the reading of the codex corrupt. The Ge'ez manuscripts have \"the merciful\"; \"those who have found mercy\" is Charles's correction. Verse 4 (\"they will bless in mercy, as he allotted to them\") speaks for people who receive mercy, but \"their judgment\" there can be that of the impious; it does not decide the matter.",
-      "options": [
-        "here the impious will bless the Lord of glory",
-        "here the [godly] will bless the Lord of glory"
-      ],
-      "translatorDefault": "the codex, without brackets: the sentence can be construed. A note must say that the codex has \"the impious\" and what the Ge'ez and Charles have"
-    },
-    {
-      "verse": 3,
-      "type": "editorial",
-      "question": "The brief for chapters 26-27 asks for \"ungodly\" for ἀσεβεῖς \"as in 22:13 and 1:9\", but both signed-off places, 5:6, 5:7 and the general rules have \"impious\".",
-      "options": [
-        "impious",
-        "ungodly"
-      ],
-      "translatorDefault": "impious, the signed-off wording"
-    },
-    {
-      "verse": 4,
-      "type": "syntax",
-      "question": "εὐλογήσουσιν stands twice (verses 3 and 4), here without an object; ταῖς κρίσεως is a slip for τῆς. \"Their judgment\": the judgment on them, or that they are given. The subject is that of verse 3.",
-      "options": [
-        "in the days of their judgment they will bless in mercy",
-        "in the days of their judgment they will bless [him] in mercy"
-      ],
-      "translatorDefault": "no object, as in the codex; the Ge'ez has \"him\""
-    },
-    {
-      "verse": 4,
-      "type": "lexical",
-      "question": "ἐν ἐλέει, ὡς ἐμέρισεν αὐτοῖς: \"in mercy\", \"for (his) mercy\" or \"amid mercy\"; what was allotted is not said, probably the mercy. The Ge'ez has the same words.",
-      "options": [
-        "in mercy, as he allotted to them",
-        "for the mercy, as he allotted it to them"
-      ],
-      "translatorDefault": "literal"
-    },
-    {
-      "verse": 5,
-      "type": "lexical",
-      "question": "μεγαλοπρεπῶς: \"magnificently\", \"in a way that befits greatness\". The Ge'ez: \"as befits his greatness\". The brief suggests \"in a way worthy of his greatness\"; \"his\" is not in the Greek.",
-      "options": [
-        "and sang praise in a manner befitting greatness",
-        "and sang praise in a way worthy of his greatness",
-        "and sang praise magnificently"
-      ],
-      "translatorDefault": "without \"his\"; the second is smoother and may be preferred"
-    },
-    {
-      "verse": 5,
-      "type": "textual",
-      "question": "καὶ τὴν δόξαν αὐτοῦ ἐδήλωσα: the Ge'ez has \"and to him I spoke\". ἐδήλωσα was \"showed\" or \"revealed\" elsewhere in the book; here \"made known\".",
-      "options": [
-        "I made his glory known",
-        "I declared his glory"
-      ],
-      "translatorDefault": "made known"
-    }
-  ]
+  "editorial_questions": []
 }
