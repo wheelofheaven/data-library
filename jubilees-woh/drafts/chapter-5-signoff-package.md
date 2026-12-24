@@ -1,10 +1,10 @@
 # Jubilees, chapter 5: sign-off package
 
-Version 2.0.0-rc1, awaiting the founder's sign-off. Not published: it goes out together with chapters 1–12.
+Version 2.0.0, signed off by the founder on 2026-12-24. Not published: it goes out together with chapters 1–12.
 
 Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Programme, EAP286/1/1/409 (Institute of Ethiopian Studies, Addis Ababa), parchment codex, 15th century (catalogue date), images 97–100; our own transcription from the images, 2026-12-24. Words in square brackets are missing in that manuscript or replace a slip that gives no sense. In 5:8, 5:12 and 5:27 they are supplied from EAP286/1/1/414, dated 1505–1506 in the catalogue, which was read in full for this chapter by one reader. R. H. Charles, The Ethiopic Version of the Hebrew Book of Jubilees (Oxford 1895), public domain: his edition and the readings he reports from his four manuscripts were compared throughout. No Hebrew fragments were used.
 
-## For decision
+## Decided (as recommended)
 
 1. 5:8: supply “[abide]” from 414; 409 has “know”, which gives no sense with “upon”. Editor and reviewer: yes.
 2. 5:22: keep “two jubilees”; the note says it cannot be the full date. Editor and reviewer: yes.

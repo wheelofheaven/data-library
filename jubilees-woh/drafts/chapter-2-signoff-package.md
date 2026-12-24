@@ -1,10 +1,10 @@
 # Jubilees, chapter 2: sign-off package
 
-Version 2.0.0-rc1, awaiting the founder's sign-off. Not published: it goes out together with chapters 1–12.
+Version 2.0.0, signed off by the founder on 2026-12-24. Not published: it goes out together with chapters 1–12.
 
 Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Programme, EAP286/1/1/409 (Institute of Ethiopian Studies, Addis Ababa), parchment codex, 15th century (catalogue date), images 85–89; our own transcription from the images, 2026-12-24. Words in square brackets are missing in that manuscript or replace a reading that gives no sense. In 2:2, 2:10 and 2:14 they are supplied from EAP286/1/1/414, dated 1505–1506 in the catalogue, which was read in full for this chapter by one reader; in 2:29 the word “not” is supplied from R. H. Charles, The Ethiopic Version of the Hebrew Book of Jubilees (Oxford 1895), public domain. At the beginning of 2:25 a repeated “on the seventh” is left out of the English. In 2:4 a misplaced “and” is read one word earlier. In 2:31 a superfluous “and” is left out. Charles's edition and the readings he reports from his four manuscripts were compared throughout. The older Hebrew fragments from Qumran were not used.
 
-## For decision
+## Decided (as recommended)
 
 1. 2:2: “the spirit of [breath]”, from the manuscript of 1505–1506, instead of “fire of wind”. Editor and reviewer: yes.
 2. 2:25: leave out the repeated “on the seventh”, named in the note. Editor and reviewer: yes.

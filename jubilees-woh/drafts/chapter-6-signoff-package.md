@@ -1,12 +1,12 @@
 # Jubilees, chapter 6: sign-off package
 
-Version 2.0.0-rc1, awaiting the founder's sign-off. Not published: it goes out together with chapters 1–12.
+Version 2.0.0, signed off by the founder on 2026-12-24. Not published: it goes out together with chapters 1–12.
 
 Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Programme, EAP286/1/1/409 (Institute of Ethiopian Studies, Addis Ababa), parchment codex, 15th century (catalogue date), images 100–104; our own transcription from the images, 2026-12-24. Words in square brackets are missing in that manuscript or replace a slip that gives no sense. In 6:4, 6:21, 6:26 and 6:32 they are supplied from EAP286/1/1/414, dated 1505–1506 in the catalogue, which was read in full for this chapter by one reader. R. H. Charles, The Ethiopic Version of the Hebrew Book of Jubilees (Oxford 1895), public domain: his edition and the readings he reports from his four manuscripts were compared throughout. No Hebrew fragments were used.
 
-## For decision
+## Decided (as recommended)
 
-1. 6:11: “blood was sprinkled” (409) or “you shall sprinkle blood” (414 with a letter lost, Charles)? The difference is two vowels. Editor: keep 409. Reviewer: change. Lead: keep 409, because it is clear on the image and makes sense; the note gives the other reading.
+1. 6:11: “blood was sprinkled” (409) or “you shall sprinkle blood” (414 with a letter lost, Charles)? The difference is two vowels. Editor: keep 409. Reviewer: change. Decided: keep 409, because it is clear on the image and makes sense; the note gives the other reading.
 2. 6:18: keep 409's numbers; the note explains them. Editor and reviewer: yes.
 3. 6:26: supply the sentence on the seventh month (wording from 414, place from Charles). Editor and reviewer: yes.
 
@@ -14,7 +14,7 @@ Translated from the Ethiopic (Ge'ez) of British Library, Endangered Archives Pro
 
 - Two blind readings of 409; every difference in wording settled on enlarged images, a few plain vowel signs without one.
 - 414 read in full for this chapter by one reader.
-- Reviewer: 30 approve, 7 revise, 1 for the founder (6:11); corrections applied except 6:11, which is open above.
+- Reviewer: 30 approve, 7 revise, 1 for the founder (6:11); corrections applied except 6:11, where the founder kept 409.
 - No specialist in Ge'ez has checked the text.
 
 ## Text
