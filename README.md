@@ -292,4 +292,4 @@ and the API — see
 
 ## License
 
-Content is provided under [CC0-1.0](https://creativecommons.org/publicdomain/zero/1.0/) (Public Domain) where applicable. Individual texts may have their own licensing requirements noted in their metadata.
+There is no single licence for this repository. Each book states its terms in its `_meta.json` file. Wheel of Heaven translations marked CC0-1.0 are free to reuse. The three Raëlian books are all rights reserved and reproduced with permission. See [LICENSE](LICENSE).
