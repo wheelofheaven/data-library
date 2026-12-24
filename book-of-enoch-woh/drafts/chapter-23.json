@@ -6,14 +6,15 @@
   "title": "1 Enoch 23 — The fire that never rests",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
+    "version": "2.0.0-rc1",
     "sourceText": "Translated from the Greek of Codex Panopolitanus (Cairo, Egyptian Museum, CG 10759), a parchment codex from Akhmim, page 61 lines 12 to 21; our own transcription from the photographic plates in A. Lods, L'Évangile et l'Apocalypse de Pierre … le texte grec du livre d'Énoch (Paris 1893). The date of the codex is disputed: Bouriant and Lods put it in the 8th–12th century, more recent scholarship usually in the 5th–6th century or somewhat later. The spelling is that of the codex; word division, accents and punctuation are ours. The Ge'ez (Ethiopic) text and the notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The excerpts of George Syncellus do not contain this chapter. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://archive.org/details/MMAF9.3",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -24,7 +25,7 @@
       "text_lang": "grc",
       "translit": "kakeithen ephōdeusa eis allon topon pros dysmas tōn peratōn tēs gēs",
       "i18n": {
-        "en": "And from there I went on to another place, to the west of the limits of the earth."
+        "en": "And from there I went on to another place, to the western limits of the earth."
       },
       "notes": {
         "official": "",
@@ -72,74 +73,11 @@
         "en": "Then Raguel, one of the holy angels, who was with me, answered me: This course of the fire, the fire to the west, is what pursues all the lights of heaven."
       },
       "notes": {
-        "official": "",
+        "official": "“Pursues” can also mean “drives out”. The manuscripts of the Ge'ez (Ethiopic) version have “burns” instead; R. H. Charles (1906) corrected them to agree with the Greek.",
         "community": []
       },
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": 1,
-      "type": "syntax",
-      "question": "πρὸς δυσμὰς τῶν περάτων τῆς γῆς: the genitive hangs on \"west\". The Ge'ez has \"toward the west, as far as the ends of the earth\"; Charles notes that it adds μέχρι.",
-      "options": [
-        "to the west of the limits of the earth",
-        "to the west, at the limits of the earth",
-        "to the west, [as far as] the ends of the earth (Ge'ez)"
-      ],
-      "translatorDefault": "the codex as it stands; \"limits\" for πέρατα as in 18:5, 18:10 and 19:3 (the brief also allows \"ends\")"
-    },
-    {
-      "verse": 2,
-      "type": "textual",
-      "question": "ἅμα \"together, at the same time\". Charles prints it between daggers and would read ἀλλά \"but\" with the Ge'ez (\"but\" only in the later Ge'ez manuscripts). As written it can go with \"day and night\".",
-      "options": [
-        "continuing day and night alike",
-        "nor leaving off its course by day or by night, [but] continuing"
-      ],
-      "translatorDefault": "the codex: ἅμα gives sense"
-    },
-    {
-      "verse": 2,
-      "type": "syntax",
-      "question": "Where the comma stands: \"day and night\" with \"leaving off its course\" (so the Ge'ez) or with \"continuing\". διατρέχων is masculine in form for the neuter διατρέχον (o/ō spelling), like ἔχων in verse 3 and ἐκδιώκων in verse 4; no effect on the English.",
-      "options": [
-        "…, continuing day and night alike",
-        "nor leaving off its course day and night, continuing at the same time"
-      ],
-      "translatorDefault": "with \"continuing\", following the comma of our transcription"
-    },
-    {
-      "verse": 3,
-      "type": "lexical",
-      "question": "τί ἐστιν τὸ μὴ ἔχων ἀνάπαυσιν: literally \"what is the (thing) not having rest?\" The Ge'ez has \"What is this that has no rest?\"",
-      "options": [
-        "What is it that has no rest?",
-        "What is this that has no rest?"
-      ],
-      "translatorDefault": "\"it\": the codex has no \"this\""
-    },
-    {
-      "verse": 4,
-      "type": "syntax",
-      "question": "οὗτος ὁ δρόμος τοῦ πυρὸς τὸ πρὸς δυσμὰς πῦρ τὸ ἐκδιώκων ἐστὶν …: the subject is named twice, masculine \"course\" and neuter \"fire\". It can also be two statements.",
-      "options": [
-        "This course of the fire, the fire to the west, is what pursues …",
-        "This is the course of the fire: the fire to the west is what pursues …"
-      ],
-      "translatorDefault": "one sentence with the fire in apposition; the roughness is kept. The Ge'ez: \"This running that you saw, (and this) toward the west, is the fire that …\""
-    },
-    {
-      "verse": 4,
-      "type": "lexical",
-      "question": "ἐκδιώκων \"pursue, chase, drive out, persecute\". The Ge'ez manuscripts have \"burns\"; Charles corrects them to \"drives out\" from the Greek and asks whether a Semitic word for \"feeds\" was misread. In 20:4 Raguel is ὁ ἐκδικῶν \"who takes vengeance on\" the world of the lights: a similar-looking but different verb.",
-      "options": [
-        "pursues all the lights of heaven",
-        "drives out all the lights of heaven",
-        "persecutes all the lights of heaven"
-      ],
-      "translatorDefault": "pursues; it suits \"course\" and \"running\""
-    }
-  ]
+  "editorial_questions": []
 }
