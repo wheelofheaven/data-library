@@ -6,14 +6,15 @@
   "title": "1 Enoch 30 — The ravine of water and the spices",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
-    "sourceText": "Translated from the Greek of Codex Panopolitanus (Cairo, Egyptian Museum, CG 10759), a parchment codex from Akhmim, page 65 lines 12 to 19; our own transcription from the photographic plates in A. Lods, L'Évangile et l'Apocalypse de Pierre … le texte grec du livre d'Énoch (Paris 1893). The date of the codex is disputed: Bouriant and Lods put it in the 8th–12th century, more recent scholarship usually in the 5th–6th century or somewhat later. The spelling is that of the codex; word division, accents and punctuation are ours. In the translation, words in square brackets are not in the codex as it stands. The Ge'ez (Ethiopic) text and the notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The excerpts of George Syncellus do not contain this chapter. The older Aramaic fragments from Qumran were not used.",
+    "version": "2.0.0-rc1",
+    "sourceText": "Translated from the Greek of Codex Panopolitanus (Cairo, Egyptian Museum, CG 10759), a parchment codex from Akhmim, page 65 lines 12 to 19; our own transcription from the photographic plates in A. Lods, L'Évangile et l'Apocalypse de Pierre … le texte grec du livre d'Énoch (Paris 1893). The date of the codex is disputed: Bouriant and Lods put it in the 8th–12th century, more recent scholarship usually in the 5th–6th century or somewhat later. The spelling is that of the codex; word division, accents and punctuation are ours. The Ge'ez (Ethiopic) text and the notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. The excerpts of George Syncellus do not contain this chapter. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://archive.org/details/MMAF9.3",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -27,7 +28,7 @@
         "en": "And beyond these I went far to the east, and I saw another great place, a ravine of water,"
       },
       "notes": {
-        "official": "",
+        "official": "The Ge'ez (Ethiopic) version has “not far” instead of “far”.",
         "community": []
       },
       "glossaryRefs": []
@@ -39,10 +40,10 @@
       "text_lang": "grc",
       "translit": "en hō kai dendron chroa arōmatōn homoiōn schynō",
       "i18n": {
-        "en": "in which there was also a tree with the color of spices like mastic;"
+        "en": "in which there was also a tree with the color of spices that are like mastic,"
       },
       "notes": {
-        "official": "",
+        "official": "The word for “mastic” is the name of a shrub with a fragrant resin. The Ge'ez version says nothing of a color; in it Enoch sees “a beautiful tree that is like a fragrant tree”.",
         "community": []
       },
       "glossaryRefs": []
@@ -54,66 +55,14 @@
       "text_lang": "grc",
       "translit": "kai ta para ta cheilē tōn phagangōn toutōn idon kinnamōmon arōmatōn kai epekeina toutōn ōchomēn pros anatolas",
       "i18n": {
-        "en": "and along the edges of these ravines I saw cinnamon of spices. And beyond these I went to the east,"
+        "en": "and along the edges of these ravines I saw fragrant cinnamon. And beyond these I went to the east,"
       },
       "notes": {
-        "official": "",
+        "official": "“Fragrant cinnamon” is literally “cinnamon of spices”.",
         "community": []
       },
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": "30:1",
-      "type": "text",
-      "question": "μακράν 'far': the Ge'ez has 'not far'.",
-      "options": [
-        "far",
-        "not far"
-      ],
-      "translatorDefault": "far"
-    },
-    {
-      "verse": "30:1-2",
-      "type": "meaning",
-      "question": "\"another great place, a ravine of water\": apposition; ἐν ᾧ in verse 2 refers to the place, not to the ravine (feminine).",
-      "options": [
-        "a ravine of water",
-        "a ravine with water"
-      ],
-      "translatorDefault": "a ravine of water"
-    },
-    {
-      "verse": "30:2",
-      "type": "accent",
-      "question": "χρόα or χρόᾳ ('color', also 'skin'); the accent is ours. Taken here as a dative. Radermacher proposed χλόᾳ ('green').",
-      "options": [
-        "a tree with the color of spices like mastic",
-        "a tree, the color of spices like mastic",
-        "a tree with the skin of spices like mastic"
-      ],
-      "translatorDefault": "a tree with the color of spices like mastic"
-    },
-    {
-      "verse": "30:3",
-      "type": "meaning",
-      "question": "κιννάμωμον ἀρωμάτων: genitive of kind. Charles compares \"fragrant cinnamon\" in Exodus 30:23.",
-      "options": [
-        "cinnamon of spices",
-        "fragrant cinnamon"
-      ],
-      "translatorDefault": "cinnamon of spices"
-    },
-    {
-      "verse": "30:3",
-      "type": "syntax",
-      "question": "καὶ τὰ παρὰ τὰ χείλη: literally \"and the things along the edges ... I saw, cinnamon\"; the article τὰ is left out in English.",
-      "options": [
-        "along the edges ... I saw cinnamon",
-        "what was along the edges ... I saw: cinnamon"
-      ],
-      "translatorDefault": "along the edges ... I saw cinnamon"
-    }
-  ]
+  "editorial_questions": []
 }
