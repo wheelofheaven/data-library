@@ -6,14 +6,15 @@
   "title": "1 Enoch 77 — The names of the four winds, the mountains, rivers and islands",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
+    "version": "2.0.0-rc1",
     "sourceText": "Translated from the Ge'ez (Ethiopic) version in the manuscript Gunda Gunde 151, a parchment manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia, folio 35 recto, column 1, line 17, to folio 35 verso, column 1, line 3; our own transcription from the photographs published by the University of Toronto Scarborough. No Greek of this chapter is known to us. A second Ge'ez manuscript, London, British Library, Or. 485 (16th century), and the text and notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. In the translation, a word in square brackets is not in the manuscript. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://gundagunde.digital.utsc.utoronto.ca/61220/utsc36495",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -28,7 +29,7 @@
         "en": "They call the first wind the eastern, because it is the first; and they call the second the south, because the Most High comes down there, and there most of all comes down the one who is blessed for ever."
       },
       "notes": {
-        "official": "",
+        "official": "This chapter, like the five before it, is translated from a Ge'ez (Ethiopic) manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia; no Greek text of it is known to us. The reasons given for the names do not explain them in Ge'ez. R. H. Charles (1906) supposed plays on Hebrew words behind them: related words for “east” and “first”, and for “south” a word that sounds like “the Most High will dwell”.",
         "community": []
       },
       "glossaryRefs": []
@@ -89,10 +90,10 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "ʾaflāg diba mədr rəʾiku ʿabayta ʾəm-kʷəllomu ʾaḥadu-ʾəmənnehomu yəmaṣṣəʾ ʾəm-ʿarab wəsta bāḥr ʿabiy yəkəʿəwu māyo",
       "i18n": {
-        "en": "there are rivers upon the earth. I saw some greater than all of them. One of them comes from the west into the great sea; its water is poured out."
+        "en": "there are rivers upon the earth. I saw some greater than all of them. One of them comes from the west; its water is poured out into the great sea."
       },
       "notes": {
-        "official": "",
+        "official": "The manuscript joins “and for the year” in verse 4 to “rivers upon the earth” and has a full stop only after them; what is meant is not clear. R. H. Charles (1906) followed later manuscripts, in which days, times and years pass and Enoch then sees seven rivers, greater than all others.",
         "community": []
       },
       "glossaryRefs": []
@@ -105,7 +106,7 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "wa-ʾəlləktu kəlʾetu-yəmaṣṣəʾu ʾəm-masʿ ʾəska bāḥr wa-yəkəʿəwu māyomu ba-bāḥra ʾertarā ʾəm-məśrāq",
       "i18n": {
-        "en": "And those two come from the north to the sea, and pour out their water in the Red Sea, from the east."
+        "en": "And those two come from the north to the sea, and pour out their water into the Red Sea, from the east."
       },
       "notes": {
         "official": "",
@@ -121,10 +122,10 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "wa-ʾəlla tarfu ʾarbāʿtu-yəwaḍḍəʾu ba-gabo masʿ ʾəska bāḥra ziʾahomu bāḥra ʾertarā wa-kəlʾetu-ba-bāḥr ʿabiy wa-yəssawwaṭu ba-həyya wa-yəbelu məbdāra",
       "i18n": {
-        "en": "And those that are left, four, go out on the side of the north to their sea, the Red Sea; and two in the great sea, and they are poured out there. And they said: [a desert]."
+        "en": "And the four that are left go out on the side of the north to their own sea, the Red Sea. And two in the great sea, and they are poured out there. And they said: [a desert]."
       },
       "notes": {
-        "official": "",
+        "official": "“A desert” is added from later manuscripts used by R. H. Charles (1906), because the word in our manuscript has no sense that we know; Charles took “and they said: a desert” for a later addition. The one river of verse 5, the two of verse 6 and these four make seven, if the “two in the great sea” belong to the four; the text does not say so.",
         "community": []
       },
       "glossaryRefs": []
@@ -140,197 +141,11 @@
         "en": "Seven great islands I saw in the sea and on the land: seven, and two in the Red Sea."
       },
       "notes": {
-        "official": "",
+        "official": "It is not clear how these numbers go together. Charles printed “two on the land and five in the great sea”, after later manuscripts.",
         "community": []
       },
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": "77:1",
-      "type": "sense",
-      "question": "'They call the first wind the eastern, because it is the first' and 'the second the south, because the Most High comes down there': as English neither reason explains the name. Charles explains both from Hebrew (qedem / qadmoni; darom taken as 'the Most High will dwell'). He prints 'comes down' and only proposes 'dwells' in his notes.",
-      "options": [
-        "keep literal, with a note that gives the Hebrew wordplay as Charles's view",
-        "keep literal without a note"
-      ],
-      "translatorDefault": "literal; note recommended"
-    },
-    {
-      "verse": "77:1",
-      "type": "term",
-      "question": "ነፋስ is 'wind'; the chapter uses it for the four quarters.",
-      "options": [
-        "wind (as in 76)",
-        "quarter"
-      ],
-      "translatorDefault": "wind"
-    },
-    {
-      "verse": "77:1",
-      "type": "syntax",
-      "question": "The manuscript (like Or. 485) has a full stop after 'the south' and begins a new sentence with 'Because'.",
-      "options": [
-        "and they call the second the south, because ...",
-        "... the south. For the Most High comes down there ..."
-      ],
-      "translatorDefault": "one sentence"
-    },
-    {
-      "verse": "77:2",
-      "type": "syntax",
-      "question": "ወለነፋስ እምዕራብ ስሙ ንቱግ: literally 'and for the wind from the west: its name is Diminished'. It may still depend on 'they call' in v. 1.",
-      "options": [
-        "And as for the wind from the west, its name is Diminished",
-        "And the wind from the west [they call] ...: its name is Diminished"
-      ],
-      "translatorDefault": "And as for the wind from the west"
-    },
-    {
-      "verse": "77:2",
-      "type": "term",
-      "question": "ንቱግ: Dillmann (56216, for this verse) 'mancus, imperfectus'. Charles thinks the name corrupt and expects 'the third, whose name is west'.",
-      "options": [
-        "Diminished",
-        "Lacking",
-        "Defective"
-      ],
-      "translatorDefault": "Diminished"
-    },
-    {
-      "verse": "77:2",
-      "type": "syntax",
-      "question": "የኀጽጽ is singular with 'all the lights' in the object case. The verb is only rarely transitive (Dillmann 13397: 'perraro trans.'). The subject would be the wind.",
-      "options": [
-        "it makes all the lights of heaven decrease",
-        "all the lights of heaven decrease (Charles, Or. 485: subject case)"
-      ],
-      "translatorDefault": "it makes all the lights of heaven decrease"
-    },
-    {
-      "verse": "77:3",
-      "type": "sense",
-      "question": "Three parts, called 'one', 'the other' (ካልእ) and 'another part' (ወካልእ ክፍል); ካልእ is also 'second'. A red dividing line stands before 'and another part'. Charles prints 'the third part' after m and the later manuscripts.",
-      "options": [
-        "one ... another ... another part",
-        "one ... the second ... and another part",
-        "one ... the second ... the third part"
-      ],
-      "translatorDefault": "one ... another ... another part"
-    },
-    {
-      "verse": "77:3",
-      "type": "term",
-      "question": "በአም: 'tree(s), forest' is written ኦም (Charles prints ዖም). Both Gunda Gunde 151 and Or. 485 seem to have አ; Charles notes no variant.",
-      "options": [
-        "in the forest",
-        "among the trees"
-      ],
-      "translatorDefault": "in the forest"
-    },
-    {
-      "verse": "77:3",
-      "type": "syntax",
-      "question": "'and darkness and mist' have no 'in' (Or. 485 and Charles the same).",
-      "options": [
-        "and in the rivers, and darkness and mist",
-        "and in the rivers and [in] darkness and mist"
-      ],
-      "translatorDefault": "no supplement"
-    },
-    {
-      "verse": "77:3",
-      "type": "term",
-      "question": "ገነተ ጽድቅ: 32:3 (from the Greek) has 'the paradise of righteousness' in the signed-off text. The Ge'ez word is 'garden' and 'paradise'.",
-      "options": [
-        "the paradise of righteousness",
-        "the garden of righteousness"
-      ],
-      "translatorDefault": "paradise, to agree with 32:3"
-    },
-    {
-      "verse": "77:4",
-      "type": "sense",
-      "question": "ወለዓመተ 'and for the year', without a stop; the stop comes after 'rivers on the earth' (v. 5), also in Or. 485. So the words run 'and for the year rivers on the earth.' Charles divides 'days and times and years pass. Seven rivers ...' with the later manuscripts.",
-      "options": [
-        "and days and time pass; and for the year / there are rivers upon the earth (sentence runs over the verse)",
-        "and days and time pass, and to the year. / Rivers upon the earth."
-      ],
-      "translatorDefault": "the first; 'there are' is only the copula, no bracket. 'and for the year' can also be 'and yearly'"
-    },
-    {
-      "verse": "77:5",
-      "type": "sense",
-      "question": "No number before 'rivers', and ርኢኩ ዐበይተ እምኵሎሙ: 'I saw great ones, more than all of them', the usual way to say 'greater than all of them'. The word 'rivers' is missing after 'all' (as in m).",
-      "options": [
-        "I saw some greater than all of them",
-        "I saw great ones, more than all [the rivers]",
-        "I saw [seven] rivers ... (Charles)"
-      ],
-      "translatorDefault": "I saw some greater than all of them"
-    },
-    {
-      "verse": "77:5",
-      "type": "syntax",
-      "question": "ይክዕዉ ማዮ: plural verb with 'one of them' and 'its water'. A plural without a subject can stand for a passive; it can also be a slip for the singular of Charles and Or. 485.",
-      "options": [
-        "its water is poured out",
-        "they pour out its water",
-        "it pours out its water"
-      ],
-      "translatorDefault": "its water is poured out"
-    },
-    {
-      "verse": "77:6-8",
-      "type": "name",
-      "question": "ባሕረ ኤርተራ is the Greek name 'Erythraean Sea'. 32:2 (from the Greek) has 'the Red Sea'.",
-      "options": [
-        "the Red Sea",
-        "the Erythraean Sea"
-      ],
-      "translatorDefault": "the Red Sea"
-    },
-    {
-      "verse": "77:6",
-      "type": "sense",
-      "question": "'And those two' although two have not been named before; 'from the east' stands at the end without connection (or 'in the Red Sea in the east').",
-      "options": [
-        "literal",
-        "And two others ..."
-      ],
-      "translatorDefault": "literal"
-    },
-    {
-      "verse": "77:7",
-      "type": "sense",
-      "question": "Four go to 'their sea, the Red Sea', and 'two in the great sea'. The manuscript has a full stop between. 1 (v. 5) + 2 (v. 6) + 4 = 7 if the two belong to the four, but the text does not say so; Charles adds in round brackets 'two to' before 'the Red Sea'. Or. 485 has 'and four in the great sea'.",
-      "options": [
-        "leave as it stands",
-        "two [of them] to the Red Sea, and two in the great sea (Charles)"
-      ],
-      "translatorDefault": "leave; a note may give the sum 1 + 2 + 4 = 7"
-    },
-    {
-      "verse": "77:7",
-      "type": "sense",
-      "question": "ወይቤሉ ምብዳረ: 'and they said: ምብዳረ'. We found no noun of this form in Dillmann's scan (the root would be 'run ahead, outstrip', 46440). g and t have the same word; the later manuscripts have መድበረ 'desert'. Charles brackets the clause as added.",
-      "options": [
-        "And they said: [a desert].",
-        "And they said: mebdara.",
-        "And some say: [in] the desert"
-      ],
-      "translatorDefault": "And they said: [a desert]."
-    },
-    {
-      "verse": "77:8",
-      "type": "number",
-      "question": "'seven ... seven, and two in the Red Sea' (as g q t u). Charles prints 'two on the land and five in the great sea' with later manuscripts.",
-      "options": [
-        "Seven great islands I saw in the sea and on the land: seven, and two in the Red Sea",
-        "... and on the land seven, and two in the Red Sea"
-      ],
-      "translatorDefault": "the first"
-    }
-  ]
+  "editorial_questions": []
 }
