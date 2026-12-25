@@ -68,6 +68,8 @@ def discover_books():
     return out
 
 # ISO-639 code -> human name (for the card).
+# Books whose original column holds two languages: the name used on the cards.
+MIXED_ORIG_NAME = {"book-of-enoch-woh": "Ancient Greek and Ge'ez"}
 LANG_NAME = {"he": "Hebrew", "arc": "Aramaic", "grc": "Ancient Greek",
              "akk": "Akkadian", "hit": "Hittite", "sux": "Sumerian", "ar": "Arabic", "arb": "Arabic",
              "fa": "Persian", "gez": "Geʿez", "cop": "Coptic", "uga": "Ugaritic",
@@ -353,11 +355,11 @@ def load_reference(book_slug):
 
 
 COMPOSITE_BOOKS = {"atrahasis-woh", "gilgamesh-woh", "adapa-woh", "baal-cycle-woh", "enuma-elish-woh"}
-FRAGMENT_BOOKS = {"book-of-enoch-woh"}
+FRAGMENT_BOOKS = set()
 # Source layer failed verification against the edition it cites (2026-11-26);
 # every original line counts as reconstruction until re-sourced. See the
-# book's _meta.sourceIntegrityNote.
-UNVERIFIED_BOOKS = {"book-of-enoch-woh"}
+# book's _meta.sourceIntegrityNote. Empty since 1 Enoch was re-sourced (2026-12-25).
+UNVERIFIED_BOOKS = set()
 
 
 def attestation(slug, lang, witness, original):
@@ -490,7 +492,7 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
     titles = meta.get("titles") or {}
     en_title = titles.get("en") or slug
     orig_lang = meta.get("originalLang") or meta.get("primaryLang") or ""
-    orig_name = LANG_NAME.get(orig_lang, orig_lang or "the source language")
+    orig_name = MIXED_ORIG_NAME.get(slug) or LANG_NAME.get(orig_lang, orig_lang or "the source language")
     desc = clean_desc((meta.get("descriptions") or {}).get("en") or "")
     provenance = meta.get("sourceCitation") or meta.get("versionSource") or ""
     withheld = bool(src_lic and src_lic.get("withhold"))
@@ -506,7 +508,7 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         "language:\n" + langs + "\n"
         "task_categories:\n- translation\n"
         "tags:\n- translation\n" + ("" if withheld else "- parallel-corpus\n") + "- religious-text\n"
-        f"- {ascii_tag(orig_name)}\n- {subject_tag(slug)}\n- digital-humanities\n"
+        f"- {ascii_tag(LANG_NAME.get(orig_lang, orig_name))}\n- {subject_tag(slug)}\n- digital-humanities\n"
         + ("- public-domain\n" if has_ref and (not src_lic or withheld) else "")
         + "---\n\n"
     )
@@ -679,7 +681,7 @@ def kaggle_meta(slug, meta, n_rows, n_gloss, ref_ver, ref_lic, ref_status, n_ref
     titles = meta.get("titles") or {}
     en_title = titles.get("en") or slug
     orig_lang = meta.get("originalLang") or meta.get("primaryLang") or ""
-    orig_name = LANG_NAME.get(orig_lang, orig_lang or "the source language")
+    orig_name = MIXED_ORIG_NAME.get(slug) or LANG_NAME.get(orig_lang, orig_lang or "the source language")
     subtitle = kaggle_subtitle(orig_name)
     if src_lic and src_lic.get("withhold"):
         subtitle = "Wheel of Heaven English translation, verse by verse, with commentary"
