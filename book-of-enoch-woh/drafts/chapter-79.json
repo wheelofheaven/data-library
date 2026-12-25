@@ -6,14 +6,15 @@
   "title": "1 Enoch 79 — The end of the law of the stars, and the moon's decrease",
   "translation": {
     "track": "translation",
-    "version": "2.0.0-draft",
+    "version": "2.0.0-rc1",
     "sourceText": "Translated from the Ge'ez (Ethiopic) version in the manuscript Gunda Gunde 151, a parchment manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia, folio 36 recto, column 2, line 24, to folio 36 verso, column 1, line 25; our own transcription from the photographs published by the University of Toronto Scarborough. No Greek of this chapter is known to us. A second Ge'ez manuscript, London, British Library, Or. 485 (16th century), and the text and notes in R. H. Charles, The Ethiopic Version of the Book of Enoch (Oxford 1906) were compared throughout. In the translation, a word in square brackets is not in the manuscript. The older Aramaic fragments from Qumran were not used.",
     "sourceLicense": "CC0-1.0 (our transcription of a public-domain text)",
     "sourceUrl": "https://gundagunde.digital.utsc.utoronto.ca/61220/utsc36495",
     "glossaryVersion": "6.5.0",
-    "status": "draft",
+    "status": "editor-review",
     "modelDrafts": [
-      "claude-opus-5-6 (translator)"
+      "claude-opus-5-6 (translator)",
+      "claude-opus-5-6 (editor)"
     ]
   },
   "paragraphs": [
@@ -28,7 +29,7 @@
         "en": "And now, my son, I have shown you everything, and all the law of the stars of the heavens is completed."
       },
       "notes": {
-        "official": "",
+        "official": "This chapter, like the seven before it, is translated from a Ge'ez (Ethiopic) manuscript of the 15th century from the monastery of Gunda Gunde in Ethiopia; no Greek text of it is known to us.",
         "community": []
       },
       "glossaryRefs": []
@@ -44,7 +45,7 @@
         "en": "And he showed me all the law of these, which is in all the world, [on every] day, and in every time that has dominion, and in every year, and in its going out, and in the command; and every month and every week,"
       },
       "notes": {
-        "official": "",
+        "official": "“World” is the last word on one page of the manuscript and “day” the first word on the next; as they stand, the two do not fit together. “On every” is added from a second manuscript (London, British Library, Or. 485) and from the edition of R. H. Charles (1906), which have only “on every day”, without “world”.",
         "community": []
       },
       "glossaryRefs": []
@@ -60,7 +61,7 @@
         "en": "and the decrease of the moon, which it makes in the sixth gate. For in this sixth gate its light is completed, and from them comes the beginning of the decrease,"
       },
       "notes": {
-        "official": "",
+        "official": "The text does not say who or what “them” are. Charles printed “from it”, after later manuscripts.",
         "community": []
       },
       "glossaryRefs": []
@@ -76,7 +77,7 @@
         "en": "which is made in the first gate in its time, until one hundred and seventy-seven days are completed: by the law of the week, twenty-five [weeks] and two days."
       },
       "notes": {
-        "official": "",
+        "official": "“Weeks” is added to make the count clear: twenty-five weeks and two days are one hundred and seventy-seven days, the number that also stands in 78:15.",
         "community": []
       },
       "glossaryRefs": []
@@ -89,10 +90,10 @@
       "witness_primary": "Gunda Gunde 151",
       "translit": "yaḫaṣṣəṣ ʾəm-ḍaḥay wa-ba-śərʿāta kawākəbt ḫamusa mawāʿəla ba-zamana ʾaḥadu-ṭənquqa wa-soba yətfeṣṣam zə-makan təreʾi",
       "i18n": {
-        "en": "It falls short of the sun, and by the law of the stars, by five days in one time, exactly. And when this place is completed, you see:"
+        "en": "It falls short of the sun, and by the law of the stars, by exactly five days in one time. And when this place is completed, you see:"
       },
       "notes": {
-        "official": "",
+        "official": "“It” is probably the moon. “One time” seems to be half a year: half of three hundred and sixty-four days (72:32) is one hundred and eighty-two, five more than one hundred and seventy-seven. What “this place” is, the text does not say; Charles printed “when this place which you see is completed”.",
         "community": []
       },
       "glossaryRefs": []
@@ -114,131 +115,5 @@
       "glossaryRefs": []
     }
   ],
-  "editorial_questions": [
-    {
-      "verse": "79:1",
-      "type": "syntax",
-      "question": "ኵሎ stands before ሥርዓተ, not before ከዋክብት: 'all the law of the stars', against 'the law of all the stars' (Or. 485, Charles).",
-      "options": [
-        "all the law of the stars",
-        "the law of all the stars (Or. 485, Charles)"
-      ],
-      "translatorDefault": "all the law of the stars"
-    },
-    {
-      "verse": "79:2",
-      "type": "reading",
-      "question": "በኵሉ ዓለም / ዕለት: 'in all the world', at the foot of the page, 'day' (without 'in' or 'every') at the head of the next. 'Day' cannot be construed as it stands. Or. 485 and Charles have only 'on every day'.",
-      "options": [
-        "in all the world, [on every] day (both words kept, 'on every' from Or. 485 and Charles)",
-        "in all the world, day, and in every time (as it stands)",
-        "on every day (taking 'world' as the scribe's slip at the page turn)"
-      ],
-      "translatorDefault": "in all the world, [on every] day"
-    },
-    {
-      "verse": "79:2",
-      "type": "term",
-      "question": "ዘበስልጣን, 'which is in dominion'; 72:1 has 'dominion' for the word.",
-      "options": [
-        "every time that has dominion",
-        "every time that is under dominion"
-      ],
-      "translatorDefault": "every time that has dominion"
-    },
-    {
-      "verse": "79:2-3",
-      "type": "syntax",
-      "question": "After 'in the command' the manuscript has a full stop; 'and every month and every week, and the decrease of the moon' then stands without a verb. Or. 485 has no stop.",
-      "options": [
-        "join by a semicolon to 'he showed me' and run on into verse 3",
-        "a new sentence without a verb, as the stop asks: 'And every month and every week. And the decrease ...'",
-        "in every month (Charles)"
-      ],
-      "translatorDefault": "semicolon, run on into verse 3"
-    },
-    {
-      "verse": "79:3",
-      "type": "reference",
-      "question": "ወእምኔሆሙ, 'and from them', plural, after one gate and one light. Charles prints 'from it' with later manuscripts.",
-      "options": [
-        "from them, with a note",
-        "from it (Charles)"
-      ],
-      "translatorDefault": "from them"
-    },
-    {
-      "verse": "79:3",
-      "type": "term",
-      "question": "ርእሰ ታኅጸጺተ, 'the head of the decrease'. In 72:27, 29 the plural 'heads' was kept.",
-      "options": [
-        "the beginning of the decrease",
-        "the head of the decrease"
-      ],
-      "translatorDefault": "the beginning of the decrease"
-    },
-    {
-      "verse": "79:4",
-      "type": "sense",
-      "question": "በሥርዓተ ሰንበት ፳ወ፭ወ፪መዋዕል: ሰንበት is sabbath or week (Dillmann, sense 3). 25 x 7 + 2 = 177, so weeks are meant.",
-      "options": [
-        "by the law of the week, twenty-five [weeks] and two days",
-        "by the law of the week, twenty-five and two days (no supplement)",
-        "by the law of the sabbath, ..."
-      ],
-      "translatorDefault": "with [weeks]"
-    },
-    {
-      "verse": "79:5",
-      "type": "sense",
-      "question": "የኀጽጽ እምፀሐይ ... ኅሙስ መዋዕለ: 'falls short', as in 74:11, 14 and 16; in 78 the verb is 'decreases'. No subject; the moon is meant.",
-      "options": [
-        "It falls short of the sun ... by five days",
-        "It decreases from the sun ... by five days",
-        "[The moon] falls short ..."
-      ],
-      "translatorDefault": "It falls short of the sun ... by five days"
-    },
-    {
-      "verse": "79:5",
-      "type": "reading",
-      "question": "ወበሥርዓተ ከዋክብት, 'and by the law of the stars'. Charles corrects to 'and of the law of the stars'; his manuscript v has 'and from the law'.",
-      "options": [
-        "and by the law of the stars",
-        "and of the law of the stars (Charles)"
-      ],
-      "translatorDefault": "and by the law of the stars"
-    },
-    {
-      "verse": "79:5",
-      "type": "sense",
-      "question": "በዘመነ ፩: 'in one time'. Half of 364 days (74:10) is 182, five more than 177, so half a year seems to be meant.",
-      "options": [
-        "in one time, with a note",
-        "in one half-year"
-      ],
-      "translatorDefault": "in one time"
-    },
-    {
-      "verse": "79:5-6",
-      "type": "syntax",
-      "question": "ወሶበ ይትፌጸም ዝመከን ትሬኢ ከመዝ አርአያ. Charles: 'and when this place which you see is completed', with q, t and most later manuscripts. The manuscript has no relative and no stop between the verses.",
-      "options": [
-        "And when this place is completed, you see: such is the appearance ...",
-        "And when this place is completed, you see that the appearance ... is such",
-        "And when this place which you see is completed. Such is ... (Charles)"
-      ],
-      "translatorDefault": "the first"
-    },
-    {
-      "verse": "79:6",
-      "type": "sense",
-      "question": "እምኵሉ ብርሃን, literally 'from every light'.",
-      "options": [
-        "of every light",
-        "from every light"
-      ],
-      "translatorDefault": "of every light"
-    }
-  ]
+  "editorial_questions": []
 }
