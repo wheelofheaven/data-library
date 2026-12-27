@@ -1,97 +1,711 @@
 {
   "schemaVersion": 1,
-  "version": "1.1.0",
+  "version": "2.0.0",
   "scope": "gilgamesh-woh",
-  "description": "Per-translation glossary overlay for the WoH Translation of Gilgamesh Tablet XI (the Flood narrative). Contains composition-specific entries (Sin-leqi-unninni recension conventions, Standard Babylonian Akkadian rendering decisions, Tablet XI distinctive lexicon — tebû/eleppu boat-naming, the seven-loaves test convention, the plant-of-rejuvenation, the bird-test triadic pattern). May be promoted to central via the standard overlay→central promotion pattern when entries acquire cross-corpus reach.",
-  "sourceLanguages": ["akk"],
+  "description": "Glossary overlay for the translation of Gilgamesh Tablet XI from the tablets (chapter 11, version 2). Line numbers are the standard ones (328 lines). Replaces overlay 1.1.0, whose line numbers and statements about sources were wrong.",
+  "sourceLanguages": [
+    "akk"
+  ],
   "entries": [
     {
-      "id": "gilgamesh-xi-george-2003-line-numbering-convention",
+      "id": "gilgamesh-xi-standard-line-numbering",
       "source": "n/a (editorial convention)",
       "translit": "n/a",
       "lemma": "n/a",
-      "partOfSpeech": "editorial line-numbering convention",
+      "partOfSpeech": "editorial convention: line numbers",
       "literal": "n/a",
-      "standardEnglish": "George 2003 line-numbering (vs. Thompson 1930 / Foster 2005 narrative-section pagination)",
-      "wohChoice": "George 2003 line-numbering preserved (GILG-WOH-11:N refIds correspond to George 2003 SB Tablet XI line N)",
+      "standardEnglish": "Standard numbering of the modern editions (328 lines)",
+      "wohChoice": "refId GILG-WOH-11:N is line N of the standard numbering",
       "claim_type": "direct",
-      "rationale": "**Line-numbering convention for Tablet XI.** This translation follows A. R. George's 2003 critical edition (*The Babylonian Gilgamesh Epic*, Oxford, 2 vols) for line numbering. The principal alternatives are:\n\n- **Thompson 1930** (*The Epic of Gilgamish*, Oxford; Public Domain) — the older critical edition; line numbers diverge from George primarily at fragmentary passages where George's restorations re-number the surrounding lines.\n- **Foster 2005** (*Before the Muses*, 3rd ed., Bethesda) — translation-only edition; uses narrative-section pagination rather than line-numbering, so its references are not directly mappable to either Thompson or George.\n- **Heidel 1946** (*The Gilgamesh Epic and Old Testament Parallels*, Chicago; PD) — uses Thompson's line-numbering for consistency with the 1930 corpus.\n\n**Editor's note.** The George 2003 numbering is the modern scholarly standard and is the basis for the *appliesTo* refIds in the central glossary (e.g., `seven-day-flood-vs-forty-day-flood-duration-tradition-cross-corpus` cites *Gilgamesh Tablet XI.128* — George's line 128, not Thompson's). Where Thompson's line-number differs, the present translation gives the George number; cross-references to Thompson and Heidel can be reconstructed from the apparatus in George 2003 vol. 1 510-525.",
-      "appliesTo": ["GILG-WOH-11"]
+      "rationale": "The modern editions divide Tablet XI into 328 lines, and this text uses that numbering as a fact of reference. The two older editions count differently: Thompson 1930 has 307 lines, Haupt 1891 has 335. Line 52 is kept although no copy used here has it. This entry replaces `gilgamesh-xi-george-2003-line-numbering-convention` (overlay 1.1.0), whose statements about sources no longer apply; the line numbers given in overlay 1.1.0 for the mountain (138–142), the boat’s measures (53–55), the sacrifice (159) and the boatman (92) were wrong.",
+      "appliesTo": [
+        "GILG-WOH-11"
+      ]
+    },
+    {
+      "id": "gilgamesh-xi-copy-text-and-witnesses",
+      "source": "K.2252+; K.3375; K.8517+; Rm.616; K.7752+Sm.2131+; BM 35380",
+      "translit": "n/a",
+      "lemma": "n/a",
+      "partOfSpeech": "editorial convention: copy text",
+      "literal": "n/a",
+      "standardEnglish": "Modern translations follow a reconstructed text made from all copies",
+      "wohChoice": "Each line follows the Nineveh tablet that preserves most of it; gaps are filled only from another tablet, and every fill is labelled",
+      "claim_type": "direct",
+      "rationale": "All the Nineveh tablets belong to the 7th century BCE, so none is older than the others; the best-preserved one is the copy text of its line. Gaps are filled first from other Nineveh tablets, then from BM 35380, which is from Babylon and younger. The signs come from the hand copies of Haupt 1891 and Thompson 1930, both in the public domain. Where Nineveh tablets differ in meaning, the copy text is translated and the other version stands in the note. Two exceptions are marked with brackets: line 117 (‘like a woman in childbirth’, K.2252+, because K.3375 gives no sense) and line 129 (‘storm’, complete on K.7752+).",
+      "appliesTo": [
+        "GILG-WOH-11"
+      ]
+    },
+    {
+      "id": "gilgamesh-xi-bracket-convention",
+      "source": "[ ]; […]; (?); ( )",
+      "translit": "n/a",
+      "lemma": "n/a",
+      "partOfSpeech": "editorial convention: brackets",
+      "literal": "n/a",
+      "standardEnglish": "Square brackets for restored text",
+      "wohChoice": "[word] = from another tablet, or from a line where the same formula is better preserved; […] = lost; (?) = uncertain; ( ) = supplied for English",
+      "claim_type": "direct",
+      "rationale": "Plain words rest on the tablet that is the copy text, damaged signs included. A bracketed word rests either on a labelled fill or on the same words written elsewhere in this tablet; in the second case the note names the line. Restorations that no copy supports are never put into the English; they stand in the notes with the name of the scholar. Whole words are bracketed, never letters, so that the text stays readable. Two words rest partly on signs of the copy text and partly on the sense, and carry (?): ‘was carrying’ (55) and ‘slaughter’ (195). This follows the central entry `lacuna-bracket-convention-sumerian-mesopotamian-project-standard`, with the addition of repeated formulas.",
+      "appliesTo": [
+        "GILG-WOH-11"
+      ]
+    },
+    {
+      "id": "gilgamesh-xi-sign-values-chosen",
+      "source": "AZ/as; ZIZ/MID; KAR-ḪI/1 IKU GUR₂; LIB-TUQ/LUL-TUK; UD/tam; BI-IT/PE-ET",
+      "translit": "pa-as-[su]; i-te-mid; 1 IKU GUR₂-sa; lul-tuk; tam-; pe-et-tim",
+      "lemma": "pa-as-[su]; i-te-mid; 1 IKU GUR₂-sa; lul-tuk; tam-; pe-et-tim",
+      "partOfSpeech": "editorial convention: one sign, several values",
+      "literal": "n/a",
+      "standardEnglish": "Same choices in George 2003 and the modern edition; Thompson 1930 often differs",
+      "wohChoice": "axe (50), stone (51), palm-fibre rope (54), rich man / poor man (55–56), its circle was one ikû (58), came to rest against (142), on the coals (230, 241), the sea (293), let me test (298), the measure (328)",
+      "claim_type": "inferred",
+      "rationale": "Many cuneiform signs have more than one value, and a hand copy cannot decide between them. In these lines another value of the same signs gives better grammar or sense than the one Thompson printed in 1930. Each choice is credited in the note, and the doubt is marked with (?) where the sign is also damaged. For 230 and 241 the alternative is ina pittimma, ‘at that moment’; ‘on the coals’ gives the seventh loaf a description like the other six.",
+      "appliesTo": [
+        "GILG-WOH-11:50",
+        "GILG-WOH-11:51",
+        "GILG-WOH-11:54",
+        "GILG-WOH-11:55",
+        "GILG-WOH-11:56",
+        "GILG-WOH-11:58",
+        "GILG-WOH-11:142",
+        "GILG-WOH-11:230",
+        "GILG-WOH-11:241",
+        "GILG-WOH-11:293",
+        "GILG-WOH-11:298",
+        "GILG-WOH-11:328"
+      ]
     },
     {
       "id": "mount-nimush-vs-mount-nisir-manuscript-variant-rendering-convention",
-      "source": "KUR Nimuš / KUR Niṣir",
-      "translit": "Mount Nimush / Mount Niṣir",
-      "lemma": "KUR; Nimuš / Niṣir",
-      "partOfSpeech": "proper-noun (theophoric mountain-name); cuneiform-sign reading-crux",
-      "literal": "Mount Nimuš (George 2003) / Mount Niṣir (Thompson 1930, Heidel)",
-      "standardEnglish": "Mount Nimush (modern critical consensus) / Mount Niṣir (older Thompson reading)",
-      "wohChoice": "Mount Nimush (George 2003 critical-edition reading; cross-corpus content in the central entry `mt-nimush-nisir-ararat-judi-flood-mountain-landing-cross-corpus`)",
+      "source": "KUR ni-ṣir / KUR ni-muš (one spelling, two readings)",
+      "translit": "Nimuš / Niṣir",
+      "lemma": "Nimuš / Niṣir",
+      "partOfSpeech": "proper noun (mountain)",
+      "literal": "Mount Nimush / Mount Niṣir",
+      "standardEnglish": "Mount Nimush (modern); Mount Niṣir (Thompson 1930 and older translations)",
+      "wohChoice": "Mount Nimush, with Niṣir in the note at line 142",
       "claim_type": "direct",
-      "rationale": "**The cuneiform-sign reading crux at Tablet XI:138-143.** The mountain-name on which the flood-vessel comes to rest is written with the signs **KUR ni-muš** (Standard Babylonian recension Nineveh manuscripts). The reading-crux:\n\n- **Older reading: *Nisir / Niṣir***. Thompson 1930 read the sign-cluster as *KUR ni-ṣir* — *Mount Niṣir* — and identified it tentatively with the Pir Omar Gudrun range in the modern Iraqi-Kurdistan Zagros foothills. Heidel 1946 follows this. The reading depends on a *ṣ*-valued reading of the second sign.\n- **Modern reading: *Nimush***. George 2003 (vol. 1 516) treats the sign as *muš* (not *ṣir*), giving *KUR Nimuš* — *Mount Nimush*. The reading is now the scholarly consensus; the Pir Omar Gudrun identification is preserved (the mountain has not moved; only its Akkadian name has been corrected).\n\n**This translation's convention.** *Mount Nimush* in the rendered text, with the *Niṣir* reading flagged in this overlay-entry and in the per-verse commentary at GILG-WOH-11:138. The cross-corpus content (Mt Ararat / al-Jūdī) is housed at the central entry `mt-nimush-nisir-ararat-judi-flood-mountain-landing-cross-corpus`.\n\n**Bibliography.** A. R. George *The Babylonian Gilgamesh Epic* 2003 vol. 1 516-519 on the *Nimush* reading; W. G. Lambert 'Nisir Mount, Mount Nimush' *RlA* 9 (1998-2001); R. C. Thompson *The Epic of Gilgamish* 1930 on *Nisir*; A. Heidel *The Gilgamesh Epic and Old Testament Parallels* 1946 on the Pir Omar Gudrun identification.",
+      "rationale": "The second sign of the name has the values ṣir and muš, so the copies cannot decide the name; it is one spelling with two readings, not a difference between tablets. Older books read Niṣir. Since W. G. Lambert’s article of 1986 most scholars, George 2003 among them, read Nimush. The name occurs in lines 142–146; K.2252+ leaves it out in 145. The comparison with Ararat and al-Jūdī is in the central entry `mt-nimush-nisir-ararat-judi-flood-mountain-landing-cross-corpus`.",
       "appliesTo": [
-        "GILG-WOH-11:138",
-        "GILG-WOH-11:139",
-        "GILG-WOH-11:140",
-        "GILG-WOH-11:141",
-        "GILG-WOH-11:142"
+        "GILG-WOH-11:142",
+        "GILG-WOH-11:143",
+        "GILG-WOH-11:144",
+        "GILG-WOH-11:145",
+        "GILG-WOH-11:146"
       ]
     },
     {
-      "id": "atra-hasis-alias-preservation-tablet-xi-189",
-      "source": "atra-ḫasīs",
+      "id": "atra-hasis-name-for-utnapishtim-tablet-xi",
+      "source": "at-ra-ḫa-sis",
       "translit": "Atra-ḫasīs",
-      "lemma": "atra; ḫasīs",
-      "partOfSpeech": "Akkadian proper-noun / standing-epithet: 'Surpassingly Wise' (atra 'surpassingly' + ḫasīs 'wise')",
-      "literal": "(the) Surpassingly Wise (One)",
-      "standardEnglish": "Atra-ḫasīs / Atrahasis (Foster 2005, George 2003 — uniform consensus)",
-      "wohChoice": "Atra-ḫasīs (preserves the Akkadian form including the ḫ and the ī length-mark; the anglicized 'Atrahasis' reserved for the title of the Atrahasis Epic as cited in scholarly bibliography)",
+      "lemma": "Atra-ḫasīs",
+      "partOfSpeech": "proper noun (epithet used as a name)",
+      "literal": "exceedingly wise",
+      "standardEnglish": "Atra-hasis, Atrahasis",
+      "wohChoice": "Atra-hasis",
       "claim_type": "direct",
-      "rationale": "**Atra-ḫasīs as Utnapishtim's alias at Tablet XI:189.** Ea's speech in defense of the flood-survivor names him *Atra-ḫasīs* — the same name as the protagonist of the Akkadian *Atrahasis Epic* (Lambert and Millard 1969). This is the **single most explicit cross-reference** in Tablet XI to the Atrahasis-tradition: the Standard Babylonian Gilgamesh tablet is signalling that its flood-survivor is the same character as the Atrahasis flood-survivor, only under his alternative standing-epithet *Utnapishtim* ('I-found-life') vs. his alternative standing-epithet *Atra-ḫasīs* ('Surpassingly-Wise').\n\n**Rendering convention.** This translation preserves the Akkadian form *Atra-ḫasīs* with the hyphen, the ḫ (representing the velar fricative; cf. German *Bach*), and the ī length-mark. The anglicized form *Atrahasis* is reserved for citations of the title *Atrahasis Epic* (Lambert and Millard's 1969 critical edition uses the anglicized form as the title) in scholarly bibliography. The flood-survivor-name-cluster cross-corpus content (Ziusudra / Atra-ḫasīs / Utnapishtim / Noach) lives at the central entry `ziusudra-atrahasis-utnapishtim-noach-flood-survivor-name-cluster-cross-corpus`.\n\n**Bibliography.** W. G. Lambert and A. R. Millard *Atra-ḫasīs: The Babylonian Story of the Flood* 1969; A. R. George *The Babylonian Gilgamesh Epic* 2003 vol. 1 152-155 on the name-cluster; B. Foster *Before the Muses* 3rd ed. 2005 ad loc.",
-      "appliesTo": ["GILG-WOH-11:189"]
-    },
-    {
-      "id": "iku-nindan-mesopotamian-flood-boat-dimension-units-tablet-xi-53-55",
-      "source": "ikû / NINDA",
-      "translit": "ikû (sometimes iku); nindan (NINDA.TA.ÀM)",
-      "lemma": "ikû; nindan",
-      "partOfSpeech": "Akkadian/Sumerian measurement-units: ikû (a field-measure ≈ one hectare in modern terms); nindan (a length-rod ≈ 6 m)",
-      "literal": "ikû = a field-square (approx. 60 × 60 m ≈ 1 hectare); nindan = a rod (approx. 6 m)",
-      "standardEnglish": "preserved untranslated with bracketed gloss '(= field-measure)' / '(= rod)' (George 2003 convention)",
-      "wohChoice": "ikû preserved untranslated with bracketed gloss '(= field-measure)' at GILG-WOH-11:53; nindan preserved untranslated at GILG-WOH-11:54-55 (the *ten nindan each* dimensions); the modern-metric conversion is reserved for commentary",
-      "claim_type": "direct",
-      "rationale": "**The flood-vessel dimension-units at Tablet XI:53-55.** The text gives the boat's dimensions in three Mesopotamian measurement-units:\n\n- **ikû** (Sumerian-loan; written *iku* in modern transliteration) — a *field-measure*, the area of a square approximately 60 × 60 m, ≈ 1 hectare. At line 53: *ikû iku-ša* — *her floor was one ikû* — gives the floor-area of the boat as approximately 1 hectare. This is the cube-form indicator: the *base* of the vessel is the *ikû*, and the height equals the side.\n- **nindan** (written NINDA.TA.ÀM in cuneiform; *nindan* in standard transliteration) — a *length-rod*, approximately 6 m. At lines 54-55: *10 NINDA.TA.ÀM* — *ten nindan each* — gives the height of the walls and the length of the sides as approximately 60 m each. This confirms the cube-form: 60 × 60 × 60 m, ≈ a 200,000 m³ vessel.\n- **šār / 3 ŠÁR** (lines 62-66) — a *big-count* unit (3,600 of something); used here for measures of bitumen and oil.\n\n**Rendering convention.** This translation preserves the Akkadian/Sumerian unit-name untranslated with a bracketed gloss at the first occurrence (*ikû [= field-measure]* at line 53; *nindan* at line 54 without gloss since the unit is named in the following line). The modern-metric conversion (≈ 60 m, ≈ 1 hectare, ≈ 200,000 m³) is reserved for the per-verse commentary at GILG-WOH-11:53.\n\n**Bibliography.** A. R. George *The Babylonian Gilgamesh Epic* 2003 vol. 1 512-518 on the dimension-units and the cube-vs-rectangular hull-form crux; I. Finkel *The Ark Before Noah* 2014 on the Mesopotamian flood-vessel dimensions (with the Atra-Hasis-tablet that specifies a round-coracle hull of one ikû base); M. A. Powell 'Masse und Gewichte' *RlA* 7 (1987-1990) on Mesopotamian metrology.",
+      "rationale": "In line 197 Ea calls the survivor of the Flood by the name of the hero of the older Akkadian Flood poem. The tablets used here have the name only in this place; the modern edition finds it also in line 49, on tablets not available here. The plain spelling Atra-hasis is used in the English for the sake of readers, and the exact form Atra-ḫasīs is kept in the glossary. This replaces `atra-hasis-alias-preservation-tablet-xi-189`, whose line number was wrong.",
       "appliesTo": [
-        "GILG-WOH-11:53",
-        "GILG-WOH-11:54",
-        "GILG-WOH-11:55"
+        "GILG-WOH-11:49",
+        "GILG-WOH-11:197"
       ]
     },
     {
-      "id": "tablet-xi-bel-niqe-lord-of-the-sacrifice-rendering-convention",
-      "source": "bēl niqê",
-      "translit": "bēl niqê",
-      "lemma": "bēlu; niqû",
-      "partOfSpeech": "Akkadian construct noun-phrase: lord of the offering / lord of the sacrifice (bēlu 'lord' + niqû 'offering, sacrifice' in genitive)",
-      "literal": "the lord of the offering (= the one performing the offering / the sacrificer)",
-      "standardEnglish": "the sacrificer (Foster 2005); the lord of the offering (George 2003)",
-      "wohChoice": "(lord-of-the-)sacrifice (preserves the construct-form parenthetically; the practical-sense 'sacrificer' surfaces naturally)",
+      "id": "utnapishtim-the-far-away",
+      "source": "{m}UD.ZI(-tim) rūqu",
+      "translit": "Ūta-napišti(m) rūqu",
+      "lemma": "Ūta-napišti(m) rūqu",
+      "partOfSpeech": "proper noun with epithet",
+      "literal": "I found life; the distant one",
+      "standardEnglish": "Utnapishtim / Uta-napishti the Faraway, the Distant",
+      "wohChoice": "Utnapishtim the Far-Away",
       "claim_type": "direct",
-      "rationale": "**The *bēl niqê* rendering at Tablet XI:159.** The line *ilānu kīma zumbī eli bēl niqê iptaḫru* — *the gods gathered like flies around the (lord-of-the-)sacrifice* — uses the construct noun-phrase *bēl niqê* 'lord of the offering' to designate Utnapishtim as the one performing the post-flood sacrifice. The phrase is technical Akkadian cult-vocabulary; *bēl* (often abbreviated *bēl-*) is used across the cultic literature to designate the *officiant / functionary / agent* of a given cultic action (*bēl mêri* 'lord of the rite', *bēl asakki* 'lord of the asakku-taboo', etc.).\n\n**Rendering convention.** This translation preserves the construct-form by adding *(lord-of-the-)* parenthetically before *sacrifice*: *the gods gathered like flies around the (lord-of-the-)sacrifice*. This signals to the reader that the Akkadian uses the construct rather than a simple *sacrificer*. Foster 2005's choice of *sacrificer* is good idiomatic English but loses the construct; George 2003's *lord of the offering* preserves the construct but reads stiffly. The parenthetical-construct compromise is the project-convention.",
-      "appliesTo": ["GILG-WOH-11:159"]
+      "rationale": "The name is written with the signs UD.ZI, with or without the ending -tim; the traditional English form Utnapishtim is kept because readers know it. The epithet rūqu means ‘distant’ and is used in the formula of address. It points to the place where the gods settled him (205–206). The capitalised, hyphenated form marks it as a fixed title and is the same in every formula.",
+      "appliesTo": [
+        "GILG-WOH-11:1",
+        "GILG-WOH-11:2",
+        "GILG-WOH-11:8",
+        "GILG-WOH-11:203",
+        "GILG-WOH-11:204",
+        "GILG-WOH-11:205",
+        "GILG-WOH-11:215",
+        "GILG-WOH-11:231",
+        "GILG-WOH-11:242",
+        "GILG-WOH-11:273"
+      ]
+    },
+    {
+      "id": "abubu-the-flood",
+      "source": "abūbu",
+      "translit": "abūbu",
+      "lemma": "abūbu",
+      "partOfSpeech": "noun, masculine",
+      "literal": "flood, deluge",
+      "standardEnglish": "the Deluge, the Flood",
+      "wohChoice": "the Flood (capital); in 111 and elsewhere no other word is given this rendering",
+      "claim_type": "direct",
+      "rationale": "Abūbu is the Akkadian word for the one great Flood of the past and for any destructive flood compared with it. In this tablet it always means the great one, so it takes a capital. The storm words beside it get their own renderings: meḫû ‘storm’, imḫullu ‘evil wind’. The word is not related to Hebrew mabbul as far as is known, and the English makes no such claim.",
+      "appliesTo": [
+        "GILG-WOH-11:14",
+        "GILG-WOH-11:114",
+        "GILG-WOH-11:129",
+        "GILG-WOH-11:131",
+        "GILG-WOH-11:133",
+        "GILG-WOH-11:170",
+        "GILG-WOH-11:184",
+        "GILG-WOH-11:188",
+        "GILG-WOH-11:190",
+        "GILG-WOH-11:192",
+        "GILG-WOH-11:194"
+      ]
+    },
+    {
+      "id": "ilanu-the-gods",
+      "source": "DINGIR.MEŠ, DINGIR.DINGIR",
+      "translit": "ilānu, ilū",
+      "lemma": "ilānu, ilū",
+      "partOfSpeech": "noun, masculine plural",
+      "literal": "gods",
+      "standardEnglish": "the gods",
+      "wohChoice": "the gods",
+      "claim_type": "direct",
+      "rationale": "The Akkadian plural means ‘gods’ and is translated so everywhere. The Hebrew word Elohim is not used for it, since that would put a word of another language and tradition into the text. Gods’ names are given in their usual English form without any comment on their nature. Groups keep their Akkadian names, Igigi and Anunnaki.",
+      "appliesTo": [
+        "GILG-WOH-11:7",
+        "GILG-WOH-11:10",
+        "GILG-WOH-11:13",
+        "GILG-WOH-11:14",
+        "GILG-WOH-11:114",
+        "GILG-WOH-11:116",
+        "GILG-WOH-11:125",
+        "GILG-WOH-11:126",
+        "GILG-WOH-11:161",
+        "GILG-WOH-11:162",
+        "GILG-WOH-11:163",
+        "GILG-WOH-11:166",
+        "GILG-WOH-11:168",
+        "GILG-WOH-11:174",
+        "GILG-WOH-11:196",
+        "GILG-WOH-11:197",
+        "GILG-WOH-11:204",
+        "GILG-WOH-11:207"
+      ]
+    },
+    {
+      "id": "divine-names-written-with-word-signs-tablet-xi",
+      "source": "{d}MAḪ; {d}BE; {d}5.1.1; {d}PA; {d}LUGAL; {d}NIN.ŠI.KU₃; {d}ER₃.RA.KAL",
+      "translit": "Bēlet-ilī; Ellil; Igīgū; Šullat; Ḫaniš; Ninšīku; Errakal",
+      "lemma": "Bēlet-ilī; Ellil; Igīgū; Šullat; Ḫaniš; Ninšīku; Errakal",
+      "partOfSpeech": "proper nouns (gods)",
+      "literal": "Lady of the Gods; Enlil; Igigi; Shullat; Hanish; Ninshiku; Errakal",
+      "standardEnglish": "the same",
+      "wohChoice": "Belet-ili; Enlil; the Igigi; Shullat and Hanish; Ninshiku-Ea; Errakal",
+      "claim_type": "direct",
+      "rationale": "These names are written with word-signs whose reading is known from lists and from copies that spell them out. K.7752+ spells out Bēlet-ilī in line 118, where K.3375 has {d}MAḪ. The pair {d}PA and {d}LUGAL was read Nabû and Sharru by Thompson 1930; beside the storm-god they are now read Shullat and Hanish. The epithet ‘Lady of the Gods’ is explained in the note, not translated in the text.",
+      "appliesTo": [
+        "GILG-WOH-11:19",
+        "GILG-WOH-11:100",
+        "GILG-WOH-11:102",
+        "GILG-WOH-11:118",
+        "GILG-WOH-11:164",
+        "GILG-WOH-11:174",
+        "GILG-WOH-11:199"
+      ]
     },
     {
       "id": "puzur-amurri-named-boatman-rendering-convention",
-      "source": "Puzur-Amurri",
-      "translit": "Puzur-Amurri",
-      "lemma": "puzur; Amurri",
-      "partOfSpeech": "Akkadian theophoric proper-noun: 'Secret-of-Amurru' (puzur 'secret / hidden thing' + Amurri = the West-Semitic deity Amurru in genitive)",
-      "literal": "Secret-of-Amurru (= Amurru's hidden one / Amurru's confidant)",
-      "standardEnglish": "Puzur-Amurri (Foster 2005, George 2003 — uniform consensus)",
-      "wohChoice": "Puzur-Amurri (preserve as proper-name; the etymology is documented in this overlay-entry and in the per-verse commentary at GILG-WOH-11:92)",
+      "source": "{m}pu-zu-{d}KUR.GAL",
+      "translit": "Puzur-Amurri / Puzur-Ellil",
+      "lemma": "Puzur-Amurri / Puzur-Ellil",
+      "partOfSpeech": "proper noun (man)",
+      "literal": "protection or secret of (the god)",
+      "standardEnglish": "Puzur-Amurri; Puzur-Enlil",
+      "wohChoice": "Puzur-Enlil, with Puzur-Amurri in the note",
+      "claim_type": "inferred",
+      "rationale": "The boatman of line 95 bears a name formed with the word puzru and a god’s name. The god is written {d}KUR.GAL, ‘great mountain’, which can stand for Amurru or for Enlil, and no copy spells it out. The modern editions read Enlil, and the English follows them; older books have Puzur-Amurri. In the Flood poem of Atra-hasis no boatman is named. This corrects overlay 1.1.0, which gave line 92 and called the reading undisputed.",
+      "appliesTo": [
+        "GILG-WOH-11:95"
+      ]
+    },
+    {
+      "id": "iku-nindan-mesopotamian-flood-boat-dimension-units-tablet-xi",
+      "source": "1 IKU GUR₂-sa; 10 NINDA.TA.A.AN; ŠAR₂",
+      "translit": "ikû; nindan; šār; kippatu",
+      "lemma": "ikû; nindan; šār; kippatu",
+      "partOfSpeech": "nouns (measures)",
+      "literal": "ikû: a field measure of 3,600 m²; nindan: a rod of about 6 m; šār: 3,600; kippatu: circle",
+      "standardEnglish": "acre, rod, myriad, or the Akkadian words",
+      "wohChoice": "ikû, nindan and šār kept and explained in the notes; ‘Its circle was one ikû’",
       "claim_type": "direct",
-      "rationale": "**The named boatman at Tablet XI:92.** Puzur-Amurri — the man to whom Utnapishtim hands over the palace before embarking — is a **named character with a theophoric name**: *puzur* ('secret, hidden thing') + *Amurri* (genitive of *Amurru*, the West-Semitic deity Amurru, the personified-West / patron of the Amorite people). The name means *Secret-of-Amurru / Amurru's hidden one / Amurru's confidant*.\n\n**Comparative-tradition note.** Puzur-Amurri is distinctive to the Standard Babylonian Gilgamesh Tablet XI; the Sumerian Flood Story has Ziusudra board the boat alone with no named-boatman; the Atrahasis Epic has Atrahasis board with family and craftsmen but does not name a boatman; Genesis 6-9 has Noah, his wife, sons, and daughters-in-law board but does not name a boatman. Sin-leqi-unninni's recension introduces the named-boatman as a literary-distinctive of the Standard Babylonian tradition.\n\n**Bibliography.** A. R. George *The Babylonian Gilgamesh Epic* 2003 vol. 1 514 on Puzur-Amurri; B. Foster *Before the Muses* 3rd ed. 2005 ad loc.",
-      "appliesTo": ["GILG-WOH-11:92"]
+      "rationale": "The Akkadian units are kept because English units would give false precision. One ikû is a square of 10 by 10 nindan, about 60 by 60 metres or 0.36 hectare; overlay 1.1.0 wrongly said one hectare. Walls of 10 nindan are thus as high as the side of that square is long, which gives the cube of the usual reading. The word kippatu is literally ‘circle’; the English keeps it, and the note says that it stands for the area. In lines 66–70 šār is a number (3,600) without a named unit; in 327–328 it is a measure of land.",
+      "appliesTo": [
+        "GILG-WOH-11:58",
+        "GILG-WOH-11:59",
+        "GILG-WOH-11:66",
+        "GILG-WOH-11:67",
+        "GILG-WOH-11:68",
+        "GILG-WOH-11:69",
+        "GILG-WOH-11:70",
+        "GILG-WOH-11:327",
+        "GILG-WOH-11:328"
+      ]
+    },
+    {
+      "id": "boat-building-materials-tablet-xi",
+      "source": "ESIR.UD.DU.A, kup-ru; A.ESIR; pa-ri-su; {giš}GAG.MEŠ A.MEŠ; ni-iq-qu",
+      "translit": "kupru; iṭṭû; parīsu; sikkāt mê; niqqu",
+      "lemma": "kupru; iṭṭû; parīsu; sikkāt mê; niqqu",
+      "partOfSpeech": "nouns",
+      "literal": "dry pitch; crude bitumen; punting-pole; pegs of water; offering (?)",
+      "standardEnglish": "bitumen, tar; punting pole; water pegs, bilge plugs; libation",
+      "wohChoice": "pitch; bitumen; punting-pole; water-pegs (?); offering (?)",
+      "claim_type": "inferred",
+      "rationale": "The text names two materials, and English needs two words: kupru is the dry pitch, iṭṭû the crude bitumen mixed with it. The pole parīsu returns in line 276, where Gilgamesh takes it up again, so both lines have the same word. The purpose of the ‘pegs of water’ is disputed and the literal words are kept with (?). Niqqu is taken as a spelling of niqû, ‘offering’, as George 2003 does, also with (?).",
+      "appliesTo": [
+        "GILG-WOH-11:55",
+        "GILG-WOH-11:64",
+        "GILG-WOH-11:65",
+        "GILG-WOH-11:66",
+        "GILG-WOH-11:67",
+        "GILG-WOH-11:69",
+        "GILG-WOH-11:276"
+      ]
+    },
+    {
+      "id": "kikkishu-reed-fence",
+      "source": "ki-ik-ki-šu",
+      "translit": "kikkišu",
+      "lemma": "kikkišu",
+      "partOfSpeech": "noun, masculine",
+      "literal": "fence or wall of reeds",
+      "standardEnglish": "reed fence, reed hut, reed wall",
+      "wohChoice": "reed fence",
+      "claim_type": "direct",
+      "rationale": "The word names a screen or wall made of reed bundles. ‘Fence’ keeps it apart from igāru, the ‘wall’ named beside it. The two words are called out in turn, and the English keeps the repetition. Nothing in the word itself suggests a sanctuary, so that idea is left out.",
+      "appliesTo": [
+        "GILG-WOH-11:20",
+        "GILG-WOH-11:21",
+        "GILG-WOH-11:22"
+      ]
+    },
+    {
+      "id": "kukku-and-kibtu-cakes-and-wheat",
+      "source": "ku-uk-ku; ki-ba-a-ti",
+      "translit": "kukku; kibtu (šamūt kibāti)",
+      "lemma": "kukku; kibtu (šamūt kibāti)",
+      "partOfSpeech": "nouns",
+      "literal": "a kind of cake or bread; wheat",
+      "standardEnglish": "bread-cakes, loaves; wheat; often with a second sense of darkness and heaviness or misfortune",
+      "wohChoice": "cakes (?); a shower of wheat",
+      "claim_type": "inferred",
+      "rationale": "In the message to the city the plain sense must be food, because the people take it as good news. Many scholars hear a second, dark sense in both words, and Worthington 2020 has written a book on the passage. The English gives the plain sense, and the note at line 46 gives the pun, since a pun forced into English would hide what the people heard. The cakes carry (?) because the ending of the word is broken in 88 and 91. The formula is the same in all three places as far as the tablets allow: 88 has ‘he will rain down’, 91 ‘were raining down’, after different verb forms.",
+      "appliesTo": [
+        "GILG-WOH-11:46",
+        "GILG-WOH-11:47",
+        "GILG-WOH-11:88",
+        "GILG-WOH-11:91"
+      ]
+    },
+    {
+      "id": "formulas-of-tablet-xi",
+      "source": "ana šâšuma MU-ra; pâšu īpušma iqabbi; mimmû šēri ina namāri; ultu ullânumma; ana 20 KASKAL.GID₂",
+      "translit": "izakkara; pâšu īpuš-ma iqabbi; mimmû šēri ina namāri; ultu ullânum-ma",
+      "lemma": "izakkara; pâšu īpuš-ma iqabbi; mimmû šēri ina namāri; ultu ullânum-ma",
+      "partOfSpeech": "formulas",
+      "literal": "he spoke to him; he made his mouth and says; something of the morning at brightening; as soon as",
+      "standardEnglish": "various",
+      "wohChoice": "‘X spoke to him, to Y’; ‘X opened his mouth and spoke, saying to Y’; ‘As the first light of dawn grew bright’; ‘As soon as X arrived’; ‘At twenty double-hours they broke off a morsel, at thirty double-hours they made their evening halt’",
+      "claim_type": "direct",
+      "rationale": "The poem repeats set lines, and the repetition is part of its style. Each formula therefore has one English form wherever it occurs. Because the wording is fixed, a broken example may be restored in brackets from a complete one, and the note names the line. Present-form verbs in narrative are given in the English past, as English story-telling requires.",
+      "appliesTo": [
+        "GILG-WOH-11:1",
+        "GILG-WOH-11:8",
+        "GILG-WOH-11:36",
+        "GILG-WOH-11:37",
+        "GILG-WOH-11:48",
+        "GILG-WOH-11:97",
+        "GILG-WOH-11:164",
+        "GILG-WOH-11:172",
+        "GILG-WOH-11:177",
+        "GILG-WOH-11:178",
+        "GILG-WOH-11:181",
+        "GILG-WOH-11:182",
+        "GILG-WOH-11:201",
+        "GILG-WOH-11:212",
+        "GILG-WOH-11:215",
+        "GILG-WOH-11:219",
+        "GILG-WOH-11:231",
+        "GILG-WOH-11:234",
+        "GILG-WOH-11:242",
+        "GILG-WOH-11:247",
+        "GILG-WOH-11:273",
+        "GILG-WOH-11:278",
+        "GILG-WOH-11:294",
+        "GILG-WOH-11:301",
+        "GILG-WOH-11:302",
+        "GILG-WOH-11:319",
+        "GILG-WOH-11:320",
+        "GILG-WOH-11:322"
+      ]
+    },
+    {
+      "id": "amat-nisirti-and-pirishtu",
+      "source": "a-mat ni-ṣir-ti; pi-riš-ti DINGIR.MEŠ",
+      "translit": "amāt niṣirti; pirišti ilī",
+      "lemma": "amāt niṣirti; pirišti ilī",
+      "partOfSpeech": "noun phrases",
+      "literal": "word or matter of guarding; secret of the gods",
+      "standardEnglish": "secret matter; mystery of the gods",
+      "wohChoice": "a guarded matter; a secret of the gods",
+      "claim_type": "direct",
+      "rationale": "Niṣirtu comes from the verb ‘to guard’, pirištu means ‘secret’. The two stand side by side, and two English words show that. The same pair opens the story of the Flood (9–10) and the story of the plant (281–282). The word of line 10 returns in 196–197, where Ea defends himself against the charge of betraying it.",
+      "appliesTo": [
+        "GILG-WOH-11:9",
+        "GILG-WOH-11:10",
+        "GILG-WOH-11:196",
+        "GILG-WOH-11:197",
+        "GILG-WOH-11:281",
+        "GILG-WOH-11:282"
+      ]
+    },
+    {
+      "id": "umu-weather-or-day",
+      "source": "u₄-mu",
+      "translit": "ūmu",
+      "lemma": "ūmu",
+      "partOfSpeech": "noun, masculine",
+      "literal": "day; weather",
+      "standardEnglish": "weather; day",
+      "wohChoice": "weather (92, 93, 134); day elsewhere; time (119)",
+      "claim_type": "inferred",
+      "rationale": "The word means both the day and its weather. In 92–93 the hero looks at its face and finds it terrible, which is said of weather. Line 134 answers those lines after the storm. In 119 ‘that distant day’ means the whole time before the Flood, and ‘that time long past’ says this in plain English; the literal words are in the note.",
+      "appliesTo": [
+        "GILG-WOH-11:92",
+        "GILG-WOH-11:93",
+        "GILG-WOH-11:119",
+        "GILG-WOH-11:134"
+      ]
+    },
+    {
+      "id": "kima-alitti-line-117",
+      "source": "ma-li-ti (K.3375); [...] ki-ma a-lit-ti (K.2252+)",
+      "translit": "kīma ālitti",
+      "lemma": "kīma ālitti",
+      "partOfSpeech": "comparison: preposition with participle",
+      "literal": "like one giving birth",
+      "standardEnglish": "like a woman in childbirth",
+      "wohChoice": "[like a woman in childbirth]",
+      "claim_type": "inferred",
+      "rationale": "K.3375, the copy text, has three signs, ma-li-ti, which would mean ‘full’ and give no sense after ‘Ishtar cried out’. K.2252+ has the clear phrase ‘like a woman in childbirth’. George 2003 allows that the other is only an odd spelling of the same word. The English follows K.2252+ in brackets and the note gives the reading of K.3375. The reader thus gets a clear line and knows where it comes from.",
+      "appliesTo": [
+        "GILG-WOH-11:117"
+      ]
+    },
+    {
+      "id": "ittarik-slackened-and-qablu",
+      "source": "it-ta-rik / it-ta-rak",
+      "translit": "tarāku or tarāqu; qablu",
+      "lemma": "tarāku or tarāqu; qablu",
+      "partOfSpeech": "verb; noun",
+      "literal": "to beat, or to ease off; battle",
+      "standardEnglish": "relented; or lashed",
+      "wohChoice": "slackened (?); battle",
+      "claim_type": "inferred",
+      "rationale": "The verb of line 131 is rare, and its root is disputed. George 2003 takes it as ‘to relent’, following a suggestion of A. Westenholz; others derive it from ‘to beat’. The calm that follows favours the first. K.3375 has ‘that Flood’, K.2252+ and K.7752+ ‘the storm’. Battle is the poem’s image for the storm (111, 122, 131) and is kept as such.",
+      "appliesTo": [
+        "GILG-WOH-11:111",
+        "GILG-WOH-11:122",
+        "GILG-WOH-11:131",
+        "GILG-WOH-11:132"
+      ]
+    },
+    {
+      "id": "dur-appi-cheek",
+      "source": "BAD₃ ap-pi",
+      "translit": "dūr appi",
+      "lemma": "dūr appi",
+      "partOfSpeech": "noun phrase",
+      "literal": "wall of the nose",
+      "standardEnglish": "cheek; side of the face or nose",
+      "wohChoice": "cheek(s)",
+      "claim_type": "direct",
+      "rationale": "The phrase names the side of the nose or the cheek beside it. Tears run and light falls there, for which English says ‘cheek’. The three places have the same words. The literal meaning is in the note at line 137.",
+      "appliesTo": [
+        "GILG-WOH-11:137",
+        "GILG-WOH-11:139",
+        "GILG-WOH-11:309"
+      ]
+    },
+    {
+      "id": "offering-vocabulary-lines-157-168",
+      "source": "šur-qi-nu; {dug}A.DA.GUR₅; ziq-qur-rat KUR-i; EN SISKUR.SISKUR; ni-qa-a",
+      "translit": "surqinnu; adagurru; ziqqurrat šadî; bēl niqê; niqû",
+      "lemma": "surqinnu; adagurru; ziqqurrat šadî; bēl niqê; niqû",
+      "partOfSpeech": "nouns",
+      "literal": "strewn offering; drinking vessel for offerings; ziggurat of the mountain; lord of the sacrifice; sacrifice",
+      "standardEnglish": "incense; flasks; peak of the mountain; sacrificer; offering",
+      "wohChoice": "strewn offering; offering-vessels; the peak of the mountain; the lord of the sacrifice; sacrifice",
+      "claim_type": "direct",
+      "rationale": "Surqinnu comes from the verb ‘to strew’, and ‘strewn offering’ keeps that without deciding what was strewn. Bēl niqê is a common phrase for the person who has a sacrifice made; ‘the lord of the sacrifice’ is literal, and the note says that he is Utnapishtim. The parenthetical form of overlay 1.1.0, ‘the (lord-of-the-)sacrifice’, is dropped, because it reads badly and says no more; its line number was also wrong. Ziqqurratu is the word for the temple tower; the sense here is the top of the mountain, and the note gives the word. In 157 the object of ‘brought out’ is not written and is supplied as ‘(them)’.",
+      "appliesTo": [
+        "GILG-WOH-11:157",
+        "GILG-WOH-11:158",
+        "GILG-WOH-11:159",
+        "GILG-WOH-11:163",
+        "GILG-WOH-11:168",
+        "GILG-WOH-11:169"
+      ]
+    },
+    {
+      "id": "flies-and-lapis-lazuli-lines-165-167",
+      "source": "NIM.MEŠ GAL.MEŠ; ki-i ṣu-ḫi-šu₂; {na₄}ZA.GIN₃",
+      "translit": "zumbē rabûti; kī ṣūḫīšu; uqnû",
+      "lemma": "zumbē rabûti; kī ṣūḫīšu; uqnû",
+      "partOfSpeech": "nouns; adverbial phrase",
+      "literal": "great flies; as his laughter or love-play; lapis lazuli",
+      "standardEnglish": "when he wooed her; for his amusement",
+      "wohChoice": "the great flies … in his delight (?); These gods, by the lapis lazuli at my neck, may I not forget",
+      "claim_type": "inferred",
+      "rationale": "Ṣūḫu covers laughter, delight and love-play, and the context does not decide. ‘In his delight (?)’ stays close to the word. K.3375 closes both 166 and 167 with ‘may I not forget’, so line 166 is complete in itself and reads as an oath by the necklace. George 2003 follows Atra-hasis and understands ‘let these be lapis lazuli at my neck’; the note gives this.",
+      "appliesTo": [
+        "GILG-WOH-11:165",
+        "GILG-WOH-11:166",
+        "GILG-WOH-11:167"
+      ]
+    },
+    {
+      "id": "bel-hiti-proverb-lines-185-187",
+      "source": "be-el ḫi-ṭi; be-el gil₂-la-ti; ru-um-me; šu-du-ud",
+      "translit": "bēl ḫīṭi; bēl gillati; rummû; šadādu",
+      "lemma": "bēl ḫīṭi; bēl gillati; rummû; šadādu",
+      "partOfSpeech": "nouns; verbs",
+      "literal": "owner of the fault; owner of the offence; to slacken; to pull",
+      "standardEnglish": "sinner; wrongdoer; let loose, pull taut",
+      "wohChoice": "the one at fault; the offender; ease off; pull tight",
+      "claim_type": "inferred",
+      "rationale": "‘Fault’ and ‘offence’ render the two words without bringing in the Christian idea of sin. Line 187 is read, with George 2003, as a proverb about towing a boat: the rope must be neither overstrained nor slack. Older translations made the line speak of mercy for the sinner, which its verbs do not support. The last verb is broken and is left as a gap.",
+      "appliesTo": [
+        "GILG-WOH-11:185",
+        "GILG-WOH-11:186",
+        "GILG-WOH-11:187"
+      ]
+    },
+    {
+      "id": "lishgish-slaughter-line-195",
+      "source": "⸢x⸣-[(...)]-giš",
+      "translit": "lišgiš (šagāšu)",
+      "lemma": "lišgiš (šagāšu)",
+      "partOfSpeech": "verb, precative",
+      "literal": "may he slaughter",
+      "standardEnglish": "slaughter; ravage",
+      "wohChoice": "slaughter (?)",
+      "claim_type": "inferred",
+      "rationale": "On K.3375 the last sign of the verb is clear and has the value GIŠ; the first is damaged and begins like LIŠ. Erra is the god of plague, and šagāšu, ‘to slaughter’, is the verb that fits both signs and sense. It rests on signs of the copy text, so it needs no brackets, but the damage calls for (?). In line 193 the verb is lost after a similar first sign; there the gap is kept.",
+      "appliesTo": [
+        "GILG-WOH-11:193",
+        "GILG-WOH-11:195"
+      ]
+    },
+    {
+      "id": "loaves-and-their-state-lines-221-241",
+      "source": "ku-ru-um-ma-tu; ša₂-bu-lat; muš-šu-kat; raṭ-bat; ip-te-ṣi; ši-ba it-ta-di; ba-aš-lat; ina pi-it-tim-ma",
+      "translit": "kurummatu; šābulu; muššuku; raṭbu; peṣû; šība nadû; bašlu; ina pēttim-ma",
+      "lemma": "kurummatu; šābulu; muššuku; raṭbu; peṣû; šība nadû; bašlu; ina pēttim-ma",
+      "partOfSpeech": "noun; verbs and adjectives",
+      "literal": "food ration; dried out; leathery (?); moist; to turn white; to cast grey; baked; on the coals",
+      "standardEnglish": "daily bread; stale, leathery, soggy, white, mouldy, fresh, on the coals",
+      "wohChoice": "loaf; dried out; leathery (?); moist; had turned white; had gone grey (?); baked; on the coals (?)",
+      "claim_type": "inferred",
+      "rationale": "Seven loaves show seven days, from the oldest to the newest, so each must have its own state. Kurummatu is a ration of food; what is baked and set in a row is a loaf. ‘Gone grey’ (literally ‘cast grey’) is used for the bread in 228 and 240 and for the garment in 261 and 270, because the Akkadian repeats the phrase; it carries (?) because the noun can also be read ‘stain’, as the modern edition does. The seventh is ‘on the coals (?)’, with the other division of the signs in the note. The verb for ‘mark’ in 222 has an uncertain sign.",
+      "appliesTo": [
+        "GILG-WOH-11:221",
+        "GILG-WOH-11:222",
+        "GILG-WOH-11:223",
+        "GILG-WOH-11:224",
+        "GILG-WOH-11:225",
+        "GILG-WOH-11:226",
+        "GILG-WOH-11:227",
+        "GILG-WOH-11:228",
+        "GILG-WOH-11:229",
+        "GILG-WOH-11:230",
+        "GILG-WOH-11:237",
+        "GILG-WOH-11:238",
+        "GILG-WOH-11:239",
+        "GILG-WOH-11:240",
+        "GILG-WOH-11:241",
+        "GILG-WOH-11:261",
+        "GILG-WOH-11:270"
+      ]
+    },
+    {
+      "id": "ekkemu-the-snatcher",
+      "source": "ik-ki-mu",
+      "translit": "ekkēmu",
+      "lemma": "ekkēmu",
+      "partOfSpeech": "noun, masculine (agent)",
+      "literal": "one who takes away by force",
+      "standardEnglish": "the Thief, the Snatcher",
+      "wohChoice": "the Snatcher",
+      "claim_type": "direct",
+      "rationale": "The noun comes from the verb ‘to take away by force’. It is used of death and of demons. ‘Snatcher’ keeps the violence that ‘thief’ would lose. The capital shows that a person is meant; line 245 then names death itself.",
+      "appliesTo": [
+        "GILG-WOH-11:244"
+      ]
+    },
+    {
+      "id": "like-a-pure-man-and-soaked",
+      "source": "ki-ma el-li; lu-ṣa-pu / iṣ-ṣa-pa",
+      "translit": "kīma elli; ṣapû (ṣuppû)",
+      "lemma": "kīma elli; ṣapû (ṣuppû)",
+      "partOfSpeech": "comparison; verb",
+      "literal": "like a pure one; to be soaked",
+      "standardEnglish": "as clean as can be; soak",
+      "wohChoice": "like a pure man; let his fine body be soaked / his fine body was soaked",
+      "claim_type": "inferred",
+      "rationale": "Ellu means ‘clean, pure’, also in the sense of ritual. The literal comparison is kept; George 2003 takes it as an idiom for ‘perfectly clean’, and the note says so. In 256 and 265 ṭābu, ‘good, fine’, is taken with the body, and the verb is ‘to soak’. The command and its fulfilment have the same words.",
+      "appliesTo": [
+        "GILG-WOH-11:254",
+        "GILG-WOH-11:256",
+        "GILG-WOH-11:263",
+        "GILG-WOH-11:265"
+      ]
+    },
+    {
+      "id": "reaching-the-road-lines-260-269",
+      "source": "a-di i-kaš-ša₂-du ana ur-ḫi-šu₂",
+      "translit": "ana urḫīšu kašādu",
+      "lemma": "ana urḫīšu kašādu",
+      "partOfSpeech": "verb phrase",
+      "literal": "to reach his road",
+      "standardEnglish": "until he arrives at the end of his road",
+      "wohChoice": "until he reaches (the end of) his road",
+      "claim_type": "inferred",
+      "rationale": "The words say only ‘reaches his road’. After ‘comes to his city’ they must mean the end of the journey, since in English ‘reaching a road’ is its beginning. The supplied words are in round brackets. Lines 260 and 269 are the same.",
+      "appliesTo": [
+        "GILG-WOH-11:260",
+        "GILG-WOH-11:269"
+      ]
+    },
+    {
+      "id": "plants-of-tablet-xi",
+      "source": "iṭ-ṭi-it-ti; a-mur-din-nim-ma; ši-i-bu iṣ-ṣa-ḫir LU₂; šam-mu ni-x-ti",
+      "translit": "eṭṭettu; amurdinnu; šību iṣṣaḫir amēlu; šammu ni-x-ti",
+      "lemma": "eṭṭettu; amurdinnu; šību iṣṣaḫir amēlu; šammu ni-x-ti",
+      "partOfSpeech": "nouns; name of a plant",
+      "literal": "boxthorn; a thorny plant; an old man, the man, has become young; plant of …",
+      "standardEnglish": "box-thorn; dog-rose, bramble; Old Man Grown Young; plant of the heartbeat",
+      "wohChoice": "boxthorn; wild rose; ‘The Old Man Has Grown Young’; plant of […]",
+      "claim_type": "inferred",
+      "rationale": "Both plants are named for their thorns; which species is meant is not certain. The name of the magic plant is a sentence with a past verb, and it is translated so. ‘Its name’ in 299 is damaged and carries (?). The word that describes the plant in 295 has an unread sign on the only tablet that preserves it. The gap is kept, and the readings of George 2003 and others are in the note.",
+      "appliesTo": [
+        "GILG-WOH-11:283",
+        "GILG-WOH-11:284",
+        "GILG-WOH-11:295",
+        "GILG-WOH-11:299"
+      ]
+    },
+    {
+      "id": "lion-of-the-ground",
+      "source": "UR.MAḪ ša₂ qaq-qa-ri",
+      "translit": "nēšu ša qaqqari",
+      "lemma": "nēšu ša qaqqari",
+      "partOfSpeech": "noun phrase",
+      "literal": "lion of the ground",
+      "standardEnglish": "Lion of the Earth; the snake",
+      "wohChoice": "the lion of the ground",
+      "claim_type": "inferred",
+      "rationale": "The phrase most likely stands for the snake that took the plant. The image is kept in the text and explained in the note, since Gilgamesh says it with bitterness. Å. Sjöberg has shown that a very similar phrase names the chameleon, whose Greek name means the same; George 2003 keeps the snake here. The copies differ on the verb: ‘I did’ (K.8517+, BM 35380), K.2252+ has a form that can be read ‘it did’ but is probably another spelling of ‘I did’.",
+      "appliesTo": [
+        "GILG-WOH-11:314"
+      ]
+    },
+    {
+      "id": "beru-double-hour",
+      "source": "KASKAL.GID₂",
+      "translit": "bēru",
+      "lemma": "bēru",
+      "partOfSpeech": "noun (measure of distance)",
+      "literal": "distance walked in a double-hour, about 10 km",
+      "standardEnglish": "league",
+      "wohChoice": "double-hour",
+      "claim_type": "direct",
+      "rationale": "A bēru is a twelfth part of the day and also the distance walked in that time. ‘Double-hour’ keeps both senses, which ‘league’ does not. The note at 301 gives the length in kilometres. The number twenty in line 315 may simply mean a long way.",
+      "appliesTo": [
+        "GILG-WOH-11:301",
+        "GILG-WOH-11:302",
+        "GILG-WOH-11:315",
+        "GILG-WOH-11:319",
+        "GILG-WOH-11:320"
+      ]
+    },
+    {
+      "id": "edu-high-water-and-turning-back-lines-315-318",
+      "source": "e-du-u₂ i-na-aš-šam-ma; lu-uḫ-ḫi-is",
+      "translit": "edû; našû; naḫāsu",
+      "lemma": "edû; našû; naḫāsu",
+      "partOfSpeech": "noun; verbs",
+      "literal": "high water; to lift, to rise; to draw back",
+      "standardEnglish": "the tide has been rising; had I only turned away",
+      "wohChoice": "the high water is rising; let me turn back",
+      "claim_type": "inferred",
+      "rationale": "Našû normally means ‘to lift’, but no object is written here, and George 2003 compares a text in which the incoming tide rises with the same verb. The form lu-uḫ-ḫi-is on K.2252+ is a regular wish, ‘let me turn back’. George divides lū aḫḫis and joins it to the next line as a regret; the note gives this. The text of 317 is difficult in any reading.",
+      "appliesTo": [
+        "GILG-WOH-11:315",
+        "GILG-WOH-11:317",
+        "GILG-WOH-11:318"
+      ]
+    },
+    {
+      "id": "uruk-supuri",
+      "source": "UNUG{ki} su-pu-ri",
+      "translit": "Uruk-supūri",
+      "lemma": "Uruk-supūri",
+      "partOfSpeech": "place name with epithet",
+      "literal": "Uruk of the sheepfold",
+      "standardEnglish": "Uruk the Sheepfold; ramparted Uruk",
+      "wohChoice": "Uruk the Sheepfold",
+      "claim_type": "direct",
+      "rationale": "Supūru is the fold in which sheep are penned. It is a fixed epithet of the city in this epic. The literal word is kept with a capital, and the note explains it. The form is the same in both places.",
+      "appliesTo": [
+        "GILG-WOH-11:297",
+        "GILG-WOH-11:321"
+      ]
+    },
+    {
+      "id": "wall-of-uruk-questions-and-shar",
+      "source": "šum-ma … la a-gur-rat; 7 mun-tal-ki; is-su-u₂; pit-ru",
+      "translit": "šumma lā; muntalkū; issû; pitru",
+      "lemma": "šumma lā; muntalkū; issû; pitru",
+      "partOfSpeech": "conjunction with negation; nouns",
+      "literal": "if … not; counsellors; clay-pit; half (?), open ground (?)",
+      "standardEnglish": "see if its brickwork is not kiln-fired; the Seven Sages; clay-pit; half a šār",
+      "wohChoice": "Is its […] not of baked brick, and did not seven counsellors lay its foundations?; clay-pits; a half (?)",
+      "claim_type": "inferred",
+      "rationale": "‘If … not’ after a command to look is a strong way of saying that the thing is so, and an English question that expects ‘yes’ has the same effect. Muntalku is a man who takes counsel; the note says that the seven sages are meant. The last words of 328 are damaged on the copies used here. The modern edition understands pitru as a half measure; that sense is followed with (?), because line 328 adds up line 327. Thompson 1930 took it as ‘open ground’.",
+      "appliesTo": [
+        "GILG-WOH-11:325",
+        "GILG-WOH-11:326",
+        "GILG-WOH-11:327",
+        "GILG-WOH-11:328"
+      ]
+    },
+    {
+      "id": "akitu-new-year-festival",
+      "source": "a-ki-ti",
+      "translit": "akītu",
+      "lemma": "akītu",
+      "partOfSpeech": "noun, feminine",
+      "literal": "the akītu festival",
+      "standardEnglish": "New Year festival",
+      "wohChoice": "the New Year festival",
+      "claim_type": "direct",
+      "rationale": "The akītu was the chief public festival of a Mesopotamian city and in the first millennium marked the New Year in Babylon. A general reader understands the English term at once. The Akkadian word is in the note.",
+      "appliesTo": [
+        "GILG-WOH-11:75"
+      ]
     }
   ]
 }
