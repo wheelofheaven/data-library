@@ -354,8 +354,10 @@ def load_reference(book_slug):
     return ref_map, ver, lic, "ok"
 
 
-COMPOSITE_BOOKS = {"atrahasis-woh", "gilgamesh-woh", "adapa-woh", "baal-cycle-woh", "enuma-elish-woh"}
+COMPOSITE_BOOKS = {"atrahasis-woh", "gilgamesh-woh", "baal-cycle-woh", "enuma-elish-woh"}
 FRAGMENT_BOOKS = set()
+# One damaged tablet per chapter, never merged; restorations stand in brackets.
+DAMAGED_TABLET_BOOKS = {"adapa-woh"}
 # Source layer failed verification against the edition it cites (2026-11-26);
 # every original line counts as reconstruction until re-sourced. See the
 # book's _meta.sourceIntegrityNote. Empty since 1 Enoch was re-sourced (2026-12-25).
@@ -370,6 +372,8 @@ def attestation(slug, lang, witness, original):
         return "composite-reconstruction"
     if slug in UNVERIFIED_BOOKS:
         return "reconstruction"
+    if slug in DAMAGED_TABLET_BOOKS:
+        return "fragment-with-reconstruction"
     if slug in FRAGMENT_BOOKS and lang in ("he", "arc"):
         w = (witness or "").lower()
         if re.search(r"not preserved|reconstruct|retrovers", w):
@@ -556,7 +560,7 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         + "`ref`, `chapter`, `verse`, `original` (source script), `original_license` (licence of "
         "the source text; empty where it is public domain), `original_lang`, "
         "`original_attestation` (`complete-witness`: a full manuscript tradition; "
-        "`fragment-with-reconstruction`: a Dead Sea Scrolls fragment whose gaps the editor filled; "
+        "`fragment-with-reconstruction`: a damaged tablet or scroll fragment whose gaps the editor filled; "
         "`reconstruction`: not preserved in this language, reconstructed; "
         "`composite-reconstruction`: a composite text assembled from several tablets with restorations; "
         "`version-in-translation`: the original is lost and the row gives an early translation of it, "

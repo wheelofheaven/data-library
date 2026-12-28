@@ -1,17 +1,38 @@
 {
   "schemaVersion": 2,
-  "chapterCount": 1,
+  "chapterCount": 4,
   "chapterFiles": [
     {
       "file": "chapter-1.json",
       "n": 1,
-      "lines": 79,
-      "segments": 4,
-      "title": "Adapa and the South Wind — the lost-immortality myth; the Ea-deception crux"
+      "lines": 22,
+      "segments": 1,
+      "title": "The making of the sage: Ea gives Adapa wisdom without eternal life, and Adapa sails out to fish"
+    },
+    {
+      "file": "chapter-2.json",
+      "n": 2,
+      "lines": 71,
+      "segments": 1,
+      "title": "The broken wing and the food of life: the tablet from Amarna in Egypt"
+    },
+    {
+      "file": "chapter-3.json",
+      "n": 3,
+      "lines": 19,
+      "segments": 1,
+      "title": "Ea's warning again: a fragment of the version from Nineveh"
+    },
+    {
+      "file": "chapter-4.json",
+      "n": 4,
+      "lines": 21,
+      "segments": 1,
+      "title": "Anu's laughter and the words about sickness: the broken end from Nineveh"
     }
   ],
   "code": "ADP-WOH",
-  "lineCount": 79,
+  "lineCount": 133,
   "segmentCount": 4,
   "primaryLang": "akk",
   "originalLang": "akk",
@@ -19,13 +40,13 @@
   "refId": "ADP-WOH",
   "schema": [
     "composition",
-    "segments",
-    "lines"
+    "chapter",
+    "line"
   ],
   "schemaLabels": {
     "en": [
       "Composition",
-      "Fragment",
+      "Chapter",
       "Line"
     ]
   },
@@ -65,12 +86,12 @@
     "zh": "WoH, 2026",
     "zh-Hant": "WoH, 2026"
   },
-  "versionSource": "Best-effort reconstruction from named scholarly editions (Knudtzon 1915 PD for Frag A; Picchioni 1981; Izre'el 2001 LSU 10; Foster 2005 Before the Muses 3rd ed)",
-  "sourceCitation": "Izre'el, S., Adapa and the South Wind: Language Has the Power of Life and Death (Mesopotamian Civilizations 10, Winona Lake 2001) — the modern critical edition; Foster, B. R., Before the Muses, 3rd ed. (Bethesda 2005), pp. 525-530; Picchioni 1981; Knudtzon 1915 (PD) for Fragment A.",
+  "versionSource": "One tablet per chapter, from public-domain editions: MLC 1296 (Clay 1922 and 1923; Jensen 1900), EA 356 from Amarna (Knudtzon 1915; Schroeder 1915), K. 8743 and K. 8214 from Nineveh (Jensen 1900).",
+  "sourceCitation": "P. Jensen, Assyrisch-babylonische Mythen und Epen (Keilinschriftliche Bibliothek VI/1, Berlin 1900), pp. XVII–XVIII, 92–101, 408–414. J. A. Knudtzon, Die El-Amarna-Tafeln (Leipzig 1915), no. 356. O. Schroeder, Die Thontafeln von El-Amarna (Vorderasiatische Schriftdenkmäler XII, Leipzig 1915), no. 194. A. T. Clay, A Hebrew Deluge Story in Cuneiform (New Haven 1922). A. T. Clay, Epics, Hymns, Omens, and Other Texts (Babylonian Records in the Library of J. Pierpont Morgan IV, New Haven 1923), no. 3.",
   "versionLicense": "CC0-1.0",
   "priority": 6,
   "wohCurated": true,
-  "verificationStatus": "best-effort-reconstruction-pending-verification",
+  "verificationStatus": "follows public-domain editions (1900–1923); not checked by an Assyriologist",
   "subtitles": {
     "en": "The Akkadian myth of lost immortality: Adapa breaks the wing of the South Wind, is called to heaven, and refuses the food and water of life",
     "de": "Der akkadische Mythos der verlorenen Unsterblichkeit: Adapa bricht dem Südwind den Flügel, wird in den Himmel gerufen und lehnt Speise und Wasser des Lebens ab",
@@ -84,9 +105,10 @@
     "he": "המיתוס האכדי על האלמוות שאבד: אדפה שובר את כנף רוח הדרום, נקרא לשמיים ומסרב למזון החיים ולמי החיים"
   },
   "descriptions": {
-    "en": "The Akkadian myth of Adapa, who refuses the food of life offered by Anu, translated from four tablet fragments and read beside Genesis 3:22, with line notes.",
-    "verificationNote": "This translation is produced from a best-effort reconstruction of the Akkadian transliteration. The sense of each line is well-attested across multiple scholarly editions and should match downstream English faithfully. Verification of the precise sign-by-sign Akkadian transliteration against Izre'el 2001 LSU 10 is pending; corrections welcome."
+    "en": "The Babylonian story of Adapa, a sage of Eridu who has wisdom but not eternal life. He breaks the wing of the South Wind, is called to heaven, and refuses the food and water of life because the god Ea has told him they are food and water of death.\n\nEach surviving tablet has its own chapter: a tablet with the beginning, the long tablet found at Amarna in Egypt, and two fragments from Nineveh, one of them with a different ending. Lost words are shown as gaps, and doubtful readings are marked.",
+    "verificationNote": "The translation was made by an AI model from editions of 1900 to 1923 and checked in two further AI readings. For the two fragments from Nineveh only a printed transcription was available. No Assyriologist has checked the text."
   },
-  "revision": 2,
-  "updated": "2026-06-02T00:00:00+00:00"
+  "revision": 3,
+  "updated": "2026-12-28T00:00:00+00:00",
+  "reviewStatusNote": "translated by an AI model from editions of 1900–1923, compared with the published drawings for chapters 1 and 2 and with a printed transcription only for chapters 3 and 4; reviewed twice by separate AI readings and signed off by the project as provisional; no Assyriologist has checked the text"
 }
