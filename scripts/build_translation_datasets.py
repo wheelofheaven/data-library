@@ -777,7 +777,7 @@ def build_corpus(kaggle_owner=None):
     out = DIST / CORPUS
     shutil.rmtree(out, ignore_errors=True)
     (out / "data").mkdir(parents=True)
-    table, langs, total = [], set(), 0
+    table, langs, total, notices = [], set(), 0, []
     for slug in books:
         rows = [json.loads(l) for l in open(DIST / slug / f"{slug}.jsonl", encoding="utf-8")]
         with open(out / "data" / f"{slug}.jsonl", "w", encoding="utf-8") as fh:
@@ -790,6 +790,8 @@ def build_corpus(kaggle_owner=None):
         title = (meta.get("titles") or {}).get("en") or slug
         table.append(f"| [{title}](https://huggingface.co/datasets/wheelofheaven/{slug}) | `{slug}` | {len(rows)} | {', '.join(bl) or '—'} | {', '.join(lic)} |")
         total += len(rows)
+        if meta.get("notice"):
+            notices.append(f"**{title} (`{slug}`).** {meta['notice']}")
     configs = "configs:\n- config_name: all\n  data_files: data/*.jsonl\n  default: true\n" + "".join(
         f"- config_name: {s}\n  data_files: data/{s}.jsonl\n" for s in books)
     readme = (
@@ -806,6 +808,7 @@ def build_corpus(kaggle_owner=None):
         "Load everything with `load_dataset(\"wheelofheaven/woh-parallel-corpus\")`, or one book with "
         "`load_dataset(\"wheelofheaven/woh-parallel-corpus\", \"genesis-woh\")`. Each book also has its own "
         "dataset (linked below) with its glossary and a book-specific card.\n\n"
+        + ("## Known problems\n\n" + "\n\n".join(notices) + "\n\n" if notices else "") +
         "## Books\n\n| Book | Config | Rows | Original languages | Source-text licence |\n|---|---|---:|---|---|\n"
         + "\n".join(table) + "\n\n"
         "## Columns\n\n`book` plus the per-book schema: `ref`, `chapter`, `verse`, `original`, "
