@@ -801,7 +801,7 @@ def build_corpus(kaggle_owner=None):
         "- transliteration\n- cuneiform\nsize_categories:\n- 10K<n<100K\n" + configs + "---\n\n"
         "# Wheel of Heaven Parallel Corpus\n\n"
         f"**{total:,} verse-aligned rows across {len(books)} books**: ancient source texts (Hebrew, Aramaic, "
-        "Greek, Geʿez, Coptic, Akkadian, Sumerian, Ugaritic, Avestan, Arabic and more) beside a new English "
+        "Greek, Geʿez, Coptic, Akkadian, Ugaritic, Avestan, Arabic and more) beside a new English "
         "translation made under the Wheel of Heaven Translation Program, with transliteration, Unicode "
         "cuneiform where relevant, manuscript witnesses, translator commentary and a public-domain reference "
         "translation where one is available.\n\n"
