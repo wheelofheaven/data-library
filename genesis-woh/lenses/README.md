@@ -41,10 +41,10 @@ The canon is the dictated Messages only.
 
 | Standing | Source | Use |
 |---|---|---|
-| `canon` | *The Book Which Tells the Truth* (TBWTT) paragraphs spoken by Yahweh; *Extraterrestrials Took Me to Their Planet* (ETTMTTP) chapter 2 paragraphs spoken by Yahweh; LWTE chapter 2 words spoken by the Elohim (ADR 0019) | May ground a `framework` claim |
+| `canon` | *The Book Which Tells the Truth* (TBWTT) paragraphs spoken by Yahweh; *Extraterrestrials Took Me to Their Planet* (ETTMTTP) chapter 2 paragraphs spoken by Yahweh and chapter 3 ("The Keys"), dictated through Raël (ADR 0024); LWTE chapter 2 words spoken by the Elohim (ADR 0019) | May ground a `framework` claim |
 | `narration` | Raël's narration in TBWTT and ETTMTTP | Not canon; cite the dictated paragraph instead |
 | `check` | (none at present) | Reserved for a passage whose dictation status is unconfirmed; not canon until the founder rules |
-| `author-opinion` | *Let's Welcome the Extraterrestrials* (LWTE); ETTMTTP chapter 3 ("The Keys"), author-written, not dictated (founder ruling 2026-11-27) | Raël's commentary. Always cited with this label; never the sole basis of a `framework` claim |
+| `author-opinion` | *Let's Welcome the Extraterrestrials* (LWTE), except the words of the Elohim in chapter 2 | Raël's commentary. Always cited with this label; never the sole basis of a `framework` claim |
 
 ADR 0019 (2026-11-22): words that LWTE chapter 2 reports as spoken by the Elohim are dictated Message and canon; Raël's narration around them is not.
 The map carries this as the rule `{"book": "LWTE", "chapter": 2, "speaker": "Elohim", "standing": "canon"}`, which takes effect for a paragraph once its `speaker` in the LWTE data is set to `Elohim` (the digitization marks every paragraph `Narrator`).
@@ -75,7 +75,7 @@ The rules are data (`standingRules` in `canon-map.json`); the validator derives 
 
 - `range` — inclusive `["C:V", "C:V"]`; it may cross chapters (long silent stretches). Every verse of Gen 1–50 is in exactly one entry.
 - `refs[].ref` — the canon paragraph `refId` exactly as in the book's chapter files (`TBWTT-2:4`, `ETTMTTP-2:104`, `LWTE-1:69`).
-- `refs[].relation` — `quotes` (the paragraph quotes this Genesis text), `comments` (it explains the quoted passage), `alludes` (it refers to the episode without quoting it), `opinion` (author-opinion refs only: LWTE and ETTMTTP chapter 3).
+- `refs[].relation` — `quotes` (the paragraph quotes this Genesis text), `comments` (it explains the quoted passage), `alludes` (it refers to the episode without quoting it), `opinion` (author-opinion refs only: LWTE).
 - `refs[].standing` — derived from `standingRules`; see above.
 - `refs[].flags` — optional, e.g. `["sensitive"]` for the ETTMTTP descent passages (2:104, 2:123): editorial review before use.
 - `relation` (entry level) — the strongest relation among the canon-standing refs (`quotes` > `comments` > `alludes`); `opinion` if only author-opinion refs; `check` if only unconfirmed refs; `silent` if `refs` is empty.
@@ -116,12 +116,12 @@ A mismatch means layer 2 changed after the lens was written: a warning for `draf
 
 ## Validator rules
 
-1. Canon map: semver `version`; every Gen 1–50 verse covered exactly once; every ref exists in the canon chapter files; stated standing equals the rule-derived standing; LWTE refs are `opinion` + `author-opinion` unless the chapter-2 Elohim rule makes them canon; every author-opinion ref (LWTE, ETTMTTP chapter 3) has relation `opinion`, and `opinion` is used for nothing else; no narration refs; entry `relation` consistent with its refs; silent entries have no refs.
+1. Canon map: semver `version`; every Gen 1–50 verse covered exactly once; every ref exists in the canon chapter files; stated standing equals the rule-derived standing; LWTE refs are `opinion` + `author-opinion` unless the chapter-2 Elohim rule makes them canon; every author-opinion ref (LWTE) has relation `opinion`, and `opinion` is used for nothing else; no narration refs; entry `relation` consistent with its refs; silent entries have no refs.
 2. Lens file: `schemaVersion` 2 (a v1 file or a v1 key name is an error that points at the migration), `bookSlug`, chapter matches file name; `basedOn.translationVersion` equals layer 2; `canonMapVersion` equals the map; digest matches (see above).
 3. Coverage: passages and Meaning units each cover every verse of the chapter exactly once; Meaning units stay inside their passage. `decoded` is present on every passage (empty allowed); once any passage of the chapter has a decoded unit, decoded units cover every verse exactly once, inside their passage, with only `refs` and a non-empty `text.en`.
 4. `canonCoverage` equals the canon-map value for the passage's verses.
 5. Every canon ref exists; non-canon standings are written out; LWTE refs carry `author-opinion`.
-6. A `framework` Meaning unit or note segment needs a canon-standing ref or a `coreClaim`, and cannot rest on author-opinion (LWTE, ETTMTTP chapter 3) or `check` refs alone.
+6. A `framework` Meaning unit or note segment needs a canon-standing ref or a `coreClaim`, and cannot rest on author-opinion (LWTE) or `check` refs alone.
 7. A Meaning unit with `basis: "canon"` cites a canon-standing ref that the canon map attaches to one of its verses.
 8. Every `coreClaim` is listed in `lens.coreClaims`, and every listed claim exists in `core/model/catalog.json` (version drift is a warning).
 9. `stable` needs `signedOffBy` and `signedOffAt`, and a plain release version. Before sign-off `lens.version` may carry a pre-release tag (`1.1.0-rc1`) while a revision is under review.
