@@ -72,7 +72,7 @@ and why each is `inferred` not `speculative`:
    and never asserted in `i18n.en`. → `inferred`.
 2. **The brick-mould as the human-creation matrix.** The hymn *itself*
    equates hoe, brick-mould, and the making of mankind at line 96
-   (`^ĝišal u3-šub-ba ^ĝišal saĝ ĝal2-la-am3`) — so reading line 19's
+   (`[Sumerian line in ETCSL 5.5.4]`) — so reading line 19's
    `u3-šub` as the human-prototype mould is textually warranted, not
    speculative. The cross-corpus clay-creation comparanda (Enki and
    Ninmah; Atraḫasīs I; Gen 2:7) are comparative, held to commentary.
@@ -102,7 +102,7 @@ because the sense is genuinely obscure.
 
 ### `SOTH-WOH-1:81-82` — the "sons of the hoe" couplet
 
-**Issue:** `ḫul-ĝal2 ud nu2-a dumu ^ĝišal-me-eš / u4-sa2 dug4-ga-ta
+**Issue:** `[Sumerian line in ETCSL 5.5.4] / u4-sa2 dug4-ga-ta
 an-ta u3-tud-de3-eš`. The "evil ones who lie about in the daylight are
 sons of the hoe, born from heaven after sleep had been spoken of."
 The syntax of "sleep having been spoken" is uncertain; the couplet is
