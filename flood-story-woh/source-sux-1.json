@@ -1,3204 +1,662 @@
 {
-  "schemaVersion": 2,
+  "schemaVersion": 1,
   "bookSlug": "flood-story-woh",
-  "composition": 1,
+  "chapter": 1,
   "source": {
-    "type": "sumerian-composite-fragmentary",
-    "etcsl_id": "c.1.7.4",
-    "versionTitle": "ETCSL composite text (fragmentary)",
-    "license": "ETCSL is (c) The ETCSL Project, Faculty of Oriental Studies, University of Oxford, 1997-2006. Transliteration used as scholarly source under fair-use/scholarly-citation; English translations and all WoH content original to this project.",
-    "versionSource": "https://etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=c.1.7.4",
-    "fetchedFrom": "etcsl.orinst.ox.ac.uk/cgi-bin/etcsl.cgi?text=c.1.7.4&display=Crit&charenc=gcirc",
-    "fetchedAt": "2026-06-01",
-    "citation": "Black, J.A., Cunningham, G., Robson, E., and Zolyomi, G., The Electronic Text Corpus of Sumerian Literature (http://etcsl.orinst.ox.ac.uk/), Oxford 1998-2006.",
-    "fragmentationNote": "The Flood Story is one of the most fragmentary major Sumerian compositions. ETCSL identifies 5 surviving segments (A-E) separated by 4 large lacunae (~32, 34, 38, 33 lines missing) plus an opening lacuna of ~36 lines before Segment A. Total preserved: 89 lines; total lacuna estimate: ~173 lines (~34% of the composition preserved)."
+    "type": "sumerian-oldest-free-witness",
+    "text": "The Sumerian Flood Story, from the Nippur tablet CBS 10673 + 10867: hand copy in A. Poebel, Historical and Grammatical Texts (PBS V, Philadelphia 1914), pl. I; transcription in Poebel, Historical Texts (PBS IV/1, 1914), pp. 13–16",
+    "license": "The ancient text is in the public domain. The hand copy and transcription used (1914) are in the public domain in the United States. Transliteration in modern values and English are the project's own (CC0-1.0).",
+    "conventions": "[word] = lost on the tablet, supplied from the sense, a repeated line or a parallel. [ … ] = lost. (?) = uncertain. … = preserved but not understood."
   },
   "segments": [
     {
-      "id": "A",
-      "preceding_lacuna": {
-        "text": "approx. 36 lines missing",
-        "approx_lines_missing": 36
-      },
+      "id": "creation",
       "lines": [
         {
           "n": 1,
-          "refId": "FLS-WOH-A:1",
-          "translit": "[…] im-ĝa2-/ĝa2\\ […]",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "im-ĝa2-/ĝa2",
-              "lemma": "ĝar",
-              "pos": "V",
-              "gloss": "to place"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "refId": "FLS-WOH-i:1",
+          "label": "1:1′",
+          "translit": "[…] ⸢IM ĝa2⸣ […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 2,
-          "refId": "FLS-WOH-A:2",
-          "translit": "nam-lu2-ulu3-ĝu10 ḫa-lam-ma-bi-a ga-ba-/ni-ib\\-[…]",
-          "tokens": [
-            {
-              "translit": "nam-lu2-ulu3-ĝu10",
-              "lemma": "nam-lu2-ulu3",
-              "pos": "N",
-              "gloss": "humanity"
-            },
-            {
-              "translit": "ḫa-lam-ma-bi-a",
-              "lemma": "ḫa-lam",
-              "pos": "V",
-              "gloss": "to be lost"
-            },
-            {
-              "translit": "ga-ba-/ni-ib\\-[…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "refId": "FLS-WOH-i:2",
+          "label": "1:2′",
+          "translit": "nam-lu2-ulu3-ĝu10 ḫa-lam-ma-bi-a ga-ba-n[i-…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 3,
-          "refId": "FLS-WOH-A:3",
-          "translit": "^dnin-tur5-ra niĝ2-dim2-dim2-ma-ĝu10 sig10-[sig10]-/bi\\-[a] ga-ba-ni-ib-gi4-gi4",
-          "tokens": [
-            {
-              "translit": "^dnin-tur5-ra",
-              "lemma": "nin-tur5",
-              "pos": "N:DN",
-              "gloss": "Nintur"
-            },
-            {
-              "translit": "niĝ2-dim2-dim2-ma-ĝu10",
-              "lemma": "niĝ2-dim2-ma",
-              "pos": "N",
-              "gloss": "creature"
-            },
-            {
-              "translit": "sig10-[sig10]-/bi\\-[a",
-              "lemma": "sig10",
-              "pos": "V",
-              "gloss": "to place"
-            },
-            {
-              "translit": "ga-ba-ni-ib-gi4-gi4",
-              "lemma": "gi4",
-              "pos": "V",
-              "gloss": "to return"
-            }
-          ]
+          "refId": "FLS-WOH-i:3",
+          "label": "1:3′-4′",
+          "translit": "dnin-tu-ra niĝ2-dim2-dim2-ma-ĝu10 si3-[…] / ga-ba-ni-ib-gi4-gi4",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 4,
-          "refId": "FLS-WOH-A:4",
-          "translit": "uĝ3 ki-ur3-bi-ta ga-ba-ni-ib-gur-ru-ne",
-          "tokens": [
-            {
-              "translit": "uĝ3",
-              "lemma": "uĝ3",
-              "pos": "N",
-              "gloss": "people"
-            },
-            {
-              "translit": "ki-ur3-bi-ta",
-              "lemma": "ki-ur3",
-              "pos": "N",
-              "gloss": "foundation"
-            },
-            {
-              "translit": "ga-ba-ni-ib-gur-ru-ne",
-              "lemma": "gur",
-              "pos": "V",
-              "gloss": "to turn"
-            }
-          ]
+          "refId": "FLS-WOH-i:5",
+          "label": "1:5′",
+          "translit": "uĝ3 ki-ur3-bi-ta ga-ba-ni-ib-gur-ru-de3(?)",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 5,
-          "refId": "FLS-WOH-A:5",
-          "translit": "iri^ki me-a-bi ḫe2-em-mi-in-du3 ĝissu-bi ni2 ga-ba-ab-dub2-bu",
-          "tokens": [
-            {
-              "translit": "iri^ki",
-              "lemma": "iri",
-              "pos": "N",
-              "gloss": "town"
-            },
-            {
-              "translit": "me-a-bi",
-              "lemma": "me",
-              "pos": "V",
-              "gloss": "to be"
-            },
-            {
-              "translit": "ḫe2-em-mi-in-du3",
-              "lemma": "du3",
-              "pos": "V",
-              "gloss": "to erect"
-            },
-            {
-              "translit": "ĝissu-bi",
-              "lemma": "ĝissu",
-              "pos": "N",
-              "gloss": "(protective) shade"
-            },
-            {
-              "translit": "ni2",
-              "lemma": "ni2",
-              "pos": "N",
-              "gloss": "self"
-            },
-            {
-              "translit": "ga-ba-ab-dub2-bu",
-              "lemma": "dub2",
-              "pos": "V",
-              "gloss": "to tremble"
-            }
-          ]
+          "refId": "FLS-WOH-i:6",
+          "label": "1:6′-7′",
+          "translit": "iri ki-me-a-bi ḫe2-im-mi-in-du3 / ĝissu-bi ni2 ga-ba-ab-dub2-bu",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 6,
-          "refId": "FLS-WOH-A:6",
-          "translit": "iri me-a šeg12-bi ki kug-ga ḫe2-em-mi-in-šub",
-          "tokens": [
-            {
-              "translit": "iri",
-              "lemma": "iri",
-              "pos": "N",
-              "gloss": "town"
-            },
-            {
-              "translit": "me-a",
-              "lemma": "me",
-              "pos": "V",
-              "gloss": "to be"
-            },
-            {
-              "translit": "šeg12-bi",
-              "lemma": "šeg12",
-              "pos": "N",
-              "gloss": "brick(work)"
-            },
-            {
-              "translit": "ki",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "kug-ga",
-              "lemma": "kug",
-              "pos": "AJ",
-              "gloss": "shining"
-            },
-            {
-              "translit": "ḫe2-em-mi-in-šub",
-              "lemma": "šub",
-              "pos": "V",
-              "gloss": "to fall"
-            }
-          ]
+          "refId": "FLS-WOH-i:8",
+          "label": "1:8′",
+          "translit": "e2(?)-me-a šeg12-bi ki kug-ga ḫe2-im-mi-in-šub",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 7,
-          "refId": "FLS-WOH-A:7",
-          "translit": "ki-eš- me-a ki kug-ga ḫe2-em-mi-ni-ib-ri",
-          "tokens": [
-            {
-              "translit": "ki-eš-",
-              "lemma": "ki-eš-bar",
-              "pos": "N",
-              "gloss": "place of (divine) decisions"
-            },
-            {
-              "translit": "me-a",
-              "lemma": "me",
-              "pos": "V",
-              "gloss": "to be"
-            },
-            {
-              "translit": "ki",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "kug-ga",
-              "lemma": "kug",
-              "pos": "AJ",
-              "gloss": "shining"
-            },
-            {
-              "translit": "ḫe2-em-mi-ni-ib-ri",
-              "lemma": "ri",
-              "pos": "V",
-              "gloss": "to direct"
-            }
-          ]
+          "refId": "FLS-WOH-i:9",
+          "label": "1:9′",
+          "translit": "ki-eš-me-a ki kug-ga ḫe2-im-mi-ni-ib-ri",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 8,
-          "refId": "FLS-WOH-A:8",
-          "translit": "KUG^? A niĝ2 izi ten-na si mi-ni-in-si-sa2",
-          "tokens": [
-            {
-              "translit": "KUG^?",
-              "lemma": "KUG () KUG",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "A",
-              "lemma": "A () A",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "niĝ2",
-              "lemma": "niĝ2",
-              "pos": "N",
-              "gloss": "thing"
-            },
-            {
-              "translit": "izi",
-              "lemma": "izi",
-              "pos": "N",
-              "gloss": "fire"
-            },
-            {
-              "translit": "ten-na",
-              "lemma": "ten",
-              "pos": "V",
-              "gloss": "to extinguish"
-            },
-            {
-              "translit": "si",
-              "lemma": "si",
-              "pos": "N",
-              "gloss": "horn"
-            },
-            {
-              "translit": "mi-ni-in-si-sa2",
-              "lemma": "si-sa2",
-              "pos": "V",
-              "gloss": "to make straight"
-            }
-          ]
+          "refId": "FLS-WOH-i:10",
+          "label": "1:10′",
+          "translit": "kug a niĝ2 izi te-na si mi-ni-in-si-sa2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 9,
-          "refId": "FLS-WOH-A:9",
+          "refId": "FLS-WOH-i:11",
+          "label": "1:11′",
           "translit": "ĝarza me maḫ šu mi-ni-ib-šu-du7",
-          "tokens": [
-            {
-              "translit": "ĝarza",
-              "lemma": "ĝarza",
-              "pos": "N",
-              "gloss": "rite"
-            },
-            {
-              "translit": "me",
-              "lemma": "me",
-              "pos": "N",
-              "gloss": "essence"
-            },
-            {
-              "translit": "maḫ",
-              "lemma": "maḫ",
-              "pos": "V",
-              "gloss": "to be majestic"
-            },
-            {
-              "translit": "šu",
-              "lemma": "šu",
-              "pos": "N",
-              "gloss": "hand"
-            },
-            {
-              "translit": "mi-ni-ib-šu-du7",
-              "lemma": "šu-du7",
-              "pos": "V",
-              "gloss": "to complete"
-            }
-          ]
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 10,
-          "refId": "FLS-WOH-A:10",
-          "translit": "ki a im-ma-ab-dug4 silim ga-mu-ni-in-ĝar",
-          "tokens": [
-            {
-              "translit": "ki",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "a",
-              "lemma": "a",
-              "pos": "N",
-              "gloss": "water"
-            },
-            {
-              "translit": "im-ma-ab-dug4",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            },
-            {
-              "translit": "silim",
-              "lemma": "silim",
-              "pos": "V",
-              "gloss": "to be healthy"
-            },
-            {
-              "translit": "ga-mu-ni-in-ĝar",
-              "lemma": "ĝar",
-              "pos": "V",
-              "gloss": "to place"
-            }
-          ]
+          "refId": "FLS-WOH-i:12",
+          "label": "1:12′",
+          "translit": "ki a im-ma-ab-dug4 DI ga-mu-ni-in-ĝar",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 11,
-          "refId": "FLS-WOH-A:11",
-          "translit": "an ^den-lil2 ^den-ki ^dnin-ḫur-saĝ-ĝa2-ke4",
-          "tokens": [
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N:DN",
-              "gloss": "An"
-            },
-            {
-              "translit": "^den-lil2",
-              "lemma": "en-lil2",
-              "pos": "N:DN",
-              "gloss": "Enlil"
-            },
-            {
-              "translit": "^den-ki",
-              "lemma": "en-ki",
-              "pos": "N:DN",
-              "gloss": "Enki"
-            },
-            {
-              "translit": "^dnin-ḫur-saĝ-ĝa2-ke4",
-              "lemma": "nin-ḫur-saĝ-ĝa2",
-              "pos": "N:DN",
-              "gloss": "Ninḫursaĝa"
-            }
-          ]
+          "refId": "FLS-WOH-i:13",
+          "label": "1:13′",
+          "translit": "an den-lil2 den-ki dnin-ḫur-saĝ-ĝa2-ke4",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 12,
-          "refId": "FLS-WOH-A:12",
+          "refId": "FLS-WOH-i:14",
+          "label": "1:14′",
           "translit": "saĝ gig2-ga mu-un-dim2-eš-a-ba",
-          "tokens": [
-            {
-              "translit": "saĝ",
-              "lemma": "saĝ",
-              "pos": "N",
-              "gloss": "head"
-            },
-            {
-              "translit": "gig2-ga",
-              "lemma": "gig2",
-              "pos": "V",
-              "gloss": "to be black"
-            },
-            {
-              "translit": "mu-un-dim2-eš-a-ba",
-              "lemma": "dim2",
-              "pos": "V",
-              "gloss": "to create"
-            }
-          ]
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 13,
-          "refId": "FLS-WOH-A:13",
-          "translit": "niĝ2-gilim ki-ta ki-ta mu-lu-lu",
-          "tokens": [
-            {
-              "translit": "niĝ2-gilim",
-              "lemma": "niĝ2-gilim",
-              "pos": "N",
-              "gloss": "small animal"
-            },
-            {
-              "translit": "ki-ta",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "ki-ta",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "mu-lu-lu",
-              "lemma": "lu",
-              "pos": "V",
-              "gloss": "to be abundant"
-            }
-          ]
+          "refId": "FLS-WOH-i:15",
+          "label": "1:15′",
+          "translit": "niĝ2-gilim ki-ta ki-ta mu-dib-dib",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 14,
-          "refId": "FLS-WOH-A:14",
-          "translit": "maš2-anše niĝ2-ur2-4 edin-na me-te-a-aš bi2-ib2-ĝal2",
-          "tokens": [
-            {
-              "translit": "maš2-anše",
-              "lemma": "maš2-anše",
-              "pos": "N",
-              "gloss": "animals"
-            },
-            {
-              "translit": "niĝ2-ur2-4",
-              "lemma": "niĝ2-ur2-limmu2",
-              "pos": "N",
-              "gloss": "four-legged creature"
-            },
-            {
-              "translit": "edin-na",
-              "lemma": "edin",
-              "pos": "N",
-              "gloss": "open country"
-            },
-            {
-              "translit": "me-te-a-aš",
-              "lemma": "me-te",
-              "pos": "N",
-              "gloss": "(fitting) attribute"
-            },
-            {
-              "translit": "bi2-ib2-ĝal2",
-              "lemma": "ĝal2",
-              "pos": "V",
-              "gloss": "to be (located)"
-            }
-          ]
+          "refId": "FLS-WOH-i:16",
+          "label": "1:16′-17′",
+          "translit": "maš2-anše niĝ2-ur2-limmu2 edin-na / me-te-a-aš bi2-ib2-ĝal2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         }
       ]
     },
     {
-      "id": "B",
-      "preceding_lacuna": {
-        "text": "approx. 32 lines missing",
-        "approx_lines_missing": 32
-      },
+      "id": "five-cities",
       "lines": [
         {
-          "n": 1,
-          "refId": "FLS-WOH-B:1",
-          "translit": "[…] /mu-un\\-[…]",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "mu-un\\-[…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "refId": "FLS-WOH-B:2",
-          "translit": "[…] AM3 […]",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "AM3",
-              "lemma": "AM3 () AM3",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "refId": "FLS-WOH-B:3",
-          "translit": "[…] X de5-/ga\\ ga-ba-ni-in-[…]",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "de5-/ga",
-              "lemma": "de5",
-              "pos": "V",
-              "gloss": "to collect"
-            },
-            {
-              "translit": "ga-ba-ni-in-[…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 4,
-          "refId": "FLS-WOH-B:4",
-          "translit": "[du]-/lum\\-bi igi ga-ba-ni-ib-du8-/du8\\-[X]",
-          "tokens": [
-            {
-              "translit": "du]-/lum\\-bi",
-              "lemma": "du-lum",
-              "pos": "N",
-              "gloss": "toil"
-            },
-            {
-              "translit": "igi",
-              "lemma": "igi",
-              "pos": "N",
-              "gloss": "eye"
-            },
-            {
-              "translit": "ga-ba-ni-ib-du8-/du8\\-[X",
-              "lemma": "du8",
-              "pos": "V",
-              "gloss": "to spread"
-            }
-          ]
-        },
-        {
-          "n": 5,
-          "refId": "FLS-WOH-B:5",
-          "translit": "X šidim kalam-ma-ke4 uš gen6 /ḫa\\-ba-ab-ba-[al]",
-          "tokens": [
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "šidim",
-              "lemma": "šidim",
-              "pos": "N",
-              "gloss": "builder"
-            },
-            {
-              "translit": "kalam-ma-ke4",
-              "lemma": "kalam",
-              "pos": "N",
-              "gloss": "the Land"
-            },
-            {
-              "translit": "uš",
-              "lemma": "uš",
-              "pos": "N",
-              "gloss": "foundation"
-            },
-            {
-              "translit": "gen6",
-              "lemma": "gen6",
-              "pos": "V",
-              "gloss": "to be firm"
-            },
-            {
-              "translit": "ḫa\\-ba-ab-ba-[al",
-              "lemma": "ba-al",
-              "pos": "V",
-              "gloss": "to dig"
-            }
-          ]
-        },
-        {
-          "n": 6,
-          "refId": "FLS-WOH-B:6",
-          "translit": "[ud X] X nam-lugal-la an-ta ed3-de3-a-ba",
-          "tokens": [
-            {
-              "translit": "ud",
-              "lemma": "ud",
-              "pos": "N",
-              "gloss": "day(light)"
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "nam-lugal-la",
-              "lemma": "nam-lugal",
-              "pos": "N",
-              "gloss": "kingship"
-            },
-            {
-              "translit": "an-ta",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "ed3-de3-a-ba",
-              "lemma": "ed3",
-              "pos": "V",
-              "gloss": "to go down or up"
-            }
-          ]
-        },
-        {
-          "n": 7,
-          "refId": "FLS-WOH-B:7",
-          "translit": "men maḫ ^ĝišgu-za nam-lugal-la an-ta ed3-a-ba",
-          "tokens": [
-            {
-              "translit": "men",
-              "lemma": "men",
-              "pos": "N",
-              "gloss": "diadem"
-            },
-            {
-              "translit": "maḫ",
-              "lemma": "maḫ",
-              "pos": "V",
-              "gloss": "to be majestic"
-            },
-            {
-              "translit": "^ĝišgu-za",
-              "lemma": "gu-za",
-              "pos": "N",
-              "gloss": "chair"
-            },
-            {
-              "translit": "nam-lugal-la",
-              "lemma": "nam-lugal",
-              "pos": "N",
-              "gloss": "kingship"
-            },
-            {
-              "translit": "an-ta",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "ed3-a-ba",
-              "lemma": "ed3",
-              "pos": "V",
-              "gloss": "to go down or up"
-            }
-          ]
-        },
-        {
-          "n": 8,
-          "refId": "FLS-WOH-B:8",
-          "translit": "[ĝarza me] /maḫ\\ šu mi-ni-ib-šu-du7",
-          "tokens": [
-            {
-              "translit": "ĝarza",
-              "lemma": "ĝarza",
-              "pos": "N",
-              "gloss": "rite"
-            },
-            {
-              "translit": "me",
-              "lemma": "me",
-              "pos": "N",
-              "gloss": "essence"
-            },
-            {
-              "translit": "maḫ",
-              "lemma": "maḫ",
-              "pos": "V",
-              "gloss": "to be majestic"
-            },
-            {
-              "translit": "šu",
-              "lemma": "šu",
-              "pos": "N",
-              "gloss": "hand"
-            },
-            {
-              "translit": "mi-ni-ib-šu-du7",
-              "lemma": "šu-du7",
-              "pos": "V",
-              "gloss": "to complete"
-            }
-          ]
-        },
-        {
-          "n": 9,
-          "refId": "FLS-WOH-B:9",
-          "translit": "[iri-bi-e]-/ne\\ [šeg12-bi ki kug-ga im]-/ma\\-an-da-šub",
-          "tokens": [
-            {
-              "translit": "iri-bi-e]-/ne",
-              "lemma": "iri",
-              "pos": "N",
-              "gloss": "town"
-            },
-            {
-              "translit": "šeg12-bi",
-              "lemma": "šeg12",
-              "pos": "N",
-              "gloss": "brick(work)"
-            },
-            {
-              "translit": "ki",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "kug-ga",
-              "lemma": "kug",
-              "pos": "AJ",
-              "gloss": "shining"
-            },
-            {
-              "translit": "im]-/ma\\-an-da-šub",
-              "lemma": "šub",
-              "pos": "V",
-              "gloss": "to fall"
-            }
-          ]
-        },
-        {
-          "n": 10,
-          "refId": "FLS-WOH-B:10",
-          "translit": "mu-bi ba-an-sa4 kab dug4-/ga\\ [ba-ḫal]-/ḫal\\-la",
-          "tokens": [
-            {
-              "translit": "mu-bi",
-              "lemma": "mu",
-              "pos": "N",
-              "gloss": "name"
-            },
-            {
-              "translit": "ba-an-sa4",
-              "lemma": "sa4",
-              "pos": "V",
-              "gloss": "to call"
-            },
-            {
-              "translit": "kab",
-              "lemma": "kab2",
-              "pos": "N",
-              "gloss": "gauge"
-            },
-            {
-              "translit": "dug4-/ga",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            },
-            {
-              "translit": "ba-ḫal]-/ḫal\\-la",
-              "lemma": "ḫal",
-              "pos": "V",
-              "gloss": "to divide out"
-            }
-          ]
-        },
-        {
-          "n": 11,
-          "refId": "FLS-WOH-B:11",
-          "translit": "nesaĝ iri-be2-e-ne eridug^ki maš2-saĝ ^dnu-dim2-mud mi-ni-in-šum2",
-          "tokens": [
-            {
-              "translit": "nesaĝ",
-              "lemma": "nesaĝ",
-              "pos": "N",
-              "gloss": "(first-fruit) offering"
-            },
-            {
-              "translit": "iri-be2-e-ne",
-              "lemma": "iri",
-              "pos": "N",
-              "gloss": "town"
-            },
-            {
-              "translit": "eridug^ki",
-              "lemma": "eridug",
-              "pos": "N:SN",
-              "gloss": "Eridug"
-            },
-            {
-              "translit": "maš2-saĝ",
-              "lemma": "maš2-saĝ",
-              "pos": "N",
-              "gloss": "leader"
-            },
-            {
-              "translit": "^dnu-dim2-mud",
-              "lemma": "nu-dim2-mud",
-              "pos": "N:DN",
-              "gloss": "Nudimmud"
-            },
-            {
-              "translit": "mi-ni-in-šum2",
-              "lemma": "šum2",
-              "pos": "V",
-              "gloss": "to give"
-            }
-          ]
-        },
-        {
-          "n": 12,
-          "refId": "FLS-WOH-B:12",
-          "translit": "2-kam-ma-še3 nu-gig-ra bad3-tibira^ki mi-ni-in-šum2",
-          "tokens": [
-            {
-              "translit": "2-kam-ma-še3",
-              "lemma": "2-kam-ma",
-              "pos": "NU:ordinal",
-              "gloss": "2nd"
-            },
-            {
-              "translit": "nu-gig-ra",
-              "lemma": "nu-u8-gig",
-              "pos": "N",
-              "gloss": "high-status woman"
-            },
-            {
-              "translit": "bad3-tibira^ki",
-              "lemma": "bad3-tibira",
-              "pos": "N:SN",
-              "gloss": "Bad-tibira"
-            },
-            {
-              "translit": "mi-ni-in-šum2",
-              "lemma": "šum2",
-              "pos": "V",
-              "gloss": "to give"
-            }
-          ]
-        },
-        {
-          "n": 13,
-          "refId": "FLS-WOH-B:13",
-          "translit": "3-kam-ma la-ra-ag ^dpa-bil2-«ḫur»-saĝ mi-ni-in-šum2",
-          "tokens": [
-            {
-              "translit": "3-kam-ma",
-              "lemma": "3-kam-ma",
-              "pos": "NU:ordinal",
-              "gloss": "3rd"
-            },
-            {
-              "translit": "la-ra-ag",
-              "lemma": "la-ra-ag",
-              "pos": "N:SN",
-              "gloss": "Larag"
-            },
-            {
-              "translit": "^dpa-bil2-«ḫur»-saĝ",
-              "lemma": "pa-bil2-saĝ",
-              "pos": "N:DN",
-              "gloss": "Pabilsaĝ"
-            },
-            {
-              "translit": "mi-ni-in-šum2",
-              "lemma": "šum2",
-              "pos": "V",
-              "gloss": "to give"
-            }
-          ]
-        },
-        {
-          "n": 14,
-          "refId": "FLS-WOH-B:14",
-          "translit": "4-kam-ma zimbir^ki šul ^dutu mi-ni-in-šum2",
-          "tokens": [
-            {
-              "translit": "4-kam-ma",
-              "lemma": "4-kam-ma",
-              "pos": "NU:ordinal",
-              "gloss": "4th"
-            },
-            {
-              "translit": "zimbir^ki",
-              "lemma": "zimbir",
-              "pos": "N:SN",
-              "gloss": "Zimbir"
-            },
-            {
-              "translit": "šul",
-              "lemma": "šul",
-              "pos": "N",
-              "gloss": "young man"
-            },
-            {
-              "translit": "^dutu",
-              "lemma": "utu",
-              "pos": "N:DN",
-              "gloss": "Utu"
-            },
-            {
-              "translit": "mi-ni-in-šum2",
-              "lemma": "šum2",
-              "pos": "V",
-              "gloss": "to give"
-            }
-          ]
-        },
-        {
           "n": 15,
-          "refId": "FLS-WOH-B:15",
-          "translit": "5-kam-ma šuruppag ^dsud3^ki-ra mi-ni-in-šum2",
-          "tokens": [
-            {
-              "translit": "5-kam-ma",
-              "lemma": "5-kam-ma",
-              "pos": "NU:ordinal",
-              "gloss": "5th"
-            },
-            {
-              "translit": "šuruppag",
-              "lemma": "šuruppag",
-              "pos": "N:SN",
-              "gloss": "Šuruppag"
-            },
-            {
-              "translit": "^dsud3^ki-ra",
-              "lemma": "sud3",
-              "pos": "N:DN",
-              "gloss": "Sud"
-            },
-            {
-              "translit": "mi-ni-in-šum2",
-              "lemma": "šum2",
-              "pos": "V",
-              "gloss": "to give"
-            }
-          ]
+          "refId": "FLS-WOH-ii:5",
+          "label": "2:5′",
+          "translit": "[…]-am3 […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 16,
-          "refId": "FLS-WOH-B:16",
-          "translit": "iri-be2-e-ne mu-bi ba-an-sa4-a kab dug4-ga ba-ḫal-ḫal-la",
-          "tokens": [
-            {
-              "translit": "iri-be2-e-ne",
-              "lemma": "iri",
-              "pos": "N",
-              "gloss": "town"
-            },
-            {
-              "translit": "mu-bi",
-              "lemma": "mu",
-              "pos": "N",
-              "gloss": "name"
-            },
-            {
-              "translit": "ba-an-sa4-a",
-              "lemma": "sa4",
-              "pos": "V",
-              "gloss": "to call"
-            },
-            {
-              "translit": "kab",
-              "lemma": "kab2",
-              "pos": "N",
-              "gloss": "gauge"
-            },
-            {
-              "translit": "dug4-ga",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            },
-            {
-              "translit": "ba-ḫal-ḫal-la",
-              "lemma": "ḫal",
-              "pos": "V",
-              "gloss": "to divide out"
-            }
-          ]
+          "refId": "FLS-WOH-ii:6",
+          "label": "2:6′",
+          "translit": "[…]-ri […] ga-ba-ni-in-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 17,
-          "refId": "FLS-WOH-B:17",
-          "translit": "id2 IM GUN2^? ma-an-šu4-am3 im-ma-al-la a im-ma-an-de6",
-          "tokens": [
-            {
-              "translit": "id2",
-              "lemma": "id2",
-              "pos": "N",
-              "gloss": "watercourse"
-            },
-            {
-              "translit": "IM",
-              "lemma": "IM () IM",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "GUN2^?",
-              "lemma": "GUN2 () GUN2",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "ma-an-šu4-am3",
-              "lemma": "šu2",
-              "pos": "V",
-              "gloss": "to cover"
-            },
-            {
-              "translit": "im-ma-al-la",
-              "lemma": "im-ma-al",
-              "pos": "N",
-              "gloss": "meaning unknown"
-            },
-            {
-              "translit": "a",
-              "lemma": "a",
-              "pos": "N",
-              "gloss": "water"
-            },
-            {
-              "translit": "im-ma-an-de6",
-              "lemma": "de6",
-              "pos": "V",
-              "gloss": "to carry"
-            }
-          ]
+          "refId": "FLS-WOH-ii:7",
+          "label": "2:7′",
+          "translit": "[…]-b[i] igi ga-ba-ni-ib-du8-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 18,
-          "refId": "FLS-WOH-B:18",
-          "translit": "id2 tur-tur-re šu luḫ-bi ĜAR ḪAR-ḪAR mi-ni-ib2-ĝar-ĝar",
-          "tokens": [
-            {
-              "translit": "id2",
-              "lemma": "id2",
-              "pos": "N",
-              "gloss": "watercourse"
-            },
-            {
-              "translit": "tur-tur-re",
-              "lemma": "tur",
-              "pos": "V",
-              "gloss": "to be small"
-            },
-            {
-              "translit": "šu",
-              "lemma": "šu",
-              "pos": "N",
-              "gloss": "hand"
-            },
-            {
-              "translit": "luḫ-bi",
-              "lemma": "luḫ",
-              "pos": "V",
-              "gloss": "to clean"
-            },
-            {
-              "translit": "ĜAR",
-              "lemma": "ĜAR () ĜAR",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "ḪAR-ḪAR",
-              "lemma": "ḪAR () ḪAR",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "mi-ni-ib2-ĝar-ĝar",
-              "lemma": "ĝar",
-              "pos": "V",
-              "gloss": "to place"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "C",
-      "preceding_lacuna": {
-        "text": "approx. 34 lines missing",
-        "approx_lines_missing": 34
-      },
-      "lines": [
-        {
-          "n": 1,
-          "refId": "FLS-WOH-C:1",
-          "translit": "ki-tuš an-na X […]",
-          "tokens": [
-            {
-              "translit": "ki-tuš",
-              "lemma": "ki-tuš",
-              "pos": "N",
-              "gloss": "dwelling place"
-            },
-            {
-              "translit": "an-na",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 2,
-          "refId": "FLS-WOH-C:2",
-          "translit": "e-[…]",
-          "tokens": [
-            {
-              "translit": "e-[…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 3,
-          "refId": "FLS-WOH-C:3",
-          "translit": "a-ma-ru […]",
-          "tokens": [
-            {
-              "translit": "a-ma-ru",
-              "lemma": "a-ma-ru",
-              "pos": "N",
-              "gloss": "flood"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 4,
-          "refId": "FLS-WOH-C:4",
-          "translit": "nam-lu2-[ulu3 …]",
-          "tokens": [
-            {
-              "translit": "nam-lu2-[ulu3",
-              "lemma": "nam-lu2-ulu3",
-              "pos": "N",
-              "gloss": "humanity"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 5,
-          "refId": "FLS-WOH-C:5",
-          "translit": "/ur5-gin7\\ bi2-in-ak […]",
-          "tokens": [
-            {
-              "translit": "ur5-gin7",
-              "lemma": "ur5",
-              "pos": "PD:demonstrative",
-              "gloss": "that"
-            },
-            {
-              "translit": "bi2-in-ak",
-              "lemma": "ak",
-              "pos": "V",
-              "gloss": "to do"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 6,
-          "refId": "FLS-WOH-C:6",
-          "translit": "ud-bi-a ^dnin-/tur5\\ […] DIM2 A […]",
-          "tokens": [
-            {
-              "translit": "ud-bi-a",
-              "lemma": "ud",
-              "pos": "N",
-              "gloss": "day(light)"
-            },
-            {
-              "translit": "^dnin-/tur5\\",
-              "lemma": "nin-tur5",
-              "pos": "N:DN",
-              "gloss": "Nintur"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "DIM2",
-              "lemma": "DIM2 () DIM2",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "A",
-              "lemma": "A () A",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 7,
-          "refId": "FLS-WOH-C:7",
-          "translit": "kug ^dinana-ke4 uĝ3-bi-še3 a-nir mu-[un-ĝa2-ĝa2]",
-          "tokens": [
-            {
-              "translit": "kug",
-              "lemma": "kug",
-              "pos": "AJ",
-              "gloss": "shining"
-            },
-            {
-              "translit": "^dinana-ke4",
-              "lemma": "inana",
-              "pos": "N:DN",
-              "gloss": "Inana"
-            },
-            {
-              "translit": "uĝ3-bi-še3",
-              "lemma": "uĝ3",
-              "pos": "N",
-              "gloss": "people"
-            },
-            {
-              "translit": "a-nir",
-              "lemma": "a-nir",
-              "pos": "N",
-              "gloss": "lament"
-            },
-            {
-              "translit": "mu-[un-ĝa2-ĝa2",
-              "lemma": "ĝar",
-              "pos": "V",
-              "gloss": "to place"
-            }
-          ]
-        },
-        {
-          "n": 8,
-          "refId": "FLS-WOH-C:8",
-          "translit": "^den-ki šag4 ni2-te-na-ke4 ad i-ni-/in\\-[gi4-gi4]",
-          "tokens": [
-            {
-              "translit": "^den-ki",
-              "lemma": "en-ki",
-              "pos": "N:DN",
-              "gloss": "Enki"
-            },
-            {
-              "translit": "šag4",
-              "lemma": "šag4",
-              "pos": "N",
-              "gloss": "heart"
-            },
-            {
-              "translit": "ni2-te-na-ke4",
-              "lemma": "ni2-te-a-ni",
-              "pos": "PD:reflexive",
-              "gloss": "himself, herself"
-            },
-            {
-              "translit": "ad",
-              "lemma": "ad",
-              "pos": "N",
-              "gloss": "voice"
-            },
-            {
-              "translit": "i-ni-/in\\-[gi4-gi4",
-              "lemma": "gi4",
-              "pos": "V",
-              "gloss": "to return"
-            }
-          ]
-        },
-        {
-          "n": 9,
-          "refId": "FLS-WOH-C:9",
-          "translit": "an ^den-lil2 ^den-ki ^dnin-ḫur-saĝ-ĝa2-[ke4]",
-          "tokens": [
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N:DN",
-              "gloss": "An"
-            },
-            {
-              "translit": "^den-lil2",
-              "lemma": "en-lil2",
-              "pos": "N:DN",
-              "gloss": "Enlil"
-            },
-            {
-              "translit": "^den-ki",
-              "lemma": "en-ki",
-              "pos": "N:DN",
-              "gloss": "Enki"
-            },
-            {
-              "translit": "^dnin-ḫur-saĝ-ĝa2-[ke4]",
-              "lemma": "nin-ḫur-saĝ-ĝa2",
-              "pos": "N:DN",
-              "gloss": "Ninḫursaĝa"
-            }
-          ]
-        },
-        {
-          "n": 10,
-          "refId": "FLS-WOH-C:10",
-          "translit": "diĝir an ki-ke4 mu an ^den-lil2 mu-X-[pad3]",
-          "tokens": [
-            {
-              "translit": "diĝir",
-              "lemma": "diĝir",
-              "pos": "N",
-              "gloss": "deity"
-            },
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "ki-ke4",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "mu",
-              "lemma": "mu",
-              "pos": "N",
-              "gloss": "name"
-            },
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N:DN",
-              "gloss": "An"
-            },
-            {
-              "translit": "^den-lil2",
-              "lemma": "en-lil2",
-              "pos": "N:DN",
-              "gloss": "Enlil"
-            },
-            {
-              "translit": "mu-X-[pad3",
-              "lemma": "pad3",
-              "pos": "V",
-              "gloss": "to find"
-            }
-          ]
-        },
-        {
-          "n": 11,
-          "refId": "FLS-WOH-C:11",
-          "translit": "ud-ba zi-ud-su3-ra2 lugal-am3 gudug X […]",
-          "tokens": [
-            {
-              "translit": "ud-ba",
-              "lemma": "ud",
-              "pos": "N",
-              "gloss": "day(light)"
-            },
-            {
-              "translit": "zi-ud-su3-ra2",
-              "lemma": "zi-ud-su3-ra2",
-              "pos": "N:RN",
-              "gloss": "Zi-ud-sura"
-            },
-            {
-              "translit": "lugal-am3",
-              "lemma": "lugal",
-              "pos": "N",
-              "gloss": "king"
-            },
-            {
-              "translit": "gudug",
-              "lemma": "gudug",
-              "pos": "N",
-              "gloss": "type of priest"
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 12,
-          "refId": "FLS-WOH-C:12",
-          "translit": "an saĝ NIĜIN mu-un-dim2-dim2 EN […]",
-          "tokens": [
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "saĝ",
-              "lemma": "saĝ",
-              "pos": "N",
-              "gloss": "head"
-            },
-            {
-              "translit": "NIĜIN",
-              "lemma": "NIĜIN () NIĜIN",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "mu-un-dim2-dim2",
-              "lemma": "dim2",
-              "pos": "V",
-              "gloss": "to create"
-            },
-            {
-              "translit": "EN",
-              "lemma": "EN () EN",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 13,
-          "refId": "FLS-WOH-C:13",
-          "translit": "nam-sun5-na inim sig10-sig10-ge ni2 teĝ3-ĝe26 […]",
-          "tokens": [
-            {
-              "translit": "nam-sun5-na",
-              "lemma": "nam-sun5-na",
-              "pos": "N",
-              "gloss": "humility"
-            },
-            {
-              "translit": "inim",
-              "lemma": "inim",
-              "pos": "N",
-              "gloss": "word"
-            },
-            {
-              "translit": "sig10-sig10-ge",
-              "lemma": "sig10",
-              "pos": "V",
-              "gloss": "to place"
-            },
-            {
-              "translit": "ni2",
-              "lemma": "ni2",
-              "pos": "N",
-              "gloss": "fear(someness)"
-            },
-            {
-              "translit": "teĝ3-ĝe26",
-              "lemma": "te",
-              "pos": "V",
-              "gloss": "to approach"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 14,
-          "refId": "FLS-WOH-C:14",
-          "translit": "ud šu2-uš-e saĝ us2 gub-ba […]",
-          "tokens": [
-            {
-              "translit": "ud",
-              "lemma": "ud",
-              "pos": "N",
-              "gloss": "day(light)"
-            },
-            {
-              "translit": "šu2-uš-e",
-              "lemma": "šu2",
-              "pos": "V",
-              "gloss": "to cover"
-            },
-            {
-              "translit": "saĝ",
-              "lemma": "saĝ",
-              "pos": "N",
-              "gloss": "head"
-            },
-            {
-              "translit": "us2",
-              "lemma": "us2",
-              "pos": "V",
-              "gloss": "to be adjacent"
-            },
-            {
-              "translit": "gub-ba",
-              "lemma": "gub",
-              "pos": "V",
-              "gloss": "to stand"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 15,
-          "refId": "FLS-WOH-C:15",
-          "translit": "ma-mu2 nu-me-a ed2-de3 inim /bal\\ […]",
-          "tokens": [
-            {
-              "translit": "ma-mu2",
-              "lemma": "ma-mu2",
-              "pos": "N",
-              "gloss": "dream"
-            },
-            {
-              "translit": "nu-me-a",
-              "lemma": "me",
-              "pos": "V",
-              "gloss": "to be"
-            },
-            {
-              "translit": "ed2-de3",
-              "lemma": "e3",
-              "pos": "V",
-              "gloss": "to go out or in"
-            },
-            {
-              "translit": "inim",
-              "lemma": "inim",
-              "pos": "N",
-              "gloss": "word"
-            },
-            {
-              "translit": "bal",
-              "lemma": "bal",
-              "pos": "V",
-              "gloss": "to turn over"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 16,
-          "refId": "FLS-WOH-C:16",
-          "translit": "mu an ki-bi-ta pad3-pad3-de3 […]",
-          "tokens": [
-            {
-              "translit": "mu",
-              "lemma": "mu",
-              "pos": "N",
-              "gloss": "name"
-            },
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "ki-bi-ta",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "pad3-pad3-de3",
-              "lemma": "pad3",
-              "pos": "V",
-              "gloss": "to find"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 17,
-          "refId": "FLS-WOH-C:17",
-          "translit": "/ki^?\\-ur3-še3 diĝir-re-e-ne e2-ĝar8 […]",
-          "tokens": [
-            {
-              "translit": "/ki^?\\-ur3-še3",
-              "lemma": "ki-ur3",
-              "pos": "N:TN",
-              "gloss": "Ki-ur"
-            },
-            {
-              "translit": "diĝir-re-e-ne",
-              "lemma": "diĝir",
-              "pos": "N",
-              "gloss": "deity"
-            },
-            {
-              "translit": "e2-ĝar8",
-              "lemma": "e2-ĝar8",
-              "pos": "N",
-              "gloss": "wall"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
-        },
-        {
-          "n": 18,
-          "refId": "FLS-WOH-C:18",
-          "translit": "zi-ud-su3-ra2 da-bi gub-ba ĝiš mu-[un-tuku]",
-          "tokens": [
-            {
-              "translit": "zi-ud-su3-ra2",
-              "lemma": "zi-ud-su3-ra2",
-              "pos": "N:RN",
-              "gloss": "Zi-ud-sura"
-            },
-            {
-              "translit": "da-bi",
-              "lemma": "da",
-              "pos": "N",
-              "gloss": "side"
-            },
-            {
-              "translit": "gub-ba",
-              "lemma": "gub",
-              "pos": "V",
-              "gloss": "to stand"
-            },
-            {
-              "translit": "ĝiš",
-              "lemma": "ĝiš",
-              "pos": "N",
-              "gloss": "tree"
-            },
-            {
-              "translit": "mu-[un-tuku",
-              "lemma": "tuku",
-              "pos": "V",
-              "gloss": "to have"
-            }
-          ]
+          "refId": "FLS-WOH-ii:8",
+          "label": "2:8′",
+          "translit": "[…]-dim2 kalam-ma-ke4 uš gi-[… g]i-[…]-ab-ba(?)-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 19,
-          "refId": "FLS-WOH-C:19",
-          "translit": "iz-zi-da a2 gab2-bu-ĝu10 gub-ba […]",
-          "tokens": [
-            {
-              "translit": "iz-zi-da",
-              "lemma": "iz-zi-da",
-              "pos": "N",
-              "gloss": "side wall"
-            },
-            {
-              "translit": "a2",
-              "lemma": "a2",
-              "pos": "N",
-              "gloss": "arm"
-            },
-            {
-              "translit": "gab2-bu-ĝu10",
-              "lemma": "gabu2",
-              "pos": "N",
-              "gloss": "left (side)"
-            },
-            {
-              "translit": "gub-ba",
-              "lemma": "gub",
-              "pos": "V",
-              "gloss": "to stand"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "refId": "FLS-WOH-ii:9",
+          "label": "2:9′",
+          "translit": "[…] nam-lugal-la an-ta e11-[de3]-a-ba",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 20,
-          "refId": "FLS-WOH-C:20",
-          "translit": "iz-zi-da inim ga-ra-ab-dug4 inim-[ĝu10 ḫe2-dab5]",
-          "tokens": [
-            {
-              "translit": "iz-zi-da",
-              "lemma": "iz-zi-da",
-              "pos": "N",
-              "gloss": "side wall"
-            },
-            {
-              "translit": "inim",
-              "lemma": "inim",
-              "pos": "N",
-              "gloss": "word"
-            },
-            {
-              "translit": "ga-ra-ab-dug4",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            },
-            {
-              "translit": "inim-[ĝu10",
-              "lemma": "inim",
-              "pos": "N",
-              "gloss": "word"
-            },
-            {
-              "translit": "ḫe2-dab5",
-              "lemma": "dab5",
-              "pos": "V",
-              "gloss": "to seize"
-            }
-          ]
+          "refId": "FLS-WOH-ii:10",
+          "label": "2:10′",
+          "translit": "[…]-maḫ ĝiš-g[u](?)-[z]a(?) nam-lugal-la an-ta e11-a-ba",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 21,
-          "refId": "FLS-WOH-C:21",
-          "translit": "na de5-ga-ĝu10 ĝizzal [ḫe2-em-ši-ak]",
-          "tokens": [
-            {
-              "translit": "na",
-              "lemma": "na",
-              "pos": "N",
-              "gloss": "advice"
-            },
-            {
-              "translit": "de5-ga-ĝu10",
-              "lemma": "de5",
-              "pos": "V",
-              "gloss": "to collect"
-            },
-            {
-              "translit": "ĝizzal",
-              "lemma": "ĝizzal",
-              "pos": "N",
-              "gloss": "hearing"
-            },
-            {
-              "translit": "ḫe2-em-ši-ak",
-              "lemma": "ak",
-              "pos": "V",
-              "gloss": "to do"
-            }
-          ]
+          "refId": "FLS-WOH-ii:11",
+          "label": "2:11′",
+          "translit": "[ĝarza me m]aḫ [… š]u mi-ni-ib-šu-du7",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 22,
-          "refId": "FLS-WOH-C:22",
-          "translit": "DAG-me-a a-ma-ru ugu kab /dug4\\-[ga …] ba-/ur3\\ […]",
-          "tokens": [
-            {
-              "translit": "DAG-me-a",
-              "lemma": "DAG () DAG",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "a-ma-ru",
-              "lemma": "a-ma-ru",
-              "pos": "N",
-              "gloss": "flood"
-            },
-            {
-              "translit": "ugu",
-              "lemma": "ugu",
-              "pos": "N",
-              "gloss": "skull"
-            },
-            {
-              "translit": "kab",
-              "lemma": "kab2",
-              "pos": "N",
-              "gloss": "gauge"
-            },
-            {
-              "translit": "dug4\\-[ga",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "ba-/ur3",
-              "lemma": "ur3",
-              "pos": "V",
-              "gloss": "to drag"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "refId": "FLS-WOH-ii:12",
+          "label": "2:12′",
+          "translit": "[ki kug]-ga i[ri(?) … b]a(?)-an-da-šub",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 23,
-          "refId": "FLS-WOH-C:23",
-          "translit": "numun nam-lu2-ulu3 ḫa-lam-e-/de3\\ [nam-bi ba-tar]",
-          "tokens": [
-            {
-              "translit": "numun",
-              "lemma": "numun",
-              "pos": "N",
-              "gloss": "seed"
-            },
-            {
-              "translit": "nam-lu2-ulu3",
-              "lemma": "nam-lu2-ulu3",
-              "pos": "N",
-              "gloss": "humanity"
-            },
-            {
-              "translit": "ḫa-lam-e-/de3",
-              "lemma": "ḫa-lam",
-              "pos": "V",
-              "gloss": "to be lost"
-            },
-            {
-              "translit": "nam-bi",
-              "lemma": "nam",
-              "pos": "N",
-              "gloss": "destiny"
-            },
-            {
-              "translit": "ba-tar",
-              "lemma": "tar",
-              "pos": "V",
-              "gloss": "to cut"
-            }
-          ]
+          "refId": "FLS-WOH-ii:13",
+          "label": "2:13′",
+          "translit": "mu-bi ba-an-s[a4-a ka]b-du11-g[a b]a-[ḫa]l-[ḫa]l-la",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 24,
-          "refId": "FLS-WOH-C:24",
-          "translit": "di-til-la inim pu-uḫ2-ru-[um-ma-ka šu gi4-gi4 nu-ĝal2]",
-          "tokens": [
-            {
-              "translit": "di-til-la",
-              "lemma": "di-til-la",
-              "pos": "N",
-              "gloss": "completed court case"
-            },
-            {
-              "translit": "inim",
-              "lemma": "inim",
-              "pos": "N",
-              "gloss": "word"
-            },
-            {
-              "translit": "pu-uḫ2-ru-[um-ma-ka",
-              "lemma": "pu-uḫ2-ru-um",
-              "pos": "N",
-              "gloss": "assembly"
-            },
-            {
-              "translit": "šu",
-              "lemma": "šu",
-              "pos": "N",
-              "gloss": "hand"
-            },
-            {
-              "translit": "gi4-gi4",
-              "lemma": "gi4",
-              "pos": "V",
-              "gloss": "to return"
-            },
-            {
-              "translit": "nu-ĝal2",
-              "lemma": "ĝal2",
-              "pos": "V",
-              "gloss": "to be (located)"
-            }
-          ]
+          "refId": "FLS-WOH-ii:14",
+          "label": "2:14′-15′",
+          "translit": "… iri-bi-e-ne eriduki maš-saĝ dnu-dim2-mud / mi-ni-in-šum2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 25,
-          "refId": "FLS-WOH-C:25",
-          "translit": "inim dug4-ga an ^den-[lil2-la2-ka] [šu bal-e nu-zu]",
-          "tokens": [
-            {
-              "translit": "inim",
-              "lemma": "inim",
-              "pos": "N",
-              "gloss": "word"
-            },
-            {
-              "translit": "dug4-ga",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            },
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N:DN",
-              "gloss": "An"
-            },
-            {
-              "translit": "^den-[lil2-la2-ka]",
-              "lemma": "en-lil2",
-              "pos": "N:DN",
-              "gloss": "Enlil"
-            },
-            {
-              "translit": "šu",
-              "lemma": "šu",
-              "pos": "N",
-              "gloss": "hand"
-            },
-            {
-              "translit": "bal-e",
-              "lemma": "bal",
-              "pos": "V",
-              "gloss": "to turn over"
-            },
-            {
-              "translit": "nu-zu",
-              "lemma": "zu",
-              "pos": "V",
-              "gloss": "to know"
-            }
-          ]
+          "refId": "FLS-WOH-ii:16",
+          "label": "2:16′",
+          "translit": "2-kam-ma-še3(?) nu-gig-ra bad3-tibiraki mi-ni-in-šum2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 26,
-          "refId": "FLS-WOH-C:26",
-          "translit": "nam-lugal-bi bal-bi /ba\\-[bur12 e-ne šag4 kuš2-u3-de3]",
-          "tokens": [
-            {
-              "translit": "nam-lugal-bi",
-              "lemma": "nam-lugal",
-              "pos": "N",
-              "gloss": "kingship"
-            },
-            {
-              "translit": "bal-bi",
-              "lemma": "bal",
-              "pos": "N",
-              "gloss": "term (in office)"
-            },
-            {
-              "translit": "ba\\-[bur12",
-              "lemma": "bur12",
-              "pos": "V",
-              "gloss": "to tear out"
-            },
-            {
-              "translit": "e-ne",
-              "lemma": "e-ne",
-              "pos": "PD:personal",
-              "gloss": "he, she"
-            },
-            {
-              "translit": "šag4",
-              "lemma": "šag4",
-              "pos": "N",
-              "gloss": "heart"
-            },
-            {
-              "translit": "kuš2-u3-de3",
-              "lemma": "kuš2",
-              "pos": "V",
-              "gloss": "to be tired"
-            }
-          ]
+          "refId": "FLS-WOH-ii:17",
+          "label": "2:17′",
+          "translit": "3-kam-ma la-ra-ak dpa-bil3-ḫur-saĝ mi-ni-in-šum2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 27,
-          "refId": "FLS-WOH-C:27",
-          "translit": "/e\\-ne-eš2 […]",
-          "tokens": [
-            {
-              "translit": "e\\-ne-eš2",
-              "lemma": "i3-ne-eš2",
-              "pos": "AV",
-              "gloss": "now"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "refId": "FLS-WOH-ii:18",
+          "label": "2:18′",
+          "translit": "4-kam-ma zimbirki šul dutu mi-ni-in-šum2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
           "n": 28,
-          "refId": "FLS-WOH-C:28",
-          "translit": "/a\\-na MU-/MU\\ […]",
-          "tokens": [
-            {
-              "translit": "a\\-na",
-              "lemma": "a-na",
-              "pos": "PD:interrogative",
-              "gloss": "what"
-            },
-            {
-              "translit": "MU-/MU",
-              "lemma": "MU () MU",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "refId": "FLS-WOH-ii:19",
+          "label": "2:19′",
+          "translit": "5-kam-ma šuruppakki dsud3-ra mi-ni-in-šum2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 29,
+          "refId": "FLS-WOH-ii:20",
+          "label": "2:20′-21′",
+          "translit": "iri-bi-e-ne mu-bi ba-an-sa4-a / kab-du11-ga ba-ḫal-ḫal-la",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 30,
+          "refId": "FLS-WOH-ii:22",
+          "label": "2:22′-23′",
+          "translit": "a-gi4 DAR ma an(?) ŠU2(?) A.AN im-ma-al-la a im-ma-an-DU",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 31,
+          "refId": "FLS-WOH-ii:24",
+          "label": "2:24′",
+          "translit": "i7 tur-tur-re šu-luḫ-bi niĝ2 ḪAR-ḪAR mi-ni-ib-ĝar-ĝar",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         }
       ]
     },
     {
-      "id": "D",
-      "preceding_lacuna": {
-        "text": "approx. 38 lines missing",
-        "approx_lines_missing": 38
-      },
+      "id": "decision",
       "lines": [
         {
-          "n": 1,
-          "refId": "FLS-WOH-D:1",
-          "translit": "im-ḫul-im-ḫul ^tum9si-si-ig du3-a-bi teš2-bi i3-sug2-ge-eš",
-          "tokens": [
-            {
-              "translit": "im-ḫul-im-ḫul",
-              "lemma": "im-ḫul",
-              "pos": "N",
-              "gloss": "destructive storm"
-            },
-            {
-              "translit": "^tum9si-si-ig",
-              "lemma": "si-si-ig",
-              "pos": "N",
-              "gloss": "breeze"
-            },
-            {
-              "translit": "du3-a-bi",
-              "lemma": "du3-a",
-              "pos": "N",
-              "gloss": "entirety"
-            },
-            {
-              "translit": "teš2-bi",
-              "lemma": "teš2",
-              "pos": "N",
-              "gloss": "unity"
-            },
-            {
-              "translit": "i3-sug2-ge-eš",
-              "lemma": "gub",
-              "pos": "V",
-              "gloss": "to stand"
-            }
-          ]
+          "n": 32,
+          "refId": "FLS-WOH-iii:10",
+          "label": "3:10′",
+          "translit": "ki-… an-na(?)-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 2,
-          "refId": "FLS-WOH-D:2",
-          "translit": "a-ma-ru ugu kab dug4-ga ba-an-da-ab-ur3-e",
-          "tokens": [
-            {
-              "translit": "a-ma-ru",
-              "lemma": "a-ma-ru",
-              "pos": "N",
-              "gloss": "flood"
-            },
-            {
-              "translit": "ugu",
-              "lemma": "ugu",
-              "pos": "N",
-              "gloss": "skull"
-            },
-            {
-              "translit": "kab",
-              "lemma": "kab2",
-              "pos": "N",
-              "gloss": "gauge"
-            },
-            {
-              "translit": "dug4-ga",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            },
-            {
-              "translit": "ba-an-da-ab-ur3-e",
-              "lemma": "ur3",
-              "pos": "V",
-              "gloss": "to drag"
-            }
-          ]
+          "n": 33,
+          "refId": "FLS-WOH-iii:11",
+          "label": "3:11′",
+          "translit": "⸢uĝ3⸣ […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 3,
-          "refId": "FLS-WOH-D:3",
-          "translit": "ud 7-am3 ĝi6 7-am3",
-          "tokens": [
-            {
-              "translit": "ud",
-              "lemma": "ud",
-              "pos": "N",
-              "gloss": "day(light)"
-            },
-            {
-              "translit": "7-am3",
-              "lemma": "7",
-              "pos": "NU:cardinal",
-              "gloss": "7"
-            },
-            {
-              "translit": "ĝi6",
-              "lemma": "ĝi6",
-              "pos": "N",
-              "gloss": "night"
-            },
-            {
-              "translit": "7-am3",
-              "lemma": "7",
-              "pos": "NU:cardinal",
-              "gloss": "7"
-            }
-          ]
+          "n": 34,
+          "refId": "FLS-WOH-iii:12",
+          "label": "3:12′",
+          "translit": "a-ma-ru […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 4,
-          "refId": "FLS-WOH-D:4",
+          "n": 35,
+          "refId": "FLS-WOH-iii:13",
+          "label": "3:13′",
+          "translit": "… […] … […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 36,
+          "refId": "FLS-WOH-iii:14",
+          "label": "3:14′",
+          "translit": "…-ne-ne in-ak-[eš(?) …]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 37,
+          "refId": "FLS-WOH-iii:15",
+          "label": "3:15′",
+          "translit": "u4-bi-a dnin-t[u …]-gin7 a-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 38,
+          "refId": "FLS-WOH-iii:16",
+          "label": "3:16′",
+          "translit": "kug dinana-ke4 uĝ3-bi-še3 a-nir mu-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 39,
+          "refId": "FLS-WOH-iii:17",
+          "label": "3:17′",
+          "translit": "den-ki ša3 ni2-te-na-ke4 ad i-ni-[in-gi4-gi4]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 40,
+          "refId": "FLS-WOH-iii:18",
+          "label": "3:18′",
+          "translit": "an den-lil2 den-ki dnin-ḫur-saĝ-ĝa2-k[e4 …]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 41,
+          "refId": "FLS-WOH-iii:19",
+          "label": "3:19′",
+          "translit": "diĝir an ki-ke4 mu an den-lil2 mu-n[i-…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 42,
+          "refId": "FLS-WOH-iii:20",
+          "label": "3:20′",
+          "translit": "u4-ba zi-u4-su3-ra2 lugal-am3 gudug […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 43,
+          "refId": "FLS-WOH-iii:21",
+          "label": "3:21′",
+          "translit": "AN-SAĜ-gur4-gur4 mu-un-dim2-dim2 en […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 44,
+          "refId": "FLS-WOH-iii:22",
+          "label": "3:22′",
+          "translit": "nam-BUR2-na inim si3-si3-ge ni2 te-ĝa2 […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 45,
+          "refId": "FLS-WOH-iii:23",
+          "label": "3:23′",
+          "translit": "u4 šu2-uš-e saĝ-us2 gub-ba […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 46,
+          "refId": "FLS-WOH-iii:24",
+          "label": "3:24′",
+          "translit": "ma-mu2 nu-me-a e3-de3 inim bal […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 47,
+          "refId": "FLS-WOH-iii:25",
+          "label": "3:25′",
+          "translit": "mu an ki-bi-ta pa3-pa3-de3 […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        }
+      ]
+    },
+    {
+      "id": "warning",
+      "lines": [
+        {
+          "n": 48,
+          "refId": "FLS-WOH-iv:1",
+          "label": "4:1",
+          "translit": "[…]-…-še3 diĝir-re-e-ne ĜIŠ-SI[G4(?) …]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 49,
+          "refId": "FLS-WOH-iv:2",
+          "label": "4:2",
+          "translit": "zi-u4-su3-ra2 da-bi(?) gub-ba ĝiš mu-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 50,
+          "refId": "FLS-WOH-iv:3",
+          "label": "4:3",
+          "translit": "iz-zi-da a2-gub3-bu-ĝu10 gub-ba […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 51,
+          "refId": "FLS-WOH-iv:4",
+          "label": "4:4",
+          "translit": "iz-zi-da inim ga-ra-ab-dug4-dug4 […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 52,
+          "refId": "FLS-WOH-iv:5",
+          "label": "4:5",
+          "translit": "na-ri-ga-ĝu10 ĝeštu[g2 …]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 53,
+          "refId": "FLS-WOH-iv:6",
+          "label": "4:6-7",
+          "translit": "šu(?)-me-a a-ma-ru ugu kab-d[u11-ga …] / ba-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 54,
+          "refId": "FLS-WOH-iv:8",
+          "label": "4:8",
+          "translit": "numun nam-lu2-ulu3 ḫa-lam-e-d[e3 …]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 55,
+          "refId": "FLS-WOH-iv:9",
+          "label": "4:9",
+          "translit": "di til-la inim bu-uḫ2-ru-[um diĝir-re-e-ne-ka …]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 56,
+          "refId": "FLS-WOH-iv:10",
+          "label": "4:10",
+          "translit": "dug4-dug4-ga an den-[lil2 …]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 57,
+          "refId": "FLS-WOH-iv:11",
+          "label": "4:11",
+          "translit": "⸢nam⸣-lugal-bi bala-bi … […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 58,
+          "refId": "FLS-WOH-iv:12",
+          "label": "4:12",
+          "translit": "⸢e⸣-⸢ne⸣-še3 […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 59,
+          "refId": "FLS-WOH-iv:13",
+          "label": "4:13",
+          "translit": "[…]-na mu-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        }
+      ]
+    },
+    {
+      "id": "storm",
+      "lines": [
+        {
+          "n": 60,
+          "refId": "FLS-WOH-v:1",
+          "label": "5:1",
+          "translit": "im-ḫul im-ḫul ni2 gur4-gur4-ĝal2 du3-a-bi ur-bi i3-su8(?)-ge-eš",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 61,
+          "refId": "FLS-WOH-v:2",
+          "label": "5:2",
+          "translit": "a-ma-ru ugu kab-du11-ga ba-an-da-ab-ur3-ur3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 62,
+          "refId": "FLS-WOH-v:3",
+          "label": "5:3",
+          "translit": "u4 7-am3 ĝi6 7-am3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        },
+        {
+          "n": 63,
+          "refId": "FLS-WOH-v:4",
+          "label": "5:4",
           "translit": "a-ma-ru kalam-ma ba-ur3-ra-ta",
-          "tokens": [
-            {
-              "translit": "a-ma-ru",
-              "lemma": "a-ma-ru",
-              "pos": "N",
-              "gloss": "flood"
-            },
-            {
-              "translit": "kalam-ma",
-              "lemma": "kalam",
-              "pos": "N",
-              "gloss": "the Land"
-            },
-            {
-              "translit": "ba-ur3-ra-ta",
-              "lemma": "ur3",
-              "pos": "V",
-              "gloss": "to drag"
-            }
-          ]
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 5,
-          "refId": "FLS-WOH-D:5",
-          "translit": "^ĝišma2 gur4-gur4 a gal-la im-ḫul tuku4-tuku4-a-ta",
-          "tokens": [
-            {
-              "translit": "^ĝišma2",
-              "lemma": "ma2",
-              "pos": "N",
-              "gloss": "boat"
-            },
-            {
-              "translit": "gur4-gur4",
-              "lemma": "gur4",
-              "pos": "V",
-              "gloss": "to be thick"
-            },
-            {
-              "translit": "a",
-              "lemma": "a",
-              "pos": "N",
-              "gloss": "water"
-            },
-            {
-              "translit": "gal-la",
-              "lemma": "gal",
-              "pos": "V",
-              "gloss": "to be big"
-            },
-            {
-              "translit": "im-ḫul",
-              "lemma": "im-ḫul",
-              "pos": "N",
-              "gloss": "destructive storm"
-            },
-            {
-              "translit": "tuku4-tuku4-a-ta",
-              "lemma": "tuku4",
-              "pos": "V",
-              "gloss": "to shake"
-            }
-          ]
+          "n": 64,
+          "refId": "FLS-WOH-v:5",
+          "label": "5:5",
+          "translit": "ĝišma2-gur4-gur4 a gal-la im-ḫul bul-bul-a-ta",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 6,
-          "refId": "FLS-WOH-D:6",
-          "translit": "^dutu i-im-ma-ra-e3 an ki-a ud ĝa2-ĝa2",
-          "tokens": [
-            {
-              "translit": "^dutu",
-              "lemma": "utu",
-              "pos": "N:DN",
-              "gloss": "Utu"
-            },
-            {
-              "translit": "i-im-ma-ra-e3",
-              "lemma": "e3",
-              "pos": "V",
-              "gloss": "to go out or in"
-            },
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "ki-a",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "ud",
-              "lemma": "ud",
-              "pos": "N",
-              "gloss": "day(light)"
-            },
-            {
-              "translit": "ĝa2-ĝa2",
-              "lemma": "ĝar",
-              "pos": "V",
-              "gloss": "to place"
-            }
-          ]
+          "n": 65,
+          "refId": "FLS-WOH-v:6",
+          "label": "5:6",
+          "translit": "dutu i-im-ma-ra-e3 an ki-a u4 ĝa2-ĝa2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 7,
-          "refId": "FLS-WOH-D:7",
-          "translit": "zi-ud-su3-ra2 ^ĝišma2 gur4-gur4 ab-BUR2 mu-un-da-buru3",
-          "tokens": [
-            {
-              "translit": "zi-ud-su3-ra2",
-              "lemma": "zi-ud-su3-ra2",
-              "pos": "N:RN",
-              "gloss": "Zi-ud-sura"
-            },
-            {
-              "translit": "^ĝišma2",
-              "lemma": "ma2",
-              "pos": "N",
-              "gloss": "boat"
-            },
-            {
-              "translit": "gur4-gur4",
-              "lemma": "gur4",
-              "pos": "V",
-              "gloss": "to be thick"
-            },
-            {
-              "translit": "ab-BUR2",
-              "lemma": "ab-BUR2",
-              "pos": "N",
-              "gloss": "opening"
-            },
-            {
-              "translit": "mu-un-da-buru3",
-              "lemma": "buru3",
-              "pos": "V",
-              "gloss": "to penetrate"
-            }
-          ]
+          "n": 66,
+          "refId": "FLS-WOH-v:7",
+          "label": "5:7",
+          "translit": "zi-u4-su3-ra2 ĝišma2-gur4-gur4 KA(?)-BUR2 mu-un-da-bur3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 8,
-          "refId": "FLS-WOH-D:8",
-          "translit": "šul ^dutu ĝiš-nu11-ni-da ^ĝišma2 gur4-gur4-še3 ba-an-kur9-re-en",
-          "tokens": [
-            {
-              "translit": "šul",
-              "lemma": "šul",
-              "pos": "N",
-              "gloss": "young man"
-            },
-            {
-              "translit": "^dutu",
-              "lemma": "utu",
-              "pos": "N:DN",
-              "gloss": "Utu"
-            },
-            {
-              "translit": "ĝiš-nu11-ni-da",
-              "lemma": "ĝiš-nu11",
-              "pos": "N",
-              "gloss": "light"
-            },
-            {
-              "translit": "^ĝišma2",
-              "lemma": "ma2",
-              "pos": "N",
-              "gloss": "boat"
-            },
-            {
-              "translit": "gur4-gur4-še3",
-              "lemma": "gur4",
-              "pos": "V",
-              "gloss": "to be thick"
-            },
-            {
-              "translit": "ba-an-kur9-re-en",
-              "lemma": "kur9",
-              "pos": "V",
-              "gloss": "to enter"
-            }
-          ]
+          "n": 67,
+          "refId": "FLS-WOH-v:8",
+          "label": "5:8",
+          "translit": "šul dutu ĝiš-nu11-ni(?) ša3(?) ĝišma2-gur4-gur4-še3 ba-an-ku4-re-en",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 9,
-          "refId": "FLS-WOH-D:9",
-          "translit": "zi-ud-su3-ra2 lugal-am3",
-          "tokens": [
-            {
-              "translit": "zi-ud-su3-ra2",
-              "lemma": "zi-ud-su3-ra2",
-              "pos": "N:RN",
-              "gloss": "Zi-ud-sura"
-            },
-            {
-              "translit": "lugal-am3",
-              "lemma": "lugal",
-              "pos": "N",
-              "gloss": "king"
-            }
-          ]
+          "n": 68,
+          "refId": "FLS-WOH-v:9",
+          "label": "5:9",
+          "translit": "zi-u4-su3-ra2 lugal-am3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 10,
-          "refId": "FLS-WOH-D:10",
-          "translit": "igi ^dutu-še3 giri17 ki su-ub ba-gub",
-          "tokens": [
-            {
-              "translit": "igi",
-              "lemma": "igi",
-              "pos": "N",
-              "gloss": "eye"
-            },
-            {
-              "translit": "^dutu-še3",
-              "lemma": "utu",
-              "pos": "N:DN",
-              "gloss": "Utu"
-            },
-            {
-              "translit": "giri17",
-              "lemma": "giri17",
-              "pos": "N",
-              "gloss": "nose"
-            },
-            {
-              "translit": "ki",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "su-ub",
-              "lemma": "su-ub",
-              "pos": "V",
-              "gloss": "to rub"
-            },
-            {
-              "translit": "ba-gub",
-              "lemma": "gub",
-              "pos": "V",
-              "gloss": "to stand"
-            }
-          ]
+          "n": 69,
+          "refId": "FLS-WOH-v:10",
+          "label": "5:10",
+          "translit": "igi dutu-še3 ka ki su-ub ba-tum2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 11,
-          "refId": "FLS-WOH-D:11",
+          "n": 70,
+          "refId": "FLS-WOH-v:11",
+          "label": "5:11",
           "translit": "lugal-e gud im-ma-ab-gaz-e udu im-ma-ab-šar2-re",
-          "tokens": [
-            {
-              "translit": "lugal-e",
-              "lemma": "lugal",
-              "pos": "N",
-              "gloss": "king"
-            },
-            {
-              "translit": "gud",
-              "lemma": "gud",
-              "pos": "N",
-              "gloss": "bull"
-            },
-            {
-              "translit": "im-ma-ab-gaz-e",
-              "lemma": "gaz",
-              "pos": "V",
-              "gloss": "to strike (dead)"
-            },
-            {
-              "translit": "udu",
-              "lemma": "udu",
-              "pos": "N",
-              "gloss": "sheep"
-            },
-            {
-              "translit": "im-ma-ab-šar2-re",
-              "lemma": "šar2",
-              "pos": "V",
-              "gloss": "to be numerous"
-            }
-          ]
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 12,
-          "refId": "FLS-WOH-D:12",
-          "translit": "[…] X si gal […] sikil-la-da",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "si",
-              "lemma": "si",
-              "pos": "N",
-              "gloss": "horn"
-            },
-            {
-              "translit": "gal",
-              "lemma": "gal",
-              "pos": "V",
-              "gloss": "to be big"
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "sikil-la-da",
-              "lemma": "sikil",
-              "pos": "V",
-              "gloss": "to be pure"
-            }
-          ]
+          "n": 71,
+          "refId": "FLS-WOH-v:12",
+          "label": "5:12",
+          "translit": "[…] si gal […]-la-da-",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 13,
-          "refId": "FLS-WOH-D:13",
-          "translit": "[…] X mu-un-na-X-X-ba",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "mu-un-na-X-X-ba",
-              "lemma": "ba",
-              "pos": "V",
-              "gloss": "to allot"
-            }
-          ]
+          "n": 72,
+          "refId": "FLS-WOH-v:13",
+          "label": "5:13",
+          "translit": "[…] mu-un-⸢na⸣-[…]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 14,
-          "refId": "FLS-WOH-D:14",
+          "n": 73,
+          "refId": "FLS-WOH-v:14",
+          "label": "5:14",
           "translit": "[…]",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 15,
-          "refId": "FLS-WOH-D:15",
-          "translit": "[…] bi2-in-si",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "bi2-in-si",
-              "lemma": "si",
-              "pos": "V",
-              "gloss": "to fill"
-            }
-          ]
+          "n": 74,
+          "refId": "FLS-WOH-v:15",
+          "label": "5:15",
+          "translit": "[…] bi2-in-si3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 16,
-          "refId": "FLS-WOH-D:16",
-          "translit": "[…] X tab-ba",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "tab-ba",
-              "lemma": "tab",
-              "pos": "V",
-              "gloss": "to be parallel"
-            }
-          ]
+          "n": 75,
+          "refId": "FLS-WOH-v:16",
+          "label": "5:16",
+          "translit": "[…]-… tab-ba",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 17,
-          "refId": "FLS-WOH-D:17",
-          "translit": "[…] A X",
-          "tokens": [
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "A",
-              "lemma": "A () A",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "n": 76,
+          "refId": "FLS-WOH-v:17",
+          "label": "5:17",
+          "translit": "[…] a-[b]a",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         }
       ]
     },
     {
-      "id": "E",
-      "preceding_lacuna": {
-        "text": "approx. 33 lines missing",
-        "approx_lines_missing": 33
-      },
+      "id": "life",
       "lines": [
         {
-          "n": 1,
-          "refId": "FLS-WOH-E:1",
-          "translit": "zi an-na zi ki-a i3-pad3-de3-en-ze2-en za-zu-da ḫe2-em-da-la2",
-          "tokens": [
-            {
-              "translit": "zi",
-              "lemma": "zi",
-              "pos": "N",
-              "gloss": "life (breath)"
-            },
-            {
-              "translit": "an-na",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "zi",
-              "lemma": "zi",
-              "pos": "N",
-              "gloss": "life (breath)"
-            },
-            {
-              "translit": "ki-a",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "i3-pad3-de3-en-ze2-en",
-              "lemma": "pad3",
-              "pos": "V",
-              "gloss": "to find"
-            },
-            {
-              "translit": "za-zu-da",
-              "lemma": "za-e-ne-ne",
-              "pos": "PD:personal",
-              "gloss": "you (pl.)"
-            },
-            {
-              "translit": "ḫe2-em-da-la2",
-              "lemma": "la2",
-              "pos": "V",
-              "gloss": "to hang"
-            }
-          ]
+          "n": 77,
+          "refId": "FLS-WOH-vi:1",
+          "label": "6:1-2",
+          "translit": "zi an-na zi ki-a i3-pa3-de3-en-ze2-en / za-zu-da ḫe2-im-da-la2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 2,
-          "refId": "FLS-WOH-E:2",
-          "translit": "an ^den-lil2 zi an-na zi ki-a i3-pad3-de3-ze2-en za-da-ne-ne im-da-la2",
-          "tokens": [
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N:DN",
-              "gloss": "An"
-            },
-            {
-              "translit": "^den-lil2",
-              "lemma": "en-lil2",
-              "pos": "N:DN",
-              "gloss": "Enlil"
-            },
-            {
-              "translit": "zi",
-              "lemma": "zi",
-              "pos": "N",
-              "gloss": "life (breath)"
-            },
-            {
-              "translit": "an-na",
-              "lemma": "an",
-              "pos": "N",
-              "gloss": "heaven"
-            },
-            {
-              "translit": "zi",
-              "lemma": "zi",
-              "pos": "N",
-              "gloss": "life (breath)"
-            },
-            {
-              "translit": "ki-a",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "i3-pad3-de3-ze2-en",
-              "lemma": "pad3",
-              "pos": "V",
-              "gloss": "to find"
-            },
-            {
-              "translit": "za-da-ne-ne",
-              "lemma": "za-e-ne-ne",
-              "pos": "PD:personal",
-              "gloss": "you (pl.)"
-            },
-            {
-              "translit": "im-da-la2",
-              "lemma": "la2",
-              "pos": "V",
-              "gloss": "to hang"
-            }
-          ]
+          "n": 78,
+          "refId": "FLS-WOH-vi:3",
+          "label": "6:3-4",
+          "translit": "an den-lil2 zi an-na zi ki-a i3-pa3-de3-(en)-ze2-en / za-da-ne-ne im-da-la2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 3,
-          "refId": "FLS-WOH-E:3",
-          "translit": "niĝ2-gilim-ma ki-ta ed3-de3 im-ma-ra-ed3-de3",
-          "tokens": [
-            {
-              "translit": "niĝ2-gilim-ma",
-              "lemma": "niĝ2-gilim",
-              "pos": "N",
-              "gloss": "small animal"
-            },
-            {
-              "translit": "ki-ta",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "ed3-de3",
-              "lemma": "ed3",
-              "pos": "V",
-              "gloss": "to go down or up"
-            },
-            {
-              "translit": "im-ma-ra-ed3-de3",
-              "lemma": "ed3",
-              "pos": "V",
-              "gloss": "to go down or up"
-            }
-          ]
+          "n": 79,
+          "refId": "FLS-WOH-vi:5",
+          "label": "6:5",
+          "translit": "niĝ2-gilim-⸢ma⸣(?) ki-ta e11-de3 im-ma-ra-e11-de3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 4,
-          "refId": "FLS-WOH-E:4",
-          "translit": "zi-ud-su3-ra2 lugal-am3",
-          "tokens": [
-            {
-              "translit": "zi-ud-su3-ra2",
-              "lemma": "zi-ud-su3-ra2",
-              "pos": "N:RN",
-              "gloss": "Zi-ud-sura"
-            },
-            {
-              "translit": "lugal-am3",
-              "lemma": "lugal",
-              "pos": "N",
-              "gloss": "king"
-            }
-          ]
+          "n": 80,
+          "refId": "FLS-WOH-vi:6",
+          "label": "6:6",
+          "translit": "zi-u4-su3-ra2 lugal-am3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 5,
-          "refId": "FLS-WOH-E:5",
-          "translit": "igi an ^den-lil2-la2-še3 giri17 ki su-ub ba-/gub^!\\",
-          "tokens": [
-            {
-              "translit": "igi",
-              "lemma": "igi",
-              "pos": "N",
-              "gloss": "eye"
-            },
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N:DN",
-              "gloss": "An"
-            },
-            {
-              "translit": "^den-lil2-la2-še3",
-              "lemma": "en-lil2",
-              "pos": "N:DN",
-              "gloss": "Enlil"
-            },
-            {
-              "translit": "giri17",
-              "lemma": "giri17",
-              "pos": "N",
-              "gloss": "nose"
-            },
-            {
-              "translit": "ki",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "su-ub",
-              "lemma": "su-ub",
-              "pos": "V",
-              "gloss": "to rub"
-            },
-            {
-              "translit": "ba-/gub^!",
-              "lemma": "gub",
-              "pos": "V",
-              "gloss": "to stand"
-            }
-          ]
+          "n": 81,
+          "refId": "FLS-WOH-vi:7",
+          "label": "6:7",
+          "translit": "igi an den-lil2-la2-še3 ka ki su-ub ba-tum2",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 6,
-          "refId": "FLS-WOH-E:6",
-          "translit": "an ^den-lil2 zi-ud-su3-ra2 mi2-e-/eš2^?\\ […-dug4-…]",
-          "tokens": [
-            {
-              "translit": "an",
-              "lemma": "an",
-              "pos": "N:DN",
-              "gloss": "An"
-            },
-            {
-              "translit": "^den-lil2",
-              "lemma": "en-lil2",
-              "pos": "N:DN",
-              "gloss": "Enlil"
-            },
-            {
-              "translit": "zi-ud-su3-ra2",
-              "lemma": "zi-ud-su3-ra2",
-              "pos": "N:RN",
-              "gloss": "Zi-ud-sura"
-            },
-            {
-              "translit": "mi2-e-/eš2^?",
-              "lemma": "mi2",
-              "pos": "N",
-              "gloss": "(loving) care"
-            },
-            {
-              "translit": "…-dug4-…",
-              "lemma": "dug4",
-              "pos": "V",
-              "gloss": "to say"
-            }
-          ]
-        },
-        {
-          "n": 7,
-          "refId": "FLS-WOH-E:7",
+          "n": 82,
+          "refId": "FLS-WOH-vi:8",
+          "label": "6:8",
           "translit": "til3 diĝir-gin7 mu-un-na-šum2-mu",
-          "tokens": [
-            {
-              "translit": "til3",
-              "lemma": "til3",
-              "pos": "V",
-              "gloss": "to live"
-            },
-            {
-              "translit": "diĝir-gin7",
-              "lemma": "diĝir",
-              "pos": "N",
-              "gloss": "deity"
-            },
-            {
-              "translit": "mu-un-na-šum2-mu",
-              "lemma": "šum2",
-              "pos": "V",
-              "gloss": "to give"
-            }
-          ]
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 8,
-          "refId": "FLS-WOH-E:8",
-          "translit": "zi da-ri2 diĝir-gin7 mu-un--ab-ed3-de3",
-          "tokens": [
-            {
-              "translit": "zi",
-              "lemma": "zi",
-              "pos": "N",
-              "gloss": "life (breath)"
-            },
-            {
-              "translit": "da-ri2",
-              "lemma": "da-ri2",
-              "pos": "AJ",
-              "gloss": "eternal"
-            },
-            {
-              "translit": "diĝir-gin7",
-              "lemma": "diĝir",
-              "pos": "N",
-              "gloss": "deity"
-            },
-            {
-              "translit": "mu-un--ab-ed3-de3",
-              "lemma": "ed3",
-              "pos": "V",
-              "gloss": "to go down or up"
-            }
-          ]
+          "n": 83,
+          "refId": "FLS-WOH-vi:9",
+          "label": "6:9",
+          "translit": "zi da-ri2 diĝir-gin7 mu-un-na-ab-e11-de3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 9,
-          "refId": "FLS-WOH-E:9",
-          "translit": "ud-ba zi-ud-su3-ra2 lugal-am3",
-          "tokens": [
-            {
-              "translit": "ud-ba",
-              "lemma": "ud",
-              "pos": "N",
-              "gloss": "day(light)"
-            },
-            {
-              "translit": "zi-ud-su3-ra2",
-              "lemma": "zi-ud-su3-ra2",
-              "pos": "N:RN",
-              "gloss": "Zi-ud-sura"
-            },
-            {
-              "translit": "lugal-am3",
-              "lemma": "lugal",
-              "pos": "N",
-              "gloss": "king"
-            }
-          ]
+          "n": 84,
+          "refId": "FLS-WOH-vi:10",
+          "label": "6:10",
+          "translit": "u4-ba zi-u4-su3-ra2 lugal-am3",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 10,
-          "refId": "FLS-WOH-E:10",
-          "translit": "mu niĝ2-gilim-ma numun nam-lu2-ulu3 uru3 ak",
-          "tokens": [
-            {
-              "translit": "mu",
-              "lemma": "mu",
-              "pos": "N",
-              "gloss": "name"
-            },
-            {
-              "translit": "niĝ2-gilim-ma",
-              "lemma": "niĝ2-gilim",
-              "pos": "N",
-              "gloss": "small animal"
-            },
-            {
-              "translit": "numun",
-              "lemma": "numun",
-              "pos": "N",
-              "gloss": "seed"
-            },
-            {
-              "translit": "nam-lu2-ulu3",
-              "lemma": "nam-lu2-ulu3",
-              "pos": "N",
-              "gloss": "humanity"
-            },
-            {
-              "translit": "uru3",
-              "lemma": "uru3",
-              "pos": "V",
-              "gloss": "to be vigilant"
-            },
-            {
-              "translit": "ak",
-              "lemma": "ak",
-              "pos": "V",
-              "gloss": "to do"
-            }
-          ]
+          "n": 85,
+          "refId": "FLS-WOH-vi:11",
+          "label": "6:11",
+          "translit": "mu niĝ2-gilim-ma numun nam-lu2-ulu3 uri3-ak",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 11,
-          "refId": "FLS-WOH-E:11",
-          "translit": "kur-bal kur dilmun-na ki ^dutu e3-še3 mu-un-til3-eš",
-          "tokens": [
-            {
-              "translit": "kur-bal",
-              "lemma": "kur-bal",
-              "pos": "N",
-              "gloss": "overseas country"
-            },
-            {
-              "translit": "kur",
-              "lemma": "kur",
-              "pos": "N",
-              "gloss": "(mountain) land"
-            },
-            {
-              "translit": "dilmun-na",
-              "lemma": "dilmun",
-              "pos": "N:GN",
-              "gloss": "Dilmun"
-            },
-            {
-              "translit": "ki",
-              "lemma": "ki",
-              "pos": "N",
-              "gloss": "place"
-            },
-            {
-              "translit": "^dutu",
-              "lemma": "utu",
-              "pos": "N:DN",
-              "gloss": "Utu"
-            },
-            {
-              "translit": "e3-še3",
-              "lemma": "e3",
-              "pos": "V",
-              "gloss": "to go out or in"
-            },
-            {
-              "translit": "mu-un-til3-eš",
-              "lemma": "til3",
-              "pos": "V",
-              "gloss": "to live"
-            }
-          ]
+          "n": 86,
+          "refId": "FLS-WOH-vi:12",
+          "label": "6:12",
+          "translit": "kur bala kur dilmun(?)-na ki-⸢…⸣-še3 mu-un-til3-eš",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         },
         {
-          "n": 12,
-          "refId": "FLS-WOH-E:12",
-          "translit": "za-e^? X […] /BA\\ X-bi til3-eš X",
-          "tokens": [
-            {
-              "translit": "za-e^?",
-              "lemma": "za",
-              "pos": "PD:personal",
-              "gloss": "you (sg.)"
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "…",
-              "lemma": "… () …",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "BA",
-              "lemma": "BA () BA",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "X-bi",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            },
-            {
-              "translit": "til3-eš",
-              "lemma": "til3",
-              "pos": "V",
-              "gloss": "to live"
-            },
-            {
-              "translit": "X",
-              "lemma": "X () X",
-              "pos": "",
-              "gloss": ""
-            }
-          ]
+          "n": 87,
+          "refId": "FLS-WOH-vi:13",
+          "label": "6:13",
+          "translit": "za-…[…] … gal(?)-bi(?) til3(?)-eš-a(?)",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
+        }
+      ]
+    },
+    {
+      "id": "edge",
+      "lines": [
+        {
+          "n": 88,
+          "refId": "FLS-WOH-edge:1",
+          "label": "edge",
+          "translit": "… -ra(?) zi-u4-su3-ra2 MUNUS+… […]",
+          "witness_primary": "CBS 10673 + 10867 — Nippur, Old Babylonian; Poebel 1914 (PBS V, no. 1)"
         }
       ]
     }
