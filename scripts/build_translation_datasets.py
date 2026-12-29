@@ -53,6 +53,13 @@ RIGHTS_REVIEW = set()
 PENDING_REVIEW = set()  # song-of-emergence-woh released Provisional 2026-12-14
 
 
+def has_cc0_part(meta):
+    """True for a CC0 book, and for one that is CC0 except its `heldChapters`,
+    which rows_for() leaves out of every bundle."""
+    lic = meta.get("versionLicense") or ""
+    return lic == "CC0-1.0" or (lic.startswith("CC0-1.0 AND ") and bool(meta.get("heldChapters")))
+
+
 def discover_books():
     """Every *-woh book with versionLicense == CC0-1.0, minus HELD, sorted."""
     out = []
@@ -61,7 +68,7 @@ def discover_books():
             continue
         m = d / "_meta.json"
         try:
-            if m.exists() and json.load(open(m, encoding="utf-8")).get("versionLicense") == "CC0-1.0":
+            if m.exists() and has_cc0_part(json.load(open(m, encoding="utf-8"))):
                 out.append(d.name)
         except Exception:
             continue
@@ -397,6 +404,8 @@ def rows_for(book_dir, meta, ref=None, orig_lic="", withhold=False):
     for cf in chapters:
         ch = json.load(open(cf, encoding="utf-8"))
         cn = ch.get("n")
+        if cn in (meta.get("heldChapters") or []):
+            continue
         # verse books use `paragraphs`; line-based poems (e.g. theogony-woh)
         # use `lines`; fragmentary tablets nest their lines under `segments`
         # (Atrahasis, Baal Cycle, Adapa, Flood Story) or `tablets` (Gilgamesh).
@@ -550,7 +559,7 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
     )
     body = (
         f"# {pretty}\n\n"
-        + intro +
+        + intro + (f"**Not included:** {meta['heldChaptersNote']}\n\n" if meta.get("heldChapters") else "") +
         "## Files\n\n"
         f"- **`{slug}.jsonl`** — {n_rows} rows, one per verse.\n"
         f"- **`glossary.json`** — the {n_gloss}-entry translation glossary (the lexical "
@@ -695,7 +704,7 @@ def kaggle_meta(slug, meta, n_rows, n_gloss, ref_ver, ref_lic, ref_status, n_ref
         "title": kaggle_title(en_title),
         "id": f"{owner}/{slug}",
         "subtitle": subtitle,
-        "description": kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss,
+        "description": (f"**Not included:** {meta['heldChaptersNote']}\n\n" if meta.get("heldChapters") else "") + kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss,
                                    ref_ver, ref_lic, ref_status, n_ref, src_lic,
                                    meta.get("sourceIntegrityNote") or ""),
         "licenses": [{"name": src_lic["kaggle"] if src_lic else "CC0-1.0"}],
@@ -726,7 +735,7 @@ def emit_kaggle(slug, meta, rows, gloss, n_gloss, ref_ver, ref_lic, ref_status, 
 def build(slug, kaggle_owner=None):
     bd = ROOT / slug
     meta = json.load(open(bd / "_meta.json", encoding="utf-8"))
-    if meta.get("versionLicense") != "CC0-1.0":
+    if not has_cc0_part(meta):
         sys.exit(f"{slug}: versionLicense is {meta.get('versionLicense')!r}, not CC0 — refusing to package.")
     ref_map, ref_ver, ref_lic, ref_status = load_reference(slug)
     src_lic = source_text_license(bd, meta)
