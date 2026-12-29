@@ -41,7 +41,7 @@ The canon is the dictated Messages only.
 
 | Standing | Source | Use |
 |---|---|---|
-| `canon` | *The Book Which Tells the Truth* (TBWTT) paragraphs spoken by Yahweh; *Extraterrestrials Took Me to Their Planet* (ETTMTTP) chapter 2 paragraphs spoken by Yahweh and chapter 3 ("The Keys"), dictated through Raël (ADR 0024); LWTE chapter 2 words spoken by the Elohim (ADR 0019) | May ground a `framework` claim |
+| `canon` | *The Book Which Tells the Truth* (TBWTT) paragraphs spoken by Yahweh; *Extraterrestrials Took Me to Their Planet* (ETTMTTP) chapter 2 paragraphs spoken by Yahweh and chapter 3 ("The Keys") except its last three paragraphs (3:264–266), dictated through Raël (ADR 0024); LWTE chapter 2 words spoken by the Elohim (ADR 0019) | May ground a `framework` claim |
 | `narration` | Raël's narration in TBWTT and ETTMTTP | Not canon; cite the dictated paragraph instead |
 | `check` | (none at present) | Reserved for a passage whose dictation status is unconfirmed; not canon until the founder rules |
 | `author-opinion` | *Let's Welcome the Extraterrestrials* (LWTE), except the words of the Elohim in chapter 2 | Raël's commentary. Always cited with this label; never the sole basis of a `framework` claim |
