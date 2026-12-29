@@ -5,17 +5,17 @@
     {
       "file": "chapter-1.json",
       "n": 1,
-      "lines": 435,
-      "title": "The Sumerian King List — kingship descends from heaven, the antediluvian kings and the flood, and the dynasties down to Isin"
+      "lines": 227,
+      "segments": 8,
+      "title": "From the first king in Eridu, over the Flood, to the kings of Isin"
     }
   ],
-  "paragraphCount": 435,
   "publicationYear": 2026,
-  "revision": 1,
-  "versionLicense": "LicenseRef-Under-Revision",
+  "revision": 2,
+  "versionLicense": "CC0-1.0",
   "priority": 5,
-  "updated": "2026-07-31T00:00:00+00:00",
-  "versionSource": "https://docs.wheelofheaven.world/contributing/content/source-text-translation/roadmap/",
+  "updated": "2026-12-29T00:00:00+00:00",
+  "versionSource": "https://archive.org/details/weldblundellcoll02lang",
   "code": "SKL-WOH",
   "slug": "sumerian-king-list-woh",
   "refId": "SKL-WOH",
@@ -23,11 +23,13 @@
   "originalLang": "sux",
   "schema": [
     "composition",
+    "segments",
     "lines"
   ],
   "schemaLabels": {
     "en": [
       "Composition",
+      "Segment",
       "Line"
     ]
   },
@@ -41,7 +43,7 @@
     "ru": "Шумерский царский список",
     "zh": "苏美尔王表",
     "zh-Hant": "蘇美爾王表",
-    "sux": "nam-lugal an-ta e₁₁-da-ba",
+    "sux": "nam-lugal",
     "he": "רשימת המלכים השומרית"
   },
   "versionTitles": {
@@ -66,38 +68,26 @@
     "zh": "WoH, 2026",
     "zh-Hant": "WoH, 2026"
   },
-  "sourceCitation": "Black, J.A., Cunningham, G., Robson, E., and Zolyomi, G., The Electronic Text Corpus of Sumerian Literature (http://etcsl.orinst.ox.ac.uk/), Oxford 1998-2006. Source text c.2.1.1 used as transliteration base; part of the English wording follows the ETCSL translation; under revision.",
+  "sourceCitation": "S. Langdon, The Weld-Blundell Collection II: Historical Inscriptions, Containing Principally the Chronological Prism, W-B 444 (Oxford Editions of Cuneiform Texts II, 1923); A. Poebel, Historical and Grammatical Texts, PBS V (Philadelphia 1914), nos. 2–5, with Historical Texts, PBS IV/1 (1914), pp. 73–83; L. Legrain, Historical Fragments, PBS XIII (Philadelphia 1922), no. 1.",
   "subtitles": {
-    "en": "Kingship descended from heaven — the antediluvian kings of Eridug, Bad-tibira, Larag, Zimbir and Curuppag, their impossibly long reigns, the flood that swept over, and the post-diluvian dynasties down to Isin",
-    "de": "Das Königtum kommt vom Himmel herab: die Könige vor der Flut aus Eridug, Bad-tibira, Larag, Zimbir und Curuppag mit ihren unvorstellbar langen Regierungen, die Flut und die Dynastien danach bis Isin",
-    "fr": "La royauté descend du ciel : les rois antédiluviens d'Eridug, Bad-tibira, Larag, Zimbir et Curuppag, leurs règnes d'une longueur impossible, le déluge, puis les dynasties jusqu'à Isin",
-    "es": "La realeza desciende del cielo: los reyes antediluvianos de Eridug, Bad-tibira, Larag, Zimbir y Curuppag, sus reinados de duración imposible, el diluvio y las dinastías posteriores hasta Isin",
-    "ru": "Царственность нисходит с небес: допотопные цари Эредуга, Бад-тибиры, Ларага, Зимбира и Шуруппака, их невероятно долгие правления, потоп и последующие династии вплоть до Исина",
-    "ja": "天から降った王権：洪水以前のエリドゥ、バド・ティビラ、ララグ、シッパル、シュルッパクの王たちとその途方もなく長い治世、洪水、そしてイシンに至る王朝",
-    "zh": "王权自天而降：洪水前埃利都、巴德提比拉、拉拉格、西帕尔与舒鲁帕克诸王及其不可思议的漫长统治、席卷而过的洪水，以及直到伊辛的洪水后诸王朝",
-    "zh-Hant": "王權自天而降：洪水前埃利都、巴德提比拉、拉拉格、西帕爾與舒魯帕克諸王及其不可思議的漫長統治、席捲而過的洪水，以及直到伊辛的洪水後諸王朝",
-    "ko": "하늘에서 내려온 왕권: 홍수 이전 에리두, 바드티비라, 라라그, 시파르, 슈루팍의 왕들과 믿기 어려울 만큼 긴 치세, 휩쓸고 간 홍수, 그리고 이신까지 이어진 왕조들",
-    "he": "המלוכה יורדת מן השמיים: מלכי ארידו, באד-תבירה, לרג, סיפר ושורופך שלפני המבול ושנות מלכותם הארוכות להפליא, המבול ששטף, והשושלות שאחריו עד איסין"
+    "en": "Kingship comes down from heaven: eight kings of five cities before the Flood, their reigns of thousands of years, and the dynasties after it, down to Isin",
+    "de": "Das Königtum kommt vom Himmel herab: acht Könige in fünf Städten vor der Flut mit Regierungszeiten von Tausenden von Jahren, und die Dynastien danach bis Isin",
+    "fr": "La royauté descend du ciel : huit rois de cinq villes avant le déluge, aux règnes de milliers d'années, puis les dynasties jusqu'à Isin",
+    "es": "La realeza desciende del cielo: ocho reyes de cinco ciudades antes del diluvio, con reinados de miles de años, y las dinastías posteriores hasta Isin",
+    "ru": "Царственность нисходит с небес: восемь царей пяти городов до потопа, правившие тысячи лет, и последующие династии вплоть до Исина",
+    "ja": "天から降った王権：洪水以前の五つの都市の八人の王と数千年に及ぶ治世、そしてイシンに至るその後の王朝",
+    "zh": "王权自天而降：洪水前五座城市的八位国王，在位数千年之久，以及直到伊辛的洪水后诸王朝",
+    "zh-Hant": "王權自天而降：洪水前五座城市的八位國王，在位數千年之久，以及直到伊辛的洪水後諸王朝",
+    "ko": "하늘에서 내려온 왕권: 홍수 이전 다섯 도시의 여덟 왕과 수천 년에 이르는 치세, 그리고 이신까지 이어진 왕조들",
+    "he": "המלוכה יורדת מן השמיים: שמונה מלכים בחמש ערים לפני המבול, ששנות מלכותם אלפי שנים, והשושלות שאחריו עד איסין"
   },
   "descriptions": {
-    "en": "Wheel of Heaven Translation of the Sumerian King List (ETCSL 2.1.1), produced from the ETCSL composite transliteration. Opens with 'After the kingship descended from heaven' — the antediluvian section gives five cities and eight kings with reigns of tens of thousands of years (Alulim of Eridug: 28,800 years), the WoH-direct pair to Genesis 5 and Berossus; then 'the flood swept over' and kingship descends from heaven a second time, running through the post-diluvian dynasties of Kic, Unug, Urim, Akcak, Agade and on to Isin. 435 composite lines, including manuscript-insertion lines (73A, 249A etc.), the unnumbered variant lines A-D, and the concluding dynastic summary (lines 378-431)."
+    "en": "The Sumerian King List, translated from the most complete copy: a clay prism with four sides, written about 1800 BCE and published by Stephen Langdon in 1923. Kingship comes down from heaven to Eridu. Eight kings in five cities rule for thousands of years each, until a flood sweeps over the land. Kingship comes down a second time, to Kish, and moves from city to city for more than a hundred reigns, among them Etana, Gilgamesh, Ku-Bau the tavern-keeper and Sargon of Akkad, down to the kings of Isin.\n\nBroken places on the prism are filled from tablets from Nippur where they preserve the text, and the copies often disagree about a reign; the notes say how. The grand totals at the end stand only on the Nippur tablets. The readings were made with AI from the printed drawings and have not been checked by a Sumerologist."
   },
-  "interlinearNote": "Cuneiform back-rendered from the ETCSL transliteration with the OGSL sign list (scripts/translit_to_cuneiform.py, 2026-11-25); per-line `cuneiform_confidence` marks partial and low readings.",
-  "licensing": {
-    "output": {
-      "status": "under-revision",
-      "spdx": "LicenseRef-Under-Revision",
-      "label": "Under revision: no open licence",
-      "url": ""
-    },
-    "source": {
-      "status": "not-reproduced",
-      "label": "Copyright, not reproduced here",
-      "url": "https://etcsl.orinst.ox.ac.uk/",
-      "attribution": "Sumerian composite text ETCSL 2.1.1, © J.A. Black, G. Cunningham, E. Robson and G. Zólyomi, University of Oxford"
-    },
-    "model": "under-revision",
-    "note": "Part of this English translation follows the wording of ETCSL's own translation (2.1.1), which is copyright of its authors, so we no longer offer it under CC0. It will be replaced by a new translation. The Sumerian composite text is also copyright of the ETCSL authors and is not reproduced here; both can be read on the ETCSL website."
-  },
-  "notice": "Under revision: this translation will be redone. In December 2026 we compared it with the English translation of the Electronic Text Corpus of Sumerian Literature (ETCSL 2.1.1, University of Oxford) and found that part of our wording follows it too closely. A new translation will be made from old, copyright-free publications of the tablets. Until then this text is not offered under an open licence: please do not copy or republish it."
+  "interlinearNote": "The line shows the transliteration read from the printed drawings: { } a sign that marks a god, a place or a wooden thing, [ ] lost, < > left out by the scribe, / a new line on the clay. Cuneiform is back-rendered from the transliteration, word for word, with the OGSL sign list (scripts/cuneiform_words.py). It is a reading aid and not a copy of the prism: […] lost text, [ ] signs restored by an editor, … a sign that could not be read, ▒ a reading the sign list does not have. Numbers are set in units of 36,000, 3,600, 600, 60, 10 and 1; the scribe did not always write them that way.",
+  "lineCount": 227,
+  "segmentCount": 8,
+  "verificationStatus": "read-from-PD-hand-copies, not checked by a Sumerologist",
+  "reviewStatusNote": "read from the printed drawings by an AI model and compared with them in a second, separate AI reading; no Sumerologist has checked the text",
+  "interlinearLegend": "The cuneiform is set from the transliteration as a reading aid; it is not a copy of the prism. A slash marks a new line on the clay. […] marks lost text, [ ] signs restored by an editor, … a sign that could not be read, and ▒ a reading missing from the sign list."
 }

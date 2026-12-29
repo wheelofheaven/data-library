@@ -27,8 +27,20 @@ GRAVE = dict(zip("àèìùÀÈÌÙ", "aeiuAEIU"))
 DETS = {"d", "m", "f", "ki", "giš", "ĝiš", "lú", "lu2", "lu₂", "uru", "kur", "meš", "mušen", "kam", "na4", "na₄",
         "túg", "id2", "íd", "id₂", "ḫi.a", "itu", "iti", "munus", "u2", "ú", "u₂", "kuš", "dug", "mul", "ku6", "ku₆"}
 # Readings the list files under another name or lacks.
-EXTRA = {"dingir.dingir": "𒀭𒀭", "ištu": "𒋫"}
+EXTRA = {"1/2": "𒈦", "dingir.dingir": "𒀭𒀭", "ištu": "𒋫"}
 missing = collections.Counter()
+
+
+def number(n):
+    """60 and more in the scribes' units: 36000, 3600, 600, 60, 10, 1.
+    28800 is written as eight signs for 3600. Numbers of 216000 and more
+    use the same units, although a scribe had a larger one."""
+    out = ""
+    for unit, signs in ((36000, "𒐬𒐭𒐮𒐰𒐱"), (3600, "𒊹𒐣𒐤𒐦𒐧𒐨𒐩𒐪𒐫"), (600, "𒐞𒐟𒐠𒐡𒐢"), (60, "𒐕𒐖𒐗𒐘𒐙𒐚𒐛𒐜𒐝")):
+        k, n = divmod(n, unit)
+        while k > len(signs): out += signs[-1]; k -= len(signs)
+        if k: out += signs[k - 1]
+    return out + (lookup(str(n)) if n else "")
 
 
 def lookup(r):
@@ -50,6 +62,7 @@ def lookup(r):
     if low.isdigit() and 0 < int(low) < 60:
         tens, one = divmod(int(low), 10)
         return "𒌋" * tens + ("", *"𒁹𒈫𒐈𒐉𒐊𒐋𒐌𒐍𒐎")[one]
+    if low.isdigit() and int(low) >= 60: return number(int(low))
     hit = READ.get(low) or EXTRA.get(low)
     if hit: return hit
     return NAME.get(r.upper()) or NAME.get(r.upper().translate(str.maketrans("0123456789", "₀₁₂₃₄₅₆₇₈₉")))
@@ -76,7 +89,7 @@ def morph(piece, st):
     """A sign value without brackets -> signs."""
     piece = piece.strip("()")
     if not piece: return ""
-    if piece in ("x", "X") or "/" in piece: st["gap"] += 1; return "…"
+    if piece in ("x", "X") or "/" in piece and piece not in EXTRA: st["gap"] += 1; return "…"
     hit = reading(piece)
     if hit: st["ok"] += 1; return hit
     st["miss"] += 1; missing[piece] += 1
@@ -90,6 +103,7 @@ def word(w, st):
     w = re.sub(r"[^\s\-.\[\](){}]+!\(([^)]+)\)", r"\1", w).replace("!", "")
     if w == "/": return w
     if "$" in w: w = re.sub(r"^\(?\$.*", "", w).rstrip("$)")  # an editor's remark, e.g. ($Text: DIR$)
+    if re.fullmatch(r"[\d\[\]…+x]+", w): w = w.replace("+", "-")  # 10+[20
     # Determinatives become separate signs, joined like any other.
     w = re.sub(r"\{([^}]*)\}", lambda m: "-" + m[1] + "-", w)
     w = re.sub(r"\(([^()\[\]]*)\)", lambda m: "-" + m[1] + "-" if m[1].lower() in DETS else m[1], w)
