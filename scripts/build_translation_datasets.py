@@ -434,6 +434,9 @@ def rows_for(book_dir, meta, ref=None, orig_lic="", withhold=False):
                 # (OGSL sign list), not an attested tablet reading.
                 "cuneiform": "" if withhold else (p.get("cuneiform") or ""),
                 "cuneiform_confidence": "" if withhold else (p.get("cuneiform_confidence") or ""),
+                # Unicode hieroglyphs from the recorded Gardiner codes; dropped
+                # below for books that have none.
+                "hieroglyphs": "" if withhold else (p.get("hieroglyphs") or ""),
                 "english": (p.get("i18n") or {}).get("en") or "",
                 "reference_english": ref_text,
                 "reference_version": ref_ver if ref_text else "",
@@ -446,7 +449,14 @@ def rows_for(book_dir, meta, ref=None, orig_lic="", withhold=False):
                 # beside the vocalised reading in `original`.
                 "manuscript_rasm": "" if withhold else (p.get("rasm") or ""),
             })
+    if not any(r["hieroglyphs"] for r in rows):
+        for r in rows:
+            del r["hieroglyphs"]
     return rows
+
+
+def has_hieroglyphs(book_dir):
+    return any('"hieroglyphs"' in f.read_text(encoding="utf-8") for f in book_dir.glob("chapter-*.json"))
 
 
 def clean_desc(d):
@@ -577,7 +587,9 @@ def card(slug, meta, n_rows, n_gloss, review, ref_ver="", ref_lic="", ref_status
         "`transliteration`, `cuneiform` (Unicode cuneiform back-rendered from the transliteration "
         "with the OGSL sign list — a reading aid, not an attested tablet; cuneiform books only), "
         "`cuneiform_confidence` (`full` / `partial` / `low`), "
-        "`english` (WoH translation), `reference_english` (aligned "
+        + ("`hieroglyphs` (Unicode hieroglyphs from the recorded sign codes, without the scribe's stacking), "
+           if has_hieroglyphs(ROOT / slug) else "")
+        + "`english` (WoH translation), `reference_english` (aligned "
         "public-domain translation; empty where none is available), `reference_version`, "
         "`reference_license`, `commentary` (translator's note; populated only for verses the "
         "editor annotated), `glossary_refs`, `witness_primary`, `witness_secondary`, `manuscript_rasm` (oldest-witness books: the manuscript text as written; `original` is then the vocalised received reading).\n\n"
@@ -644,6 +656,7 @@ def kaggle_subtitle(orig_name):
 
 def kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss, ref_ver, ref_lic, ref_status, n_ref,
                 src_lic=None, note=""):
+    hier = "hieroglyphs, " if (ROOT / slug).is_dir() and has_hieroglyphs(ROOT / slug) else ""
     has_ref = ref_status == "ok" and n_ref
     withheld = bool(src_lic and src_lic.get("withhold"))
     if has_ref:
@@ -677,7 +690,7 @@ def kaggle_desc(slug, en_title, orig_name, n_rows, n_gloss, ref_ver, ref_lic, re
         f"attribution, per-verse translator commentary, and a {n_gloss}-entry translation glossary.\n\n"
         f"{ref_line}\n\n"
         f"**Rows:** {n_rows} (one per verse). **Columns:** ref, chapter, verse, original, "
-        f"original_license, original_lang, original_attestation, transliteration, cuneiform, cuneiform_confidence, english (WoH), reference_english, reference_version, "
+        f"original_license, original_lang, original_attestation, transliteration, cuneiform, cuneiform_confidence, {hier}english (WoH), reference_english, reference_version, "
         f"reference_license, commentary, glossary_refs, witness_primary, witness_secondary, manuscript_rasm.\n\n"
         + (f"**License: {src_lic['name']}.** "
            + (src_lic["why"][0].upper() + src_lic["why"][1:] if src_lic.get("why")
@@ -791,7 +804,7 @@ def build_corpus(kaggle_owner=None):
         rows = [json.loads(l) for l in open(DIST / slug / f"{slug}.jsonl", encoding="utf-8")]
         with open(out / "data" / f"{slug}.jsonl", "w", encoding="utf-8") as fh:
             for r in rows:
-                fh.write(json.dumps({"book": slug, **r}, ensure_ascii=False) + "\n")
+                fh.write(json.dumps({"book": slug, **r, "hieroglyphs": r.get("hieroglyphs", "")}, ensure_ascii=False) + "\n")
         meta = json.load(open(ROOT / slug / "_meta.json", encoding="utf-8"))
         bl = sorted({r["original_lang"] for r in rows if r["original"] or r["transliteration"]})
         langs.update(bl)
@@ -812,7 +825,7 @@ def build_corpus(kaggle_owner=None):
         f"**{total:,} verse-aligned rows across {len(books)} books**: ancient source texts (Hebrew, Aramaic, "
         "Greek, Geʿez, Coptic, Akkadian, Ugaritic, Avestan, Arabic and more) beside a new English "
         "translation made under the Wheel of Heaven Translation Program, with transliteration, Unicode "
-        "cuneiform where relevant, manuscript witnesses, translator commentary and a public-domain reference "
+        "cuneiform or hieroglyphs where relevant, manuscript witnesses, translator commentary and a public-domain reference "
         "translation where one is available.\n\n"
         "Load everything with `load_dataset(\"wheelofheaven/woh-parallel-corpus\")`, or one book with "
         "`load_dataset(\"wheelofheaven/woh-parallel-corpus\", \"genesis-woh\")`. Each book also has its own "
@@ -823,7 +836,7 @@ def build_corpus(kaggle_owner=None):
         "## Columns\n\n`book` plus the per-book schema: `ref`, `chapter`, `verse`, `original`, "
         "`original_license`, `original_lang`, `original_attestation` (`complete-witness`, "
         "`fragment-with-reconstruction`, `reconstruction`, `composite-reconstruction`, `version-in-translation`), `transliteration`, "
-        "`cuneiform`, `cuneiform_confidence`, `english`, `reference_english`, `reference_version`, "
+        "`cuneiform`, `cuneiform_confidence`, `hieroglyphs` (Egyptian books), `english`, `reference_english`, `reference_version`, "
         "`reference_license`, `commentary`, `glossary_refs`, `witness_primary`, `witness_secondary`, `manuscript_rasm`.\n\n"
         "Transliterations are partly machine-generated (each book card says which); cuneiform is "
         "back-rendered from the transliteration with the OGSL sign list, a reading aid rather than an "
